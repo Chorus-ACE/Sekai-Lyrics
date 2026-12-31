@@ -285,11 +285,18 @@ extension MatcherTests {
         }
         let prior = Recording(region: .jp, songID: 1, vocalID: 6, assetBundleName: "v6", title: "A", artist: "B",
                               shazamID: 66, appleMusicID: nil, artworkURL: nil, inputSHA256: "digest", source: "recognition")
-        let (index, _) = try await Catalog.match(releases, tables: [.jp: rows], previous: Index(version: 1, matches: [prior])) { ids in
+        let (index, _) = try await Catalog.match(releases, tables: [.jp: rows], previous: Index(version: 1, matches: [prior]),
+                                                 retryMissing: { row in
+            XCTAssertEqual(row.appleMusicID, 4)
+            XCTAssertFalse(Catalog.Details(key: "40", title: "A", subtitle: "Other").confirms(row, id: 40))
+            XCTAssertFalse(Catalog.Details(key: "40", title: "A (Remix)", subtitle: "B").confirms(row, id: 40))
+            XCTAssertTrue(Catalog.Details(key: "40", title: "A", subtitle: "B").confirms(row, id: 40))
+            return 40
+        }) { ids in
             XCTAssertEqual(ids, [1, 2, 3, 4, 6])
             return ["1":"12", "2":"22", "3":"22", "44":"40", "6":"60"]
         }
-        XCTAssertEqual(index.matches.map(\.shazamID), [12, 66])
+        XCTAssertEqual(index.matches.map(\.shazamID), [12, 40, 66])
         XCTAssertEqual(index.matches.last, prior)
         let updated = try await index.updated(inputs: [], refresh: false, tables: [.jp: rows], provider: { name, file in
             if name == "v2" { try Data([1]).write(to: file) }

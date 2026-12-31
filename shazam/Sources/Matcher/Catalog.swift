@@ -35,7 +35,25 @@ enum Catalog {
         return try await request([String: String].self, url)
     }
 
+    struct Details: Decodable {
+        let key, title, subtitle: String
+
+        func confirms(_ row: Release, id: Int) -> Bool {
+            key == String(id) && Discovery.norm(title) == Discovery.norm(row.title)
+                && Discovery.norm(subtitle) == Discovery.norm(row.artist)
+        }
+    }
+
+    static func single(_ row: Release) async throws -> Int? {
+        let answer = try await lookup([row.appleMusicID])
+        guard let key = answer[String(row.appleMusicID)], let id = Int(key), id > 0 else { return nil }
+        let url = URL(string: "https://amp.shazam.com/discovery/v5/ja-JP/JP/iphone/-/track/\(id)?shazamapiversion=v3&video=v3")!
+        let details = try await request(Details.self, url)
+        return details.confirms(row, id: id) ? id : nil
+    }
+
     static func match(_ releases: [Release], tables: [SekaiLocale: [Vocal]], previous: Index,
+                      retryMissing: (Release) async throws -> Int? = single,
                       resolve: ([Int]) async throws -> [String: String] = lookup) async throws -> (Index, String) {
         guard previous.version == 1 else { throw MatchError.invalidIndex }
         var bundles = [Key: String]()
@@ -74,6 +92,20 @@ enum Catalog {
                 if let value = answer[String(id)], let key = Int(value), key > 0 { keys[id] = key }
             }
         }
+        // Some editions are omitted only in batch mode. Require the full credited
+        // title and artist on the separate track endpoint before accepting these.
+        let missing = ids.filter { keys[$0] == nil }
+        for id in missing {
+            guard let row = candidates[id] else { continue }
+            try await Task.sleep(for: .seconds(1))
+            do {
+                if let value = try await retryMissing(row), value > 0 { keys[id] = value }
+            } catch {
+                try Task.checkCancellation()
+                print("::warning::Single-release check failed for Apple Music ID \(id)")
+            }
+        }
+        print("Single-release lookups: \(missing.count), recovered: \(missing.count - (ids.count - keys.count))")
         let counts = Dictionary(grouping: keys.values, by: { $0 })
         var verified = 0, changed = 0
         for (id, shazamID) in keys {
