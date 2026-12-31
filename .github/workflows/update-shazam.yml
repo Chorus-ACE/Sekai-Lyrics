@@ -4,6 +4,10 @@ on:
     - cron: '37 5 * * *'
   workflow_dispatch:
     inputs:
+      catalog:
+        description: Scan regional catalogs and save an unpublished candidate index for review
+        type: boolean
+        default: false
       refresh:
         description: Recheck previously matched recordings and reviewed catalog IDs
         type: boolean
@@ -34,6 +38,16 @@ jobs:
       - name: Verify Shazam recognition with synthetic noise
         if: github.event_name == 'workflow_dispatch'
         run: python shazam/check_service.py
+      - name: Compare release metadata for all regional versions
+        if: inputs.catalog
+        run: python shazam/catalog.py
+      - uses: actions/upload-artifact@v4
+        if: inputs.catalog
+        with:
+          name: recording-candidates
+          path: shazam/candidates.json
+          if-no-files-found: error
+          retention-days: 7
       - name: Read optional private signature library
         if: vars.SHAZAM_LIBRARY != ''
         uses: actions/checkout@v5
