@@ -19,7 +19,7 @@ concurrency:
 jobs:
   match:
     if: github.ref == 'refs/heads/main'
-    runs-on: macos-26
+    runs-on: macos-26-intel
     timeout-minutes: 330
     env:
       SHAZAM_LIBRARY_ONLY: "true"
