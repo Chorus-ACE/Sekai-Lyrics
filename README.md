@@ -43,3 +43,14 @@ GitHub's scheduled runs may be delayed. Scheduled workflows in inactive public r
 Data is **not relicensed under the code license**. Every mirrored document retains its original attribution and component-specific `licenseName`, `licenseUrl`, `revisionUrl`, and translator/proofreader credits. Sources can have different terms, including CC BY-SA 3.0, CC BY-SA 4.0, and CC BY-NC-SA 3.0. Consult each component's metadata; do not assume one repository-wide data license. Mirroring and JSON formatting are the only changes made here. Rights in the underlying musical works remain with their respective owners.
 
 The updater is independently implemented from the published data contract. Its code and tests are licensed under [MIT](LICENSE).
+
+## Shazam and Apple Music
+
+[Update Shazam matches](https://github.com/Chorus-ACE/Sekai-Lyrics/actions/workflows/update-shazam.yml) runs daily at 05:37 UTC and on manual dispatch. [The published index](shazam/matches.json) uses regional song IDs, vocal IDs and bundle names. A recording can have a Shazam ID without an Apple Music ID. The app links directly to the Japanese Apple Music storefront when available. The index distinguishes two sources.
+
+- `recognition` comes from a Shazam audio fingerprint. The updater skips unchanged successes and rotates through up to 150 new or unresolved inputs daily. A miss keeps the previous match.
+- `catalog` comes from reviewed track IDs in `shazam/reviewed.json`. Shazam must return the same title, artist and Apple Music song ID. Manual dispatch with refresh revalidates these entries. A catalog lookup does not establish an audio match.
+
+Configure the optional private GitHub library with the Actions variable `SHAZAM_LIBRARY` (owner/repo) and the read-only secret `SHAZAM_LIBRARY_TOKEN`. The library layout is `<region>/<songID>/<vocalID>.signature` for jp, en, tw, cn or kr. Each signature is a JSON object with the ShazamIO signature's `uri` and `samples` fields. A user-provided WAV, MP3, M4A, OGG or FLAC file with the same stem also works. Use only authorized inputs. Never put audio, signatures or credentials in this public repo.
+
+With Python 3.12 and `shazamio==0.9.0`, run `python -m unittest discover -s shazam -v` and `python shazam/update.py --library /path/to/library`. Omit the library for reviewed metadata only. Manual Actions runs also check the live recognition endpoint with random noise. The workflow commits only the JSON index and preserves the previous publication on failure.
