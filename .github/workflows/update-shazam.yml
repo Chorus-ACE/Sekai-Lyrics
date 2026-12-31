@@ -4,12 +4,8 @@ on:
     - cron: '37 5 * * *'
   workflow_dispatch:
     inputs:
-      catalog:
-        description: Scan regional catalogs and save an unpublished candidate index for review
-        type: boolean
-        default: false
       refresh:
-        description: Recheck previously matched recordings and reviewed catalog IDs
+        description: Recognize all Japanese recordings again, including previously matched recordings
         type: boolean
         default: false
 
@@ -23,57 +19,52 @@ concurrency:
 jobs:
   match:
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
-    timeout-minutes: 40
+    runs-on: macos-26
+    timeout-minutes: 330
+    env:
+      SHAZAM_LIBRARY_ONLY: "true"
+      SHAZAM_INVENTORY: ${{ github.workspace }}/jp-vocals.json
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
         with:
           ref: main
           persist-credentials: false
-      - uses: actions/setup-python@v6
+      - name: Restore last successful Japanese vocal inventory
+        uses: actions/cache@v5
         with:
-          python-version: '3.12'
-      - run: 'python -m pip install --only-binary=:all: shazamio==0.9.0'
-      - run: python -m unittest discover -s shazam -v
+          path: jp-vocals.json
+          key: shazam-jp-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: shazam-jp-v1-
+      - name: Install audio decoder
+        run: command -v ffmpeg || brew install ffmpeg
+      - name: Test Swift matcher
+        run: swift test --package-path shazam
+      - name: Build Swift matcher
+        run: swift build --package-path shazam -c release
       - name: Verify Shazam recognition with synthetic noise
-        if: github.event_name == 'workflow_dispatch'
-        run: python shazam/check_service.py
-      - name: Compare release metadata for all regional versions
-        if: inputs.catalog
-        run: python shazam/catalog.py
-      - uses: actions/upload-artifact@v4
-        if: inputs.catalog
-        with:
-          name: recording-candidates
-          path: shazam/candidates.json
-          if-no-files-found: error
-          retention-days: 7
-      - name: Read optional private signature library
+        run: shazam/.build/release/Matcher --check-service
+      - name: Read private recordings or signatures
         if: vars.SHAZAM_LIBRARY != ''
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           repository: ${{ vars.SHAZAM_LIBRARY }}
           token: ${{ secrets.SHAZAM_LIBRARY_TOKEN }}
           path: private-input
+          sparse-checkout: |
+            jp
+            sekai-jp-assets/music/long
           persist-credentials: false
           show-progress: false
-      - name: Match new recordings and resolve reviewed releases
+      - name: Prepare inputs and recognize acoustic fingerprints
+        timeout-minutes: 310
         env:
-          LIBRARY: ${{ vars.SHAZAM_LIBRARY }}
           REFRESH: ${{ inputs.refresh }}
-        run: |
-          args=()
-          if [[ -n "$LIBRARY" ]]; then args+=(--library private-input); fi
-          if [[ "$REFRESH" == true ]]; then args+=(--refresh); fi
-          python shazam/update.py "${args[@]}"
-      - name: Publish only the match index
-        env:
+          SHAZAM_PUBLISH: "true"
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add -- shazam/matches.json
-          if git diff --cached --quiet; then exit 0; fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Update Shazam matches' -- shazam/matches.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           gh auth setup-git
-          git push origin HEAD:main
+          args=(private-input shazam/matches.json)
+          if [[ "$REFRESH" == true ]]; then args+=(--refresh); fi
+          shazam/.build/release/Matcher "${args[@]}"

@@ -46,12 +46,25 @@ The updater is independently implemented from the published data contract. Its c
 
 ## Shazam and Apple Music
 
-[Update Shazam matches](https://github.com/Chorus-ACE/Sekai-Lyrics/actions/workflows/update-shazam.yml) runs daily at 05:37 UTC and on manual dispatch. [The published index](shazam/matches.json) uses regional song IDs, vocal IDs and bundle names. A recording can have a Shazam ID without an Apple Music ID. The app links directly to the Japanese Apple Music storefront when available. The index distinguishes three sources.
+[Update Shazam matches](https://github.com/Chorus-ACE/Sekai-Lyrics/actions/workflows/update-shazam.yml) runs daily at 05:37 UTC. [The published index](shazam/matches.json) contains acoustic matches and completed no-match records. Each entry carries the regional song ID, vocal ID, asset bundle, Shazam track ID, artist, title and optional Apple Music ID and artwork URL. A file digest detects changes and is never used to identify the music.
 
-- `recognition` comes from a Shazam audio fingerprint. The updater skips unchanged successes and rotates through up to 150 new or unresolved inputs daily. A miss keeps the previous match.
-- `catalog-credits` records a reviewed metadata match between regional game records and Apple Music, with the exact release ID returned by Shazam's batch lookup. This does not verify the audio. The manual `catalog` option compares all five regional vocal tables against a subset of the Japanese storefront. It saves candidates for review separately from the published index. Candidate selection checks titles, lineup and edition, excluding conflicting casts, ambiguous edits and substituted IDs. The release pool may change between runs. Missing links do not imply the recording is unavailable.
-- `catalog` comes from reviewed track IDs in `shazam/reviewed.json`. Shazam must return the same title, artist and Apple Music song ID. Manual dispatch with refresh revalidates these entries. A catalog lookup does not establish an audio match.
+The GitHub-hosted macOS runner builds with `SHAZAM_LIBRARY_ONLY=true`. Each run compares Japanese vocal metadata with the last successful Actions cache and lists new or changed versions in the job summary. A missing cache starts a new baseline. No recordings are fetched by the hosted matcher. Other regions are preserved in the index.
 
-Configure the optional private GitHub library with the Actions variable `SHAZAM_LIBRARY` (owner/repo) and the read-only secret `SHAZAM_LIBRARY_TOKEN`. The library layout is `<region>/<songID>/<vocalID>.signature` for jp, en, tw, cn or kr. Each signature is a JSON object with the ShazamIO signature's `uri` and `samples` fields. A user-provided WAV, MP3, M4A, OGG or FLAC file with the same stem also works. Use only authorized inputs. Never put audio, signatures or credentials in this public repo.
+Set the Actions variable `SHAZAM_LIBRARY` to a private library repository (owner/repo) and `SHAZAM_LIBRARY_TOKEN` to a read-only secret for that repository. Supported layouts include:
 
-With Python 3.12 and `shazamio==0.9.0`, run `python -m unittest discover -s shazam -v` and `python shazam/update.py --library /path/to/library`. Omit the library for reviewed metadata only. Manual Actions runs also check the live recognition endpoint with random noise. The workflow commits only the JSON index and preserves the previous publication on failure.
+- `jp/<songID>/<vocalID>.signature` for Japan. The JSON contains `uri` and `samples` (duration in milliseconds). The Swift export command produces this layout.
+- `jp/<songID>/<vocalID>.wav` or the equivalent local SekaiKit asset tree, e.g. `sekai-jp-assets/music/long/0003_01/0003_01.mp3`. The runner generates the acoustic fingerprint locally. WAV, MP3, M4A, OGG and FLAC are supported.
+
+Use only authorized inputs. The workflow sends fingerprints to Shazam and commits only the match index. Unconfigured runs process no songs. Every run verifies the service with synthetic noise. Select refresh to scan all inputs. The first run processes every available recording. Later runs process all new or changed inputs without a count limit. The Actions job commits and pushes only `shazam/matches.json` every 100 completed recognitions and at the end if changed. Failed pushes stop the run after three attempts. A normal rerun resumes from the last successful push. Local runs only write the index. A completed no-match response is stored in `unmatched` and skipped on later runs. Unavailable files and failed requests remain eligible for retry. The workflow publishes completed results even if another request fails. A manual refresh rechecks every recording.
+
+The matcher requires macOS 15+, Swift 6.2+ and FFmpeg on PATH. Check out SekaiKit beside Sekai-Lyrics or set `SEKAIKIT_PATH` to its absolute path. Swift uses FFmpeg for decoding and ShazamKit for fingerprinting. URLSession sends the signature to the same discovery endpoint as the previous updater. Its wire format is undocumented. If the service or signature format changes, check the manual smoke test before publishing.
+
+```sh
+swift test --package-path shazam
+swift build --package-path shazam -c release
+shazam/.build/release/Matcher --check-service
+shazam/.build/release/Matcher --export /path/to/library /path/to/signatures
+shazam/.build/release/Matcher private-input shazam/matches.json
+```
+
+Append `--refresh` to the last command for a full scan. Export reads Japanese vocal metadata but sends no fingerprints. For offline export, replace the library argument with the JSON file generated by SekaiKit's `sekai-vocal-index`.
