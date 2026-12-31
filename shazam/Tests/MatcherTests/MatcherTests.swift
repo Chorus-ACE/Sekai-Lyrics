@@ -37,11 +37,17 @@ final class MatcherTests: XCTestCase {
         try Data([1]).write(to: file)
         let empty = Index(version: 1, matches: [])
         let inputs = try await Input.scan(root) { _ in [Vocal(musicId: 3, id: 5, assetbundleName: "bundle")] }
-        let first = try await empty.updated(inputs: inputs, refresh: false) { _ in
+        var stats = ""
+        let first = try await empty.updated(inputs: inputs, refresh: false, reportStats: { stats = $0 }) { _ in
             Track(shazamID: 123, appleMusicID: nil, title: "A", artist: "B", artworkURL: nil)
         }
         XCTAssertEqual(first.matches.first?.assetBundleName, "bundle")
-        let second = try await first.updated(inputs: inputs, refresh: false) { _ in XCTFail(); return nil }
+        XCTAssertTrue(stats.contains("recognition attempts: 1, hits this run: 1"))
+        let second = try await first.updated(inputs: inputs, refresh: false, reportStats: { stats = $0 }) { _ in
+            XCTFail()
+            return nil
+        }
+        XCTAssertTrue(stats.contains("recognition attempts: 0, hits this run: 0"))
         XCTAssertEqual(first, second)
         let miss = try await first.updated(inputs: inputs, refresh: true) { _ in nil }
         XCTAssertEqual(first, miss)
@@ -139,8 +145,11 @@ extension MatcherTests {
         let rows = [Vocal(musicId: 3, id: 5, assetbundleName: "a"), Vocal(musicId: 3, id: 6, assetbundleName: "b")]
         let index = Index(version: 1, matches: [])
         var files = [URL]()
+        var stats = ""
         let skipped = try await index.updated(inputs: [], refresh: false, tables: [.jp: rows],
-                                              provider: { _, file in files.append(file) }) { _ in XCTFail(); return nil }
+                                              provider: { _, file in files.append(file) },
+                                              reportStats: { stats = $0 }) { _ in XCTFail(); return nil }
+        XCTAssertTrue(stats.contains("recognition attempts: 0, hits this run: 0"))
         XCTAssertEqual(skipped, index)
         XCTAssertEqual(files.count, 2)
         do {
@@ -264,5 +273,46 @@ extension MatcherTests {
         XCTAssertEqual(try git("--git-dir", remote.path, "rev-list", "--count", "main"), Data("3\n".utf8))
         XCTAssertEqual(try git("--git-dir", remote.path, "ls-tree", "-r", "--name-only", "main"),
                        Data((GitPublisher.path + "\n").utf8))
+    }
+}
+
+extension MatcherTests {
+    func testCatalogRequiresExactEditionAndUniqueKeys() async throws {
+        let rows = (1...6).map { Vocal(musicId: 1, id: $0, assetbundleName: "v\($0)") }
+        let releases = rows.map {
+            Release(region: .jp, songID: 1, vocalID: $0.id, assetBundleName: $0.id == 5 ? "old" : $0.assetbundleName,
+                    appleMusicID: $0.id, title: "A", artist: "B", source: "catalog")
+        }
+        let prior = Recording(region: .jp, songID: 1, vocalID: 6, assetBundleName: "v6", title: "A", artist: "B",
+                              shazamID: 66, appleMusicID: nil, artworkURL: nil, inputSHA256: "digest", source: "recognition")
+        let (index, _) = try await Catalog.match(releases, tables: [.jp: rows], previous: Index(version: 1, matches: [prior])) { ids in
+            XCTAssertEqual(ids, [1, 2, 3, 4, 6])
+            return ["1":"12", "2":"22", "3":"22", "44":"40", "6":"60"]
+        }
+        XCTAssertEqual(index.matches.map(\.shazamID), [12, 66])
+        XCTAssertEqual(index.matches.last, prior)
+        let updated = try await index.updated(inputs: [], refresh: false, tables: [.jp: rows], provider: { name, file in
+            if name == "v2" { try Data([1]).write(to: file) }
+        }) { _ in nil }
+        XCTAssertEqual(updated.matches, index.matches)
+        XCTAssertEqual(updated.unmatched?.first?.vocalID, 2)
+    }
+
+    func testNewReleaseNeedsExactCastAndEdition() {
+        let songs = [Discovery.Song(id: 1, title: "Song")]
+        let characters = [Discovery.Character(id: 2, firstName: "A", givenName: "B")]
+        let v = Discovery.Version(id: 4, musicId: 1, musicVocalType: "sekai", assetbundleName: "v4",
+                                  characters: [.init(characterId: 2, characterType: "game_character")])
+        func track(_ id: Int, cast: String = "A B", album: String = "Album") -> Discovery.Track {
+            .init(kind: "song", trackName: "Song (feat. \(cast))", artistName: "Leo/need", collectionName: album,
+                  artistId: 1569779644, trackId: id, trackTimeMillis: 180000)
+        }
+        func candidates(_ tracks: [Discovery.Track]) -> [Int] {
+            Discovery.candidates(songs: songs, characters: characters, versions: [v], tracks: tracks, reviewed: []).map(\.appleMusicID)
+        }
+        XCTAssertEqual(candidates([track(12)]), [12])
+        XCTAssertTrue(candidates([track(12, cast: "A B & C")]).isEmpty)
+        XCTAssertTrue(candidates([track(12, album: "REMIX")]).isEmpty)
+        XCTAssertTrue(candidates([track(12), track(13)]).isEmpty)
     }
 }

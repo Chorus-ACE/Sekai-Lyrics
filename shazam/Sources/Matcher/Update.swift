@@ -37,20 +37,22 @@ struct Index: Codable, Equatable {
                  tables: [SekaiLocale: [Vocal]] = [:],
                  provider: (String, URL) async throws -> Void = downloadAudio,
                  checkpoint: (Index) async throws -> Void = { _ in },
+                 reportStats: (String) -> Void = { _ in },
                  reportFailures: (Int) throws -> Void = { throw MatchError.failedRequests($0) },
                  identify: (URL) async throws -> Track?) async throws -> Index {
         guard version == 1 else { throw MatchError.invalidIndex }
         var results = [Key: Recording]()
         var misses = [Key: Unmatched]()
-        for row in matches where row.source == "recognition" {
+        for row in matches {
             guard results.updateValue(row, forKey: row.key) == nil else { throw MatchError.duplicate(row.key) }
         }
         for row in unmatched ?? [] {
             guard misses.updateValue(row, forKey: row.key) == nil else { throw MatchError.duplicate(row.key) }
         }
-        let processed = results.mapValues(\.assetBundleName).merging(misses.mapValues(\.assetBundleName)) { _, last in last }
+        let processed = results.filter { $0.value.source == "recognition" }.mapValues(\.assetBundleName).merging(misses.mapValues(\.assetBundleName)) { _, last in last }
         let jobs = try Job.plan(local: inputs, tables: tables, previous: processed, refresh: refresh)
         var attempts = 0
+        var recognized = 0
         var failures = 0
         var completed = 0
         var changed = false
@@ -62,10 +64,11 @@ struct Index: Codable, Equatable {
                 let localDigest = try job.localFile.map(Self.digest)
                 if !refresh, let localDigest, processed[first] == asset.bundle,
                    (misses[first]?.inputSHA256 ?? results[first]?.inputSHA256) == localDigest { continue }
-                attempts += 1
                 _ = try await job.withFile(provider: provider) { file in
                     let digest = try localDigest ?? Self.digest(file)
+                    attempts += 1
                     let track = try await identify(file)
+                    if track != nil { recognized += 1 }
                     for key in job.keys {
                         if let track {
                             misses[key] = nil
@@ -93,7 +96,10 @@ struct Index: Codable, Equatable {
                 completed = 0
             }
         }
-        print("Inputs: \(jobs.count), attempts: \(attempts), matches: \(results.count), unmatched: \(misses.count), failures: \(failures)")
+        let stats = "Jobs: \(jobs.count), recognition attempts: \(attempts), hits this run: \(recognized), failures: \(failures)"
+        print(stats)
+        print("Index matches: \(results.count), unmatched: \(misses.count)")
+        reportStats(stats)
         if failures > 0 { try reportFailures(failures) }
         guard changed else { return self }
         return Self.snapshot(results, misses)
@@ -143,6 +149,10 @@ struct Matcher {
 
     static func run() async throws {
         let args = Array(CommandLine.arguments.dropFirst())
+        if args.count == 3, args[0] == "--catalog" {
+            try await Catalog.run(releases: URL(filePath: args[1]), indexURL: URL(filePath: args[2]))
+            return
+        }
         if args == ["--check-service"] {
             guard try await Track.identify(.noise()) == nil else { throw MatchError.invalidResponse }
             print("Shazam accepted the synthetic fingerprint and returned no match.")
@@ -153,7 +163,7 @@ struct Matcher {
             return
         }
         guard args.count == 2 || (args.count == 3 && args.last == "--refresh") else {
-            throw MatchError.invalidInput("Usage: Matcher LIBRARY INDEX [--refresh] | --export LIBRARY OUTPUT | --check-service")
+            throw MatchError.invalidInput("Usage: Matcher LIBRARY INDEX [--refresh] | --catalog RELEASES INDEX | --export LIBRARY OUTPUT | --check-service")
         }
         let directory = URL(filePath: args[0], directoryHint: .isDirectory)
         let indexURL = URL(filePath: args[1])
@@ -187,10 +197,21 @@ struct Matcher {
             }
             try JSONEncoder().encode(rows).write(to: url, options: .atomic)
         }
+        if inputs.isEmpty, ProcessInfo.processInfo.environment["SHAZAM_REQUIRE_INPUTS"] == "true" {
+            throw MatchError.invalidInput("Configured Shazam library has no usable Japanese recordings or signatures")
+        }
+        // Hosted builds have no audio provider. Avoid temporary files for every absent recording.
+        #if canImport(SekaiKit)
+        let tables: [SekaiLocale: [Vocal]] = [.jp: rows]
+        #else
+        let tables: [SekaiLocale: [Vocal]] = [:]
+        #endif
         var failures = 0
+        var stats = ""
         let part = try await index.regional(.jp).updated(
-            inputs: inputs, refresh: refresh, tables: [.jp: rows],
+            inputs: inputs, refresh: refresh, tables: tables,
             checkpoint: { try await store.save($0) },
+            reportStats: { stats = $0 },
             reportFailures: { failures = $0 }
         ) { file in
             let fingerprint = try Fingerprint(file: file)
@@ -198,6 +219,12 @@ struct Matcher {
             return try await Track.identify(fingerprint)
         }
         try await store.save(part)
+        if let path = ProcessInfo.processInfo.environment["GITHUB_STEP_SUMMARY"] {
+            let handle = try FileHandle(forWritingTo: URL(filePath: path))
+            defer { try? handle.close() }
+            try handle.seekToEnd()
+            try handle.write(contentsOf: Data("\n\(stats)\n".utf8))
+        }
         if failures > 0 { throw MatchError.failedRequests(failures) }
     }
 

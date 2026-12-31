@@ -35,12 +35,24 @@ jobs:
           path: jp-vocals.json
           key: shazam-jp-v1-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: shazam-jp-v1-
-      - name: Install audio decoder
-        run: command -v ffmpeg || brew install ffmpeg
       - name: Test Swift matcher
-        run: swift test --package-path shazam
+        run: |
+          if command -v ffmpeg >/dev/null; then
+            swift test --package-path shazam
+          else
+            swift test --package-path shazam --skip testOfflineAudioExport
+          fi
       - name: Build Swift matcher
         run: swift build --package-path shazam -c release
+      - name: Verify releases against Shazam and publish catalog matches
+        env:
+          SHAZAM_PUBLISH: "true"
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh auth setup-git
+          shazam/.build/release/Matcher --catalog shazam/reviewed-releases.json shazam/matches.json
       - name: Verify Shazam recognition with synthetic noise
         run: shazam/.build/release/Matcher --check-service
       - name: Read private recordings or signatures
@@ -55,16 +67,45 @@ jobs:
             sekai-jp-assets/music/long
           persist-credentials: false
           show-progress: false
+      - name: Prepare decoder only for audio inputs
+        if: vars.SHAZAM_LIBRARY != ''
+        timeout-minutes: 8
+        run: |
+          if ! find private-input -type f \( -iname '*.mp3' -o -iname '*.ogg' -o -iname '*.flac' -o -iname '*.wav' -o -iname '*.m4a' \) -print -quit | grep -q .; then
+            exit 0
+          fi
+          if ! command -v ffmpeg >/dev/null; then
+            decoder="$RUNNER_TEMP/shazam-decoder"
+            echo 'imageio-ffmpeg==0.6.0 --hash=sha256:9d2baaf867088508d4a3458e61eeb30e945c4ad8016025545f66c4b5aaef0a61 --hash=sha256:b1ae3173414b5fc5f538a726c4e48ea97edc0d2cdc11f103afee655c463fa742' > "$RUNNER_TEMP/decoder.txt"
+            python3 -m pip install --target "$decoder" --only-binary=:all: --require-hashes --no-deps -r "$RUNNER_TEMP/decoder.txt"
+            ln -s "$decoder"/imageio_ffmpeg/binaries/ffmpeg-* "$decoder/ffmpeg"
+            chmod +x "$decoder/ffmpeg"
+            echo "$decoder" >> "$GITHUB_PATH"
+            export PATH="$decoder:$PATH"
+          fi
+          swift test --package-path shazam --filter testOfflineAudioExport
       - name: Prepare inputs and recognize acoustic fingerprints
         timeout-minutes: 310
         env:
           REFRESH: ${{ inputs.refresh }}
+          SHAZAM_REQUIRE_INPUTS: ${{ vars.SHAZAM_LIBRARY != '' }}
           SHAZAM_PUBLISH: "true"
           GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          gh auth setup-git
           args=(private-input shazam/matches.json)
           if [[ "$REFRESH" == true ]]; then args+=(--refresh); fi
           shazam/.build/release/Matcher "${args[@]}"
+      - name: Verify published index on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch --no-tags origin main
+          git show FETCH_HEAD:shazam/matches.json | cmp - shazam/matches.json
+          python3 - <<'PYTHON'
+          import collections, json
+          with open("shazam/matches.json") as f:
+              rows = json.load(f)["matches"]
+          assert rows and all(r["shazamID"] > 0 for r in rows)
+          assert len(set((r["region"],r["songID"],r["vocalID"]) for r in rows)) == len(rows)
+          print("Verified remote matches by source:", dict(collections.Counter(r["source"] for r in rows)))
+          PYTHON
