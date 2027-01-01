@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 529,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:52Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T14:09:38Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "往き場の無い机上に或る市場　我楽多と化する警告",
-            "zh-CN": "走投无路的书桌上存在着市场 沦为破烂垃圾的警告",
+            "zh-CN": "桌面上走投无路的某座市场 警告也成了破烂",
             "segments": [
               {
                 "text": "往き場の無い机上に或る市場　我楽多と化する警告",
@@ -98,7 +99,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "従っては理想を歌う美女「浪漫に美醜を感じないで」",
-            "zh-CN": "随之高歌理想的美女「请不要对浪漫妄加美丑的评判」",
+            "zh-CN": "顺着规矩歌唱理想的美女「别在浪漫里分美丑」",
             "segments": [
               {
                 "text": "従っては理想を歌う美女「浪漫に美醜を感じないで」",
@@ -162,8 +163,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "ほら段段曖昧なものだけを感じ合っては鈍感化している",
-            "zh-CN": "看吧 彼此仅仅沉溺于模棱两可的事物中 逐渐变得麻木迟钝",
-            "stanzaBreakBefore": true,
+            "zh-CN": "你看 大家只互相感受暧昧的东西 渐渐变迟钝",
             "segments": [
               {
                 "text": "ほら段段曖昧なものだけを感じ合っては鈍感化している",
@@ -209,7 +209,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "永遠は今に有る　誰も識らないミュージックに踊れや",
-            "zh-CN": "永恒就存于当下 伴着无人知晓的音乐起舞吧",
+            "zh-CN": "永远就在此刻 跟着谁都没听过的音乐跳啊",
             "segments": [
               {
                 "text": "永遠は今に有る　誰も識らないミュージックに踊れや",
@@ -285,7 +285,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "もしやディスコミュニケーション？",
-            "zh-CN": "莫非是沟通障碍？",
+            "zh-CN": "莫非是沟通失灵？",
             "segments": [
               {
                 "text": "もしやディスコミュニケーション？",
@@ -321,7 +321,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "こんなダンスナンバーじゃあ踊れない？",
-            "zh-CN": "伴着这样的舞曲就无法跳舞了吗？",
+            "zh-CN": "这样的舞曲就跳不起来？",
             "segments": [
               {
                 "text": "こんなダンスナンバーじゃあ踊れない？",
@@ -345,16 +345,59 @@
           {
             "id": "full-000009",
             "order": 8,
-            "japanese": "ｃｕｌｔ＿ｙｏｕ.",
-            "zh-CN": "cult_you.",
+            "japanese": "鯔の詰まり自暴と成す市場　あやふやに繋ぐ伝言",
+            "zh-CN": "说到底 市场自暴自弃 含混地传着口信",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "ｃｕｌｔ＿ｙｏｕ.",
+                "text": "鯔の詰まり自暴と成す市場　あやふやに繋ぐ伝言",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "ｃｕｌｔ＿ｙｏｕ."
+                    "text": "鯔",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "詰",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "まり"
+                  },
+                  {
+                    "text": "自暴",
+                    "reading": "じぼう"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "成",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "市場",
+                    "reading": "しじょう"
+                  },
+                  {
+                    "text": "　あやふやに"
+                  },
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "ぐ"
+                  },
+                  {
+                    "text": "伝言",
+                    "reading": "でんごん"
                   }
                 ]
               }
@@ -364,15 +407,75 @@
           {
             "id": "full-000010",
             "order": 9,
-            "japanese": "ｒｅ＿ｓｈｏｃｋ.",
-            "zh-CN": "re_shock.",
+            "japanese": "疑いも無く思想を発す美女「空の蒼さだけ愛して居ようぜ」",
+            "zh-CN": "毫不怀疑地发表思想的美女「咱们就只爱天空的蓝吧」",
             "segments": [
               {
-                "text": "ｒｅ＿ｓｈｏｃｋ.",
+                "text": "疑いも無く思想を発す美女「空の蒼さだけ愛して居ようぜ」",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "ｒｅ＿ｓｈｏｃｋ."
+                    "text": "疑",
+                    "reading": "うたが"
+                  },
+                  {
+                    "text": "いも"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "思想",
+                    "reading": "しそう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "発",
+                    "reading": "はっ"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "美女",
+                    "reading": "びじょ"
+                  },
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "蒼",
+                    "reading": "あお"
+                  },
+                  {
+                    "text": "さだけ"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "して"
+                  },
+                  {
+                    "text": "居",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "ようぜ」"
                   }
                 ]
               }
@@ -382,6 +485,113 @@
           {
             "id": "full-000011",
             "order": 10,
+            "japanese": "そんな簡単で間違い無いことだけを歌い合っては泡沫化している",
+            "zh-CN": "大家只唱那些简单又不会错的话 化作泡沫",
+            "segments": [
+              {
+                "text": "そんな簡単で間違い無いことだけを歌い合っては泡沫化している",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そんな"
+                  },
+                  {
+                    "text": "簡単",
+                    "reading": "かんたん"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "間違",
+                    "reading": "まちが"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いことだけを"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "っては"
+                  },
+                  {
+                    "text": "泡沫化",
+                    "reading": "ほうまつか"
+                  },
+                  {
+                    "text": "している"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "全然足りやしない　誰も識らないミュージックに踊れや",
+            "zh-CN": "根本不够 跟着谁都没听过的音乐跳啊",
+            "segments": [
+              {
+                "text": "全然足りやしない　誰も識らないミュージックに踊れや",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "全然",
+                    "reading": "ぜんぜん"
+                  },
+                  {
+                    "text": "足",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "りやしない　"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "識",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "らないミュージックに"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "れや"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
             "japanese": "カルチャ・ショック！",
             "zh-CN": "文化冲击！",
             "stanzaBreakBefore": true,
@@ -399,10 +609,131 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "さてはディスコミュニケーション？",
+            "zh-CN": "看来是沟通失灵？",
+            "segments": [
+              {
+                "text": "さてはディスコミュニケーション？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さてはディスコミュニケーション？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "カルチャ・ショック！",
+            "zh-CN": "文化冲击！",
+            "segments": [
+              {
+                "text": "カルチャ・ショック！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "カルチャ・ショック！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "誰もロックンロールスターなんて識りやしない？",
+            "zh-CN": "摇滚明星什么的 根本没人认识？",
+            "segments": [
+              {
+                "text": "誰もロックンロールスターなんて識りやしない？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "もロックンロールスターなんて"
+                  },
+                  {
+                    "text": "識",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "りやしない？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "ｃｕｌｔ＿ｙｏｕ.",
+            "zh-CN": "ｃｕｌｔ＿ｙｏｕ.",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ｃｕｌｔ＿ｙｏｕ.",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ｃｕｌｔ＿ｙｏｕ."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "ｒｅ＿ｓｈｏｃｋ.",
+            "zh-CN": "ｒｅ＿ｓｈｏｃｋ.",
+            "segments": [
+              {
+                "text": "ｒｅ＿ｓｈｏｃｋ.",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ｒｅ＿ｓｈｏｃｋ."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "カルチャ・ショック！",
+            "zh-CN": "文化冲击！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "カルチャ・ショック！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "カルチャ・ショック！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
             "japanese": "永遠にディスコミュニケーション？",
-            "zh-CN": "永远陷入沟通障碍？",
+            "zh-CN": "永远沟通失灵？",
             "segments": [
               {
                 "text": "永遠にディスコミュニケーション？",
@@ -421,8 +752,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000021",
+            "order": 20,
             "japanese": "カルチャ・ショック！",
             "zh-CN": "文化冲击！",
             "segments": [
@@ -439,10 +770,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000022",
+            "order": 21,
             "japanese": "こんなダンスナンバーで踊れ！",
-            "zh-CN": "伴着这样的舞曲尽情跳舞吧！",
+            "zh-CN": "就跟着这样的舞曲跳！",
             "segments": [
               {
                 "text": "こんなダンスナンバーで踊れ！",
@@ -464,11 +795,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000023",
+            "order": 22,
             "japanese": "タッタッタッタラッタッタ",
             "zh-CN": "哒哒哒哒啦哒哒",
-            "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "タッタッタッタラッタッタ",
@@ -483,10 +813,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000024",
+            "order": 23,
             "japanese": "そんな識らないミュージックに価値が有るのだ",
-            "zh-CN": "唯有那般无人知晓的音乐才真正具有价值啊",
+            "zh-CN": "正是那种没人听过的音乐才有价值",
             "segments": [
               {
                 "text": "そんな識らないミュージックに価値が有るのだ",
@@ -522,7 +852,561 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "カルチャ・ショック！",
+            "zh-CN": "文化冲击！",
+            "segments": [
+              {
+                "text": "カルチャ・ショック！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "カルチャ・ショック！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "君がロックンロールスターかは君次第",
+            "zh-CN": "你是不是摇滚明星 全看你自己",
+            "segments": [
+              {
+                "text": "君がロックンロールスターかは君次第",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "がロックンロールスターかは"
+                  },
+                  {
+                    "text": "君次第",
+                    "reading": "きみしだい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "往き場の無い机上に或る市場　我楽多と化する警告",
+            "zh-CN": "桌面上走投无路的某座市场 警告也成了破烂",
+            "segments": [
+              {
+                "text": "往き場の無い机上に或る市場　我楽多と化する警告",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "往",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "場",
+                    "reading": "ば"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "机上",
+                    "reading": "きじょう"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "或",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "市場",
+                    "reading": "しじょう"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "我楽多",
+                    "reading": "がらくた"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "化",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "する"
+                  },
+                  {
+                    "text": "警告",
+                    "reading": "けいこく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "従っては理想を歌う美女「浪漫に美醜を感じないで」",
+            "zh-CN": "顺着规矩歌唱理想的美女「别在浪漫里分美丑」",
+            "segments": [
+              {
+                "text": "従っては理想を歌う美女「浪漫に美醜を感じないで」",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "従",
+                    "reading": "したが"
+                  },
+                  {
+                    "text": "っては"
+                  },
+                  {
+                    "text": "理想",
+                    "reading": "りそう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "美女",
+                    "reading": "びじょ"
+                  },
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "浪漫",
+                    "reading": "ろまん"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "美醜",
+                    "reading": "びしゅう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "感",
+                    "reading": "かん"
+                  },
+                  {
+                    "text": "じないで」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "ほら段段曖昧なものだけを感じ合っては鈍感化している",
+            "zh-CN": "你看 大家只互相感受暧昧的东西 渐渐变迟钝",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ほら段段曖昧なものだけを感じ合っては鈍感化している",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ほら"
+                  },
+                  {
+                    "text": "段段曖昧",
+                    "reading": "だんだんあいまい"
+                  },
+                  {
+                    "text": "なものだけを"
+                  },
+                  {
+                    "text": "感",
+                    "reading": "かん"
+                  },
+                  {
+                    "text": "じ"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "っては"
+                  },
+                  {
+                    "text": "鈍感化",
+                    "reading": "どんかんか"
+                  },
+                  {
+                    "text": "している"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "永遠は今に有る　誰も識らないミュージックに踊れや",
+            "zh-CN": "永远就在此刻 跟着谁都没听过的音乐跳啊",
+            "segments": [
+              {
+                "text": "永遠は今に有る　誰も識らないミュージックに踊れや",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "永遠",
+                    "reading": "えいえん"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "有",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "る　"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "識",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "らないミュージックに"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "れや"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "カルチャ・ショック！",
+            "zh-CN": "文化冲击！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "カルチャ・ショック！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "カルチャ・ショック！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "もしやディスコミュニケーション？",
+            "zh-CN": "莫非是沟通失灵？",
+            "segments": [
+              {
+                "text": "もしやディスコミュニケーション？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もしやディスコミュニケーション？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "カルチャ・ショック！",
+            "zh-CN": "文化冲击！",
+            "segments": [
+              {
+                "text": "カルチャ・ショック！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "カルチャ・ショック！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "こんなダンスナンバーじゃあ踊れない？",
+            "zh-CN": "这样的舞曲就跳不起来？",
+            "segments": [
+              {
+                "text": "こんなダンスナンバーじゃあ踊れない？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "こんなダンスナンバーじゃあ"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "れない？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "ｃｕｌｔ＿ｙｏｕ.",
+            "zh-CN": "ｃｕｌｔ＿ｙｏｕ.",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ｃｕｌｔ＿ｙｏｕ.",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ｃｕｌｔ＿ｙｏｕ."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "ｒｅ＿ｓｈｏｃｋ.",
+            "zh-CN": "ｒｅ＿ｓｈｏｃｋ.",
+            "segments": [
+              {
+                "text": "ｒｅ＿ｓｈｏｃｋ.",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ｒｅ＿ｓｈｏｃｋ."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "カルチャ・ショック！",
+            "zh-CN": "文化冲击！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "カルチャ・ショック！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "カルチャ・ショック！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "永遠にディスコミュニケーション？",
+            "zh-CN": "永远沟通失灵？",
+            "segments": [
+              {
+                "text": "永遠にディスコミュニケーション？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "永遠",
+                    "reading": "とわ"
+                  },
+                  {
+                    "text": "にディスコミュニケーション？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "カルチャ・ショック！",
+            "zh-CN": "文化冲击！",
+            "segments": [
+              {
+                "text": "カルチャ・ショック！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "カルチャ・ショック！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "こんなダンスナンバーで踊れ！",
+            "zh-CN": "就跟着这样的舞曲跳！",
+            "segments": [
+              {
+                "text": "こんなダンスナンバーで踊れ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "こんなダンスナンバーで"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "れ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "タッタッタッタラッタッタ",
+            "zh-CN": "哒哒哒哒啦哒哒",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "タッタッタッタラッタッタ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "タッタッタッタラッタッタ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "そんな識らないミュージックに価値が有るのだ",
+            "zh-CN": "正是那种没人听过的音乐才有价值",
+            "segments": [
+              {
+                "text": "そんな識らないミュージックに価値が有るのだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そんな"
+                  },
+                  {
+                    "text": "識",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "らないミュージックに"
+                  },
+                  {
+                    "text": "価値",
+                    "reading": "かち"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "有",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "るのだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
             "order": 16,
             "japanese": "カルチャ・ショック！",
             "zh-CN": "文化冲击！",
@@ -540,10 +1424,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
+            "id": "game-000018",
             "order": 17,
             "japanese": "君がロックンロールスターかは君次第",
-            "zh-CN": "你是否是摇滚巨星全凭你自身决定",
+            "zh-CN": "你是不是摇滚明星 全看你自己",
             "segments": [
               {
                 "text": "君がロックンロールスターかは君次第",
@@ -572,12 +1456,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "カルチャ (Culture)",
+          "revisionId": 1496625,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3_%28Culture%29?oldid=1496625",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "カルチャ (Culture)",
+          "revisionId": 1496625,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3_%28Culture%29?oldid=1496625",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Culture",
           "revisionId": 289181,
@@ -586,7 +1488,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Culture",
           "revisionId": 289181,
@@ -605,12 +1507,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Culture",
-          "revisionId": 289181,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Culture?oldid=289181",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "カルチャ (Culture)",
+          "revisionId": 1496625,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%AB%E3%83%AB%E3%83%81%E3%83%A3_%28Culture%29?oldid=1496625",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 711,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:02:15Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T14:31:46Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "ふと旅に出たくなるように　ヒトは皆",
-            "zh-CN": "就像突然想要启程旅行一般 人类皆是",
+            "zh-CN": "「就像忽然想去旅行那样 人人",
             "segments": [
               {
                 "text": "ふと旅に出たくなるように　ヒトは皆",
@@ -59,7 +60,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "眠る場所を求めるものだと　君は云うけど",
-            "zh-CN": "渴望寻得安眠之所 你虽是这般诉说",
+            "zh-CN": "都在寻找安睡之处」 你这么说",
             "segments": [
               {
                 "text": "眠る場所を求めるものだと　君は云うけど",
@@ -109,7 +110,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "僕が\"終末\"を知ったときには　此処はもう",
-            "zh-CN": "但当我知晓“终末”之时 这里早已",
+            "zh-CN": "可我知道“终末”时 这里早已",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -153,7 +154,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "暖かくも寒くもない速度で落ちていた",
-            "zh-CN": "以不温亦不凉的速度 悄然坠落",
+            "zh-CN": "以不冷不热的速度坠落着",
             "segments": [
               {
                 "text": "暖かくも寒くもない速度で落ちていた",
@@ -196,7 +197,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "『カミサマ』がもしも居たとしても",
-            "zh-CN": "纵使「神明大人」真的存在",
+            "zh-CN": "就算真有『神明大人』",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -222,7 +223,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "大きな空　溢れるほどの虹　かけてくれなくても良い",
-            "zh-CN": "不在辽阔苍穹 架起满溢的彩虹也无妨",
+            "zh-CN": "也不必在辽阔天空里架起满天彩虹",
             "segments": [
               {
                 "text": "大きな空　溢れるほどの虹　かけてくれなくても良い",
@@ -272,7 +273,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "『唯一つ　願いをかけるとしたら…？』",
-            "zh-CN": "『若要许下 唯一的一个心愿……？』",
+            "zh-CN": "『要是只能许一个愿......？』",
             "segments": [
               {
                 "text": "『唯一つ　願いをかけるとしたら…？』",
@@ -304,7 +305,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "君のもとへ\"ウタ\"を届けたい",
-            "zh-CN": "想将“歌声”传达到你的身边",
+            "zh-CN": "我想把“歌”送到你身边",
             "segments": [
               {
                 "text": "君のもとへ\"ウタ\"を届けたい",
@@ -332,11 +333,11 @@
           {
             "id": "full-000009",
             "order": 8,
-            "japanese": "メグル　メグル　最後の廻音",
-            "zh-CN": "流转 轮回 最后的回响之音",
+            "japanese": "メグル　メグル　最後の　廻音",
+            "zh-CN": "流转 流转 最后的旋律",
             "segments": [
               {
-                "text": "メグル　メグル　最後の廻音",
+                "text": "メグル　メグル　最後の　廻音",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -347,7 +348,7 @@
                     "reading": "さいご"
                   },
                   {
-                    "text": "の"
+                    "text": "の　"
                   },
                   {
                     "text": "廻音",
@@ -362,7 +363,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "君が笑ってくれるのなら　僕は",
-            "zh-CN": "只要你能为之绽放笑容 我哪怕",
+            "zh-CN": "只要你肯笑",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -399,7 +400,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "消えてしまっても　構わないから",
-            "zh-CN": "就此烟消云散 也毫不在意",
+            "zh-CN": "我消失也没关系",
             "segments": [
               {
                 "text": "消えてしまっても　構わないから",
@@ -427,8 +428,94 @@
           {
             "id": "full-000012",
             "order": 11,
+            "japanese": "君が涙の海に身を投げても",
+            "zh-CN": "就算你跳进泪海",
+            "segments": [
+              {
+                "text": "君が涙の海に身を投げても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "海",
+                    "reading": "うみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "身",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "投",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "げても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "握りしめた手　離さないから",
+            "zh-CN": "我也不放开握紧的手",
+            "segments": [
+              {
+                "text": "握りしめた手　離さないから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "握",
+                    "reading": "にぎ"
+                  },
+                  {
+                    "text": "りしめた"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "離",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "さないから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
             "japanese": "白い嘘だらけの世界なんてもう",
-            "zh-CN": "满是善意谎言的世界 哪怕",
+            "zh-CN": "满是白色谎言的世界 已经",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -462,10 +549,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000015",
+            "order": 14,
             "japanese": "消えてしまっても　構わないから",
-            "zh-CN": "彻底湮灭 也毫不在意",
+            "zh-CN": "我消失也没关系",
             "segments": [
               {
                 "text": "消えてしまっても　構わないから",
@@ -491,10 +578,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "『旅の終わりの夢に見た存在に　僕は－",
-            "zh-CN": "『在旅途终点的梦境中见到的存在 我——",
+            "zh-CN": "『在旅途尽头的梦里见到的那个存在 我——",
             "segments": [
               {
                 "text": "『旅の終わりの夢に見た存在に　僕は－",
@@ -551,10 +638,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000017",
+            "order": 16,
             "japanese": "なれますように、なれますように』",
-            "zh-CN": "若能化作它便好了，若能化作它便好了』",
+            "zh-CN": "愿能成为它、愿能成为它』",
             "segments": [
               {
                 "text": "なれますように、なれますように』",
@@ -569,34 +656,19 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
-            "japanese": "オワラナイ　ウタヲ　ウタオウ",
-            "zh-CN": "唱响 永不终结的 歌声吧",
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "オワラナイ　ウタヲ　ウタオウ 僕ガ　終ワッテ　シマウ　マエニ　…",
+            "zh-CN": "让我唱 不会结束的 歌吧 趁我 还没有 结束 ......",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "オワラナイ　ウタヲ　ウタオウ",
+                "text": "オワラナイ　ウタヲ　ウタオウ 僕ガ　終ワッテ　シマウ　マエニ　…",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "オワラナイ　ウタヲ　ウタオウ"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000017",
-            "order": 16,
-            "japanese": "僕ガ　終ワッテ　シマウ　マエニ　…",
-            "zh-CN": "在我 走向 终结 之前 ……",
-            "segments": [
-              {
-                "text": "僕ガ　終ワッテ　シマウ　マエニ　…",
-                "performerIds": [],
-                "ruby": [
+                    "text": "オワラナイ　ウタヲ　ウタオウ "
+                  },
                   {
                     "text": "僕",
                     "reading": "ぼく"
@@ -617,33 +689,18 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
-            "japanese": "オワラナイ　ウタヲ　ウタオウ",
-            "zh-CN": "唱响 永不终结的 歌声吧",
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "オワラナイ　ウタヲ　ウタオウ 僕ガ　終ワッテ　シマウ　マエニ　…",
+            "zh-CN": "让我唱 不会结束的 歌吧 趁我 还没有 结束 ......",
             "segments": [
               {
-                "text": "オワラナイ　ウタヲ　ウタオウ",
+                "text": "オワラナイ　ウタヲ　ウタオウ 僕ガ　終ワッテ　シマウ　マエニ　…",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "オワラナイ　ウタヲ　ウタオウ"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000019",
-            "order": 18,
-            "japanese": "僕ガ　終ワッテ　シマウ　マエニ　…",
-            "zh-CN": "在我 走向 终结 之前 ……",
-            "segments": [
-              {
-                "text": "僕ガ　終ワッテ　シマウ　マエニ　…",
-                "performerIds": [],
-                "ruby": [
+                    "text": "オワラナイ　ウタヲ　ウタオウ "
+                  },
                   {
                     "text": "僕",
                     "reading": "ぼく"
@@ -666,8 +723,661 @@
           {
             "id": "full-000020",
             "order": 19,
+            "japanese": "オワラナイ　ウタヲ　ウタオウ 僕ガ　終ワッテ　シマウ　マエニ　…",
+            "zh-CN": "让我唱 不会结束的 歌吧 趁我 还没有 结束 ......",
+            "segments": [
+              {
+                "text": "オワラナイ　ウタヲ　ウタオウ 僕ガ　終ワッテ　シマウ　マエニ　…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "オワラナイ　ウタヲ　ウタオウ "
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "ガ　"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ワッテ　シマウ　マエニ　…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "オワラナイ　ウタヲ　ウタオウ 僕ガ　終ワッテ　シマウ　マエニ　…",
+            "zh-CN": "让我唱 不会结束的 歌吧 趁我 还没有 结束 ......",
+            "segments": [
+              {
+                "text": "オワラナイ　ウタヲ　ウタオウ 僕ガ　終ワッテ　シマウ　マエニ　…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "オワラナイ　ウタヲ　ウタオウ "
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "ガ　"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ワッテ　シマウ　マエニ　…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "オワラナイ　ウタヲ　ウタオウ 僕ガ　終ワッ　…",
+            "zh-CN": "让我唱 不会结束的 歌吧 趁我 还没有 结......",
+            "segments": [
+              {
+                "text": "オワラナイ　ウタヲ　ウタオウ 僕ガ　終ワッ　…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "オワラナイ　ウタヲ　ウタオウ "
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "ガ　"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ワッ　…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "ふと旅に出たくなるように　ヒトは皆",
+            "zh-CN": "「就像忽然想去旅行那样 人人",
+            "segments": [
+              {
+                "text": "ふと旅に出たくなるように　ヒトは皆",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ふと"
+                  },
+                  {
+                    "text": "旅",
+                    "reading": "たび"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "たくなるように　ヒトは"
+                  },
+                  {
+                    "text": "皆",
+                    "reading": "みな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "眠る場所を求めるものだと　君は云うけど",
+            "zh-CN": "都在寻找安睡之处」 你这么说",
+            "segments": [
+              {
+                "text": "眠る場所を求めるものだと　君は云うけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "場所",
+                    "reading": "ばしょ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "求",
+                    "reading": "もと"
+                  },
+                  {
+                    "text": "めるものだと　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "云",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "うけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "僕が\"終末\"を知ったときには　此処はもう",
+            "zh-CN": "可我知道“终末”时 这里早已",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "僕が\"終末\"を知ったときには　此処はもう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "が\""
+                  },
+                  {
+                    "text": "終末",
+                    "reading": "しゅうまつ"
+                  },
+                  {
+                    "text": "\"を"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ったときには　"
+                  },
+                  {
+                    "text": "此処",
+                    "reading": "ここ"
+                  },
+                  {
+                    "text": "はもう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "暖かくも寒くもない速度で落ちていた",
+            "zh-CN": "以不冷不热的速度坠落着",
+            "segments": [
+              {
+                "text": "暖かくも寒くもない速度で落ちていた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "暖",
+                    "reading": "あたた"
+                  },
+                  {
+                    "text": "かくも"
+                  },
+                  {
+                    "text": "寒",
+                    "reading": "さむ"
+                  },
+                  {
+                    "text": "くもない"
+                  },
+                  {
+                    "text": "速度",
+                    "reading": "そくど"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ちていた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "『カミサマ』がもしも居たとしても",
+            "zh-CN": "就算真有『神明大人』",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "『カミサマ』がもしも居たとしても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "『カミサマ』がもしも"
+                  },
+                  {
+                    "text": "居",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "たとしても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "大きな空　溢れるほどの虹　かけてくれなくても良い",
+            "zh-CN": "也不必在辽阔天空里架起满天彩虹",
+            "segments": [
+              {
+                "text": "大きな空　溢れるほどの虹　かけてくれなくても良い",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大",
+                    "reading": "おお"
+                  },
+                  {
+                    "text": "きな"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "溢",
+                    "reading": "あふ"
+                  },
+                  {
+                    "text": "れるほどの"
+                  },
+                  {
+                    "text": "虹",
+                    "reading": "にじ"
+                  },
+                  {
+                    "text": "　かけてくれなくても"
+                  },
+                  {
+                    "text": "良",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "い"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "『唯一つ　願いをかけるとしたら…？』",
+            "zh-CN": "『要是只能许一个愿......？』",
+            "segments": [
+              {
+                "text": "『唯一つ　願いをかけるとしたら…？』",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "『"
+                  },
+                  {
+                    "text": "唯一",
+                    "reading": "ただひと"
+                  },
+                  {
+                    "text": "つ　"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "いをかけるとしたら…？』"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "君のもとへ\"ウタ\"を届けたい",
+            "zh-CN": "我想把“歌”送到你身边",
+            "segments": [
+              {
+                "text": "君のもとへ\"ウタ\"を届けたい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "のもとへ\"ウタ\"を"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "けたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "メグル　メグル　最後の廻音",
+            "zh-CN": "流转 流转 最后的旋律",
+            "segments": [
+              {
+                "text": "メグル　メグル　最後の廻音",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "メグル　メグル　"
+                  },
+                  {
+                    "text": "最後",
+                    "reading": "さいご"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "廻音",
+                    "reading": "めろでぃ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "君が笑ってくれるのなら　僕は",
+            "zh-CN": "只要你肯笑",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "君が笑ってくれるのなら　僕は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "ってくれるのなら　"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "消えてしまっても　構わないから",
+            "zh-CN": "我消失也没关系",
+            "segments": [
+              {
+                "text": "消えてしまっても　構わないから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えてしまっても　"
+                  },
+                  {
+                    "text": "構",
+                    "reading": "かま"
+                  },
+                  {
+                    "text": "わないから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "白い嘘だらけの世界なんてもう",
+            "zh-CN": "满是白色谎言的世界 已经",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "白い嘘だらけの世界なんてもう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "白",
+                    "reading": "しろ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "嘘",
+                    "reading": "うそ"
+                  },
+                  {
+                    "text": "だらけの"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "なんてもう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "消えてしまっても　構わないから",
+            "zh-CN": "我消失也没关系",
+            "segments": [
+              {
+                "text": "消えてしまっても　構わないから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えてしまっても　"
+                  },
+                  {
+                    "text": "構",
+                    "reading": "かま"
+                  },
+                  {
+                    "text": "わないから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "『旅の終わりの夢に見た存在に　僕は－",
+            "zh-CN": "『在旅途尽头的梦里见到的那个存在 我——",
+            "segments": [
+              {
+                "text": "『旅の終わりの夢に見た存在に　僕は－",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "『"
+                  },
+                  {
+                    "text": "旅",
+                    "reading": "たび"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わりの"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "た"
+                  },
+                  {
+                    "text": "存在",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "に　"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は－"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "なれますように、なれますように』",
+            "zh-CN": "愿能成为它、愿能成为它』",
+            "segments": [
+              {
+                "text": "なれますように、なれますように』",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なれますように、なれますように』"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
             "japanese": "オワラナイ　ウタヲ　ウタオウ",
-            "zh-CN": "唱响 永不终结的 歌声吧",
+            "zh-CN": "让我唱 不会结束的 歌吧",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -683,10 +1393,105 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "僕ガ　終ワッテ　シマウ　マエニ　…",
+            "zh-CN": "趁我 还没有 结束 ......",
+            "segments": [
+              {
+                "text": "僕ガ　終ワッテ　シマウ　マエニ　…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "ガ　"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ワッテ　シマウ　マエニ　…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "オワラナイ　ウタヲ　ウタオウ",
+            "zh-CN": "让我唱 不会结束的 歌吧",
+            "segments": [
+              {
+                "text": "オワラナイ　ウタヲ　ウタオウ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "オワラナイ　ウタヲ　ウタオウ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "僕ガ　終ワッテ　シマウ　マエニ　…",
+            "zh-CN": "趁我 还没有 结束 ......",
+            "segments": [
+              {
+                "text": "僕ガ　終ワッテ　シマウ　マエニ　…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "ガ　"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ワッテ　シマウ　マエニ　…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "オワラナイ　ウタヲ　ウタオウ",
+            "zh-CN": "让我唱 不会结束的 歌吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "オワラナイ　ウタヲ　ウタオウ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "オワラナイ　ウタヲ　ウタオウ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
             "order": 20,
             "japanese": "僕ガ　終ワッ　…",
-            "zh-CN": "在我 走向 终……",
+            "zh-CN": "趁我 还没有 结......",
             "segments": [
               {
                 "text": "僕ガ　終ワッ　…",
@@ -718,12 +1523,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "ワンダーラスト (Wanderlast)",
+          "revisionId": 1497478,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%A9%E3%82%B9%E3%83%88_%28Wanderlast%29?oldid=1497478",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "ワンダーラスト (Wanderlast)",
+          "revisionId": 1497478,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%A9%E3%82%B9%E3%83%88_%28Wanderlast%29?oldid=1497478",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Wanderlast",
           "revisionId": 294308,
@@ -732,7 +1555,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Wanderlast",
           "revisionId": 294308,
@@ -751,12 +1574,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Wanderlast",
-          "revisionId": 294308,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Wanderlast?oldid=294308",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "ワンダーラスト (Wanderlast)",
+          "revisionId": 1497478,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%AF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%A9%E3%82%B9%E3%83%88_%28Wanderlast%29?oldid=1497478",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

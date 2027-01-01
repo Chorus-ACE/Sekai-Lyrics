@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 608,
-  "revision": 5,
-  "updatedAt": "2026-08-18T03:07:12.163536Z",
+  "revision": 9,
+  "updatedAt": "2026-12-30T14:19:14Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [
         {
@@ -25,9 +26,10 @@
         },
         "lines": [
           {
-            "id": "line-1",
+            "id": "full-000001",
             "order": 0,
             "japanese": "At the Speed Of Light",
+            "zh-CN": "以光速",
             "segments": [
               {
                 "text": "At the Speed Of Light",
@@ -41,13 +43,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "At the Speed Of Light"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-2",
+            "id": "full-000002",
             "order": 1,
             "japanese": "あなたと夢の続きを",
+            "zh-CN": "想和你把那个梦继续做下去",
             "segments": [
               {
                 "text": "あなたと夢の続きを",
@@ -75,13 +77,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "与你一同续写未完的美梦"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-3",
+            "id": "full-000003",
             "order": 2,
             "japanese": "At the Speed Of Light",
+            "zh-CN": "以光速",
             "segments": [
               {
                 "text": "At the Speed Of Light",
@@ -95,13 +97,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "At the Speed Of Light"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-4",
+            "id": "full-000004",
             "order": 3,
             "japanese": "このまま流星のように",
+            "zh-CN": "就这样像流星一样",
             "segments": [
               {
                 "text": "このまま流星のように",
@@ -122,13 +124,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "就这样宛如流星一般"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-5",
+            "id": "full-000005",
             "order": 4,
             "japanese": "声がまた届くまで",
+            "zh-CN": "直到声音再次传到",
             "segments": [
               {
                 "text": "声がまた届くまで",
@@ -153,13 +155,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "直到声音再次传达至彼方"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-6",
+            "id": "full-000006",
             "order": 5,
             "japanese": "ふたつの月廻る星",
+            "zh-CN": "两轮月亮环绕的星球",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -177,7 +179,7 @@
                   },
                   {
                     "text": "廻",
-                    "reading": "めぐ"
+                    "reading": "まわ"
                   },
                   {
                     "text": "る"
@@ -189,13 +191,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "两轮明月环绕运转的星球"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-7",
+            "id": "full-000007",
             "order": 6,
             "japanese": "指先で描く空に",
+            "zh-CN": "在指尖描画的天空里",
             "segments": [
               {
                 "text": "指先で描く空に",
@@ -227,13 +229,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "在指尖描绘的长空之中"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-8",
+            "id": "full-000008",
             "order": 7,
             "japanese": "放物線宇宙なぞるように",
+            "zh-CN": "像沿着抛物线描过宇宙",
             "segments": [
               {
                 "text": "放物線宇宙なぞるように",
@@ -243,7 +245,7 @@
                 "ruby": [
                   {
                     "text": "放物線",
-                    "reading": "ほうぶつせん"
+                    "reading": "パラボラ"
                   },
                   {
                     "text": "宇宙",
@@ -255,14 +257,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "仿佛描摹着抛物线宇宙一般"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-9",
+            "id": "full-000009",
             "order": 8,
             "japanese": "ふたり歩く帰り道",
-            "stanzaBreakBefore": true,
+            "zh-CN": "两个人一起走的归途",
             "segments": [
               {
                 "text": "ふたり歩く帰り道",
@@ -294,13 +295,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "两人并肩走过的归途"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-10",
+            "id": "full-000010",
             "order": 9,
             "japanese": "昼と夜が交わるように",
+            "zh-CN": "像白昼和黑夜交会那样",
             "segments": [
               {
                 "text": "昼と夜が交わるように",
@@ -332,13 +333,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "宛如白昼与黑夜在此交汇"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-11",
+            "id": "full-000011",
             "order": 10,
             "japanese": "奇跡たどる",
+            "zh-CN": "循着轨迹走",
             "segments": [
               {
                 "text": "奇跡たどる",
@@ -356,13 +357,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "追寻奇迹"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-12",
+            "id": "full-000012",
             "order": 11,
             "japanese": "取り残された僕らは",
+            "zh-CN": "被落下的我们",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -395,13 +396,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "被抛下的我们"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-13",
+            "id": "full-000013",
             "order": 12,
             "japanese": "佇むだけ",
+            "zh-CN": "只能站着",
             "segments": [
               {
                 "text": "佇むだけ",
@@ -419,13 +420,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "唯有驻足原地"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-14",
+            "id": "full-000014",
             "order": 13,
             "japanese": "At The Speed Of Light",
+            "zh-CN": "以光速",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -440,23 +441,23 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "At The Speed Of Light"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-15",
+            "id": "full-000015",
             "order": 14,
-            "japanese": "目と目流星のように",
+            "japanese": "目と目　流星のように",
+            "zh-CN": "四目相对 像流星一样",
             "segments": [
               {
-                "text": "目と目流星のように",
+                "text": "目と目　流星のように",
                 "performerIds": [
                   "歌唱者-21"
                 ],
                 "ruby": [
                   {
                     "text": "目",
-                    "reading": "もく"
+                    "reading": "め"
                   },
                   {
                     "text": "と"
@@ -464,6 +465,9 @@
                   {
                     "text": "目",
                     "reading": "め"
+                  },
+                  {
+                    "text": "　"
                   },
                   {
                     "text": "流星",
@@ -475,16 +479,16 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "四目相对宛如流星一般"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-16",
+            "id": "full-000016",
             "order": 15,
-            "japanese": "落ちてムーンライト",
+            "japanese": "落ちてレーンライト",
+            "zh-CN": "坠落吧 月光",
             "segments": [
               {
-                "text": "落ちてムーンライト",
+                "text": "落ちてレーンライト",
                 "performerIds": [
                   "歌唱者-21"
                 ],
@@ -494,18 +498,18 @@
                     "reading": "お"
                   },
                   {
-                    "text": "ちてムーンライト"
+                    "text": "ちてレーンライト"
                   }
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "洒落的月光"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-17",
+            "id": "full-000017",
             "order": 16,
             "japanese": "あなたと夢の続きを",
+            "zh-CN": "想和你把那个梦继续做下去",
             "segments": [
               {
                 "text": "あなたと夢の続きを",
@@ -533,14 +537,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "与你一同续写未完的美梦"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-18",
+            "id": "full-000018",
             "order": 17,
             "japanese": "ローリン　ロンリー　Fallin’",
-            "stanzaBreakBefore": true,
+            "zh-CN": "翻滚 孤单 坠落",
             "segments": [
               {
                 "text": "ローリン　ロンリー　Fallin’",
@@ -554,13 +557,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "翻滚 孤独 坠落 Fallin’"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-19",
+            "id": "full-000019",
             "order": 18,
             "japanese": "Like a 衛星のように　回れ",
+            "zh-CN": "像一颗卫星那样 转吧",
             "segments": [
               {
                 "text": "Like a 衛星のように　回れ",
@@ -588,13 +591,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "宛如卫星一般 运转旋转吧"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-20",
+            "id": "full-000020",
             "order": 19,
             "japanese": "微かな　声がまた　届くまで",
+            "zh-CN": "直到微弱的声音 再次传到",
             "segments": [
               {
                 "text": "微かな　声がまた　届くまで",
@@ -626,13 +629,365 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "直到微弱的 声音再次 传达至彼方"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-21",
+            "id": "full-000021",
             "order": 20,
+            "japanese": "巡り重なる季節は",
+            "zh-CN": "轮转重叠的季节",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "巡り重なる季節は",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "巡",
+                    "reading": "めぐ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "重",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": "なる"
+                  },
+                  {
+                    "text": "季節",
+                    "reading": "きせつ"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "届かない思い道連れにして",
+            "zh-CN": "拖着传不到的心意同行",
+            "segments": [
+              {
+                "text": "届かない思い道連れにして",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "かない"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "道連",
+                    "reading": "みちづ"
+                  },
+                  {
+                    "text": "れにして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "廻る時",
+            "zh-CN": "流转之时",
+            "segments": [
+              {
+                "text": "廻る時",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "廻",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "飛び越えて行くように",
+            "zh-CN": "像要飞越而去",
+            "segments": [
+              {
+                "text": "飛び越えて行くように",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "び"
+                  },
+                  {
+                    "text": "越",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えて"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "くように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "At The Speed Of Light",
+            "zh-CN": "以光速",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "At The Speed Of Light",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "At The Speed Of Light"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "目と目　流星のように",
+            "zh-CN": "四目相对 像流星一样",
+            "segments": [
+              {
+                "text": "目と目　流星のように",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "流星",
+                    "reading": "りゅうせい"
+                  },
+                  {
+                    "text": "のように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "落ちてレーンライト",
+            "zh-CN": "坠落吧 月光",
+            "segments": [
+              {
+                "text": "落ちてレーンライト",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ちてレーンライト"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "あなたと夢の続きを",
+            "zh-CN": "想和你把那个梦继续做下去",
+            "segments": [
+              {
+                "text": "あなたと夢の続きを",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "あなたと"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "きを"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "ローリン　ロンリー　Fallin’",
+            "zh-CN": "翻滚 孤单 坠落",
+            "segments": [
+              {
+                "text": "ローリン　ロンリー　Fallin’",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "ローリン　ロンリー　Fallin’"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "Like a 衛星のように　回れ",
+            "zh-CN": "像一颗卫星那样 转吧",
+            "segments": [
+              {
+                "text": "Like a 衛星のように　回れ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "Like a "
+                  },
+                  {
+                    "text": "衛星",
+                    "reading": "えいせい"
+                  },
+                  {
+                    "text": "のように　"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "れ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "微かな　声がまた　届くまで",
+            "zh-CN": "直到微弱的声音 再次传到",
+            "segments": [
+              {
+                "text": "微かな　声がまた　届くまで",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "微",
+                    "reading": "かす"
+                  },
+                  {
+                    "text": "かな　"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "がまた　"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "くまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
             "japanese": "A Speed Of Light",
+            "zh-CN": "以光速",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -647,13 +1002,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "A Speed Of Light"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-22",
-            "order": 21,
+            "id": "full-000033",
+            "order": 32,
             "japanese": "このまま流星のように",
+            "zh-CN": "就这样像流星一样",
             "segments": [
               {
                 "text": "このまま流星のように",
@@ -674,13 +1029,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "就这样宛如流星一般"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-23",
-            "order": 22,
+            "id": "full-000034",
+            "order": 33,
             "japanese": "時を飛び越えていくように",
+            "zh-CN": "像要飞越时间而去",
             "segments": [
               {
                 "text": "時を飛び越えていくように",
@@ -712,8 +1067,706 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "仿佛能彻底跨越时光岁月"
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "At the Speed Of Light",
+            "zh-CN": "以光速",
+            "segments": [
+              {
+                "text": "At the Speed Of Light",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "At the Speed Of Light"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "あなたと夢の続きを",
+            "zh-CN": "想和你把那个梦继续做下去",
+            "segments": [
+              {
+                "text": "あなたと夢の続きを",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "あなたと"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "きを"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "At the Speed Of Light",
+            "zh-CN": "以光速",
+            "segments": [
+              {
+                "text": "At the Speed Of Light",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "At the Speed Of Light"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "このまま流星のように",
+            "zh-CN": "就这样像流星一样",
+            "segments": [
+              {
+                "text": "このまま流星のように",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "このまま"
+                  },
+                  {
+                    "text": "流星",
+                    "reading": "りゅうせい"
+                  },
+                  {
+                    "text": "のように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "声がまた届くまで",
+            "zh-CN": "直到声音再次传到",
+            "segments": [
+              {
+                "text": "声がまた届くまで",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "がまた"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "くまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "ふたつの月廻る星",
+            "zh-CN": "两轮月亮环绕的星球",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ふたつの月廻る星",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "ふたつの"
+                  },
+                  {
+                    "text": "月",
+                    "reading": "つき"
+                  },
+                  {
+                    "text": "廻",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "指先で描く空に",
+            "zh-CN": "在指尖描画的天空里",
+            "segments": [
+              {
+                "text": "指先で描く空に",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "指先",
+                    "reading": "ゆびさき"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "放物線宇宙なぞるように",
+            "zh-CN": "像沿着抛物线描过宇宙",
+            "segments": [
+              {
+                "text": "放物線宇宙なぞるように",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "放物線",
+                    "reading": "パラボラ"
+                  },
+                  {
+                    "text": "宇宙",
+                    "reading": "うちゅう"
+                  },
+                  {
+                    "text": "なぞるように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "ふたり歩く帰り道",
+            "zh-CN": "两个人一起走的归途",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ふたり歩く帰り道",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "ふたり"
+                  },
+                  {
+                    "text": "歩",
+                    "reading": "ある"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "帰",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "道",
+                    "reading": "みち"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "昼と夜が交わるように",
+            "zh-CN": "像白昼和黑夜交会那样",
+            "segments": [
+              {
+                "text": "昼と夜が交わるように",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "昼",
+                    "reading": "ひる"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "交",
+                    "reading": "まじ"
+                  },
+                  {
+                    "text": "わるように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "奇跡たどる",
+            "zh-CN": "循着轨迹走",
+            "segments": [
+              {
+                "text": "奇跡たどる",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "奇跡",
+                    "reading": "きせき"
+                  },
+                  {
+                    "text": "たどる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "取り残された僕らは",
+            "zh-CN": "被落下的我们",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "取り残された僕らは",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "取",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "残",
+                    "reading": "のこ"
+                  },
+                  {
+                    "text": "された"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "佇むだけ",
+            "zh-CN": "只能站着",
+            "segments": [
+              {
+                "text": "佇むだけ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "佇",
+                    "reading": "たたず"
+                  },
+                  {
+                    "text": "むだけ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "At The Speed Of Light",
+            "zh-CN": "以光速",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "At The Speed Of Light",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "At The Speed Of Light"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "目と目流星のように",
+            "zh-CN": "四目相对 像流星一样",
+            "segments": [
+              {
+                "text": "目と目流星のように",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "流星",
+                    "reading": "りゅうせい"
+                  },
+                  {
+                    "text": "のように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "落ちてムーンライト",
+            "zh-CN": "坠落吧 月光",
+            "segments": [
+              {
+                "text": "落ちてムーンライト",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ちてムーンライト"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "あなたと夢の続きを",
+            "zh-CN": "想和你把那个梦继续做下去",
+            "segments": [
+              {
+                "text": "あなたと夢の続きを",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "あなたと"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "きを"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "ローリン　ロンリー　Fallin’",
+            "zh-CN": "翻滚 孤单 坠落",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ローリン　ロンリー　Fallin’",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "ローリン　ロンリー　Fallin’"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "Like a 衛星のように　回れ",
+            "zh-CN": "像一颗卫星那样 转吧",
+            "segments": [
+              {
+                "text": "Like a 衛星のように　回れ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "Like a "
+                  },
+                  {
+                    "text": "衛星",
+                    "reading": "えいせい"
+                  },
+                  {
+                    "text": "のように　"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "れ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "微かな　声がまた　届くまで",
+            "zh-CN": "直到微弱的声音 再次传到",
+            "segments": [
+              {
+                "text": "微かな　声がまた　届くまで",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "微",
+                    "reading": "かす"
+                  },
+                  {
+                    "text": "かな　"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "がまた　"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "くまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "A Speed Of Light",
+            "zh-CN": "以光速",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "A Speed Of Light",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "A Speed Of Light"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "このまま流星のように",
+            "zh-CN": "就这样像流星一样",
+            "segments": [
+              {
+                "text": "このまま流星のように",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "このまま"
+                  },
+                  {
+                    "text": "流星",
+                    "reading": "りゅうせい"
+                  },
+                  {
+                    "text": "のように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "時を飛び越えていくように",
+            "zh-CN": "像要飞越时间而去",
+            "segments": [
+              {
+                "text": "時を飛び越えていくように",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "び"
+                  },
+                  {
+                    "text": "越",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えていくように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
           }
         ]
       },
@@ -722,12 +1775,57 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "星宙メランコリア (Hoshizora Melancholia)",
+          "revisionId": 1465617,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E6%98%9F%E5%AE%99%E3%83%A1%E3%83%A9%E3%83%B3%E3%82%B3%E3%83%AA%E3%82%A2_%28Hoshizora_Melancholia%29?oldid=1465617",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "星宙メランコリア (Hoshizora Melancholia)",
+          "revisionId": 1465617,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E6%98%9F%E5%AE%99%E3%83%A1%E3%83%A9%E3%83%B3%E3%82%B3%E3%83%AA%E3%82%A2_%28Hoshizora_Melancholia%29?oldid=1465617",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "星宙メランコリア (Hoshizora Melancholia)",
+          "revisionId": 1465617,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E6%98%9F%E5%AE%99%E3%83%A1%E3%83%A9%E3%83%B3%E3%82%B3%E3%83%AA%E3%82%A2_%28Hoshizora_Melancholia%29?oldid=1465617",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
+          "provider": "sekaipedia",
+          "title": "Hoshizora Melancholia",
+          "revisionId": 289210,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Hoshizora_Melancholia?oldid=289210",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "Hoshizora Melancholia",
+          "revisionId": 289210,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Hoshizora_Melancholia?oldid=289210",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Hoshizora Melancholia",
           "revisionId": 289210,
@@ -746,12 +1844,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Hoshizora Melancholia",
-          "revisionId": 289210,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Hoshizora_Melancholia?oldid=289210",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "星宙メランコリア (Hoshizora Melancholia)",
+          "revisionId": 1465617,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E6%98%9F%E5%AE%99%E3%83%A1%E3%83%A9%E3%83%B3%E3%82%B3%E3%83%AA%E3%82%A2_%28Hoshizora_Melancholia%29?oldid=1465617",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

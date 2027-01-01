@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 312,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:21Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:41:54Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "孤独な科学者に作られたロボット",
-            "zh-CN": "孤独的科学家所制造的机器人",
+            "zh-CN": "孤独的科学家造出的机器人",
             "segments": [
               {
                 "text": "孤独な科学者に作られたロボット",
@@ -58,11 +59,11 @@
           {
             "id": "full-000002",
             "order": 1,
-            "japanese": "出来栄えを言うなら\"奇跡\"",
-            "zh-CN": "成果堪称“奇迹”",
+            "japanese": "出来栄えを言うなら”奇跡”",
+            "zh-CN": "若论做工 堪称“奇迹”",
             "segments": [
               {
-                "text": "出来栄えを言うなら\"奇跡\"",
+                "text": "出来栄えを言うなら”奇跡”",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -77,14 +78,14 @@
                     "reading": "い"
                   },
                   {
-                    "text": "うなら\""
+                    "text": "うなら”"
                   },
                   {
                     "text": "奇跡",
                     "reading": "きせき"
                   },
                   {
-                    "text": "\""
+                    "text": "”"
                   }
                 ]
               }
@@ -95,7 +96,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "だけどまだ足りない　一つだけ出来ない",
-            "zh-CN": "但是依然欠缺 唯独一件事无法做到",
+            "zh-CN": "可还缺了一样 唯独一样做不出来",
             "segments": [
               {
                 "text": "だけどまだ足りない　一つだけ出来ない",
@@ -134,7 +135,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "それは「心」と言うプログラム",
-            "zh-CN": "那便是名为「心」的程序",
+            "zh-CN": "那就是名为「心」的程序",
             "segments": [
               {
                 "text": "それは「心」と言うプログラム",
@@ -165,17 +166,25 @@
           {
             "id": "full-000005",
             "order": 4,
-            "japanese": "幾百年が過ぎ　独りで残された",
-            "zh-CN": "几百年逝去 唯独留下一人",
+            "japanese": "幾百年が過ぎ",
+            "zh-CN": "几百年过去了",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "幾百年が過ぎ　独りで残された",
+                "text": "幾百年が過ぎ",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "幾百年",
-                    "reading": "いくひゃくとし"
+                    "text": "幾",
+                    "reading": "いく"
+                  },
+                  {
+                    "text": "百",
+                    "reading": "ひゃく"
+                  },
+                  {
+                    "text": "年",
+                    "reading": "ねん"
                   },
                   {
                     "text": "が"
@@ -185,8 +194,23 @@
                     "reading": "す"
                   },
                   {
-                    "text": "ぎ　"
-                  },
+                    "text": "ぎ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "独りで残された",
+            "zh-CN": "被独自留下的",
+            "segments": [
+              {
+                "text": "独りで残された",
+                "performerIds": [],
+                "ruby": [
                   {
                     "text": "独",
                     "reading": "ひと"
@@ -207,10 +231,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "奇跡のロボットは願う",
-            "zh-CN": "奇迹的机器人祈愿着",
+            "zh-CN": "奇迹的机器人 许下心愿",
             "segments": [
               {
                 "text": "奇跡のロボットは願う",
@@ -236,10 +260,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000008",
+            "order": 7,
             "japanese": "知リタイ　アノ人ガ",
-            "zh-CN": "想知晓 那个在",
+            "zh-CN": "想 知道 那个人",
             "segments": [
               {
                 "text": "知リタイ　アノ人ガ",
@@ -265,10 +289,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000009",
+            "order": 8,
             "japanese": "命ノ　終リマデ",
-            "zh-CN": "生命的 尽头为止",
+            "zh-CN": "直到 生命 尽头",
             "segments": [
               {
                 "text": "命ノ　終リマデ",
@@ -294,13 +318,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
-            "japanese": "私ニ　作ッテタ　「ココロ」",
-            "zh-CN": "为我 制作的「心」",
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "私ニ　作ッテタ 「ココロ」",
+            "zh-CN": "都在 为我 制作的 「心」",
             "segments": [
               {
-                "text": "私ニ　作ッテタ　「ココロ」",
+                "text": "私ニ　作ッテタ 「ココロ」",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -315,7 +339,7 @@
                     "reading": "つく"
                   },
                   {
-                    "text": "ッテタ　「ココロ」"
+                    "text": "ッテタ 「ココロ」"
                   }
                 ]
               }
@@ -323,10 +347,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000011",
+            "order": 10,
             "japanese": "今　動き始めた　加速する奇跡",
-            "zh-CN": "此刻 开始运转 加速的奇迹",
+            "zh-CN": "此刻开始运转 不断加速的奇迹",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -371,13 +395,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
-            "japanese": "ナゼか　ナミダが　止まらナい…",
-            "zh-CN": "不知为何 泪水 止不住……",
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "ナゼか　ナミダが　止まらナい・・・",
+            "zh-CN": "为 什么 眼泪 停不 下来......",
             "segments": [
               {
-                "text": "ナゼか　ナミダが　止まらナい…",
+                "text": "ナゼか　ナミダが　止まらナい・・・",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -388,7 +412,7 @@
                     "reading": "と"
                   },
                   {
-                    "text": "まらナい…"
+                    "text": "まらナい・・・"
                   }
                 ]
               }
@@ -396,10 +420,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000013",
+            "order": 12,
             "japanese": "ナぜ　私　震える？　加速する鼓動",
-            "zh-CN": "为什么 我在 颤抖？ 加速的跳动",
+            "zh-CN": "为 什么 我在颤抖？ 不断加速的心跳",
             "segments": [
               {
                 "text": "ナぜ　私　震える？　加速する鼓動",
@@ -439,10 +463,1009 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "こレが私の望んだ「ココロ」？",
+            "zh-CN": "这 就是我渴望的「心」吗？",
+            "segments": [
+              {
+                "text": "こレが私の望んだ「ココロ」？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "こレが"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "望",
+                    "reading": "のぞ"
+                  },
+                  {
+                    "text": "んだ「ココロ」？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "フシギ　ココロ　ココロ　フシギ",
+            "zh-CN": "不可思议 心啊 心啊 不可思议",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "フシギ　ココロ　ココロ　フシギ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "フシギ　ココロ　ココロ　フシギ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "私は知った　喜ぶ事を",
+            "zh-CN": "我懂得了 什么是喜悦",
+            "segments": [
+              {
+                "text": "私は知った　喜ぶ事を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "った　"
+                  },
+                  {
+                    "text": "喜",
+                    "reading": "よろこ"
+                  },
+                  {
+                    "text": "ぶ"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "フシギ　ココロ　ココロ　フシギ",
+            "zh-CN": "不可思议 心啊 心啊 不可思议",
+            "segments": [
+              {
+                "text": "フシギ　ココロ　ココロ　フシギ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "フシギ　ココロ　ココロ　フシギ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "私は知った　悲しむ事を",
+            "zh-CN": "我懂得了 什么是悲伤",
+            "segments": [
+              {
+                "text": "私は知った　悲しむ事を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "った　"
+                  },
+                  {
+                    "text": "悲",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "しむ"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "フシギ　ココロ　ココロ　ムゲン",
+            "zh-CN": "不可思议 心啊 心啊 无穷无尽",
+            "segments": [
+              {
+                "text": "フシギ　ココロ　ココロ　ムゲン",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "フシギ　ココロ　ココロ　ムゲン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "なんて深く切ない・・・ああああ～～",
+            "zh-CN": "竟是这样深 这样揪心......啊啊啊啊～～",
+            "segments": [
+              {
+                "text": "なんて深く切ない・・・ああああ～～",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なんて"
+                  },
+                  {
+                    "text": "深",
+                    "reading": "ふか"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "切",
+                    "reading": "せつ"
+                  },
+                  {
+                    "text": "ない・・・ああああ～～"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "今　気付き始めた　生まれた理由を",
+            "zh-CN": "此刻我开始明白 自己为何而生",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今　気付き始めた　生まれた理由を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "気付",
+                    "reading": "きづ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "めた　"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "まれた"
+                  },
+                  {
+                    "text": "理由",
+                    "reading": "りゆう"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "きっと独りは寂しい",
+            "zh-CN": "一个人 一定很寂寞",
+            "segments": [
+              {
+                "text": "きっと独りは寂しい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きっと"
+                  },
+                  {
+                    "text": "独",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "りは"
+                  },
+                  {
+                    "text": "寂",
+                    "reading": "さび"
+                  },
+                  {
+                    "text": "しい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "そう、あの日、あの時",
+            "zh-CN": "是啊、那一天、那一刻",
+            "segments": [
+              {
+                "text": "そう、あの日、あの時",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そう、あの"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "、あの"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "全ての記憶に宿る「ココロ」が溢れ出す",
+            "zh-CN": "寄宿在所有记忆里的「心」 满溢而出",
+            "segments": [
+              {
+                "text": "全ての記憶に宿る「ココロ」が溢れ出す",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "ての"
+                  },
+                  {
+                    "text": "記憶",
+                    "reading": "きおく"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "宿",
+                    "reading": "やど"
+                  },
+                  {
+                    "text": "る「ココロ」が"
+                  },
+                  {
+                    "text": "溢",
+                    "reading": "あふ"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "す"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "今　言える　本当の言葉",
+            "zh-CN": "此刻 终于说得出口的真心话",
+            "segments": [
+              {
+                "text": "今　言える　本当の言葉",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "える　"
+                  },
+                  {
+                    "text": "本当",
+                    "reading": "ほんとう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "捧げる あなたに",
+            "zh-CN": "献给你",
+            "segments": [
+              {
+                "text": "捧げる あなたに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "捧",
+                    "reading": "ささ"
+                  },
+                  {
+                    "text": "げる あなたに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "アリガトウ・・・　この世に私を生んでくれて",
+            "zh-CN": "谢 谢 你...... 让我来到这世上",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "アリガトウ・・・　この世に私を生んでくれて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "アリガトウ・・・　この"
+                  },
+                  {
+                    "text": "世",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "んでくれて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "アリガトウ・・・　一緒に過ごせた日々を",
+            "zh-CN": "谢 谢 你...... 和你一起度过的日子",
+            "segments": [
+              {
+                "text": "アリガトウ・・・　一緒に過ごせた日々を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "アリガトウ・・・　"
+                  },
+                  {
+                    "text": "一緒",
+                    "reading": "いっしょ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "過",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ごせた"
+                  },
+                  {
+                    "text": "日々",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "アリガトウ・・・　あなたが私にくれた全て",
+            "zh-CN": "谢 谢 你...... 你给我的一切",
+            "segments": [
+              {
+                "text": "アリガトウ・・・　あなたが私にくれた全て",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "アリガトウ・・・　あなたが"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "にくれた"
+                  },
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "て"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "アリガトウ・・・　永遠に歌う",
+            "zh-CN": "谢 谢 你...... 我会永远唱下去",
+            "segments": [
+              {
+                "text": "アリガトウ・・・　永遠に歌う",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "アリガトウ・・・　"
+                  },
+                  {
+                    "text": "永遠",
+                    "reading": "えいえん"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "う"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "孤独な科学者に作られたロボット",
+            "zh-CN": "孤独的科学家造出的机器人",
+            "segments": [
+              {
+                "text": "孤独な科学者に作られたロボット",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "孤独",
+                    "reading": "こどく"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "科学者",
+                    "reading": "かがくしゃ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "られたロボット"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "出来栄えを言うなら\"奇跡\"",
+            "zh-CN": "若论做工 堪称“奇迹”",
+            "segments": [
+              {
+                "text": "出来栄えを言うなら\"奇跡\"",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "出来栄",
+                    "reading": "できば"
+                  },
+                  {
+                    "text": "えを"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "うなら\""
+                  },
+                  {
+                    "text": "奇跡",
+                    "reading": "きせき"
+                  },
+                  {
+                    "text": "\""
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "だけどまだ足りない　一つだけ出来ない",
+            "zh-CN": "可还缺了一样 唯独一样做不出来",
+            "segments": [
+              {
+                "text": "だけどまだ足りない　一つだけ出来ない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だけどまだ"
+                  },
+                  {
+                    "text": "足",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "りない　"
+                  },
+                  {
+                    "text": "一",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "つだけ"
+                  },
+                  {
+                    "text": "出来",
+                    "reading": "でき"
+                  },
+                  {
+                    "text": "ない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "それは「心」と言うプログラム",
+            "zh-CN": "那就是名为「心」的程序",
+            "segments": [
+              {
+                "text": "それは「心」と言うプログラム",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それは「"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "」と"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "うプログラム"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "幾百年が過ぎ　独りで残された",
+            "zh-CN": "几百年过去了 被独自留下的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "幾百年が過ぎ　独りで残された",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "幾百年",
+                    "reading": "いくひゃくとし"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "過",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ぎ　"
+                  },
+                  {
+                    "text": "独",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "りで"
+                  },
+                  {
+                    "text": "残",
+                    "reading": "のこ"
+                  },
+                  {
+                    "text": "された"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "奇跡のロボットは願う",
+            "zh-CN": "奇迹的机器人 许下心愿",
+            "segments": [
+              {
+                "text": "奇跡のロボットは願う",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "奇跡",
+                    "reading": "きせき"
+                  },
+                  {
+                    "text": "のロボットは"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "う"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "知リタイ　アノ人ガ",
+            "zh-CN": "想 知道 那个人",
+            "segments": [
+              {
+                "text": "知リタイ　アノ人ガ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "リタイ　アノ"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "ガ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "命ノ　終リマデ",
+            "zh-CN": "直到 生命 尽头",
+            "segments": [
+              {
+                "text": "命ノ　終リマデ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "命",
+                    "reading": "いのち"
+                  },
+                  {
+                    "text": "ノ　"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "おわ"
+                  },
+                  {
+                    "text": "リマデ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "私ニ　作ッテタ　「ココロ」",
+            "zh-CN": "都在 为我 制作的 「心」",
+            "segments": [
+              {
+                "text": "私ニ　作ッテタ　「ココロ」",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "ニ　"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "ッテタ　「ココロ」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "今　動き始めた　加速する奇跡",
+            "zh-CN": "此刻开始运转 不断加速的奇迹",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今　動き始めた　加速する奇跡",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "動",
+                    "reading": "うご"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "めた　"
+                  },
+                  {
+                    "text": "加速",
+                    "reading": "かそく"
+                  },
+                  {
+                    "text": "する"
+                  },
+                  {
+                    "text": "奇跡",
+                    "reading": "きせき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "ナゼか　ナミダが　止まらナい…",
+            "zh-CN": "为 什么 眼泪 停不 下来......",
+            "segments": [
+              {
+                "text": "ナゼか　ナミダが　止まらナい…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ナゼか　ナミダが　"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "まらナい…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "ナぜ　私　震える？　加速する鼓動",
+            "zh-CN": "为 什么 我在颤抖？ 不断加速的心跳",
+            "segments": [
+              {
+                "text": "ナぜ　私　震える？　加速する鼓動",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ナぜ　"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "震",
+                    "reading": "ふる"
+                  },
+                  {
+                    "text": "える？　"
+                  },
+                  {
+                    "text": "加速",
+                    "reading": "かそく"
+                  },
+                  {
+                    "text": "する"
+                  },
+                  {
+                    "text": "鼓動",
+                    "reading": "こどう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
             "order": 12,
             "japanese": "こレが私の望んだ「ココロ」？",
-            "zh-CN": "这就是我所期望的「心」吗？",
+            "zh-CN": "这 就是我渴望的「心」吗？",
             "segments": [
               {
                 "text": "こレが私の望んだ「ココロ」？",
@@ -477,12 +1500,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "ココロ (Kokoro)",
+          "revisionId": 1499422,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B3%E3%82%B3%E3%83%AD_%28Kokoro%29?oldid=1499422",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "ココロ (Kokoro)",
+          "revisionId": 1499422,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B3%E3%82%B3%E3%83%AD_%28Kokoro%29?oldid=1499422",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Kokoro",
           "revisionId": 288966,
@@ -491,7 +1532,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Kokoro",
           "revisionId": 288966,
@@ -510,12 +1551,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Kokoro",
-          "revisionId": 288966,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Kokoro?oldid=288966",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "ココロ (Kokoro)",
+          "revisionId": 1499422,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B3%E3%82%B3%E3%83%AD_%28Kokoro%29?oldid=1499422",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

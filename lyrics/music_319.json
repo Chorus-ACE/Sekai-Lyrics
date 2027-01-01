@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 319,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:23Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:42:47Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "夜のヴェール抜けたその向こう",
-            "zh-CN": "穿透夜色面纱的另一端",
+            "zh-CN": "穿过夜的帷幕 在那一头",
             "segments": [
               {
                 "text": "夜のヴェール抜けたその向こう",
@@ -59,7 +60,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "一万マイルの彼方の君達へ",
-            "zh-CN": "献给一万英里彼方的你们",
+            "zh-CN": "致一万英里之外的你们",
             "segments": [
               {
                 "text": "一万マイルの彼方の君達へ",
@@ -95,8 +96,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "元気だった？　相変わらず？",
-            "zh-CN": "过得还好吗？还是一如既往吗？",
-            "stanzaBreakBefore": true,
+            "zh-CN": "过得好吗？ 还是老样子？",
             "segments": [
               {
                 "text": "元気だった？　相変わらず？",
@@ -125,7 +125,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "古い写真にフラッシュが走る",
-            "zh-CN": "老旧照片上闪光灯一闪而过",
+            "zh-CN": "一道闪光 掠过旧照片",
             "segments": [
               {
                 "text": "古い写真にフラッシュが走る",
@@ -161,7 +161,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "街の匂い　君の笑顔",
-            "zh-CN": "街巷的气息 你的笑容",
+            "zh-CN": "街道的气味 你的笑脸",
             "segments": [
               {
                 "text": "街の匂い　君の笑顔",
@@ -201,7 +201,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "始まりの日々今も鮮やかで",
-            "zh-CN": "最初启程的岁月至今依然鲜活明丽",
+            "zh-CN": "最初的那些日子 至今仍然鲜明",
             "segments": [
               {
                 "text": "始まりの日々今も鮮やかで",
@@ -237,7 +237,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "思い出して",
-            "zh-CN": "回想起来吧",
+            "zh-CN": "想起来吧",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -267,7 +267,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "君と僕とずっと走ってきた",
-            "zh-CN": "你和我一直一路奔跑至今",
+            "zh-CN": "你和我 一路跑到了今天",
             "segments": [
               {
                 "text": "君と僕とずっと走ってきた",
@@ -303,7 +303,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "見守っていて",
-            "zh-CN": "请一直守护着我",
+            "zh-CN": "请一直看着我",
             "segments": [
               {
                 "text": "見守っていて",
@@ -325,7 +325,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "ここで歌うよ　これからのDecade",
-            "zh-CN": "我会在此处歌唱 今后的十年（Decade）",
+            "zh-CN": "我会在这里唱 接下来的十年",
             "segments": [
               {
                 "text": "ここで歌うよ　これからのDecade",
@@ -350,7 +350,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "その声が　僕に届く限り",
-            "zh-CN": "只要那份呼声 依然能传达到我耳畔",
+            "zh-CN": "只要你的声音还能传到我这里",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -397,7 +397,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "この星の片隅で歌っていくんだ",
-            "zh-CN": "我就会在这颗星球的角落一直唱下去",
+            "zh-CN": "我就在这颗星球的一角 一直唱下去",
             "segments": [
               {
                 "text": "この星の片隅で歌っていくんだ",
@@ -436,7 +436,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "他愛ない　ひたすら自分の為の",
-            "zh-CN": "哪怕微不足道 哪怕全是为了自己",
+            "zh-CN": "那微不足道的 只为自己的",
             "segments": [
               {
                 "text": "他愛ない　ひたすら自分の為の",
@@ -472,7 +472,999 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "たったひとつ大切な君の愛の歌",
-            "zh-CN": "也是独一无二珍贵的关于你的爱之歌",
+            "zh-CN": "独一无二 珍贵的 你的爱之歌",
+            "segments": [
+              {
+                "text": "たったひとつ大切な君の愛の歌",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "たったひとつ"
+                  },
+                  {
+                    "text": "大切",
+                    "reading": "たいせつ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "点と点がつながる前の話",
+            "zh-CN": "那是点与点还没连起来时的故事",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "点と点がつながる前の話",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "点",
+                    "reading": "てん"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "点",
+                    "reading": "てん"
+                  },
+                  {
+                    "text": "がつながる"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "話",
+                    "reading": "はなし"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "まだ誰でもなかった君達へ",
+            "zh-CN": "致那时还谁也不是的你们",
+            "segments": [
+              {
+                "text": "まだ誰でもなかった君達へ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "まだ"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "でもなかった"
+                  },
+                  {
+                    "text": "君達",
+                    "reading": "きみたち"
+                  },
+                  {
+                    "text": "へ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "辛い時もひとり抗い",
+            "zh-CN": "难熬的时候 也一个人硬撑着",
+            "segments": [
+              {
+                "text": "辛い時もひとり抗い",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "辛",
+                    "reading": "つら"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "もひとり"
+                  },
+                  {
+                    "text": "抗",
+                    "reading": "あらが"
+                  },
+                  {
+                    "text": "い"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "暗い夜道燈火掲げてた",
+            "zh-CN": "在漆黑的夜路上 举着灯火",
+            "segments": [
+              {
+                "text": "暗い夜道燈火掲げてた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "暗",
+                    "reading": "くら"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "夜道",
+                    "reading": "よみち"
+                  },
+                  {
+                    "text": "燈火",
+                    "reading": "ともしび"
+                  },
+                  {
+                    "text": "掲",
+                    "reading": "かか"
+                  },
+                  {
+                    "text": "げてた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "君の想い　君のメロディ",
+            "zh-CN": "你的心意 你的旋律",
+            "segments": [
+              {
+                "text": "君の想い　君のメロディ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "のメロディ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "どれだけ経っても忘れない",
+            "zh-CN": "不管过了多久 我都不会忘",
+            "segments": [
+              {
+                "text": "どれだけ経っても忘れない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どれだけ"
+                  },
+                  {
+                    "text": "経",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "っても"
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "思い出して",
+            "zh-CN": "想起来吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "思い出して",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "して"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "君と僕とずっと走ってきた",
+            "zh-CN": "你和我 一路跑到了今天",
+            "segments": [
+              {
+                "text": "君と僕とずっと走ってきた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "とずっと"
+                  },
+                  {
+                    "text": "走",
+                    "reading": "はし"
+                  },
+                  {
+                    "text": "ってきた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "見守っていて",
+            "zh-CN": "请一直看着我",
+            "segments": [
+              {
+                "text": "見守っていて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "見守",
+                    "reading": "みまも"
+                  },
+                  {
+                    "text": "っていて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "ここで歌うよ　これからのDecade",
+            "zh-CN": "我会在这里唱 接下来的十年",
+            "segments": [
+              {
+                "text": "ここで歌うよ　これからのDecade",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ここで"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "うよ　これからのDecade"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "いつまでも　懲りない僕達は",
+            "zh-CN": "永远乐此不疲的我们",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "いつまでも　懲りない僕達は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつまでも　"
+                  },
+                  {
+                    "text": "懲",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "りない"
+                  },
+                  {
+                    "text": "僕達",
+                    "reading": "ぼくたち"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "この星の片隅で歌っていくんだ",
+            "zh-CN": "我就在这颗星球的一角 一直唱下去",
+            "segments": [
+              {
+                "text": "この星の片隅で歌っていくんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "片隅",
+                    "reading": "かたすみ"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "っていくんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "ありふれた日々に浮かんで消える",
+            "zh-CN": "在寻常日子里 浮现又消失",
+            "segments": [
+              {
+                "text": "ありふれた日々に浮かんで消える",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ありふれた"
+                  },
+                  {
+                    "text": "日々",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "浮",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "かんで"
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "える"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "刹那　輝き放つよ君の愛の歌",
+            "zh-CN": "刹那间 闪闪发光 你的爱之歌",
+            "segments": [
+              {
+                "text": "刹那　輝き放つよ君の愛の歌",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "刹那",
+                    "reading": "せつな"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "放",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "つよ"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "夜のヴェール抜けたその向こう",
+            "zh-CN": "穿过夜的帷幕 在那一头",
+            "segments": [
+              {
+                "text": "夜のヴェール抜けたその向こう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "のヴェール"
+                  },
+                  {
+                    "text": "抜",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "けたその"
+                  },
+                  {
+                    "text": "向",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "こう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "一万マイルの彼方の君達へ",
+            "zh-CN": "致一万英里之外的你们",
+            "segments": [
+              {
+                "text": "一万マイルの彼方の君達へ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "一万",
+                    "reading": "いちまん"
+                  },
+                  {
+                    "text": "マイルの"
+                  },
+                  {
+                    "text": "彼方",
+                    "reading": "かなた"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "君達",
+                    "reading": "きみたち"
+                  },
+                  {
+                    "text": "へ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "元気だった？　相変わらず？",
+            "zh-CN": "过得好吗？ 还是老样子？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "元気だった？　相変わらず？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "元気",
+                    "reading": "げんき"
+                  },
+                  {
+                    "text": "だった？　"
+                  },
+                  {
+                    "text": "相変",
+                    "reading": "あいか"
+                  },
+                  {
+                    "text": "わらず？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "古い写真にフラッシュが走る",
+            "zh-CN": "一道闪光 掠过旧照片",
+            "segments": [
+              {
+                "text": "古い写真にフラッシュが走る",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "古",
+                    "reading": "ふる"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "写真",
+                    "reading": "しゃしん"
+                  },
+                  {
+                    "text": "にフラッシュが"
+                  },
+                  {
+                    "text": "走",
+                    "reading": "はし"
+                  },
+                  {
+                    "text": "る"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "街の匂い　君の笑顔",
+            "zh-CN": "街道的气味 你的笑脸",
+            "segments": [
+              {
+                "text": "街の匂い　君の笑顔",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "街",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "匂",
+                    "reading": "にお"
+                  },
+                  {
+                    "text": "い　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "笑顔",
+                    "reading": "えがお"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "始まりの日々今も鮮やかで",
+            "zh-CN": "最初的那些日子 至今仍然鲜明",
+            "segments": [
+              {
+                "text": "始まりの日々今も鮮やかで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "まりの"
+                  },
+                  {
+                    "text": "日々今",
+                    "reading": "ひびいま"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "鮮",
+                    "reading": "あざ"
+                  },
+                  {
+                    "text": "やかで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "思い出して",
+            "zh-CN": "想起来吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "思い出して",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "して"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "君と僕とずっと走ってきた",
+            "zh-CN": "你和我 一路跑到了今天",
+            "segments": [
+              {
+                "text": "君と僕とずっと走ってきた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "とずっと"
+                  },
+                  {
+                    "text": "走",
+                    "reading": "はし"
+                  },
+                  {
+                    "text": "ってきた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "見守っていて",
+            "zh-CN": "请一直看着我",
+            "segments": [
+              {
+                "text": "見守っていて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "見守",
+                    "reading": "みまも"
+                  },
+                  {
+                    "text": "っていて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "ここで歌うよ　これからのDecade",
+            "zh-CN": "我会在这里唱 接下来的十年",
+            "segments": [
+              {
+                "text": "ここで歌うよ　これからのDecade",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ここで"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "うよ　これからのDecade"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "その声が　僕に届く限り",
+            "zh-CN": "只要你的声音还能传到我这里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "その声が　僕に届く限り",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "が　"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "限",
+                    "reading": "かぎ"
+                  },
+                  {
+                    "text": "り"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "この星の片隅で歌っていくんだ",
+            "zh-CN": "我就在这颗星球的一角 一直唱下去",
+            "segments": [
+              {
+                "text": "この星の片隅で歌っていくんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "片隅",
+                    "reading": "かたすみ"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "っていくんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "他愛ない　ひたすら自分の為の",
+            "zh-CN": "那微不足道的 只为自己的",
+            "segments": [
+              {
+                "text": "他愛ない　ひたすら自分の為の",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "他愛",
+                    "reading": "たわい"
+                  },
+                  {
+                    "text": "ない　ひたすら"
+                  },
+                  {
+                    "text": "自分",
+                    "reading": "じぶん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "為",
+                    "reading": "ため"
+                  },
+                  {
+                    "text": "の"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "たったひとつ大切な君の愛の歌",
+            "zh-CN": "独一无二 珍贵的 你的爱之歌",
             "segments": [
               {
                 "text": "たったひとつ大切な君の愛の歌",
@@ -518,12 +1510,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Decade",
+          "revisionId": 1475377,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Decade?oldid=1475377",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Decade",
+          "revisionId": 1475377,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Decade?oldid=1475377",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Decade",
           "revisionId": 335780,
@@ -532,7 +1542,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Decade",
           "revisionId": 335780,
@@ -551,12 +1561,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Decade",
-          "revisionId": 335780,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Decade?oldid=335780",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1475377,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Decade?oldid=1475377",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

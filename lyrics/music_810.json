@@ -1,15 +1,16 @@
 {
   "version": 3,
   "musicId": 810,
-  "revision": 2,
-  "updatedAt": "2026-11-14T06:59:20Z",
-  "state": "game_only",
+  "revision": 4,
+  "updatedAt": "2026-12-22T12:51:51Z",
+  "state": "complete",
   "renditions": [
     {
       "key": "sekai",
       "kind": "sekai",
       "label": "SEKAI Version",
       "availableVersions": [
+        "full",
         "game"
       ],
       "performers": [
@@ -34,20 +35,20 @@
           "name": "鏡音リン"
         }
       ],
-      "game": {
+      "full": {
         "version": {
           "kind": "sekai",
           "label": "SEKAI Version"
         },
         "lines": [
           {
-            "id": "game-000001",
+            "id": "full-000001",
             "order": 0,
-            "japanese": "白鳥は湖の夢を見た",
-            "zh-CN": "白天鹅曾梦见过湖泊",
+            "japanese": "白鳥は湖の夢をみた",
+            "zh-CN": "白天鹅曾梦见那片湖泊",
             "segments": [
               {
-                "text": "白鳥は湖の夢を見た",
+                "text": "白鳥は湖の夢をみた",
                 "performerIds": [
                   "歌唱者-08"
                 ],
@@ -71,14 +72,1214 @@
                     "reading": "ゆめ"
                   },
                   {
+                    "text": "をみた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000002",
+            "order": 1,
+            "japanese": "その胸に希望を抱きながら",
+            "zh-CN": "胸中紧紧怀抱着希望",
+            "segments": [
+              {
+                "text": "その胸に希望を抱きながら",
+                "performerIds": [
+                  "歌唱者-05"
+                ],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "胸",
+                    "reading": "むね"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "希望",
+                    "reading": "きぼう"
+                  },
+                  {
                     "text": "を"
                   },
+                  {
+                    "text": "抱",
+                    "reading": "いだ"
+                  },
+                  {
+                    "text": "きながら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000003",
+            "order": 2,
+            "japanese": "忘れたくない気持ちは",
+            "zh-CN": "那些不愿忘却的心意",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "忘れたくない気持ちは",
+                "performerIds": [
+                  "歌唱者-07",
+                  "歌唱者-08"
+                ],
+                "ruby": [
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れたくない"
+                  },
+                  {
+                    "text": "気持",
+                    "reading": "きも"
+                  },
+                  {
+                    "text": "ちは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000004",
+            "order": 3,
+            "japanese": "ちゃんと届いているかな",
+            "zh-CN": "是否已好好传到你心上",
+            "segments": [
+              {
+                "text": "ちゃんと届いているかな",
+                "performerIds": [
+                  "歌唱者-05",
+                  "歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "ちゃんと"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "いているかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000005",
+            "order": 4,
+            "japanese": "まだ目に焼き付けたい",
+            "zh-CN": "还想把这一幕牢牢刻在眼底",
+            "segments": [
+              {
+                "text": "まだ目に焼き付けたい",
+                "performerIds": [
+                  "歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "まだ"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "焼",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "付",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "けたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "まだ探し続けたい",
+            "zh-CN": "还想与你继续追寻梦想",
+            "segments": [
+              {
+                "text": "まだ探し続けたい",
+                "performerIds": [
+                  "歌唱者-07"
+                ],
+                "ruby": [
+                  {
+                    "text": "まだ"
+                  },
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000007",
+            "order": 6,
+            "japanese": "世界が傾いても",
+            "zh-CN": "纵然整个世界倾斜失衡",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "世界が傾いても",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "傾",
+                    "reading": "かたむ"
+                  },
+                  {
+                    "text": "いても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "覚悟が揺らぐことはない",
+            "zh-CN": "我决心已定　绝不彷徨",
+            "segments": [
+              {
+                "text": "覚悟が揺らぐことはない",
+                "performerIds": [
+                  "歌唱者-08"
+                ],
+                "ruby": [
+                  {
+                    "text": "覚悟",
+                    "reading": "かくご"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "揺",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "らぐことはない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "私がそばにいるから",
+            "zh-CN": "因为有我陪着你",
+            "segments": [
+              {
+                "text": "私がそばにいるから",
+                "performerIds": [
+                  "歌唱者-05",
+                  "歌唱者-07"
+                ],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "がそばにいるから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "絶対、 離れないで",
+            "zh-CN": "所以绝对、不要离开我身旁",
+            "segments": [
+              {
+                "text": "絶対、 ",
+                "performerIds": [
+                  "歌唱者-06",
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "絶対",
+                    "reading": "ぜったい"
+                  },
+                  {
+                    "text": "、 "
+                  }
+                ]
+              },
+              {
+                "text": "離れないで",
+                "performerIds": [
+                  "歌唱者-08"
+                ],
+                "ruby": [
+                  {
+                    "text": "離",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "れないで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "ノーモアフィクションでね",
+            "zh-CN": "从此不再活在虚构里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ノーモアフィクションでね",
+                "performerIds": [
+                  "歌唱者-06",
+                  "歌唱者-08",
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "ノーモアフィクションでね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "見失わないように",
+            "zh-CN": "才不会在途中迷失",
+            "segments": [
+              {
+                "text": "見失わないように",
+                "performerIds": [
+                  "歌唱者-05",
+                  "歌唱者-07",
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "見失",
+                    "reading": "みうしな"
+                  },
+                  {
+                    "text": "わないように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "迷いながらでも進める私でいたいの",
+            "zh-CN": "哪怕一路迷惘　也想做那个仍能前行的自己",
+            "segments": [
+              {
+                "text": "迷いながらでも進める私でいたいの",
+                "performerIds": [
+                  "歌唱者-08"
+                ],
+                "ruby": [
+                  {
+                    "text": "迷",
+                    "reading": "まよ"
+                  },
+                  {
+                    "text": "いながらでも"
+                  },
+                  {
+                    "text": "進",
+                    "reading": "すす"
+                  },
+                  {
+                    "text": "める"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "でいたいの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "今はついてきて　光の向こう側まで",
+            "zh-CN": "此刻只管追随我的足迹　穿过光芒　奔向另一片天地",
+            "segments": [
+              {
+                "text": "今はついてきて　",
+                "performerIds": [
+                  "歌唱者-06",
+                  "歌唱者-08",
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "はついてきて　"
+                  }
+                ]
+              },
+              {
+                "text": "光の向こう側まで",
+                "performerIds": [
+                  "歌唱者-05",
+                  "歌唱者-07",
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "光",
+                    "reading": "ひかり"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "向",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "こう"
+                  },
+                  {
+                    "text": "側",
+                    "reading": "がわ"
+                  },
+                  {
+                    "text": "まで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "冷めない心を確かに",
+            "zh-CN": "把这份永不冷却的赤诚",
+            "segments": [
+              {
+                "text": "冷めない心を確かに",
+                "performerIds": [
+                  "歌唱者-07"
+                ],
+                "ruby": [
+                  {
+                    "text": "冷",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "めない"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "確",
+                    "reading": "たし"
+                  },
+                  {
+                    "text": "かに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "紡ぐはノンフィクション",
+            "zh-CN": "一丝一缕织成真实的故事",
+            "segments": [
+              {
+                "text": "紡ぐはノンフィクション",
+                "performerIds": [
+                  "歌唱者-05",
+                  "歌唱者-06",
+                  "歌唱者-07",
+                  "歌唱者-08",
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "紡",
+                    "reading": "つむ"
+                  },
+                  {
+                    "text": "ぐはノンフィクション"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "仮初めの命と生きた過去は",
+            "zh-CN": "那段戴着假面活过的岁月",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "仮初めの命と生きた過去は",
+                "performerIds": [
+                  "歌唱者-05",
+                  "歌唱者-06",
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "仮初",
+                    "reading": "かりそ"
+                  },
+                  {
+                    "text": "めの"
+                  },
+                  {
+                    "text": "命",
+                    "reading": "いのち"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きた"
+                  },
+                  {
+                    "text": "過去",
+                    "reading": "かこ"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "ありのまま生きるための証だ",
+            "zh-CN": "正是我得以活出真我的证明",
+            "segments": [
+              {
+                "text": "ありのまま生きるための証だ",
+                "performerIds": [
+                  "歌唱者-07",
+                  "歌唱者-08",
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "ありのまま"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きるための"
+                  },
+                  {
+                    "text": "証",
+                    "reading": "あかし"
+                  },
+                  {
+                    "text": "だ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "一番星はいつも",
+            "zh-CN": "夜空中最先亮起的那颗星",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "一番星はいつも",
+                "performerIds": [
+                  "歌唱者-07",
+                  "歌唱者-08"
+                ],
+                "ruby": [
+                  {
+                    "text": "一番星",
+                    "reading": "いちばんぼし"
+                  },
+                  {
+                    "text": "はいつも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "見つかるのを待っている",
+            "zh-CN": "始终静静等着被人发现",
+            "segments": [
+              {
+                "text": "見つかるのを待っている",
+                "performerIds": [
+                  "歌唱者-05",
+                  "歌唱者-06"
+                ],
+                "ruby": [
                   {
                     "text": "見",
                     "reading": "み"
                   },
                   {
-                    "text": "た"
+                    "text": "つかるのを"
+                  },
+                  {
+                    "text": "待",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "誰にも負けないくらい",
+            "zh-CN": "我不想输给任何人",
+            "segments": [
+              {
+                "text": "誰にも負けないくらい",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "にも"
+                  },
+                  {
+                    "text": "負",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "けないくらい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "燦然と輝きたい",
+            "zh-CN": "想要闪耀得无比璀璨",
+            "segments": [
+              {
+                "text": "燦然と輝きたい",
+                "performerIds": [
+                  "歌唱者-05"
+                ],
+                "ruby": [
+                  {
+                    "text": "燦然",
+                    "reading": "さんぜん"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "きたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "眩しすぎた日々も 私を創り上げた",
+            "zh-CN": "就连那些耀眼得无法直视的日子　也铸就了我的今天",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "眩しすぎた日々も ",
+                "performerIds": [
+                  "歌唱者-08"
+                ],
+                "ruby": [
+                  {
+                    "text": "眩",
+                    "reading": "まぶ"
+                  },
+                  {
+                    "text": "しすぎた"
+                  },
+                  {
+                    "text": "日々",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "も "
+                  }
+                ]
+              },
+              {
+                "text": "私を創り上げた",
+                "performerIds": [
+                  "歌唱者-07"
+                ],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "創",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "上",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "げた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "変わらぬ想いは弓を引いて",
+            "zh-CN": "以始终不变的心意拉满弓弦",
+            "segments": [
+              {
+                "text": "変わらぬ想いは弓を引いて",
+                "performerIds": [
+                  "歌唱者-06",
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わらぬ"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いは"
+                  },
+                  {
+                    "text": "弓",
+                    "reading": "ゆみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "引",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "いて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "放つわノンフィクション",
+            "zh-CN": "破空射出　毫无虚构的一箭",
+            "segments": [
+              {
+                "text": "放つわノンフィクション",
+                "performerIds": [
+                  "歌唱者-06",
+                  "歌唱者-08"
+                ],
+                "ruby": [
+                  {
+                    "text": "放",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "つわノンフィクション"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "一人じゃない",
+            "zh-CN": "我已不再孤身一人",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "一人じゃない",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "一人",
+                    "reading": "ひとり"
+                  },
+                  {
+                    "text": "じゃない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "同じ決意で繋がっている",
+            "zh-CN": "相同的决意将我们紧紧相连",
+            "segments": [
+              {
+                "text": "同じ決意で繋がっている",
+                "performerIds": [
+                  "歌唱者-05"
+                ],
+                "ruby": [
+                  {
+                    "text": "同",
+                    "reading": "おな"
+                  },
+                  {
+                    "text": "じ"
+                  },
+                  {
+                    "text": "決意",
+                    "reading": "けつい"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "がっている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "次は私が導くの",
+            "zh-CN": "这一次　轮到我引领大家向前",
+            "segments": [
+              {
+                "text": "次は私が導くの",
+                "performerIds": [
+                  "歌唱者-08"
+                ],
+                "ruby": [
+                  {
+                    "text": "次",
+                    "reading": "つぎ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "導",
+                    "reading": "みちび"
+                  },
+                  {
+                    "text": "くの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "ノーモアフィクションでね",
+            "zh-CN": "从此不再活在虚构里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ノーモアフィクションでね",
+                "performerIds": [
+                  "歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "ノーモアフィクションでね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "見失わないように",
+            "zh-CN": "才不会在途中迷失",
+            "segments": [
+              {
+                "text": "見失わないように",
+                "performerIds": [
+                  "歌唱者-05",
+                  "歌唱者-07",
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "見失",
+                    "reading": "みうしな"
+                  },
+                  {
+                    "text": "わないように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "迷いながらでも進める私でいたいの",
+            "zh-CN": "哪怕一路迷惘　也想做那个仍能前行的自己",
+            "segments": [
+              {
+                "text": "迷いながらでも進める私でいたいの",
+                "performerIds": [
+                  "歌唱者-08"
+                ],
+                "ruby": [
+                  {
+                    "text": "迷",
+                    "reading": "まよ"
+                  },
+                  {
+                    "text": "いながらでも"
+                  },
+                  {
+                    "text": "進",
+                    "reading": "すす"
+                  },
+                  {
+                    "text": "める"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "でいたいの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "今はついてきて　光の向こう側まで",
+            "zh-CN": "此刻只管追随我的足迹　穿过光芒　奔向另一片天地",
+            "segments": [
+              {
+                "text": "今はついてきて　",
+                "performerIds": [
+                  "歌唱者-06",
+                  "歌唱者-08",
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "はついてきて　"
+                  }
+                ]
+              },
+              {
+                "text": "光の向こう側まで",
+                "performerIds": [
+                  "歌唱者-05",
+                  "歌唱者-07",
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "光",
+                    "reading": "ひかり"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "向",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "こう"
+                  },
+                  {
+                    "text": "側",
+                    "reading": "がわ"
+                  },
+                  {
+                    "text": "まで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "冷めない心を確かに",
+            "zh-CN": "把这份永不冷却的赤诚",
+            "segments": [
+              {
+                "text": "冷めない心を確かに",
+                "performerIds": [
+                  "歌唱者-06",
+                  "歌唱者-08"
+                ],
+                "ruby": [
+                  {
+                    "text": "冷",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "めない"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "確",
+                    "reading": "たし"
+                  },
+                  {
+                    "text": "かに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "紡ぐはノンフィクション",
+            "zh-CN": "一丝一缕织成真实的故事",
+            "segments": [
+              {
+                "text": "紡ぐはノンフィクション",
+                "performerIds": [
+                  "歌唱者-05",
+                  "歌唱者-06",
+                  "歌唱者-07",
+                  "歌唱者-08",
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "紡",
+                    "reading": "つむ"
+                  },
+                  {
+                    "text": "ぐはノンフィクション"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "sekai",
+          "label": "SEKAI Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "白鳥は湖の夢をみた",
+            "zh-CN": "白天鹅曾梦见那片湖泊",
+            "segments": [
+              {
+                "text": "白鳥は湖の夢をみた",
+                "performerIds": [
+                  "歌唱者-08"
+                ],
+                "ruby": [
+                  {
+                    "text": "白鳥",
+                    "reading": "はくちょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "湖",
+                    "reading": "みずうみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "をみた"
                   }
                 ]
               }
@@ -89,7 +1290,7 @@
             "id": "game-000002",
             "order": 1,
             "japanese": "その胸に希望を抱きながら",
-            "zh-CN": "胸中怀抱着一抹希望",
+            "zh-CN": "胸中紧紧怀抱着希望",
             "segments": [
               {
                 "text": "その胸に希望を抱きながら",
@@ -130,7 +1331,7 @@
             "id": "game-000003",
             "order": 2,
             "japanese": "忘れたくない気持ちは",
-            "zh-CN": "不想遗忘的这份心意",
+            "zh-CN": "那些不愿忘却的心意",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -163,7 +1364,7 @@
             "id": "game-000004",
             "order": 3,
             "japanese": "ちゃんと届いているかな",
-            "zh-CN": "是否真切传达出去了呢",
+            "zh-CN": "是否已好好传到你心上",
             "segments": [
               {
                 "text": "ちゃんと届いているかな",
@@ -191,7 +1392,7 @@
             "id": "game-000005",
             "order": 4,
             "japanese": "まだ目に焼き付けたい",
-            "zh-CN": "还想深深烙印在眼底",
+            "zh-CN": "还想把这一幕牢牢刻在眼底",
             "segments": [
               {
                 "text": "まだ目に焼き付けたい",
@@ -232,7 +1433,7 @@
             "id": "game-000006",
             "order": 5,
             "japanese": "まだ探し続けたい",
-            "zh-CN": "还想继续追寻下去",
+            "zh-CN": "还想与你继续追寻梦想",
             "segments": [
               {
                 "text": "まだ探し続けたい",
@@ -266,14 +1467,13 @@
             "id": "game-000007",
             "order": 6,
             "japanese": "世界が傾いても",
-            "zh-CN": "纵使世界颠倒倾覆",
+            "zh-CN": "纵然整个世界倾斜失衡",
             "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "世界が傾いても",
                 "performerIds": [
-                  "歌唱者-22",
-                  "歌唱者-08"
+                  "歌唱者-22"
                 ],
                 "ruby": [
                   {
@@ -299,7 +1499,7 @@
             "id": "game-000008",
             "order": 7,
             "japanese": "覚悟が揺らぐことはない",
-            "zh-CN": "决意也绝不会动摇",
+            "zh-CN": "我决心已定　绝不彷徨",
             "segments": [
               {
                 "text": "覚悟が揺らぐことはない",
@@ -330,7 +1530,7 @@
             "id": "game-000009",
             "order": 8,
             "japanese": "私がそばにいるから",
-            "zh-CN": "因为有我陪伴身旁",
+            "zh-CN": "因为有我陪着你",
             "segments": [
               {
                 "text": "私がそばにいるから",
@@ -354,14 +1554,14 @@
           {
             "id": "game-000010",
             "order": 9,
-            "japanese": "絶対、離れないで",
-            "zh-CN": "绝对、请不要松手",
+            "japanese": "絶対、 離れないで",
+            "zh-CN": "所以绝对、不要离开我身旁",
             "segments": [
               {
-                "text": "絶対、",
+                "text": "絶対、 ",
                 "performerIds": [
-                  "歌唱者-22",
-                  "歌唱者-06"
+                  "歌唱者-06",
+                  "歌唱者-22"
                 ],
                 "ruby": [
                   {
@@ -369,7 +1569,7 @@
                     "reading": "ぜったい"
                   },
                   {
-                    "text": "、"
+                    "text": "、 "
                   }
                 ]
               },
@@ -395,15 +1595,15 @@
             "id": "game-000011",
             "order": 10,
             "japanese": "ノーモアフィクションでね",
-            "zh-CN": "绝不再虚构伪装",
+            "zh-CN": "从此不再活在虚构里",
             "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "ノーモアフィクションでね",
                 "performerIds": [
-                  "歌唱者-22",
                   "歌唱者-06",
-                  "歌唱者-08"
+                  "歌唱者-08",
+                  "歌唱者-22"
                 ],
                 "ruby": [
                   {
@@ -418,14 +1618,14 @@
             "id": "game-000012",
             "order": 11,
             "japanese": "見失わないように",
-            "zh-CN": "为了不再迷失方向",
+            "zh-CN": "才不会在途中迷失",
             "segments": [
               {
                 "text": "見失わないように",
                 "performerIds": [
-                  "歌唱者-22",
                   "歌唱者-05",
-                  "歌唱者-07"
+                  "歌唱者-07",
+                  "歌唱者-22"
                 ],
                 "ruby": [
                   {
@@ -444,7 +1644,7 @@
             "id": "game-000013",
             "order": 12,
             "japanese": "迷いながらでも進める私でいたいの",
-            "zh-CN": "我想做哪怕迷茫也能迈步前行的自己",
+            "zh-CN": "哪怕一路迷惘　也想做那个仍能前行的自己",
             "segments": [
               {
                 "text": "迷いながらでも進める私でいたいの",
@@ -481,16 +1681,15 @@
           {
             "id": "game-000014",
             "order": 13,
-            "japanese": "今はついてきて",
-            "zh-CN": "此刻就请跟随我来",
-            "stanzaBreakBefore": true,
+            "japanese": "今はついてきて　光の向こう側まで",
+            "zh-CN": "此刻只管追随我的足迹　穿过光芒　奔向另一片天地",
             "segments": [
               {
-                "text": "今はついてきて",
+                "text": "今はついてきて　",
                 "performerIds": [
-                  "歌唱者-22",
                   "歌唱者-06",
-                  "歌唱者-08"
+                  "歌唱者-08",
+                  "歌唱者-22"
                 ],
                 "ruby": [
                   {
@@ -498,25 +1697,16 @@
                     "reading": "いま"
                   },
                   {
-                    "text": "はついてきて"
+                    "text": "はついてきて　"
                   }
                 ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "game-000015",
-            "order": 14,
-            "japanese": "光の向こう側まで",
-            "zh-CN": "直至光芒的彼端",
-            "segments": [
+              },
               {
                 "text": "光の向こう側まで",
                 "performerIds": [
-                  "歌唱者-22",
                   "歌唱者-05",
-                  "歌唱者-07"
+                  "歌唱者-07",
+                  "歌唱者-22"
                 ],
                 "ruby": [
                   {
@@ -546,15 +1736,14 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000016",
-            "order": 15,
+            "id": "game-000015",
+            "order": 14,
             "japanese": "冷めない心を確かに",
-            "zh-CN": "将未曾冷却的心真切化作",
+            "zh-CN": "把这份永不冷却的赤诚",
             "segments": [
               {
                 "text": "冷めない心を確かに",
                 "performerIds": [
-                  "歌唱者-05",
                   "歌唱者-07"
                 ],
                 "ruby": [
@@ -585,10 +1774,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000017",
-            "order": 16,
+            "id": "game-000016",
+            "order": 15,
             "japanese": "紡ぐはノンフィクション",
-            "zh-CN": "谱写真实不虚的篇章",
+            "zh-CN": "一丝一缕织成真实的故事",
             "segments": [
               {
                 "text": "紡ぐはノンフィクション",
@@ -613,17 +1802,16 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000018",
-            "order": 17,
+            "id": "game-000017",
+            "order": 16,
             "japanese": "一人じゃない",
-            "zh-CN": "并非孤身一人",
+            "zh-CN": "我已不再孤身一人",
             "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "一人じゃない",
                 "performerIds": [
-                  "歌唱者-22",
-                  "歌唱者-05"
+                  "歌唱者-22"
                 ],
                 "ruby": [
                   {
@@ -639,16 +1827,15 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000019",
-            "order": 18,
+            "id": "game-000018",
+            "order": 17,
             "japanese": "同じ決意で繋がっている",
-            "zh-CN": "怀揣同样的决意紧紧相系",
+            "zh-CN": "相同的决意将我们紧紧相连",
             "segments": [
               {
                 "text": "同じ決意で繋がっている",
                 "performerIds": [
-                  "歌唱者-05",
-                  "歌唱者-08"
+                  "歌唱者-05"
                 ],
                 "ruby": [
                   {
@@ -678,10 +1865,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000020",
-            "order": 19,
+            "id": "game-000019",
+            "order": 18,
             "japanese": "次は私が導くの",
-            "zh-CN": "接下来就由我来指引前路",
+            "zh-CN": "这一次　轮到我引领大家向前",
             "segments": [
               {
                 "text": "次は私が導くの",
@@ -716,16 +1903,15 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000021",
-            "order": 20,
+            "id": "game-000020",
+            "order": 19,
             "japanese": "ノーモアフィクションでね",
-            "zh-CN": "绝不再虚构伪装",
+            "zh-CN": "从此不再活在虚构里",
             "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "ノーモアフィクションでね",
                 "performerIds": [
-                  "歌唱者-22",
                   "歌唱者-06"
                 ],
                 "ruby": [
@@ -738,18 +1924,16 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000022",
-            "order": 21,
+            "id": "game-000021",
+            "order": 20,
             "japanese": "見失わないように",
-            "zh-CN": "为了不再迷失方向",
+            "zh-CN": "才不会在途中迷失",
             "segments": [
               {
                 "text": "見失わないように",
                 "performerIds": [
                   "歌唱者-05",
-                  "歌唱者-06",
                   "歌唱者-07",
-                  "歌唱者-08",
                   "歌唱者-22"
                 ],
                 "ruby": [
@@ -766,10 +1950,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000023",
-            "order": 22,
+            "id": "game-000022",
+            "order": 21,
             "japanese": "迷いながらでも進める私でいたいの",
-            "zh-CN": "我想做哪怕迷茫也能迈步前行的自己",
+            "zh-CN": "哪怕一路迷惘　也想做那个仍能前行的自己",
             "segments": [
               {
                 "text": "迷いながらでも進める私でいたいの",
@@ -804,18 +1988,15 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000024",
-            "order": 23,
-            "japanese": "今はついてきて",
-            "zh-CN": "此刻就请跟随我来",
-            "stanzaBreakBefore": true,
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "今はついてきて　光の向こう側まで",
+            "zh-CN": "此刻只管追随我的足迹　穿过光芒　奔向另一片天地",
             "segments": [
               {
-                "text": "今はついてきて",
+                "text": "今はついてきて　",
                 "performerIds": [
-                  "歌唱者-05",
                   "歌唱者-06",
-                  "歌唱者-07",
                   "歌唱者-08",
                   "歌唱者-22"
                 ],
@@ -825,26 +2006,15 @@
                     "reading": "いま"
                   },
                   {
-                    "text": "はついてきて"
+                    "text": "はついてきて　"
                   }
                 ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "game-000025",
-            "order": 24,
-            "japanese": "光の向こう側まで",
-            "zh-CN": "直至光芒的彼端",
-            "segments": [
+              },
               {
                 "text": "光の向こう側まで",
                 "performerIds": [
                   "歌唱者-05",
-                  "歌唱者-06",
                   "歌唱者-07",
-                  "歌唱者-08",
                   "歌唱者-22"
                 ],
                 "ruby": [
@@ -875,16 +2045,15 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000026",
-            "order": 25,
+            "id": "game-000024",
+            "order": 23,
             "japanese": "冷めない心を確かに",
-            "zh-CN": "将未曾冷却的心真切化作",
+            "zh-CN": "把这份永不冷却的赤诚",
             "segments": [
               {
                 "text": "冷めない心を確かに",
                 "performerIds": [
                   "歌唱者-06",
-                  "歌唱者-07",
                   "歌唱者-08"
                 ],
                 "ruby": [
@@ -915,10 +2084,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000027",
-            "order": 26,
+            "id": "game-000025",
+            "order": 24,
             "japanese": "紡ぐはノンフィクション",
-            "zh-CN": "谱写真实不虚的篇章",
+            "zh-CN": "一丝一缕织成真实的故事",
             "segments": [
               {
                 "text": "紡ぐはノンフィクション",
@@ -945,7 +2114,35 @@
         ]
       },
       "relation": {
-        "kind": "none"
+        "kind": "exact_projection",
+        "fullRenditionKey": "sekai",
+        "lineIds": [
+          "full-000001",
+          "full-000002",
+          "full-000003",
+          "full-000004",
+          "full-000005",
+          "full-000006",
+          "full-000007",
+          "full-000008",
+          "full-000009",
+          "full-000010",
+          "full-000011",
+          "full-000012",
+          "full-000013",
+          "full-000014",
+          "full-000015",
+          "full-000016",
+          "full-000026",
+          "full-000027",
+          "full-000028",
+          "full-000029",
+          "full-000030",
+          "full-000031",
+          "full-000032",
+          "full-000033",
+          "full-000034"
+        ]
       },
       "sourceTabPaths": [
         [
@@ -954,49 +2151,49 @@
       ],
       "provenance": [
         {
-          "component": "renditions/sekai/game_text",
-          "provider": "vocaloid_fandom",
-          "title": "No more fiction",
-          "revisionId": 384398,
-          "revisionUrl": "https://projectsekai.fandom.com/wiki/No_more_fiction?oldid=384398",
-          "licenseName": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          "component": "renditions/sekai/full_text",
+          "provider": "sekaipedia",
+          "title": "No More Fiction",
+          "revisionId": 360468,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/No_More_Fiction?oldid=360468",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/sekai/game_performer_segmentation",
-          "provider": "vocaloid_fandom",
-          "title": "No more fiction",
-          "revisionId": 384398,
-          "revisionUrl": "https://projectsekai.fandom.com/wiki/No_more_fiction?oldid=384398",
-          "licenseName": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          "component": "renditions/sekai/full_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "No More Fiction",
+          "revisionId": 360468,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/No_More_Fiction?oldid=360468",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/sekai/game_ruby",
-          "provider": "vocaloid_fandom",
-          "title": "No more fiction",
-          "revisionId": 384398,
-          "revisionUrl": "https://projectsekai.fandom.com/wiki/No_more_fiction?oldid=384398",
-          "licenseName": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          "component": "renditions/sekai/full_ruby",
+          "provider": "sekaipedia",
+          "title": "No More Fiction",
+          "revisionId": 360468,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/No_More_Fiction?oldid=360468",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
           "component": "renditions/sekai/relation",
-          "provider": "vocaloid_fandom",
-          "title": "No more fiction",
-          "revisionId": 384398,
-          "revisionUrl": "https://projectsekai.fandom.com/wiki/No_more_fiction?oldid=384398",
-          "licenseName": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          "provider": "sekaipedia",
+          "title": "No More Fiction",
+          "revisionId": 360468,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/No_More_Fiction?oldid=360468",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
           "component": "renditions/sekai/version",
-          "provider": "vocaloid_fandom",
-          "title": "No more fiction",
-          "revisionId": 384398,
-          "revisionUrl": "https://projectsekai.fandom.com/wiki/No_more_fiction?oldid=384398",
-          "licenseName": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          "provider": "sekaipedia",
+          "title": "No More Fiction",
+          "revisionId": 360468,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/No_More_Fiction?oldid=360468",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }
       ],
       "translationCredits": {

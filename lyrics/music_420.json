@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 420,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:37Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:56:36Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "A princess trapped inside a castle",
-            "zh-CN": "被困在城堡之中的公主",
+            "zh-CN": "我是被困在城堡里的公主",
             "segments": [
               {
                 "text": "A princess trapped inside a castle",
@@ -41,7 +42,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "Waiting for the one to come rescue me",
-            "zh-CN": "正在静静等待能将我拯救的命中注定之人",
+            "zh-CN": "等着命中注定的那个人来救我",
             "segments": [
               {
                 "text": "Waiting for the one to come rescue me",
@@ -59,7 +60,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "These building blocks connect me and you",
-            "zh-CN": "这些积木将你与我紧紧相连",
+            "zh-CN": "用这些积木 把我和你连起来",
             "segments": [
               {
                 "text": "These building blocks connect me and you",
@@ -77,7 +78,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "To build a bridge that goes straight to your heart",
-            "zh-CN": "搭建起一座径直通往你内心的桥梁",
+            "zh-CN": "搭一座直通你心里的桥",
             "segments": [
               {
                 "text": "To build a bridge that goes straight to your heart",
@@ -95,7 +96,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "Open this door to a magical world",
-            "zh-CN": "敞开这扇通往魔法世界的大门",
+            "zh-CN": "打开这扇门 通往魔法的世界",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -114,7 +115,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "To a place where surprises await",
-            "zh-CN": "前往那满载惊喜等待着我们的天地",
+            "zh-CN": "通往满是惊喜的地方",
             "segments": [
               {
                 "text": "To a place where surprises await",
@@ -131,16 +132,16 @@
           {
             "id": "full-000007",
             "order": 6,
-            "japanese": "Hey! Hey! Hey! Hey! Jump to the sky!",
-            "zh-CN": "嘿！ 嘿！ 嘿！ 嘿！ 跃向天际吧！",
+            "japanese": "Hey! Hey! Jump to the sky!",
+            "zh-CN": "嘿！ 嘿！ 跳上天空！",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "Hey! Hey! Hey! Hey! Jump to the sky!",
+                "text": "Hey! Hey! Jump to the sky!",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Hey! Hey! Hey! Hey! Jump to the sky!"
+                    "text": "Hey! Hey! Jump to the sky!"
                   }
                 ]
               }
@@ -150,15 +151,15 @@
           {
             "id": "full-000008",
             "order": 7,
-            "japanese": "Hey! Hey! Hey! Hey! Shoot for the stars!",
-            "zh-CN": "嘿！ 嘿！ 嘿！ 嘿！ 追逐繁星吧！",
+            "japanese": "Hey! Hey! Shoot for the stars!",
+            "zh-CN": "嘿！ 嘿！ 向着星星冲！",
             "segments": [
               {
-                "text": "Hey! Hey! Hey! Hey! Shoot for the stars!",
+                "text": "Hey! Hey! Shoot for the stars!",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Hey! Hey! Hey! Hey! Shoot for the stars!"
+                    "text": "Hey! Hey! Shoot for the stars!"
                   }
                 ]
               }
@@ -169,7 +170,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "Will you play along with me?",
-            "zh-CN": "你愿意与我一同游戏吗？",
+            "zh-CN": "愿意陪我演下去吗？",
             "segments": [
               {
                 "text": "Will you play along with me?",
@@ -187,7 +188,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "Won't you join me in my fantasy?",
-            "zh-CN": "你不愿加入我的奇幻遐想吗？",
+            "zh-CN": "要不要走进我的幻想里？",
             "segments": [
               {
                 "text": "Won't you join me in my fantasy?",
@@ -204,16 +205,16 @@
           {
             "id": "full-000011",
             "order": 10,
-            "japanese": "Hey! Hey! Hey! Hey! Let's play pretend!",
-            "zh-CN": "嘿！ 嘿！ 嘿！ 嘿！ 一起过家家吧！",
+            "japanese": "Hey! Hey! Let's play pretend!",
+            "zh-CN": "嘿！ 嘿！ 来玩过家家吧！",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "Hey! Hey! Hey! Hey! Let's play pretend!",
+                "text": "Hey! Hey! Let's play pretend!",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Hey! Hey! Hey! Hey! Let's play pretend!"
+                    "text": "Hey! Hey! Let's play pretend!"
                   }
                 ]
               }
@@ -223,15 +224,15 @@
           {
             "id": "full-000012",
             "order": 11,
-            "japanese": "Hey! Hey! Hey! Hey! Until the end!",
-            "zh-CN": "嘿！ 嘿！ 嘿！ 嘿！ 直到世界的尽头！",
+            "japanese": "Hey! Hey! Until the end!",
+            "zh-CN": "嘿！ 嘿！ 一直到最后！",
             "segments": [
               {
-                "text": "Hey! Hey! Hey! Hey! Until the end!",
+                "text": "Hey! Hey! Until the end!",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Hey! Hey! Hey! Hey! Until the end!"
+                    "text": "Hey! Hey! Until the end!"
                   }
                 ]
               }
@@ -242,7 +243,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "In my future diary",
-            "zh-CN": "在我未来的日记本里",
+            "zh-CN": "在我的未来日记里",
             "segments": [
               {
                 "text": "In my future diary",
@@ -260,7 +261,7 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "Together we can write our imaginary love story",
-            "zh-CN": "我们能一同谱写属于我们的幻想恋爱故事",
+            "zh-CN": "我们可以一起写下想象中的爱情故事",
             "segments": [
               {
                 "text": "Together we can write our imaginary love story",
@@ -278,7 +279,7 @@
             "id": "full-000015",
             "order": 14,
             "japanese": "Stuck in a maze that I can't escape",
-            "zh-CN": "困在无法逃离的迷宫之中",
+            "zh-CN": "我困在逃不出去的迷宫里",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -297,7 +298,7 @@
             "id": "full-000016",
             "order": 15,
             "japanese": "Won't you become my light in the dark?",
-            "zh-CN": "你愿意成为照亮我黑暗的微光吗？",
+            "zh-CN": "愿意做我黑暗里的光吗？",
             "segments": [
               {
                 "text": "Won't you become my light in the dark?",
@@ -315,7 +316,8 @@
             "id": "full-000017",
             "order": 16,
             "japanese": "I'm a puzzle with one missing piece",
-            "zh-CN": "我是一幅缺少了一块拼图的残局",
+            "zh-CN": "我是一幅缺了一块的拼图",
+            "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "I'm a puzzle with one missing piece",
@@ -333,7 +335,7 @@
             "id": "full-000018",
             "order": 17,
             "japanese": "The only one that can solve it is you",
-            "zh-CN": "唯一能够将它拼凑完整的唯有你",
+            "zh-CN": "能把它拼完整的 只有你",
             "segments": [
               {
                 "text": "The only one that can solve it is you",
@@ -351,7 +353,7 @@
             "id": "full-000019",
             "order": 18,
             "japanese": "Somehow we've become two main characters",
-            "zh-CN": "不知不觉间 我们成为了两位主角",
+            "zh-CN": "不知不觉 我们成了主角",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -370,7 +372,7 @@
             "id": "full-000020",
             "order": 19,
             "japanese": "Of a brand new, untold fairy tale",
-            "zh-CN": "演绎着一部全新而未曾言说的童话",
+            "zh-CN": "在一篇从没人讲过的新童话里",
             "segments": [
               {
                 "text": "Of a brand new, untold fairy tale",
@@ -387,16 +389,16 @@
           {
             "id": "full-000021",
             "order": 20,
-            "japanese": "Hey! Hey! Hey! Hey! Let's run away!",
-            "zh-CN": "嘿！ 嘿！ 嘿！ 嘿！ 一起私奔逃跑吧！",
+            "japanese": "Hey! Hey! Let's run away!",
+            "zh-CN": "嘿！ 嘿！ 一起逃走吧！",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "Hey! Hey! Hey! Hey! Let's run away!",
+                "text": "Hey! Hey! Let's run away!",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Hey! Hey! Hey! Hey! Let's run away!"
+                    "text": "Hey! Hey! Let's run away!"
                   }
                 ]
               }
@@ -406,15 +408,15 @@
           {
             "id": "full-000022",
             "order": 21,
-            "japanese": "Hey! Hey! Hey! Hey! Just for today!",
-            "zh-CN": "嘿！ 嘿！ 嘿！ 嘿！ 就仅限今天这一天！",
+            "japanese": "Hey! Hey! Just for today!",
+            "zh-CN": "嘿！ 嘿！ 就今天！",
             "segments": [
               {
-                "text": "Hey! Hey! Hey! Hey! Just for today!",
+                "text": "Hey! Hey! Just for today!",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Hey! Hey! Hey! Hey! Just for today!"
+                    "text": "Hey! Hey! Just for today!"
                   }
                 ]
               }
@@ -425,7 +427,7 @@
             "id": "full-000023",
             "order": 22,
             "japanese": "You're the reason I can sing",
-            "zh-CN": "你是我能够放声歌唱的全部意义",
+            "zh-CN": "因为有你 我才能唱",
             "segments": [
               {
                 "text": "You're the reason I can sing",
@@ -443,7 +445,7 @@
             "id": "full-000024",
             "order": 23,
             "japanese": "Only you can be my everything",
-            "zh-CN": "唯有你能够成为我的全部",
+            "zh-CN": "只有你能成为我的一切",
             "segments": [
               {
                 "text": "Only you can be my everything",
@@ -460,16 +462,16 @@
           {
             "id": "full-000025",
             "order": 24,
-            "japanese": "With! You! With! You! I'm not alone!",
-            "zh-CN": "有你！ 伴我！ 有你！ 伴我！ 我不再孤单！",
+            "japanese": "With! You! I'm not alone!",
+            "zh-CN": "有！ 你！ 我就不孤单！",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "With! You! With! You! I'm not alone!",
+                "text": "With! You! I'm not alone!",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "With! You! With! You! I'm not alone!"
+                    "text": "With! You! I'm not alone!"
                   }
                 ]
               }
@@ -479,15 +481,15 @@
           {
             "id": "full-000026",
             "order": 25,
-            "japanese": "Will! You! Will! You! Be my hero!",
-            "zh-CN": "你愿意！ 你愿意！ 成为我的英雄吗！",
+            "japanese": "Will! You! Be my hero!",
+            "zh-CN": "你！ 愿意！ 当我的英雄吗！",
             "segments": [
               {
-                "text": "Will! You! Will! You! Be my hero!",
+                "text": "Will! You! Be my hero!",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Will! You! Will! You! Be my hero!"
+                    "text": "Will! You! Be my hero!"
                   }
                 ]
               }
@@ -498,7 +500,7 @@
             "id": "full-000027",
             "order": 26,
             "japanese": "Will you save the world with me?",
-            "zh-CN": "你愿意与我一同拯救这个世界吗？",
+            "zh-CN": "愿意和我一起拯救世界吗？",
             "segments": [
               {
                 "text": "Will you save the world with me?",
@@ -516,7 +518,855 @@
             "id": "full-000028",
             "order": 27,
             "japanese": "So that we can write our imaginary love story",
-            "zh-CN": "这样我们就能一同谱写属于我们的幻想恋爱故事",
+            "zh-CN": "好让我们写下想象中的爱情故事",
+            "segments": [
+              {
+                "text": "So that we can write our imaginary love story",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "So that we can write our imaginary love story"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "Hey! Hey! Let's make it true",
+            "zh-CN": "嘿！ 嘿！ 让它成真吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Hey! Hey! Let's make it true",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! Hey! Let's make it true"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "A future with me and you",
+            "zh-CN": "一个有我也有你的未来",
+            "segments": [
+              {
+                "text": "A future with me and you",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "A future with me and you"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "Can we turn the page again?",
+            "zh-CN": "还能再翻一页吗？",
+            "segments": [
+              {
+                "text": "Can we turn the page again?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Can we turn the page again?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "Please don't let our story end",
+            "zh-CN": "求你别让我们的故事结束",
+            "segments": [
+              {
+                "text": "Please don't let our story end",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Please don't let our story end"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "Hey! Hey! by any means",
+            "zh-CN": "嘿！ 嘿！ 无论用什么办法",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Hey! Hey! by any means",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! Hey! by any means"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "I'll keep chasing this dream",
+            "zh-CN": "我都会一直追着这个梦",
+            "segments": [
+              {
+                "text": "I'll keep chasing this dream",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'll keep chasing this dream"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "Until then I'll hope and pray",
+            "zh-CN": "在那之前 我会期盼 会祈祷",
+            "segments": [
+              {
+                "text": "Until then I'll hope and pray",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Until then I'll hope and pray"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "That it will be true someday",
+            "zh-CN": "愿它总有一天成真",
+            "segments": [
+              {
+                "text": "That it will be true someday",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "That it will be true someday"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "Let it be",
+            "zh-CN": "让它成为",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Let it be",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Let it be"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "Reality",
+            "zh-CN": "现实吧",
+            "segments": [
+              {
+                "text": "Reality",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Reality"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "Hey! Hey! Jump to the sky!",
+            "zh-CN": "嘿！ 嘿！ 跳上天空！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Hey! Hey! Jump to the sky!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! Hey! Jump to the sky!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "Hey! Hey! Shoot for the stars!",
+            "zh-CN": "嘿！ 嘿！ 向着星星冲！",
+            "segments": [
+              {
+                "text": "Hey! Hey! Shoot for the stars!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! Hey! Shoot for the stars!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "Will you play along with me?",
+            "zh-CN": "愿意陪我演下去吗？",
+            "segments": [
+              {
+                "text": "Will you play along with me?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Will you play along with me?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "Won't you join me in my fantasy?",
+            "zh-CN": "要不要走进我的幻想里？",
+            "segments": [
+              {
+                "text": "Won't you join me in my fantasy?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Won't you join me in my fantasy?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "Hey! Hey! Let's play pretend!",
+            "zh-CN": "嘿！ 嘿！ 来玩过家家吧！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Hey! Hey! Let's play pretend!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! Hey! Let's play pretend!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "Hey! Hey! 'Til the very end!",
+            "zh-CN": "嘿！ 嘿！ 直到最后的最后！",
+            "segments": [
+              {
+                "text": "Hey! Hey! 'Til the very end!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! Hey! 'Til the very end!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "In my future diary",
+            "zh-CN": "在我的未来日记里",
+            "segments": [
+              {
+                "text": "In my future diary",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "In my future diary"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000046",
+            "order": 45,
+            "japanese": "Reality will be my imaginary love story",
+            "zh-CN": "现实会成为我想象中的爱情故事",
+            "segments": [
+              {
+                "text": "Reality will be my imaginary love story",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Reality will be my imaginary love story"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "A princess trapped inside a castle",
+            "zh-CN": "我是被困在城堡里的公主",
+            "segments": [
+              {
+                "text": "A princess trapped inside a castle",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "A princess trapped inside a castle"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "Waiting for the one to come rescue me",
+            "zh-CN": "等着命中注定的那个人来救我",
+            "segments": [
+              {
+                "text": "Waiting for the one to come rescue me",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Waiting for the one to come rescue me"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "These building blocks connect me and you",
+            "zh-CN": "用这些积木 把我和你连起来",
+            "segments": [
+              {
+                "text": "These building blocks connect me and you",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "These building blocks connect me and you"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "To build a bridge that goes straight to your heart",
+            "zh-CN": "搭一座直通你心里的桥",
+            "segments": [
+              {
+                "text": "To build a bridge that goes straight to your heart",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To build a bridge that goes straight to your heart"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "Open this door to a magical world",
+            "zh-CN": "打开这扇门 通往魔法的世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Open this door to a magical world",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Open this door to a magical world"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "To a place where surprises await",
+            "zh-CN": "通往满是惊喜的地方",
+            "segments": [
+              {
+                "text": "To a place where surprises await",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To a place where surprises await"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "Hey! Hey! Hey! Hey! Jump to the sky!",
+            "zh-CN": "嘿！ 嘿！ 嘿！ 嘿！ 跳上天空！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Hey! Hey! Hey! Hey! Jump to the sky!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! Hey! Hey! Hey! Jump to the sky!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "Hey! Hey! Hey! Hey! Shoot for the stars!",
+            "zh-CN": "嘿！ 嘿！ 嘿！ 嘿！ 向着星星冲！",
+            "segments": [
+              {
+                "text": "Hey! Hey! Hey! Hey! Shoot for the stars!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! Hey! Hey! Hey! Shoot for the stars!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "Will you play along with me?",
+            "zh-CN": "愿意陪我演下去吗？",
+            "segments": [
+              {
+                "text": "Will you play along with me?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Will you play along with me?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "Won't you join me in my fantasy?",
+            "zh-CN": "要不要走进我的幻想里？",
+            "segments": [
+              {
+                "text": "Won't you join me in my fantasy?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Won't you join me in my fantasy?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "Hey! Hey! Hey! Hey! Let's play pretend!",
+            "zh-CN": "嘿！ 嘿！ 嘿！ 嘿！ 来玩过家家吧！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Hey! Hey! Hey! Hey! Let's play pretend!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! Hey! Hey! Hey! Let's play pretend!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "Hey! Hey! Hey! Hey! Until the end!",
+            "zh-CN": "嘿！ 嘿！ 嘿！ 嘿！ 一直到最后！",
+            "segments": [
+              {
+                "text": "Hey! Hey! Hey! Hey! Until the end!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! Hey! Hey! Hey! Until the end!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "In my future diary",
+            "zh-CN": "在我的未来日记里",
+            "segments": [
+              {
+                "text": "In my future diary",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "In my future diary"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "Together we can write our imaginary love story",
+            "zh-CN": "我们可以一起写下想象中的爱情故事",
+            "segments": [
+              {
+                "text": "Together we can write our imaginary love story",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Together we can write our imaginary love story"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "Stuck in a maze that I can't escape",
+            "zh-CN": "我困在逃不出去的迷宫里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Stuck in a maze that I can't escape",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Stuck in a maze that I can't escape"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "Won't you become my light in the dark?",
+            "zh-CN": "愿意做我黑暗里的光吗？",
+            "segments": [
+              {
+                "text": "Won't you become my light in the dark?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Won't you become my light in the dark?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "I'm a puzzle with one missing piece",
+            "zh-CN": "我是一幅缺了一块的拼图",
+            "segments": [
+              {
+                "text": "I'm a puzzle with one missing piece",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'm a puzzle with one missing piece"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "The only one that can solve it is you",
+            "zh-CN": "能把它拼完整的 只有你",
+            "segments": [
+              {
+                "text": "The only one that can solve it is you",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "The only one that can solve it is you"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "Somehow we've become two main characters",
+            "zh-CN": "不知不觉 我们成了主角",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Somehow we've become two main characters",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Somehow we've become two main characters"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "Of a brand new, untold fairy tale",
+            "zh-CN": "在一篇从没人讲过的新童话里",
+            "segments": [
+              {
+                "text": "Of a brand new, untold fairy tale",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Of a brand new, untold fairy tale"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "Hey! Hey! Hey! Hey! Let's run away!",
+            "zh-CN": "嘿！ 嘿！ 嘿！ 嘿！ 一起逃走吧！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Hey! Hey! Hey! Hey! Let's run away!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! Hey! Hey! Hey! Let's run away!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "Hey! Hey! Hey! Hey! Just for today!",
+            "zh-CN": "嘿！ 嘿！ 嘿！ 嘿！ 就今天！",
+            "segments": [
+              {
+                "text": "Hey! Hey! Hey! Hey! Just for today!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! Hey! Hey! Hey! Just for today!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "You're the reason I can sing",
+            "zh-CN": "因为有你 我才能唱",
+            "segments": [
+              {
+                "text": "You're the reason I can sing",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "You're the reason I can sing"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "Only you can be my everything",
+            "zh-CN": "只有你能成为我的一切",
+            "segments": [
+              {
+                "text": "Only you can be my everything",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Only you can be my everything"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "With! You! With! You! I'm not alone!",
+            "zh-CN": "有！ 你！ 有！ 你！ 我就不孤单！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "With! You! With! You! I'm not alone!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "With! You! With! You! I'm not alone!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "Will! You! Will! You! Be my hero!",
+            "zh-CN": "你！ 愿意！ 你！ 愿意！ 当我的英雄吗！",
+            "segments": [
+              {
+                "text": "Will! You! Will! You! Be my hero!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Will! You! Will! You! Be my hero!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "Will you save the world with me?",
+            "zh-CN": "愿意和我一起拯救世界吗？",
+            "segments": [
+              {
+                "text": "Will you save the world with me?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Will you save the world with me?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
+            "order": 27,
+            "japanese": "So that we can write our imaginary love story",
+            "zh-CN": "好让我们写下想象中的爱情故事",
             "segments": [
               {
                 "text": "So that we can write our imaginary love story",
@@ -537,12 +1387,21 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Imaginary love story",
+          "revisionId": 1490553,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Imaginary_love_story?oldid=1490553",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Imaginary love story",
           "revisionId": 289135,
@@ -561,12 +1420,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Imaginary love story",
-          "revisionId": 289135,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Imaginary_love_story?oldid=289135",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1490553,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Imaginary_love_story?oldid=1490553",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

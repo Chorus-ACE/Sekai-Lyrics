@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 304,
-  "revision": 3,
-  "updatedAt": "2026-08-23T11:21:42Z",
+  "revision": 5,
+  "updatedAt": "2026-12-27T12:47:51Z",
   "state": "complete",
   "renditions": [
     {
@@ -524,7 +524,7 @@
                   },
                   {
                     "text": "気付",
-                    "reading": "きず"
+                    "reading": "きづ"
                   },
                   {
                     "text": "かずに "
@@ -1119,7 +1119,7 @@
             "id": "full-000035",
             "order": 34,
             "japanese": "まぁしょうがないんです こればっかりは",
-            "zh-CN": "嘛 唯独这件事也是无可奈何",
+            "zh-CN": "唯独这件事 实在是无可奈何",
             "segments": [
               {
                 "text": "まぁしょうがないんです こればっかりは",
@@ -1787,7 +1787,7 @@
                   },
                   {
                     "text": "気付",
-                    "reading": "きず"
+                    "reading": "きづ"
                   },
                   {
                     "text": "かずに "
@@ -1964,7 +1964,7 @@
             "id": "game-000022",
             "order": 21,
             "japanese": "まぁしょうがないんです こればっかりは",
-            "zh-CN": "嘛 唯独这件事也是无可奈何",
+            "zh-CN": "唯独这件事 实在是无可奈何",
             "segments": [
               {
                 "text": "まぁしょうがないんです こればっかりは",
@@ -2178,10 +2178,7 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
-        ],
-        [
-          "Game Version"
+          "SEKAI Version"
         ]
       ],
       "provenance": [
@@ -2205,33 +2202,6 @@
         },
         {
           "component": "renditions/sekai/full_ruby",
-          "provider": "sekaipedia",
-          "title": "I nan desu",
-          "revisionId": 337259,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/I_nan_desu?oldid=337259",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_text",
-          "provider": "sekaipedia",
-          "title": "I nan desu",
-          "revisionId": 337259,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/I_nan_desu?oldid=337259",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_performer_segmentation",
-          "provider": "sekaipedia",
-          "title": "I nan desu",
-          "revisionId": 337259,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/I_nan_desu?oldid=337259",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_ruby",
           "provider": "sekaipedia",
           "title": "I nan desu",
           "revisionId": 337259,

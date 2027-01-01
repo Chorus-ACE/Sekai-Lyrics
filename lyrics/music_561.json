@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 561,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:56Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T14:13:40Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -22,15 +23,15 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "(aa iya)",
-            "zh-CN": "(aa iya)",
+            "japanese": "(ああいや。)",
+            "zh-CN": "（啊啊、不对。）",
             "segments": [
               {
-                "text": "(aa iya)",
+                "text": "(ああいや。)",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "(aa iya)"
+                    "text": "(ああいや。)"
                   }
                 ]
               }
@@ -41,7 +42,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "おんなじだけ夢を見てる狡猾さに",
-            "zh-CN": "面对怀揣同等美梦的狡黠狡狯",
+            "zh-CN": "对这做着同样多的梦的狡猾",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -81,7 +82,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "違う言葉を今ただ待ち続けている",
-            "zh-CN": "如今只是在苦苦守候着不同的话语",
+            "zh-CN": "我始终在等一句不同的话",
             "segments": [
               {
                 "text": "違う言葉を今ただ待ち続けている",
@@ -131,8 +132,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "今しがた終わるはずだった想像に",
-            "zh-CN": "对着方才理应彻底终结的想象",
-            "stanzaBreakBefore": true,
+            "zh-CN": "对刚才本该结束的想象",
             "segments": [
               {
                 "text": "今しがた終わるはずだった想像に",
@@ -168,7 +168,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "延命処置を続けてまだ息を注ぐ",
-            "zh-CN": "持续实施着延命措施不断注入呼吸",
+            "zh-CN": "继续抢救 还在往里吹气",
             "segments": [
               {
                 "text": "延命処置を続けてまだ息を注ぐ",
@@ -183,7 +183,7 @@
                   },
                   {
                     "text": "続",
-                    "reading": "つず"
+                    "reading": "つづ"
                   },
                   {
                     "text": "けてまだ"
@@ -211,7 +211,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "代わりの利く感動を 焼き増しのドラマチックを",
-            "zh-CN": "将随处可替的感动 将如出一辙的戏剧感",
+            "zh-CN": "可以替代的感动 翻印的戏剧性",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -298,7 +298,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "語り得ぬさいはての奥を無理矢理繋ぎ",
-            "zh-CN": "强行连结起那不可名状的最深极境",
+            "zh-CN": "把说不出的尽头深处硬接上",
             "segments": [
               {
                 "text": "語り得ぬさいはての奥を無理矢理繋ぎ",
@@ -341,7 +341,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "奪わないで 無くさないで それから",
-            "zh-CN": "别夺走 别遗失 在那之后",
+            "zh-CN": "别夺走 别弄丢 然后",
             "segments": [
               {
                 "text": "奪わないで 無くさないで それから",
@@ -370,7 +370,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "どうか",
-            "zh-CN": "拜托了",
+            "zh-CN": "求你",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -388,8 +388,163 @@
           {
             "id": "full-000012",
             "order": 11,
+            "japanese": "もっともっと嫌って 際限なんか奪って",
+            "zh-CN": "再多讨厌我一点 把限度都夺走",
+            "segments": [
+              {
+                "text": "もっともっと嫌って 際限なんか奪って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もっともっと"
+                  },
+                  {
+                    "text": "嫌",
+                    "reading": "きら"
+                  },
+                  {
+                    "text": "って "
+                  },
+                  {
+                    "text": "際限",
+                    "reading": "さいげん"
+                  },
+                  {
+                    "text": "なんか"
+                  },
+                  {
+                    "text": "奪",
+                    "reading": "うば"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "衝動なんかもうどうなってもいい",
+            "zh-CN": "冲动什么的 怎样都无所谓了",
+            "segments": [
+              {
+                "text": "衝動なんかもうどうなってもいい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "衝動",
+                    "reading": "しょうどう"
+                  },
+                  {
+                    "text": "なんかもうどうなってもいい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "崇める意味が溢れる前に",
+            "zh-CN": "趁崇拜的意义还没满出来",
+            "segments": [
+              {
+                "text": "崇める意味が溢れる前に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "崇",
+                    "reading": "あが"
+                  },
+                  {
+                    "text": "める"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "溢",
+                    "reading": "あふ"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "オリジナルの地獄に落ちて",
+            "zh-CN": "坠进独一份的地狱吧",
+            "segments": [
+              {
+                "text": "オリジナルの地獄に落ちて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "オリジナルの"
+                  },
+                  {
+                    "text": "地獄",
+                    "reading": "じごく"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ちて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "どうか",
+            "zh-CN": "求你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どうか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どうか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
             "japanese": "もっともっと祈って 這い蹲って祈って",
-            "zh-CN": "更加虔诚地祈祷吧 匍匐在地苦苦祈祷吧",
+            "zh-CN": "再多祈祷一点 趴在地上祈祷",
             "segments": [
               {
                 "text": "もっともっと祈って 這い蹲って祈って",
@@ -432,10 +587,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000018",
+            "order": 17,
             "japanese": "偶像なんか追い縋っていて",
-            "zh-CN": "死死追随倚靠着那虚妄的偶像吧",
+            "zh-CN": "就那么死死追着偶像吧",
             "segments": [
               {
                 "text": "偶像なんか追い縋っていて",
@@ -468,10 +623,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000019",
+            "order": 18,
             "japanese": "失っていろ 蹴落としていろ",
-            "zh-CN": "尽情失去吧 尽情将人踹落吧",
+            "zh-CN": "就那样失去吧 就那样把人踹下去吧",
             "segments": [
               {
                 "text": "失っていろ 蹴落としていろ",
@@ -497,10 +652,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000020",
+            "order": 19,
             "japanese": "作り上げた虚無に胡座をかいていろ",
-            "zh-CN": "在亲手构筑的虚无之上盘腿高坐吧",
+            "zh-CN": "就在亲手造的虚无上盘腿坐着吧",
             "segments": [
               {
                 "text": "作り上げた虚無に胡座をかいていろ",
@@ -540,18 +695,39 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
-            "japanese": "(la dadada, la dadadada da da)",
-            "zh-CN": "(la dadada, la dadadada da da)",
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "カラカラの脳味噌を絞り続けている",
+            "zh-CN": "一直榨着干巴巴的脑浆",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "(la dadada, la dadadada da da)",
+                "text": "カラカラの脳味噌を絞り続けている",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "(la dadada, la dadadada da da)"
+                    "text": "カラカラの"
+                  },
+                  {
+                    "text": "脳味噌",
+                    "reading": "のうみそ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "絞",
+                    "reading": "しぼ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けている"
                   }
                 ]
               }
@@ -559,10 +735,204 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "踊らされることをまだ自覚している",
+            "zh-CN": "还知道自己被人牵着跳",
+            "segments": [
+              {
+                "text": "踊らされることをまだ自覚している",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "らされることをまだ"
+                  },
+                  {
+                    "text": "自覚",
+                    "reading": "じかく"
+                  },
+                  {
+                    "text": "している"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "安全な街の中で君が見据えているものは",
+            "zh-CN": "在安全的城市里 你盯着的",
+            "segments": [
+              {
+                "text": "安全な街の中で君が見据えているものは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "安全",
+                    "reading": "あんぜん"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "街",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "見据",
+                    "reading": "みす"
+                  },
+                  {
+                    "text": "えているものは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "あたしだ",
+            "zh-CN": "是我",
+            "segments": [
+              {
+                "text": "あたしだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あたしだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "あたしだ",
+            "zh-CN": "是我",
+            "segments": [
+              {
+                "text": "あたしだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あたしだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "吐き出し捨てていくことさえ咎められなくて",
+            "zh-CN": "吐出来扔掉 也没人责怪",
+            "segments": [
+              {
+                "text": "吐き出し捨てていくことさえ咎められなくて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "吐",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てていくことさえ"
+                  },
+                  {
+                    "text": "咎",
+                    "reading": "とが"
+                  },
+                  {
+                    "text": "められなくて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "笑わないで　厭わないで　歪んで",
+            "zh-CN": "别笑 别嫌 扭曲吧",
+            "segments": [
+              {
+                "text": "笑わないで　厭わないで　歪んで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "わないで　"
+                  },
+                  {
+                    "text": "厭",
+                    "reading": "いと"
+                  },
+                  {
+                    "text": "わないで　"
+                  },
+                  {
+                    "text": "歪",
+                    "reading": "ゆが"
+                  },
+                  {
+                    "text": "んで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
             "japanese": "どうか",
-            "zh-CN": "拜托了",
+            "zh-CN": "求你",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -578,10 +948,549 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "もっともっと惑って　キャッチーを奪って",
+            "zh-CN": "再多迷惑一点 把讨喜的都夺走",
+            "segments": [
+              {
+                "text": "もっともっと惑って　キャッチーを奪って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もっともっと"
+                  },
+                  {
+                    "text": "惑",
+                    "reading": "まど"
+                  },
+                  {
+                    "text": "って　キャッチーを"
+                  },
+                  {
+                    "text": "奪",
+                    "reading": "うば"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "救援なんかもう来なくてもいい",
+            "zh-CN": "救援不来也无所谓",
+            "segments": [
+              {
+                "text": "救援なんかもう来なくてもいい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "救援",
+                    "reading": "きゅうえん"
+                  },
+                  {
+                    "text": "なんかもう"
+                  },
+                  {
+                    "text": "来",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "なくてもいい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "忘れるなんて出来ないくらい",
+            "zh-CN": "要让你忘也忘不掉",
+            "segments": [
+              {
+                "text": "忘れるなんて出来ないくらい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れるなんて"
+                  },
+                  {
+                    "text": "出来",
+                    "reading": "でき"
+                  },
+                  {
+                    "text": "ないくらい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "脳髄にちゃんと擦り込んで",
+            "zh-CN": "好好地揉进你的脑髓里",
+            "segments": [
+              {
+                "text": "脳髄にちゃんと擦り込んで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "脳髄",
+                    "reading": "のうずい"
+                  },
+                  {
+                    "text": "にちゃんと"
+                  },
+                  {
+                    "text": "擦",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "んで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "どうか",
+            "zh-CN": "求你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どうか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どうか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "もっともっと描いて　空想なんて拭って",
+            "zh-CN": "再多描绘一点 把空想擦掉",
+            "segments": [
+              {
+                "text": "もっともっと描いて　空想なんて拭って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もっともっと"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いて　"
+                  },
+                  {
+                    "text": "空想",
+                    "reading": "くうそう"
+                  },
+                  {
+                    "text": "なんて"
+                  },
+                  {
+                    "text": "拭",
+                    "reading": "ぬぐ"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "盲信ばっかもう窮屈なの",
+            "zh-CN": "净是盲信 已经憋得慌",
+            "segments": [
+              {
+                "text": "盲信ばっかもう窮屈なの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "盲信",
+                    "reading": "もうしん"
+                  },
+                  {
+                    "text": "ばっかもう"
+                  },
+                  {
+                    "text": "窮屈",
+                    "reading": "きゅうくつ"
+                  },
+                  {
+                    "text": "なの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "油を差して　火を灯して",
+            "zh-CN": "上油 点火",
+            "segments": [
+              {
+                "text": "油を差して　火を灯して",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "油",
+                    "reading": "あぶら"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "差",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "して　"
+                  },
+                  {
+                    "text": "火",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "灯",
+                    "reading": "とも"
+                  },
+                  {
+                    "text": "して"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "錆びついている言語に血を通してみて",
+            "zh-CN": "给锈住的语言通上血试试",
+            "segments": [
+              {
+                "text": "錆びついている言語に血を通してみて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "錆",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "びついている"
+                  },
+                  {
+                    "text": "言語",
+                    "reading": "げんご"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "血",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "通",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "してみて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "(Wow wow)",
+            "zh-CN": "(Wow wow)",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "(Wow wow)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Wow wow)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "明快な回答は無く",
+            "zh-CN": "没有明快的回答",
+            "segments": [
+              {
+                "text": "明快な回答は無く",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "明快",
+                    "reading": "めいかい"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "回答",
+                    "reading": "かいとう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "く"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "(Wow wow)",
+            "zh-CN": "(Wow wow)",
+            "segments": [
+              {
+                "text": "(Wow wow)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Wow wow)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "こんな歌だって陳腐なんだ",
+            "zh-CN": "就连这样的歌也陈腐了",
+            "segments": [
+              {
+                "text": "こんな歌だって陳腐なんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "こんな"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "だって"
+                  },
+                  {
+                    "text": "陳腐",
+                    "reading": "ちんぷ"
+                  },
+                  {
+                    "text": "なんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "(Wow wow)",
+            "zh-CN": "(Wow wow)",
+            "segments": [
+              {
+                "text": "(Wow wow)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Wow wow)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "再来の審議ばっかで",
+            "zh-CN": "净在评谁是谁的再世",
+            "segments": [
+              {
+                "text": "再来の審議ばっかで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "再来",
+                    "reading": "さいらい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "審議",
+                    "reading": "しんぎ"
+                  },
+                  {
+                    "text": "ばっかで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "(Wow wow)",
+            "zh-CN": "(Wow wow)",
+            "segments": [
+              {
+                "text": "(Wow wow)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Wow wow)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "まだ踊り足りないの！",
+            "zh-CN": "可我还没跳够！",
+            "segments": [
+              {
+                "text": "まだ踊り足りないの！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "まだ"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "足",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "りないの！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000046",
+            "order": 45,
+            "japanese": "(rap interlude) (la la la...)",
+            "zh-CN": "(说唱间奏) (la la la......)",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "(rap interlude) (la la la...)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(rap interlude) (la la la...)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000047",
+            "order": 46,
+            "japanese": "どうか",
+            "zh-CN": "求你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どうか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どうか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
             "japanese": "もっともっと嫌って 際限なんか奪って",
-            "zh-CN": "更加深恶痛绝吧 夺走一切界限吧",
+            "zh-CN": "再多讨厌我一点 把限度都夺走",
             "segments": [
               {
                 "text": "もっともっと嫌って 際限なんか奪って",
@@ -617,10 +1526,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000049",
+            "order": 48,
             "japanese": "衝動なんかもうどうなってもいい",
-            "zh-CN": "冲动之类的怎样都无所谓了",
+            "zh-CN": "冲动什么的 怎样都无所谓了",
             "segments": [
               {
                 "text": "衝動なんかもうどうなってもいい",
@@ -639,10 +1548,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000050",
+            "order": 49,
             "japanese": "崇める意味が溢れる前に",
-            "zh-CN": "赶在崇拜的意义满溢而出之前",
+            "zh-CN": "趁崇拜的意义还没满出来",
             "segments": [
               {
                 "text": "崇める意味が溢れる前に",
@@ -682,10 +1591,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "full-000051",
+            "order": 50,
             "japanese": "オリジナルの地獄に落ちて",
-            "zh-CN": "跌入那专属于你的独创地狱吧",
+            "zh-CN": "坠进独一份的地狱吧",
             "segments": [
               {
                 "text": "オリジナルの地獄に落ちて",
@@ -714,10 +1623,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
-            "order": 21,
+            "id": "full-000052",
+            "order": 51,
             "japanese": "どうか",
-            "zh-CN": "拜托了",
+            "zh-CN": "求你",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -733,10 +1642,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "full-000053",
+            "order": 52,
             "japanese": "もっともっと描いて　後悔なんてしないで",
-            "zh-CN": "更加肆意描绘吧 绝不要心生悔恨",
+            "zh-CN": "再多描绘一点 别后悔",
             "segments": [
               {
                 "text": "もっともっと描いて　後悔なんてしないで",
@@ -765,10 +1674,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
-            "order": 23,
+            "id": "full-000054",
+            "order": 53,
             "japanese": "雑音なんて消えてしまえ",
-            "zh-CN": "杂音什么的统统给我烟消云散吧",
+            "zh-CN": "杂音什么的 都消失吧",
             "segments": [
               {
                 "text": "雑音なんて消えてしまえ",
@@ -794,10 +1703,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
+            "id": "full-000055",
+            "order": 54,
             "japanese": "浪費してる言葉で呼んで",
-            "zh-CN": "用极尽挥霍的话语呼唤我吧",
+            "zh-CN": "用你挥霍着的话叫我",
             "segments": [
               {
                 "text": "浪費してる言葉で呼んで",
@@ -830,10 +1739,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
-            "order": 25,
+            "id": "full-000056",
+            "order": 55,
             "japanese": "終わりのない温度で焼き尽くして",
-            "zh-CN": "用永无止境的炽热温度焚烧殆尽吧",
+            "zh-CN": "用没有尽头的温度烧尽我",
             "segments": [
               {
                 "text": "終わりのない温度で焼き尽くして",
@@ -873,10 +1782,11 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
-            "order": 26,
+            "id": "full-000057",
+            "order": 56,
             "japanese": "震わせてみてよ",
-            "zh-CN": "试着让我战栗颤抖吧",
+            "zh-CN": "来让我颤抖吧",
+            "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "震わせてみてよ",
@@ -895,7 +1805,908 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
+            "id": "full-000058",
+            "order": 57,
+            "japanese": "(la la la...)",
+            "zh-CN": "(la la la......)",
+            "segments": [
+              {
+                "text": "(la la la...)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(la la la...)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "(aa iya)",
+            "zh-CN": "（啊啊、不对）",
+            "segments": [
+              {
+                "text": "(aa iya)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(aa iya)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "おんなじだけ夢を見てる狡猾さに",
+            "zh-CN": "对这做着同样多的梦的狡猾",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "おんなじだけ夢を見てる狡猾さに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "おんなじだけ"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "てる"
+                  },
+                  {
+                    "text": "狡猾",
+                    "reading": "こうかつ"
+                  },
+                  {
+                    "text": "さに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "違う言葉を今ただ待ち続けている",
+            "zh-CN": "我始终在等一句不同的话",
+            "segments": [
+              {
+                "text": "違う言葉を今ただ待ち続けている",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "違",
+                    "reading": "ちが"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "ただ"
+                  },
+                  {
+                    "text": "待",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "ち"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "今しがた終わるはずだった想像に",
+            "zh-CN": "对刚才本该结束的想象",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今しがた終わるはずだった想像に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "しがた"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わるはずだった"
+                  },
+                  {
+                    "text": "想像",
+                    "reading": "そうぞう"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "延命処置を続けてまだ息を注ぐ",
+            "zh-CN": "继续抢救 还在往里吹气",
+            "segments": [
+              {
+                "text": "延命処置を続けてまだ息を注ぐ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "延命処置",
+                    "reading": "えんめいしょち"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けてまだ"
+                  },
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "注",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "ぐ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "代わりの利く感動を 焼き増しのドラマチックを",
+            "zh-CN": "可以替代的感动 翻印的戏剧性",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "代わりの利く感動を 焼き増しのドラマチックを",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "代",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わりの"
+                  },
+                  {
+                    "text": "利",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "感動",
+                    "reading": "かんどう"
+                  },
+                  {
+                    "text": "を "
+                  },
+                  {
+                    "text": "焼",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "増",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "しのドラマチックを"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "あなたへ",
+            "zh-CN": "献给你",
+            "segments": [
+              {
+                "text": "あなたへ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あなたへ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "あなたへ",
+            "zh-CN": "献给你",
+            "segments": [
+              {
+                "text": "あなたへ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あなたへ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "語り得ぬさいはての奥を無理矢理繋ぎ",
+            "zh-CN": "把说不出的尽头深处硬接上",
+            "segments": [
+              {
+                "text": "語り得ぬさいはての奥を無理矢理繋ぎ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "語",
+                    "reading": "かた"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "得",
+                    "reading": "え"
+                  },
+                  {
+                    "text": "ぬさいはての"
+                  },
+                  {
+                    "text": "奥",
+                    "reading": "おく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "無理矢理繋",
+                    "reading": "むりやりつな"
+                  },
+                  {
+                    "text": "ぎ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "奪わないで 無くさないで それから",
+            "zh-CN": "别夺走 别弄丢 然后",
+            "segments": [
+              {
+                "text": "奪わないで 無くさないで それから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "奪",
+                    "reading": "うば"
+                  },
+                  {
+                    "text": "わないで "
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "くさないで それから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "どうか",
+            "zh-CN": "求你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どうか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どうか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "もっともっと祈って 這い蹲って祈って",
+            "zh-CN": "再多祈祷一点 趴在地上祈祷",
+            "segments": [
+              {
+                "text": "もっともっと祈って 這い蹲って祈って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もっともっと"
+                  },
+                  {
+                    "text": "祈",
+                    "reading": "いの"
+                  },
+                  {
+                    "text": "って "
+                  },
+                  {
+                    "text": "這",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "蹲",
+                    "reading": "つくば"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "祈",
+                    "reading": "いの"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "偶像なんか追い縋っていて",
+            "zh-CN": "就那么死死追着偶像吧",
+            "segments": [
+              {
+                "text": "偶像なんか追い縋っていて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "偶像",
+                    "reading": "ぐうぞう"
+                  },
+                  {
+                    "text": "なんか"
+                  },
+                  {
+                    "text": "追",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "縋",
+                    "reading": "すが"
+                  },
+                  {
+                    "text": "っていて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "失っていろ 蹴落としていろ",
+            "zh-CN": "就那样失去吧 就那样把人踹下去吧",
+            "segments": [
+              {
+                "text": "失っていろ 蹴落としていろ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "失",
+                    "reading": "うしな"
+                  },
+                  {
+                    "text": "っていろ "
+                  },
+                  {
+                    "text": "蹴落",
+                    "reading": "けお"
+                  },
+                  {
+                    "text": "としていろ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "作り上げた虚無に胡座をかいていろ",
+            "zh-CN": "就在亲手造的虚无上盘腿坐着吧",
+            "segments": [
+              {
+                "text": "作り上げた虚無に胡座をかいていろ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "上",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "げた"
+                  },
+                  {
+                    "text": "虚無",
+                    "reading": "きょむ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "胡座",
+                    "reading": "あぐら"
+                  },
+                  {
+                    "text": "をかいていろ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "(la dadada, la dadadada da da)",
+            "zh-CN": "(la dadada, la dadadada da da)",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "(la dadada, la dadadada da da)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(la dadada, la dadadada da da)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "どうか",
+            "zh-CN": "求你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どうか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どうか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "もっともっと嫌って 際限なんか奪って",
+            "zh-CN": "再多讨厌我一点 把限度都夺走",
+            "segments": [
+              {
+                "text": "もっともっと嫌って 際限なんか奪って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もっともっと"
+                  },
+                  {
+                    "text": "嫌",
+                    "reading": "きら"
+                  },
+                  {
+                    "text": "って "
+                  },
+                  {
+                    "text": "際限",
+                    "reading": "さいげん"
+                  },
+                  {
+                    "text": "なんか"
+                  },
+                  {
+                    "text": "奪",
+                    "reading": "うば"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "衝動なんかもうどうなってもいい",
+            "zh-CN": "冲动什么的 怎样都无所谓了",
+            "segments": [
+              {
+                "text": "衝動なんかもうどうなってもいい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "衝動",
+                    "reading": "しょうどう"
+                  },
+                  {
+                    "text": "なんかもうどうなってもいい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "崇める意味が溢れる前に",
+            "zh-CN": "趁崇拜的意义还没满出来",
+            "segments": [
+              {
+                "text": "崇める意味が溢れる前に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "崇",
+                    "reading": "あが"
+                  },
+                  {
+                    "text": "める"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "溢",
+                    "reading": "あふ"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "オリジナルの地獄に落ちて",
+            "zh-CN": "坠进独一份的地狱吧",
+            "segments": [
+              {
+                "text": "オリジナルの地獄に落ちて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "オリジナルの"
+                  },
+                  {
+                    "text": "地獄",
+                    "reading": "じごく"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ちて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "どうか",
+            "zh-CN": "求你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どうか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どうか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "もっともっと描いて　後悔なんてしないで",
+            "zh-CN": "再多描绘一点 别后悔",
+            "segments": [
+              {
+                "text": "もっともっと描いて　後悔なんてしないで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もっともっと"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いて　"
+                  },
+                  {
+                    "text": "後悔",
+                    "reading": "こうかい"
+                  },
+                  {
+                    "text": "なんてしないで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "雑音なんて消えてしまえ",
+            "zh-CN": "杂音什么的 都消失吧",
+            "segments": [
+              {
+                "text": "雑音なんて消えてしまえ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "雑音",
+                    "reading": "ざつおん"
+                  },
+                  {
+                    "text": "なんて"
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えてしまえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "浪費してる言葉で呼んで",
+            "zh-CN": "用你挥霍着的话叫我",
+            "segments": [
+              {
+                "text": "浪費してる言葉で呼んで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "浪費",
+                    "reading": "ろうひ"
+                  },
+                  {
+                    "text": "してる"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "呼",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "んで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "終わりのない温度で焼き尽くして",
+            "zh-CN": "用没有尽头的温度烧尽我",
+            "segments": [
+              {
+                "text": "終わりのない温度で焼き尽くして",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わりのない"
+                  },
+                  {
+                    "text": "温度",
+                    "reading": "おんど"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "焼",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "尽",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "くして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "震わせてみてよ",
+            "zh-CN": "来让我颤抖吧",
+            "segments": [
+              {
+                "text": "震わせてみてよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "震",
+                    "reading": "ふる"
+                  },
+                  {
+                    "text": "わせてみてよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
             "order": 27,
             "japanese": "(la dadada, la dadadada da da",
             "zh-CN": "(la dadada, la dadadada da da",
@@ -914,7 +2725,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
+            "id": "game-000029",
             "order": 28,
             "japanese": "aa",
             "zh-CN": "aa",
@@ -932,7 +2743,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
+            "id": "game-000030",
             "order": 29,
             "japanese": "la dadada, la dadadada da da)",
             "zh-CN": "la dadada, la dadadada da da)",
@@ -956,12 +2767,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "プロトディスコ (Proto Disco)",
+          "revisionId": 1455290,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%97%E3%83%AD%E3%83%88%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3_%28Proto_Disco%29?oldid=1455290",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "プロトディスコ (Proto Disco)",
+          "revisionId": 1455290,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%97%E3%83%AD%E3%83%88%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3_%28Proto_Disco%29?oldid=1455290",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Protodisco",
           "revisionId": 289192,
@@ -970,7 +2799,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Protodisco",
           "revisionId": 289192,
@@ -989,12 +2818,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Protodisco",
-          "revisionId": 289192,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Protodisco?oldid=289192",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "プロトディスコ (Proto Disco)",
+          "revisionId": 1455290,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%97%E3%83%AD%E3%83%88%E3%83%87%E3%82%A3%E3%82%B9%E3%82%B3_%28Proto_Disco%29?oldid=1455290",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

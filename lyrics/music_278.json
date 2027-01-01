@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 278,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:17Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:37:24Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,12 +10,14 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [
         {
           "performerId": "外部歌唱者-01",
-          "name": "GUMI"
+          "name": "GUMI",
+          "color": "#70B85A"
         },
         {
           "performerId": "外部歌唱者-06",
@@ -56,7 +58,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "深い深い森の奥に　迷い込んだ村の娘",
-            "zh-CN": "迷失在幽深幽深森林深处的村姑",
+            "zh-CN": "在深深的森林深处 迷了路的村姑",
             "segments": [
               {
                 "text": "深い深い森の奥に　迷い込んだ村の娘",
@@ -126,7 +128,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "色あせた手紙を持って　夜の館に辿り着く…",
-            "zh-CN": "手握褪色的信件 终于抵达了夜色中的宅邸……",
+            "zh-CN": "拿着一封褪色的信 来到夜里的宅邸......",
             "segments": [
               {
                 "text": "色あせた手紙を持って　夜の館に辿り着く…",
@@ -192,7 +194,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "不気味な洋館の　壊れた扉を叩く",
-            "zh-CN": "敲响诡异洋房那破损的大门",
+            "zh-CN": "叩响阴森洋馆 那扇坏了的门",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -245,7 +247,8 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "「誰かいませんか」",
-            "zh-CN": "「请问有人在吗」",
+            "zh-CN": "「有人在吗」",
+            "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "「誰かいませんか」",
@@ -271,8 +274,2549 @@
           {
             "id": "full-000005",
             "order": 4,
+            "japanese": "「おやおや、お困りですか？」",
+            "zh-CN": "「哎呀哎呀、您遇到麻烦了吗？」",
+            "segments": [
+              {
+                "text": "「おやおや、お困りですか？」",
+                "performerIds": [
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "「おやおや、お"
+                  },
+                  {
+                    "text": "困",
+                    "reading": "こま"
+                  },
+                  {
+                    "text": "りですか？」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "「ヨウコソ･･･」",
+            "zh-CN": "「欢迎......」",
+            "segments": [
+              {
+                "text": "「ヨウコソ･･･」",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "「ヨウコソ･･･」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000007",
+            "order": 6,
+            "japanese": "「不思議ノ館ヘ･･･」",
+            "zh-CN": "「来到不可思议的宅邸......」",
+            "segments": [
+              {
+                "text": "「不思議ノ館ヘ･･･」",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "不思議",
+                    "reading": "ふしぎ"
+                  },
+                  {
+                    "text": "ノ"
+                  },
+                  {
+                    "text": "館",
+                    "reading": "やかた"
+                  },
+                  {
+                    "text": "ヘ･･･」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "「お茶を召し上がれ♪」",
+            "zh-CN": "「请用茶♪」",
+            "segments": [
+              {
+                "text": "「お茶を召し上がれ♪」",
+                "performerIds": [
+                  "外部歌唱者-01"
+                ],
+                "ruby": [
+                  {
+                    "text": "「お"
+                  },
+                  {
+                    "text": "茶",
+                    "reading": "ちゃ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "召",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "上",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "がれ♪」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "皆々集まって　客人は「値踏み」をされる",
+            "zh-CN": "众人围拢过来 客人被「掂量」着斤两",
+            "segments": [
+              {
+                "text": "皆々",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "皆々",
+                    "reading": "みんなみんな"
+                  }
+                ]
+              },
+              {
+                "text": "集まって　",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "集",
+                    "reading": "あつ"
+                  },
+                  {
+                    "text": "まって　"
+                  }
+                ]
+              },
+              {
+                "text": "客人は",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "客人",
+                    "reading": "きゃくじん"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              },
+              {
+                "text": "「値踏み」をされる",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "値踏",
+                    "reading": "ねぶ"
+                  },
+                  {
+                    "text": "み」をされる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "「でも、こうして会うのも何かの縁」",
+            "zh-CN": "「不过、能这样相见 也算有缘」",
+            "segments": [
+              {
+                "text": "「でも、こうして会うのも何かの縁」",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "「でも、こうして"
+                  },
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "うのも"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "かの"
+                  },
+                  {
+                    "text": "縁",
+                    "reading": "えん"
+                  },
+                  {
+                    "text": "」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "「ナラ、パーティー 、パーティー！！」",
+            "zh-CN": "「那就、开派对 、开派对！！」",
+            "segments": [
+              {
+                "text": "「ナラ、パーティー 、パーティー！！」",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "「ナラ、パーティー 、パーティー！！」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "「『歓迎しよう！』」",
+            "zh-CN": "「『欢迎欢迎！』」",
+            "segments": [
+              {
+                "text": "「『歓迎しよう！』」",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "「『"
+                  },
+                  {
+                    "text": "歓迎",
+                    "reading": "かんげい"
+                  },
+                  {
+                    "text": "しよう！』」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "「Hurry、HurrY！！」",
+            "zh-CN": "「Hurry、HurrY！！」",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「Hurry、HurrY！！」",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "「Hurry、HurrY！！」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "「ワインをついで」",
+            "zh-CN": "「倒上红酒」",
+            "segments": [
+              {
+                "text": "「ワインをついで」",
+                "performerIds": [
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "「ワインをついで」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "「どんちゃん　どんちゃん♪」",
+            "zh-CN": "「咚锵 咚锵♪」",
+            "segments": [
+              {
+                "text": "「どんちゃん　どんちゃん♪」",
+                "performerIds": [
+                  "外部歌唱者-01"
+                ],
+                "ruby": [
+                  {
+                    "text": "「どんちゃん　どんちゃん♪」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "「乾杯しましょう」",
+            "zh-CN": "「来干杯吧」",
+            "segments": [
+              {
+                "text": "「乾杯しましょう」",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "乾杯",
+                    "reading": "かんぱい"
+                  },
+                  {
+                    "text": "しましょう」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "「Are you readY？？」",
+            "zh-CN": "「Are you readY？？」",
+            "segments": [
+              {
+                "text": "「Are you readY？？」",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "「Are you readY？？」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "「準備はいい？」",
+            "zh-CN": "「准备好了吗？」",
+            "segments": [
+              {
+                "text": "「準備はいい？」",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "準備",
+                    "reading": "じゅんび"
+                  },
+                  {
+                    "text": "はいい？」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "『「さあ、始めよう」』",
+            "zh-CN": "『「那么、开始吧」』",
+            "segments": [
+              {
+                "text": "『「さあ、始めよう」』",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "『「さあ、"
+                  },
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "めよう」』"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "君が主役の Crazy nighT　ワイン片手に洒落込んで",
+            "zh-CN": "以你为主角的 Crazy nighT 手举红酒 风流潇洒",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "君が主役の Crazy nighT　ワイン片手に洒落込んで",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "主役",
+                    "reading": "しゅやく"
+                  },
+                  {
+                    "text": "の Crazy nighT　ワイン"
+                  },
+                  {
+                    "text": "片手",
+                    "reading": "かたて"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "洒落込",
+                    "reading": "しゃれこ"
+                  },
+                  {
+                    "text": "んで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "ほどよく酔いが回ったら　楽しくなってきちゃった？",
+            "zh-CN": "等到醉意恰到好处 是不是渐渐快活起来了？",
+            "segments": [
+              {
+                "text": "ほどよく酔いが回ったら　楽しくなってきちゃった？",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "ほどよく"
+                  },
+                  {
+                    "text": "酔",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "いが"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "ったら　"
+                  },
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しくなってきちゃった？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "歌え　踊れ　騒ごうぜ　酸いも甘いも忘れてさ",
+            "zh-CN": "唱吧 跳吧 狂欢吧 酸甜苦辣通通忘掉",
+            "segments": [
+              {
+                "text": "歌え　踊れ　騒ごうぜ　酸いも甘いも忘れてさ",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "え　"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "れ　"
+                  },
+                  {
+                    "text": "騒",
+                    "reading": "さわ"
+                  },
+                  {
+                    "text": "ごうぜ　"
+                  },
+                  {
+                    "text": "酸",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "いも"
+                  },
+                  {
+                    "text": "甘",
+                    "reading": "あま"
+                  },
+                  {
+                    "text": "いも"
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れてさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "気が狂っちゃうほどに　楽しんじゃえ Happy☆nighT",
+            "zh-CN": "直到快要发疯为止 尽情享受吧 Happy☆nighT",
+            "segments": [
+              {
+                "text": "気が狂っちゃうほどに　楽しんじゃえ Happy☆nighT",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "狂",
+                    "reading": "くる"
+                  },
+                  {
+                    "text": "っちゃうほどに　"
+                  },
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しんじゃえ Happy☆nighT"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "宴から一夜明け　「何か」がオカシイのです",
+            "zh-CN": "宴会过了一夜 「有什么」不对劲",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "宴から",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "宴",
+                    "reading": "うたげ"
+                  },
+                  {
+                    "text": "から"
+                  }
+                ]
+              },
+              {
+                "text": "一夜明け　",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "一夜",
+                    "reading": "いちや"
+                  },
+                  {
+                    "text": "明",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "け　"
+                  }
+                ]
+              },
+              {
+                "text": "「何か」が",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "か」が"
+                  }
+                ]
+              },
+              {
+                "text": "オカシイのです",
+                "performerIds": [
+                  "外部歌唱者-01"
+                ],
+                "ruby": [
+                  {
+                    "text": "オカシイのです"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "眠って起きてみたけれど　一向に朝がこないのです",
+            "zh-CN": "睡了一觉醒来 早晨却怎么也不来",
+            "segments": [
+              {
+                "text": "眠って起きてみたけれど　",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "起",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "きてみたけれど　"
+                  }
+                ]
+              },
+              {
+                "text": "一向に朝がこないのです",
+                "performerIds": [
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "一向",
+                    "reading": "いっこう"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "がこないのです"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "「秘密ヲ･･･」",
+            "zh-CN": "「秘密嘛......」",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「秘密ヲ･･･」",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "秘密",
+                    "reading": "ひみつ"
+                  },
+                  {
+                    "text": "ヲ･･･」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "「教エテアゲルヨ･･･？」",
+            "zh-CN": "「告诉你吧......？」",
+            "segments": [
+              {
+                "text": "「教エテアゲルヨ･･･？」",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "教",
+                    "reading": "おし"
+                  },
+                  {
+                    "text": "エテアゲルヨ･･･？」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "「『時計ヲ 見テゴラン･･･☆』」",
+            "zh-CN": "「『看看 时钟吧......☆』」",
+            "segments": [
+              {
+                "text": "「『時計ヲ",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "「『"
+                  },
+                  {
+                    "text": "時計",
+                    "reading": "とけい"
+                  },
+                  {
+                    "text": "ヲ"
+                  }
+                ]
+              },
+              {
+                "text": " 見テゴラン･･･☆』」",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "テゴラン･･･☆』」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "娘は怖くなり　秘密の部屋に逃げ込む",
+            "zh-CN": "姑娘害怕起来 逃进了秘密的房间",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "娘は",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "娘",
+                    "reading": "むすめ"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              },
+              {
+                "text": "怖くなり　",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "怖",
+                    "reading": "こわ"
+                  },
+                  {
+                    "text": "くなり　"
+                  }
+                ]
+              },
+              {
+                "text": "秘密の",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "秘密",
+                    "reading": "ひみつ"
+                  },
+                  {
+                    "text": "の"
+                  }
+                ]
+              },
+              {
+                "text": "部屋に逃げ込む",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "部屋",
+                    "reading": "へや"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "逃",
+                    "reading": "に"
+                  },
+                  {
+                    "text": "げ"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "む"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "重たい扉を開けたら其処は･･･",
+            "zh-CN": "推开沉重的门 那里是......",
+            "segments": [
+              {
+                "text": "重たい扉を開けたら其処は･･･",
+                "performerIds": [
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "重",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "たい"
+                  },
+                  {
+                    "text": "扉",
+                    "reading": "とびら"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "開",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "けたら"
+                  },
+                  {
+                    "text": "其",
+                    "reading": "そ"
+                  },
+                  {
+                    "text": "処",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "は･･･"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "「『Jesus、jesuS!!』」",
+            "zh-CN": "「『Jesus、jesuS!!』」",
+            "segments": [
+              {
+                "text": "「『Jesus、",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "「『Jesus、"
+                  }
+                ]
+              },
+              {
+                "text": "jesuS!!』」",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "jesuS!!』」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "棺の山だった",
+            "zh-CN": "堆成山的棺材",
+            "segments": [
+              {
+                "text": "棺の山だった",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "棺",
+                    "reading": "ひつぎ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "山",
+                    "reading": "やま"
+                  },
+                  {
+                    "text": "だった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "「あらあら･･･」",
+            "zh-CN": "「哎呀呀......」",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「あらあら･･･」",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "「あらあら･･･」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "「見てしまったね･･･」",
+            "zh-CN": "「被你看见了呢......」",
+            "segments": [
+              {
+                "text": "「見てしまったね･･･」",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "てしまったね･･･」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "「Danger！！ dangeR！！」",
+            "zh-CN": "「Danger！！ dangeR！！」",
+            "segments": [
+              {
+                "text": "「Danger！！ dangeR！！」",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "「Danger！！ dangeR！！」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "「怖がらないで？♪」",
+            "zh-CN": "「别害怕嘛？♪」",
+            "segments": [
+              {
+                "text": "「怖がらないで？♪」",
+                "performerIds": [
+                  "外部歌唱者-01"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "怖",
+                    "reading": "こわ"
+                  },
+                  {
+                    "text": "がらないで？♪」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "「Where are you goinG??」",
+            "zh-CN": "「Where are you goinG??」",
+            "segments": [
+              {
+                "text": "「Where are you goinG??」",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "「Where are you goinG??」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "「どこに行くのです？」",
+            "zh-CN": "「要去哪里呀？」",
+            "segments": [
+              {
+                "text": "「どこに行くのです？」",
+                "performerIds": [
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "「どこに"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "くのです？」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "「「お待ちなさい♥」」",
+            "zh-CN": "「「请留步♥」」",
+            "segments": [
+              {
+                "text": "「「お待ちなさい♥」」",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "「「お"
+                  },
+                  {
+                    "text": "待",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "ちなさい♥」」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "君が主役の Crazy nighT　台本どおりに進むのかい？",
+            "zh-CN": "以你为主角的 Crazy nighT 会照着剧本演下去吗？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "君が主役の Crazy nighT　台本どおりに進むのかい？",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "主役",
+                    "reading": "しゅやく"
+                  },
+                  {
+                    "text": "の Crazy nighT　"
+                  },
+                  {
+                    "text": "台本",
+                    "reading": "だいほん"
+                  },
+                  {
+                    "text": "どおりに"
+                  },
+                  {
+                    "text": "進",
+                    "reading": "すす"
+                  },
+                  {
+                    "text": "むのかい？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "今宵はどうなる？ EndinG　全てはそう、君次第さ",
+            "zh-CN": "今晚会怎样？ EndinG 没错、全看你了",
+            "segments": [
+              {
+                "text": "今宵はどうなる？ EndinG　全てはそう、君次第さ",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "今宵",
+                    "reading": "こよい"
+                  },
+                  {
+                    "text": "はどうなる？ EndinG　"
+                  },
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "てはそう、"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "次第",
+                    "reading": "しだい"
+                  },
+                  {
+                    "text": "さ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "探せ　探せ　Happy enD　順番間違えたら終・わ・り♡",
+            "zh-CN": "找吧 找吧 Happy enD 弄错顺序就完・蛋・了♡",
+            "segments": [
+              {
+                "text": "探せ　探せ　Happy enD　順番間違えたら終・わ・り♡",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "せ　"
+                  },
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "せ　Happy enD　"
+                  },
+                  {
+                    "text": "順番",
+                    "reading": "じゅんばん"
+                  },
+                  {
+                    "text": "間違",
+                    "reading": "まちが"
+                  },
+                  {
+                    "text": "えたら"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "・わ・り♡"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "True enD は棺行き？　さあ、今夜も Bad ∞ End ∞ Night?",
+            "zh-CN": "True enD是进棺材？ 来、今夜也是 Bad ∞ End ∞ Night?",
+            "segments": [
+              {
+                "text": "True enD は棺行き？　さあ、今夜も Bad ∞ End ∞ Night?",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "True enD は"
+                  },
+                  {
+                    "text": "棺",
+                    "reading": "ひつぎ"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "き？　さあ、"
+                  },
+                  {
+                    "text": "今夜",
+                    "reading": "こんや"
+                  },
+                  {
+                    "text": "も Bad ∞ End ∞ Night?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "「どうしたら家に帰れるのかな？」",
+            "zh-CN": "「要怎样才能回家呢？」",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「どうしたら家に帰れるのかな？」",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「どうしたら"
+                  },
+                  {
+                    "text": "家",
+                    "reading": "いえ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "帰",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "れるのかな？」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "「舞台が 終われば･･･」",
+            "zh-CN": "「等这出戏 演完......」",
+            "segments": [
+              {
+                "text": "「舞台が 終われば･･･」",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "舞台",
+                    "reading": "ぶたい"
+                  },
+                  {
+                    "text": "が "
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "われば･･･」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000046",
+            "order": 45,
+            "japanese": "「帰れる でしょう･･･」",
+            "zh-CN": "「就能 回去了吧......」",
+            "segments": [
+              {
+                "text": "「帰れる でしょう･･･」",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "帰",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "れる でしょう･･･」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000047",
+            "order": 46,
+            "japanese": "「Happy enD の鍵は･･･」",
+            "zh-CN": "「Happy enD的钥匙......」",
+            "segments": [
+              {
+                "text": "「Happy enD の鍵は･･･」",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「Happy enD の"
+                  },
+                  {
+                    "text": "鍵",
+                    "reading": "かぎ"
+                  },
+                  {
+                    "text": "は･･･」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
+            "japanese": "「どこに落ちているの？」",
+            "zh-CN": "「掉在哪里了呢？」",
+            "segments": [
+              {
+                "text": "「どこに落ちているの？」",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「どこに"
+                  },
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ちているの？」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000049",
+            "order": 48,
+            "japanese": "「キラリと冷たく光る鍵･･･」",
+            "zh-CN": "「闪着冰冷寒光的钥匙......」",
+            "segments": [
+              {
+                "text": "「キラリと",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「キラリと"
+                  }
+                ]
+              },
+              {
+                "text": "冷たく光る鍵･･･」",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "冷",
+                    "reading": "つめ"
+                  },
+                  {
+                    "text": "たく"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "鍵",
+                    "reading": "かぎ"
+                  },
+                  {
+                    "text": "･･･」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000050",
+            "order": 49,
+            "japanese": "「･･･みーっつっけた」",
+            "zh-CN": "「......找——到——了」",
+            "segments": [
+              {
+                "text": "「･･･みーっつっけた」",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「･･･みーっつっけた」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000051",
+            "order": 50,
+            "japanese": "私が主役の Crazy nighT　ナイフ片手にしゃれこうべ",
+            "zh-CN": "以我为主角的 Crazy nighT 手举利刃 白骨骷髅",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "私が主役の Crazy nighT",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "主役",
+                    "reading": "しゅやく"
+                  },
+                  {
+                    "text": "の Crazy nighT"
+                  }
+                ]
+              },
+              {
+                "text": "　ナイフ片手にしゃれこうべ",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "　ナイフ"
+                  },
+                  {
+                    "text": "片手",
+                    "reading": "かたて"
+                  },
+                  {
+                    "text": "にしゃれこうべ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000052",
+            "order": 51,
+            "japanese": "ほどよく振り回したら･･･　楽しくなってきちゃった♥♡",
+            "zh-CN": "挥舞得恰到好处...... 渐渐快活起来了♥♡",
+            "segments": [
+              {
+                "text": "ほどよく振り回したら･･･　",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "ほどよく"
+                  },
+                  {
+                    "text": "振",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "したら･･･　"
+                  }
+                ]
+              },
+              {
+                "text": "楽しくなってきちゃった♥♡",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しくなってきちゃった♥♡"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000053",
+            "order": 52,
+            "japanese": "逃げろ！逃げろ！一目散に！　舞台、台詞も忘れてさ",
+            "zh-CN": "快逃！ 快逃！ 头也别回！ 舞台、台词全都忘掉",
+            "segments": [
+              {
+                "text": "逃げろ！逃げろ！一目散に！　舞台、台詞も忘れてさ",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "逃",
+                    "reading": "に"
+                  },
+                  {
+                    "text": "げろ！"
+                  },
+                  {
+                    "text": "逃",
+                    "reading": "に"
+                  },
+                  {
+                    "text": "げろ！"
+                  },
+                  {
+                    "text": "一目散",
+                    "reading": "いちもくさん"
+                  },
+                  {
+                    "text": "に！　"
+                  },
+                  {
+                    "text": "舞台",
+                    "reading": "ぶたい"
+                  },
+                  {
+                    "text": "、"
+                  },
+                  {
+                    "text": "台詞",
+                    "reading": "せりふ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れてさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000054",
+            "order": 53,
+            "japanese": "気が狂っちゃうほどに　壊しちゃえ Bad ∞ End ∞ Night",
+            "zh-CN": "直到快要发疯为止 通通毁掉吧 Bad ∞ End ∞ Night",
+            "segments": [
+              {
+                "text": "気が狂っちゃうほどに　壊しちゃえ Bad ∞ End ∞ Night",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "狂",
+                    "reading": "くる"
+                  },
+                  {
+                    "text": "っちゃうほどに　"
+                  },
+                  {
+                    "text": "壊",
+                    "reading": "こわ"
+                  },
+                  {
+                    "text": "しちゃえ Bad ∞ End ∞ Night"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000055",
+            "order": 54,
+            "japanese": "君が主役の Crazy nighT　キャストも舞台も無くなって",
+            "zh-CN": "以你为主角的 Crazy nighT 演员和舞台都没了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "君が主役の Crazy nighT　キャストも舞台も無くなって",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "主役",
+                    "reading": "しゅやく"
+                  },
+                  {
+                    "text": "の Crazy nighT　キャストも"
+                  },
+                  {
+                    "text": "舞台",
+                    "reading": "ぶたい"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "くなって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000056",
+            "order": 55,
+            "japanese": "物語が終わったら　さあ、みんなで帰りましょうか",
+            "zh-CN": "故事落幕之后 来、大家一起回去吧",
+            "segments": [
+              {
+                "text": "物語が終わったら　さあ、みんなで帰りましょうか",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "物語",
+                    "reading": "ものがたり"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わったら　さあ、みんなで"
+                  },
+                  {
+                    "text": "帰",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "りましょうか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000057",
+            "order": 56,
+            "japanese": "「ドコニー?」",
+            "zh-CN": "「回哪儿?」",
+            "segments": [
+              {
+                "text": "「ドコニー?」",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "「ドコニー?」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000058",
+            "order": 57,
+            "japanese": "歌え　踊れ　騒ごうぜ　酸いも甘いも忘れてさ",
+            "zh-CN": "唱吧 跳吧 狂欢吧 酸甜苦辣通通忘掉",
+            "segments": [
+              {
+                "text": "歌え　踊れ　騒ごうぜ　酸いも甘いも忘れてさ",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "え　"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "れ　"
+                  },
+                  {
+                    "text": "騒",
+                    "reading": "さわ"
+                  },
+                  {
+                    "text": "ごうぜ　"
+                  },
+                  {
+                    "text": "酸",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "いも"
+                  },
+                  {
+                    "text": "甘",
+                    "reading": "あま"
+                  },
+                  {
+                    "text": "いも"
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れてさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000059",
+            "order": 58,
+            "japanese": "気が狂っちゃうほどに　楽しんじゃえ Bad ∞ End ∞ Night",
+            "zh-CN": "直到快要发疯为止 尽情享受吧 Bad ∞ End ∞ Night",
+            "segments": [
+              {
+                "text": "気が狂っちゃうほどに　楽しんじゃえ Bad ∞ End ∞ Night",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-22",
+                  "歌唱者-23",
+                  "歌唱者-24",
+                  "歌唱者-25",
+                  "歌唱者-26",
+                  "外部歌唱者-01",
+                  "外部歌唱者-06"
+                ],
+                "ruby": [
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "狂",
+                    "reading": "くる"
+                  },
+                  {
+                    "text": "っちゃうほどに　"
+                  },
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しんじゃえ Bad ∞ End ∞ Night"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000060",
+            "order": 59,
+            "japanese": "静かになった部屋の中　拍手を送る謎の影",
+            "zh-CN": "重归寂静的房间里 神秘的影子送上掌声",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "静かになった部屋の中　拍手を送る謎の影",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "静",
+                    "reading": "しず"
+                  },
+                  {
+                    "text": "かになった"
+                  },
+                  {
+                    "text": "部屋",
+                    "reading": "へや"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "拍手",
+                    "reading": "はくしゅ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "送",
+                    "reading": "おく"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "謎",
+                    "reading": "なぞ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "影",
+                    "reading": "かげ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000061",
+            "order": 60,
+            "japanese": "「今宵は良い舞台でした･･･」",
+            "zh-CN": "「今晚真是一出好戏......」",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「今宵は良い舞台でした･･･」",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "今宵",
+                    "reading": "こよい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "良",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "舞台",
+                    "reading": "ぶたい"
+                  },
+                  {
+                    "text": "でした･･･」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000062",
+            "order": 61,
+            "japanese": "手紙を拾って泣いていた",
+            "zh-CN": "拾起那封信 哭了起来",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "手紙を拾って泣いていた",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "手紙",
+                    "reading": "てがみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "拾",
+                    "reading": "ひろ"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いていた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "深い深い森の奥に　迷い込んだ村の娘",
+            "zh-CN": "在深深的森林深处 迷了路的村姑",
+            "segments": [
+              {
+                "text": "深い深い森の奥に　迷い込んだ村の娘",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "深",
+                    "reading": "ふか"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "深",
+                    "reading": "ふか"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "森",
+                    "reading": "もり"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "奥",
+                    "reading": "おく"
+                  },
+                  {
+                    "text": "に　"
+                  },
+                  {
+                    "text": "迷",
+                    "reading": "まよ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "んだ"
+                  },
+                  {
+                    "text": "村",
+                    "reading": "むら"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "娘",
+                    "reading": "むすめ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "色あせた手紙を持って　夜の館に辿り着く…",
+            "zh-CN": "拿着一封褪色的信 来到夜里的宅邸......",
+            "segments": [
+              {
+                "text": "色あせた手紙を持って　夜の館に辿り着く…",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "あせた"
+                  },
+                  {
+                    "text": "手紙",
+                    "reading": "てがみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "持",
+                    "reading": "も"
+                  },
+                  {
+                    "text": "って　"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "館",
+                    "reading": "やかた"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "辿",
+                    "reading": "たど"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "着",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "く…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "不気味な洋館の　壊れた扉を叩く",
+            "zh-CN": "叩响阴森洋馆 那扇坏了的门",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "不気味な洋館の　壊れた扉を叩く",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "不気味",
+                    "reading": "ぶきみ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "洋館",
+                    "reading": "ようかん"
+                  },
+                  {
+                    "text": "の　"
+                  },
+                  {
+                    "text": "壊",
+                    "reading": "こわ"
+                  },
+                  {
+                    "text": "れた"
+                  },
+                  {
+                    "text": "扉",
+                    "reading": "とびら"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "叩",
+                    "reading": "たた"
+                  },
+                  {
+                    "text": "く"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "「誰かいませんか」",
+            "zh-CN": "「有人在吗」",
+            "segments": [
+              {
+                "text": "「誰かいませんか」",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かいませんか」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
             "japanese": "「おやおや、お困りですか?」",
-            "zh-CN": "「哎呀呀，遇到困扰了吗？」",
+            "zh-CN": "「哎呀哎呀、您遇到麻烦了吗？」",
             "segments": [
               {
                 "text": "「おやおや、お困りですか?」",
@@ -296,10 +2840,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
+            "id": "game-000006",
             "order": 5,
             "japanese": "「ヨウコソ…」　「不思議ノ館ヘ…」",
-            "zh-CN": "「欢迎光临……」「来到不可思议的洋馆……」",
+            "zh-CN": "「欢迎......」「来到不可思议的宅邸......」",
             "segments": [
               {
                 "text": "「ヨウコソ…」　",
@@ -341,10 +2885,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
+            "id": "game-000007",
             "order": 6,
             "japanese": "「お茶を召し上がれ」",
-            "zh-CN": "「请用茶吧」",
+            "zh-CN": "「请用茶」",
             "segments": [
               {
                 "text": "「お茶を召し上がれ」",
@@ -382,10 +2926,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
+            "id": "game-000008",
             "order": 7,
             "japanese": "皆々集まって",
-            "zh-CN": "众人齐聚一堂",
+            "zh-CN": "众人围拢过来",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -419,10 +2963,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
+            "id": "game-000009",
             "order": 8,
             "japanese": "客人は「値踏み」をされる",
-            "zh-CN": "对客人进行着「评头论足」",
+            "zh-CN": "客人被「掂量」着斤两",
             "segments": [
               {
                 "text": "客人は",
@@ -461,10 +3005,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
+            "id": "game-000010",
             "order": 9,
             "japanese": "「でも、こうして会うのも何かの縁」",
-            "zh-CN": "「不过，能够相遇也是某种缘分」",
+            "zh-CN": "「不过、能这样相见 也算有缘」",
             "segments": [
               {
                 "text": "「でも、こうして会うのも何かの縁」",
@@ -502,10 +3046,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
+            "id": "game-000011",
             "order": 10,
             "japanese": "「ナラ、パーティー、パーティー!!」",
-            "zh-CN": "「既然如此，派对、派对！！」",
+            "zh-CN": "「那就、开派对、开派对!!」",
             "segments": [
               {
                 "text": "「ナラ、パーティー、パーティー!!」",
@@ -523,10 +3067,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
+            "id": "game-000012",
             "order": 11,
             "japanese": "「「歓迎しよう!」」",
-            "zh-CN": "「「来热烈欢迎吧！」」",
+            "zh-CN": "「「欢迎欢迎!」」",
             "segments": [
               {
                 "text": "「「歓迎しよう!」」",
@@ -553,10 +3097,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
+            "id": "game-000013",
             "order": 12,
             "japanese": "「Hurry、HurrY!!」　「ワインをついで」",
-            "zh-CN": "「Hurry、HurrY！！」「倒上红酒」",
+            "zh-CN": "「Hurry、HurrY!!」 「倒上红酒」",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -585,10 +3129,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
+            "id": "game-000014",
             "order": 13,
             "japanese": "「どんちゃん　どんちゃん♪」　「乾杯しましょう」",
-            "zh-CN": "「热闹非凡 欢天喜地♪」「来干杯吧」",
+            "zh-CN": "「咚锵 咚锵♪」 「来干杯吧」",
             "segments": [
               {
                 "text": "「どんちゃん　どんちゃん♪」　",
@@ -623,10 +3167,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
+            "id": "game-000015",
             "order": 14,
             "japanese": "「Are you readY??」　「準備はいい?」",
-            "zh-CN": "「Are you readY？？」「准备好了吗？」",
+            "zh-CN": "「Are you readY??」 「准备好了吗？」",
             "segments": [
               {
                 "text": "「Are you readY??」　",
@@ -661,10 +3205,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
+            "id": "game-000016",
             "order": 15,
             "japanese": "「「さあ、始めよう」」",
-            "zh-CN": "「「来吧，这就开始吧」」",
+            "zh-CN": "「「那么、开始吧」」",
             "segments": [
               {
                 "text": "「「さあ、始めよう」」",
@@ -690,10 +3234,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
+            "id": "game-000017",
             "order": 16,
             "japanese": "君が主役の Crazy nighT",
-            "zh-CN": "你是主角的 Crazy nighT",
+            "zh-CN": "以你为主角的 Crazy nighT",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -725,10 +3269,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
+            "id": "game-000018",
             "order": 17,
             "japanese": "ワイン片手に洒落込んで",
-            "zh-CN": "单手举着红酒打扮时髦",
+            "zh-CN": "手举红酒 风流潇洒",
             "segments": [
               {
                 "text": "ワイン片手に洒落込んで",
@@ -762,10 +3306,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
+            "id": "game-000019",
             "order": 18,
             "japanese": "ほどよく酔いが回ったら",
-            "zh-CN": "微醺的醉意恰到好处之时",
+            "zh-CN": "等到醉意恰到好处",
             "segments": [
               {
                 "text": "ほどよく酔いが回ったら",
@@ -799,10 +3343,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
+            "id": "game-000020",
             "order": 19,
             "japanese": "楽しくなってきちゃった?",
-            "zh-CN": "是不是开始变得开心起来了？",
+            "zh-CN": "是不是渐渐快活起来了？",
             "segments": [
               {
                 "text": "楽しくなってきちゃった?",
@@ -826,10 +3370,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
+            "id": "game-000021",
             "order": 20,
             "japanese": "歌え　踊れ　騒ごうぜ",
-            "zh-CN": "歌唱吧 起舞吧 尽情喧闹狂欢吧",
+            "zh-CN": "唱吧 跳吧 狂欢吧",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -868,10 +3412,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
+            "id": "game-000022",
             "order": 21,
             "japanese": "酸いも甘いも忘れてさ",
-            "zh-CN": "将人生的酸甜苦辣通通抛诸脑后",
+            "zh-CN": "酸甜苦辣通通忘掉",
             "segments": [
               {
                 "text": "酸いも甘いも忘れてさ",
@@ -909,10 +3453,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
+            "id": "game-000023",
             "order": 22,
             "japanese": "気が狂っちゃうほどに",
-            "zh-CN": "疯狂痴迷到令人发狂",
+            "zh-CN": "直到快要发疯为止",
             "segments": [
               {
                 "text": "気が狂っちゃうほどに",
@@ -943,7 +3487,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
+            "id": "game-000024",
             "order": 23,
             "japanese": "楽しんじゃえ Happy☆nighT",
             "zh-CN": "尽情享受吧 Happy☆nighT",
@@ -970,10 +3514,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
+            "id": "game-000025",
             "order": 24,
             "japanese": "君が主役の Crazy nighT",
-            "zh-CN": "你是主角的 Crazy nighT",
+            "zh-CN": "以你为主角的 Crazy nighT",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1005,10 +3549,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
+            "id": "game-000026",
             "order": 25,
             "japanese": "キャストも舞台も無くなって",
-            "zh-CN": "演员与舞台都荡然无存",
+            "zh-CN": "演员和舞台都没了",
             "segments": [
               {
                 "text": "キャストも舞台も無くなって",
@@ -1042,10 +3586,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
+            "id": "game-000027",
             "order": 26,
             "japanese": "物語が終わったら",
-            "zh-CN": "等故事落幕之后",
+            "zh-CN": "故事落幕之后",
             "segments": [
               {
                 "text": "物語が終わったら",
@@ -1076,10 +3620,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
+            "id": "game-000028",
             "order": 27,
             "japanese": "さあ、みんなで帰りましょうか",
-            "zh-CN": "来吧，大家一起回去吧",
+            "zh-CN": "来、大家一起回去吧",
             "segments": [
               {
                 "text": "さあ、みんなで帰りましょうか",
@@ -1106,10 +3650,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
+            "id": "game-000029",
             "order": 28,
             "japanese": "「ドコニー?」",
-            "zh-CN": "「回哪去～？」",
+            "zh-CN": "「回哪儿?」",
             "segments": [
               {
                 "text": "「ドコニー?」",
@@ -1126,10 +3670,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
+            "id": "game-000030",
             "order": 29,
             "japanese": "歌え　踊れ　騒ごうぜ",
-            "zh-CN": "歌唱吧 起舞吧 尽情喧闹狂欢吧",
+            "zh-CN": "唱吧 跳吧 狂欢吧",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1168,10 +3712,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000031",
+            "id": "game-000031",
             "order": 30,
             "japanese": "酸いも甘いも忘れてさ",
-            "zh-CN": "将人生的酸甜苦辣通通抛诸脑后",
+            "zh-CN": "酸甜苦辣通通忘掉",
             "segments": [
               {
                 "text": "酸いも甘いも忘れてさ",
@@ -1209,10 +3753,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000032",
+            "id": "game-000032",
             "order": 31,
             "japanese": "気が狂っちゃうほどに",
-            "zh-CN": "疯狂痴迷到令人发狂",
+            "zh-CN": "直到快要发疯为止",
             "segments": [
               {
                 "text": "気が狂っちゃうほどに",
@@ -1243,7 +3787,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000033",
+            "id": "game-000033",
             "order": 32,
             "japanese": "楽しんじゃえ Bad ∞ End ∞ Night",
             "zh-CN": "尽情享受吧 Bad ∞ End ∞ Night",
@@ -1276,21 +3820,39 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Bad ∞ End ∞ Night",
-          "revisionId": 325754,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Bad_%E2%88%9E_End_%E2%88%9E_Night?oldid=325754",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1484032,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Bad_%E2%88%9E_End_%E2%88%9E_Night?oldid=1484032",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "Bad ∞ End ∞ Night",
+          "revisionId": 1484032,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Bad_%E2%88%9E_End_%E2%88%9E_Night?oldid=1484032",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Bad ∞ End ∞ Night",
+          "revisionId": 1484032,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Bad_%E2%88%9E_End_%E2%88%9E_Night?oldid=1484032",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Bad ∞ End ∞ Night",
           "revisionId": 325754,
@@ -1299,7 +3861,16 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "Bad ∞ End ∞ Night",
+          "revisionId": 325754,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Bad_%E2%88%9E_End_%E2%88%9E_Night?oldid=325754",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Bad ∞ End ∞ Night",
           "revisionId": 325754,
@@ -1318,12 +3889,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Bad ∞ End ∞ Night",
-          "revisionId": 325754,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Bad_%E2%88%9E_End_%E2%88%9E_Night?oldid=325754",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1484032,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Bad_%E2%88%9E_End_%E2%88%9E_Night?oldid=1484032",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

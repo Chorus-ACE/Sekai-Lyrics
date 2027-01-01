@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 325,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:23Z",
+  "revision": 7,
+  "updatedAt": "2026-12-30T13:43:39Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "tip top tip top 高尚なエチケットなんて",
-            "zh-CN": "tip top tip top 所谓高尚的礼节规矩",
+            "zh-CN": "顶呱呱 顶呱呱 什么高尚的礼节",
             "segments": [
               {
                 "text": "tip top tip top 高尚なエチケットなんて",
@@ -48,7 +49,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "kick out kick out ちゃんちゃらおかしいね",
-            "zh-CN": "kick out kick out 真是滑稽可笑啊",
+            "zh-CN": "踢出去 踢出去 可笑得要命",
             "segments": [
               {
                 "text": "kick out kick out ちゃんちゃらおかしいね",
@@ -66,8 +67,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "it's time it's time ここらが限界なんで",
-            "zh-CN": "it's time it's time 差不多已经到极限了",
-            "stanzaBreakBefore": true,
+            "zh-CN": "是时候了 是时候了 已经忍到头了",
             "segments": [
               {
                 "text": "it's time it's time ここらが限界なんで",
@@ -92,7 +92,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "chuck out chuck out そいつをどっかにポイして",
-            "zh-CN": "chuck out chuck out 把那玩意儿随便扔到一边去",
+            "zh-CN": "丢出去 丢出去 把那玩意儿随手一扔",
             "segments": [
               {
                 "text": "chuck out chuck out そいつをどっかにポイして",
@@ -109,16 +109,16 @@
           {
             "id": "full-000005",
             "order": 4,
-            "japanese": "ああ　くだらねえよな　ハイソを有り難がっても",
-            "zh-CN": "啊 真是无聊透顶啊 盲目吹捧上流社会",
+            "japanese": "ああ くだらねえよな ハイソを有り難がっても",
+            "zh-CN": "啊啊 真没劲 把上流做派当宝贝又怎样",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "ああ　くだらねえよな　ハイソを有り難がっても",
+                "text": "ああ くだらねえよな ハイソを有り難がっても",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "ああ　くだらねえよな　ハイソを"
+                    "text": "ああ くだらねえよな ハイソを"
                   },
                   {
                     "text": "有",
@@ -142,22 +142,22 @@
           {
             "id": "full-000006",
             "order": 5,
-            "japanese": "ああ　救えねえよな　いつまで御託を並べてんだよ",
-            "zh-CN": "啊 真是无可救药啊 到底还要满嘴大道理到什么时候",
+            "japanese": "ああ 救えねえよな いつまで御託を並べてんだよ",
+            "zh-CN": "啊啊 真没救 废话要啰嗦到什么时候",
             "segments": [
               {
-                "text": "ああ　救えねえよな　いつまで御託を並べてんだよ",
+                "text": "ああ 救えねえよな いつまで御託を並べてんだよ",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "ああ　"
+                    "text": "ああ "
                   },
                   {
                     "text": "救",
                     "reading": "すく"
                   },
                   {
-                    "text": "えねえよな　いつまで"
+                    "text": "えねえよな いつまで"
                   },
                   {
                     "text": "御託",
@@ -182,7 +182,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "豚になってyeah yeah ゴミ塗れの掃き溜めに",
-            "zh-CN": "变成猪吧 yeah yeah 纵身跳进满是垃圾的",
+            "zh-CN": "变成猪吧 yeah yeah 朝着满是垃圾的垃圾堆",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -226,7 +226,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "飛び込めyeah yeah 服も飾りもほっぽって",
-            "zh-CN": "垃圾堆里 yeah yeah 衣服配饰统统抛诸脑后",
+            "zh-CN": "跳进去 yeah yeah 衣服首饰统统甩掉",
             "segments": [
               {
                 "text": "飛び込めyeah yeah 服も飾りもほっぽって",
@@ -269,8 +269,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "へべれけyeah yeah シャレたダボハゼ共など",
-            "zh-CN": "酩酊大醉 yeah yeah 那些装模作样的杂鱼们",
-            "stanzaBreakBefore": true,
+            "zh-CN": "喝得烂醉 yeah yeah 那些光鲜的虾虎鱼",
             "segments": [
               {
                 "text": "へべれけyeah yeah シャレたダボハゼ共など",
@@ -294,11 +293,11 @@
           {
             "id": "full-000010",
             "order": 9,
-            "japanese": "くたばれyeah yeah アホ面を引っ剥がしたいぜyeah yeah",
-            "zh-CN": "给我去死吧 yeah yeah 好想撕烂那副蠢脸啊 yeah yeah",
+            "japanese": "くたばれyeah yeah アホ面を引っ剥がしたいぜ",
+            "zh-CN": "统统去死 yeah yeah 真想撕下那张蠢脸",
             "segments": [
               {
-                "text": "くたばれyeah yeah アホ面を引っ剥がしたいぜyeah yeah",
+                "text": "くたばれyeah yeah アホ面を引っ剥がしたいぜ",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -306,7 +305,7 @@
                   },
                   {
                     "text": "面",
-                    "reading": "ずら"
+                    "reading": "づら"
                   },
                   {
                     "text": "を"
@@ -323,7 +322,7 @@
                     "reading": "ぱ"
                   },
                   {
-                    "text": "がしたいぜyeah yeah"
+                    "text": "がしたいぜ"
                   }
                 ]
               }
@@ -333,16 +332,30 @@
           {
             "id": "full-000011",
             "order": 10,
-            "japanese": "let’s get twisted, let’s get twisted",
-            "zh-CN": "let’s get twisted, let’s get twisted",
+            "japanese": "ドンストップ keep moving このまま雪崩れ込んでいこうぜ",
+            "zh-CN": "别停 继续冲 就这样一窝蜂涌进去吧",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "let’s get twisted, let’s get twisted",
+                "text": "ドンストップ keep moving このまま雪崩れ込んでいこうぜ",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "let’s get twisted, let’s get twisted"
+                    "text": "ドンストップ keep moving このまま"
+                  },
+                  {
+                    "text": "雪崩",
+                    "reading": "なだ"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "んでいこうぜ"
                   }
                 ]
               }
@@ -352,15 +365,33 @@
           {
             "id": "full-000012",
             "order": 11,
-            "japanese": "let’s get twisted, let’s get twisted",
-            "zh-CN": "let’s get twisted, let’s get twisted",
+            "japanese": "一切合切 ここを譲る気なんてないね",
+            "zh-CN": "这里一丁点都不会让",
             "segments": [
               {
-                "text": "let’s get twisted, let’s get twisted",
+                "text": "一切合切 ここを譲る気なんてないね",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "let’s get twisted, let’s get twisted"
+                    "text": "一切合切",
+                    "reading": "いっさいがっさい"
+                  },
+                  {
+                    "text": " ここを"
+                  },
+                  {
+                    "text": "譲",
+                    "reading": "ゆず"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "なんてないね"
                   }
                 ]
               }
@@ -370,16 +401,44 @@
           {
             "id": "full-000013",
             "order": 12,
-            "japanese": "let’s get twisted, let’s get twisted",
-            "zh-CN": "let’s get twisted, let’s get twisted",
-            "stanzaBreakBefore": true,
+            "japanese": "さあ 素晴らしいペダンチックなこの時代諸共食い破って",
+            "zh-CN": "来吧 连同这伟大的卖弄学问的时代一起咬破",
             "segments": [
               {
-                "text": "let’s get twisted, let’s get twisted",
+                "text": "さあ 素晴らしいペダンチックなこの時代諸共食い破って",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "let’s get twisted, let’s get twisted"
+                    "text": "さあ "
+                  },
+                  {
+                    "text": "素晴",
+                    "reading": "すば"
+                  },
+                  {
+                    "text": "らしいペダンチックなこの"
+                  },
+                  {
+                    "text": "時代",
+                    "reading": "じだい"
+                  },
+                  {
+                    "text": "諸共",
+                    "reading": "もろとも"
+                  },
+                  {
+                    "text": "食",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "破",
+                    "reading": "やぶ"
+                  },
+                  {
+                    "text": "って"
                   }
                 ]
               }
@@ -389,15 +448,43 @@
           {
             "id": "full-000014",
             "order": 13,
-            "japanese": "let’s get twisted, let’s get twisted",
-            "zh-CN": "let’s get twisted, let’s get twisted",
+            "japanese": "ジャックナイフでハラワタ捌いて中の方まで腐らそうぜ",
+            "zh-CN": "用折刀剖开五脏六腑 让它从里面烂掉吧",
             "segments": [
               {
-                "text": "let’s get twisted, let’s get twisted",
+                "text": "ジャックナイフでハラワタ捌いて中の方まで腐らそうぜ",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "let’s get twisted, let’s get twisted"
+                    "text": "ジャックナイフでハラワタ"
+                  },
+                  {
+                    "text": "捌",
+                    "reading": "さば"
+                  },
+                  {
+                    "text": "いて"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "方",
+                    "reading": "ほう"
+                  },
+                  {
+                    "text": "まで"
+                  },
+                  {
+                    "text": "腐",
+                    "reading": "くさ"
+                  },
+                  {
+                    "text": "らそうぜ"
                   }
                 ]
               }
@@ -407,8 +494,80 @@
           {
             "id": "full-000015",
             "order": 14,
+            "japanese": "まあ 笑えねえよな キッチュなトーク光らせど",
+            "zh-CN": "嘛 一点都不好笑 俗气的俏皮话说得再漂亮",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "まあ 笑えねえよな キッチュなトーク光らせど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "まあ "
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "えねえよな キッチュなトーク"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "らせど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "なあ 浅ましいだろ 正義の折檻だとかをやめたら？",
+            "zh-CN": "呐 不丢人吗 正义的体罚什么的 省省吧？",
+            "segments": [
+              {
+                "text": "なあ 浅ましいだろ 正義の折檻だとかをやめたら？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なあ "
+                  },
+                  {
+                    "text": "浅",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "ましいだろ "
+                  },
+                  {
+                    "text": "正義",
+                    "reading": "せいぎ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "折檻",
+                    "reading": "せっかん"
+                  },
+                  {
+                    "text": "だとかをやめたら？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
             "japanese": "豚になってyeah yeah ゴミ塗れの掃き溜めに",
-            "zh-CN": "变成猪吧 yeah yeah 纵身跳进满是垃圾的",
+            "zh-CN": "变成猪吧 yeah yeah 朝着满是垃圾的垃圾堆",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -449,10 +608,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000018",
+            "order": 17,
             "japanese": "飛び込めyeah yeah 服も飾りもほっぽって",
-            "zh-CN": "垃圾堆里 yeah yeah 衣服配饰统统抛诸脑后",
+            "zh-CN": "跳进去 yeah yeah 衣服首饰统统甩掉",
             "segments": [
               {
                 "text": "飛び込めyeah yeah 服も飾りもほっぽって",
@@ -492,11 +651,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000019",
+            "order": 18,
             "japanese": "へべれけyeah yeah シャレたダボハゼ共など",
-            "zh-CN": "酩酊大醉 yeah yeah 那些装模作样的杂鱼们",
-            "stanzaBreakBefore": true,
+            "zh-CN": "喝得烂醉 yeah yeah 那些光鲜的虾虎鱼",
             "segments": [
               {
                 "text": "へべれけyeah yeah シャレたダボハゼ共など",
@@ -518,10 +676,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000020",
+            "order": 19,
             "japanese": "くたばれyeah yeah アホ面を引っ剥がしたいぜyeah yeah",
-            "zh-CN": "给我去死吧 yeah yeah 好想撕烂那副蠢脸啊 yeah yeah",
+            "zh-CN": "统统去死 yeah yeah 真想撕下那张蠢脸 yeah yeah",
             "segments": [
               {
                 "text": "くたばれyeah yeah アホ面を引っ剥がしたいぜyeah yeah",
@@ -532,7 +690,7 @@
                   },
                   {
                     "text": "面",
-                    "reading": "ずら"
+                    "reading": "づら"
                   },
                   {
                     "text": "を"
@@ -557,10 +715,970 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "しゃしゃった講釈ばっか垂れ散らかしてご利益などがあるかと問いたい",
+            "zh-CN": "爱出风头 唾沫横飞地说教 我倒想问问 能保佑个啥",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "しゃしゃった講釈ばっか垂れ散らかしてご利益などがあるかと問いたい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "しゃしゃった"
+                  },
+                  {
+                    "text": "講釈",
+                    "reading": "こうしゃく"
+                  },
+                  {
+                    "text": "ばっか"
+                  },
+                  {
+                    "text": "垂",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "散",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "らかしてご"
+                  },
+                  {
+                    "text": "利益",
+                    "reading": "りやく"
+                  },
+                  {
+                    "text": "などがあるかと"
+                  },
+                  {
+                    "text": "問",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "いたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "あれよあれよと効き目が祟ってむしろ呪いをかけるまである",
+            "zh-CN": "转眼间灵验反倒作祟 甚至到了下咒的地步",
+            "segments": [
+              {
+                "text": "あれよあれよと効き目が祟ってむしろ呪いをかけるまである",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あれよあれよと"
+                  },
+                  {
+                    "text": "効",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "祟",
+                    "reading": "たた"
+                  },
+                  {
+                    "text": "ってむしろ"
+                  },
+                  {
+                    "text": "呪",
+                    "reading": "のろ"
+                  },
+                  {
+                    "text": "いをかけるまである"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "そうだとすりゃ困った パパとママとも相談しなくちゃ",
+            "zh-CN": "真要那样可就糟了 得找爸爸妈妈商量商量",
+            "segments": [
+              {
+                "text": "そうだとすりゃ困った パパとママとも相談しなくちゃ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そうだとすりゃ"
+                  },
+                  {
+                    "text": "困",
+                    "reading": "こま"
+                  },
+                  {
+                    "text": "った パパとママとも"
+                  },
+                  {
+                    "text": "相談",
+                    "reading": "そうだん"
+                  },
+                  {
+                    "text": "しなくちゃ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "ならこうしませんか 僕と楽しいことしませんか",
+            "zh-CN": "那这样如何 要不要跟我去做点开心的事",
+            "segments": [
+              {
+                "text": "ならこうしませんか 僕と楽しいことしませんか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ならこうしませんか "
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しいことしませんか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "let’s get twisted, let’s get twisted",
+            "zh-CN": "来扭曲吧，来喝个烂醉吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "let’s get twisted, let’s get twisted",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "let’s get twisted, let’s get twisted"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "let’s get twisted, let’s get twisted",
+            "zh-CN": "来扭曲吧，来喝个烂醉吧",
+            "segments": [
+              {
+                "text": "let’s get twisted, let’s get twisted",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "let’s get twisted, let’s get twisted"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "let’s get twisted, let’s get twisted",
+            "zh-CN": "来扭曲吧，来喝个烂醉吧",
+            "segments": [
+              {
+                "text": "let’s get twisted, let’s get twisted",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "let’s get twisted, let’s get twisted"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "let’s get twisted, let’s get twisted",
+            "zh-CN": "来扭曲吧，来喝个烂醉吧",
+            "segments": [
+              {
+                "text": "let’s get twisted, let’s get twisted",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "let’s get twisted, let’s get twisted"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "豚になってyeah yeah ゴミ塗れの掃き溜めに",
+            "zh-CN": "变成猪吧 yeah yeah 朝着满是垃圾的垃圾堆",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "豚になってyeah yeah ゴミ塗れの掃き溜めに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "豚",
+                    "reading": "ぶた"
+                  },
+                  {
+                    "text": "になってyeah yeah ゴミ"
+                  },
+                  {
+                    "text": "塗",
+                    "reading": "まみ"
+                  },
+                  {
+                    "text": "れの"
+                  },
+                  {
+                    "text": "掃",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "溜",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "めに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "飛び込めyeah yeah 服も飾りもほっぽって",
+            "zh-CN": "跳进去 yeah yeah 衣服首饰统统甩掉",
+            "segments": [
+              {
+                "text": "飛び込めyeah yeah 服も飾りもほっぽって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "び"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "めyeah yeah "
+                  },
+                  {
+                    "text": "服",
+                    "reading": "ふく"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "飾",
+                    "reading": "かざ"
+                  },
+                  {
+                    "text": "りもほっぽって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "へべれけyeah yeah シャレたダボハゼ共など",
+            "zh-CN": "喝得烂醉 yeah yeah 那些光鲜的虾虎鱼",
+            "segments": [
+              {
+                "text": "へべれけyeah yeah シャレたダボハゼ共など",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "へべれけyeah yeah シャレたダボハゼ"
+                  },
+                  {
+                    "text": "共",
+                    "reading": "ども"
+                  },
+                  {
+                    "text": "など"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "くたばれyeah yeah 消えてくれyeah yeah",
+            "zh-CN": "统统去死 yeah yeah 给我消失 yeah yeah",
+            "segments": [
+              {
+                "text": "くたばれyeah yeah 消えてくれyeah yeah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "くたばれyeah yeah "
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えてくれyeah yeah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "そのままGUSHA GUSHAになってしまえよ",
+            "zh-CN": "就这样咕叽咕叽地烂掉吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そのままGUSHA GUSHAになってしまえよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そのままGUSHA GUSHAになってしまえよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "(Yeah Yeah Yeah Yeah Yeah)",
+            "zh-CN": "(Yeah Yeah Yeah Yeah Yeah)",
+            "segments": [
+              {
+                "text": "(Yeah Yeah Yeah Yeah Yeah)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Yeah Yeah Yeah Yeah Yeah)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "(Woh Woh Woh Woh Yeah)",
+            "zh-CN": "(Woh Woh Woh Woh Yeah)",
+            "segments": [
+              {
+                "text": "(Woh Woh Woh Woh Yeah)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Woh Woh Woh Woh Yeah)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "tip top tip top 高尚なエチケットなんて",
+            "zh-CN": "顶呱呱 顶呱呱 什么高尚的礼节",
+            "segments": [
+              {
+                "text": "tip top tip top 高尚なエチケットなんて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "tip top tip top "
+                  },
+                  {
+                    "text": "高尚",
+                    "reading": "こうしょう"
+                  },
+                  {
+                    "text": "なエチケットなんて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "kick out kick out ちゃんちゃらおかしいね",
+            "zh-CN": "踢出去 踢出去 可笑得要命",
+            "segments": [
+              {
+                "text": "kick out kick out ちゃんちゃらおかしいね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "kick out kick out ちゃんちゃらおかしいね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "it's time it's time ここらが限界なんで",
+            "zh-CN": "是时候了 是时候了 已经忍到头了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "it's time it's time ここらが限界なんで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "it's time it's time ここらが"
+                  },
+                  {
+                    "text": "限界",
+                    "reading": "げんかい"
+                  },
+                  {
+                    "text": "なんで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "chuck out chuck out そいつをどっかにポイして",
+            "zh-CN": "丢出去 丢出去 把那玩意儿随手一扔",
+            "segments": [
+              {
+                "text": "chuck out chuck out そいつをどっかにポイして",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "chuck out chuck out そいつをどっかにポイして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "ああ　くだらねえよな　ハイソを有り難がっても",
+            "zh-CN": "啊啊 真没劲 把上流做派当宝贝又怎样",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ああ　くだらねえよな　ハイソを有り難がっても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ああ　くだらねえよな　ハイソを"
+                  },
+                  {
+                    "text": "有",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "難",
+                    "reading": "がた"
+                  },
+                  {
+                    "text": "がっても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "ああ　救えねえよな　いつまで御託を並べてんだよ",
+            "zh-CN": "啊啊 真没救 废话要啰嗦到什么时候",
+            "segments": [
+              {
+                "text": "ああ　救えねえよな　いつまで御託を並べてんだよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ああ　"
+                  },
+                  {
+                    "text": "救",
+                    "reading": "すく"
+                  },
+                  {
+                    "text": "えねえよな　いつまで"
+                  },
+                  {
+                    "text": "御託",
+                    "reading": "ごたく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "並",
+                    "reading": "なら"
+                  },
+                  {
+                    "text": "べてんだよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "豚になってyeah yeah ゴミ塗れの掃き溜めに",
+            "zh-CN": "变成猪吧 yeah yeah 朝着满是垃圾的垃圾堆",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "豚になってyeah yeah ゴミ塗れの掃き溜めに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "豚",
+                    "reading": "ぶた"
+                  },
+                  {
+                    "text": "になってyeah yeah ゴミ"
+                  },
+                  {
+                    "text": "塗",
+                    "reading": "まみ"
+                  },
+                  {
+                    "text": "れの"
+                  },
+                  {
+                    "text": "掃",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "溜",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "めに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "飛び込めyeah yeah 服も飾りもほっぽって",
+            "zh-CN": "跳进去 yeah yeah 衣服首饰统统甩掉",
+            "segments": [
+              {
+                "text": "飛び込めyeah yeah 服も飾りもほっぽって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "び"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "めyeah yeah "
+                  },
+                  {
+                    "text": "服",
+                    "reading": "ふく"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "飾",
+                    "reading": "かざ"
+                  },
+                  {
+                    "text": "りもほっぽって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "へべれけyeah yeah シャレたダボハゼ共など",
+            "zh-CN": "喝得烂醉 yeah yeah 那些光鲜的虾虎鱼",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "へべれけyeah yeah シャレたダボハゼ共など",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "へべれけyeah yeah シャレたダボハゼ"
+                  },
+                  {
+                    "text": "共",
+                    "reading": "ども"
+                  },
+                  {
+                    "text": "など"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "くたばれyeah yeah アホ面を引っ剥がしたいぜyeah yeah",
+            "zh-CN": "统统去死 yeah yeah 真想撕下那张蠢脸 yeah yeah",
+            "segments": [
+              {
+                "text": "くたばれyeah yeah アホ面を引っ剥がしたいぜyeah yeah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "くたばれyeah yeah アホ"
+                  },
+                  {
+                    "text": "面",
+                    "reading": "づら"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "引",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "っ"
+                  },
+                  {
+                    "text": "剥",
+                    "reading": "ぱ"
+                  },
+                  {
+                    "text": "がしたいぜyeah yeah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "let’s get twisted, let’s get twisted",
+            "zh-CN": "来扭曲吧，来喝个烂醉吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "let’s get twisted, let’s get twisted",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "let’s get twisted, let’s get twisted"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "let’s get twisted, let’s get twisted",
+            "zh-CN": "来扭曲吧，来喝个烂醉吧",
+            "segments": [
+              {
+                "text": "let’s get twisted, let’s get twisted",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "let’s get twisted, let’s get twisted"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "let’s get twisted, let’s get twisted",
+            "zh-CN": "来扭曲吧，来喝个烂醉吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "let’s get twisted, let’s get twisted",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "let’s get twisted, let’s get twisted"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "let’s get twisted, let’s get twisted",
+            "zh-CN": "来扭曲吧，来喝个烂醉吧",
+            "segments": [
+              {
+                "text": "let’s get twisted, let’s get twisted",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "let’s get twisted, let’s get twisted"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "豚になってyeah yeah ゴミ塗れの掃き溜めに",
+            "zh-CN": "变成猪吧 yeah yeah 朝着满是垃圾的垃圾堆",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "豚になってyeah yeah ゴミ塗れの掃き溜めに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "豚",
+                    "reading": "ぶた"
+                  },
+                  {
+                    "text": "になってyeah yeah ゴミ"
+                  },
+                  {
+                    "text": "塗",
+                    "reading": "まみ"
+                  },
+                  {
+                    "text": "れの"
+                  },
+                  {
+                    "text": "掃",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "溜",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "めに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "飛び込めyeah yeah 服も飾りもほっぽって",
+            "zh-CN": "跳进去 yeah yeah 衣服首饰统统甩掉",
+            "segments": [
+              {
+                "text": "飛び込めyeah yeah 服も飾りもほっぽって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "び"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "めyeah yeah "
+                  },
+                  {
+                    "text": "服",
+                    "reading": "ふく"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "飾",
+                    "reading": "かざ"
+                  },
+                  {
+                    "text": "りもほっぽって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "へべれけyeah yeah シャレたダボハゼ共など",
+            "zh-CN": "喝得烂醉 yeah yeah 那些光鲜的虾虎鱼",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "へべれけyeah yeah シャレたダボハゼ共など",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "へべれけyeah yeah シャレたダボハゼ"
+                  },
+                  {
+                    "text": "共",
+                    "reading": "ども"
+                  },
+                  {
+                    "text": "など"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "くたばれyeah yeah 消えてくれyeah yeah",
+            "zh-CN": "统统去死 yeah yeah 给我消失 yeah yeah",
+            "segments": [
+              {
+                "text": "くたばれyeah yeah 消えてくれyeah yeah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "くたばれyeah yeah "
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えてくれyeah yeah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
             "order": 18,
             "japanese": "そのままGUSHA GUSHAになってしまえよ",
-            "zh-CN": "就这样烂成一团泥巴（Gusha Gusha）去吧",
+            "zh-CN": "就这样咕叽咕叽地烂掉吧",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -582,45 +1700,63 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
-          "provider": "sekaipedia",
-          "title": "Buta ni Natte yeah yeah",
-          "revisionId": 288973,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Buta_ni_Natte_yeah_yeah?oldid=288973",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "豚になってyeah yeah (Buta ni Natte yeah yeah)",
+          "revisionId": 1490668,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E8%B1%9A%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6yeah_yeah_%28Buta_ni_Natte_yeah_yeah%29?oldid=1490668",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/full_ruby",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
+          "title": "豚になってyeah yeah (Buta ni Natte yeah yeah)",
+          "revisionId": 1490668,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E8%B1%9A%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6yeah_yeah_%28Buta_ni_Natte_yeah_yeah%29?oldid=1490668",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
+          "provider": "vocaloid_fandom",
           "title": "Buta ni Natte yeah yeah",
-          "revisionId": 288973,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Buta_ni_Natte_yeah_yeah?oldid=288973",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 360680,
+          "revisionUrl": "https://projectsekai.fandom.com/wiki/Buta_ni_Natte_yeah_yeah?oldid=360680",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Buta ni Natte yeah yeah",
+          "revisionId": 360680,
+          "revisionUrl": "https://projectsekai.fandom.com/wiki/Buta_ni_Natte_yeah_yeah?oldid=360680",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/relation",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Buta ni Natte yeah yeah",
-          "revisionId": 288973,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Buta_ni_Natte_yeah_yeah?oldid=288973",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 360680,
+          "revisionUrl": "https://projectsekai.fandom.com/wiki/Buta_ni_Natte_yeah_yeah?oldid=360680",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Buta ni Natte yeah yeah",
-          "revisionId": 288973,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Buta_ni_Natte_yeah_yeah?oldid=288973",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "豚になってyeah yeah (Buta ni Natte yeah yeah)",
+          "revisionId": 1490668,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E8%B1%9A%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%A6yeah_yeah_%28Buta_ni_Natte_yeah_yeah%29?oldid=1490668",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

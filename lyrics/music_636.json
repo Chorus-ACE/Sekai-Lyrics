@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 636,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:02:06Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T14:22:39Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "この地図の言う通り",
-            "zh-CN": "正如这张地图所示",
+            "zh-CN": "就照这张地图说的",
             "segments": [
               {
                 "text": "この地図の言う通り",
@@ -62,7 +63,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "北へ向かっていこう",
-            "zh-CN": "向着北方启程前行吧",
+            "zh-CN": "往北走吧",
             "segments": [
               {
                 "text": "北へ向かっていこう",
@@ -91,7 +92,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "大昔の知恵が紐づいた",
-            "zh-CN": "紧密相连着远古的古老智慧",
+            "zh-CN": "牵连着远古的智慧",
             "segments": [
               {
                 "text": "大昔の知恵が紐づいた",
@@ -127,7 +128,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "あぁ、地球規模で見れば",
-            "zh-CN": "啊啊 从地球的规模来看",
+            "zh-CN": "啊啊、放到整个地球来看",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -160,7 +161,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "ちっぽけなのに",
-            "zh-CN": "明明是如此渺小之物",
+            "zh-CN": "明明那么小",
             "segments": [
               {
                 "text": "ちっぽけなのに",
@@ -178,7 +179,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "見つからないものが",
-            "zh-CN": "难以寻获的事物",
+            "zh-CN": "却有一样找不到的东西",
             "segments": [
               {
                 "text": "見つからないものが",
@@ -200,7 +201,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "ずっと眠っていた",
-            "zh-CN": "却一直在此处静静沉睡",
+            "zh-CN": "一直在那里沉睡",
             "segments": [
               {
                 "text": "ずっと眠っていた",
@@ -225,7 +226,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "誰かに誘われて",
-            "zh-CN": "仿佛受到了谁人的指引邀约",
+            "zh-CN": "被谁引着",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -255,7 +256,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "迷い込んだ洞窟を",
-            "zh-CN": "穿梭在迷失误入的洞窟深处",
+            "zh-CN": "闯进了这座洞窟",
             "segments": [
               {
                 "text": "迷い込んだ洞窟を",
@@ -291,7 +292,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "進んでいけ　さあ",
-            "zh-CN": "大步向前迈进吧 来吧",
+            "zh-CN": "往前走吧 来",
             "segments": [
               {
                 "text": "進んでいけ　さあ",
@@ -313,7 +314,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "エクスプロウル　未知を知りたいの",
-            "zh-CN": "尽情探索 好想知晓未知的一切",
+            "zh-CN": "探索 我想知道未知",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -346,7 +347,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "隠れてるのはなぁに　なぁに",
-            "zh-CN": "隐藏着的究竟是什么 是什么",
+            "zh-CN": "藏着的是什么呀 什么呀",
             "segments": [
               {
                 "text": "隠れてるのはなぁに　なぁに",
@@ -368,7 +369,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "探し出せ　埋もれている筈の",
-            "zh-CN": "搜寻出来吧 那理应埋藏在此的",
+            "zh-CN": "找出来吧 本该埋在某处的",
             "segments": [
               {
                 "text": "探し出せ　埋もれている筈の",
@@ -411,7 +412,7 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "宝物の在り処を",
-            "zh-CN": "珍贵宝藏的隐匿之所",
+            "zh-CN": "宝物的藏身之处",
             "segments": [
               {
                 "text": "宝物の在り処を",
@@ -419,14 +420,14 @@
                 "ruby": [
                   {
                     "text": "宝物",
-                    "reading": "たからも"
+                    "reading": "たからもの"
                   },
                   {
                     "text": "の"
                   },
                   {
                     "text": "在",
-                    "reading": "のあ"
+                    "reading": "あ"
                   },
                   {
                     "text": "り"
@@ -447,7 +448,7 @@
             "id": "full-000015",
             "order": 14,
             "japanese": "やっと見つけたロストテクノロジー",
-            "zh-CN": "终于寻获的失落古代科技",
+            "zh-CN": "终于找到的失落科技",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -473,7 +474,7 @@
             "id": "full-000016",
             "order": 15,
             "japanese": "それは途切れた音を紡ぐ歌姫",
-            "zh-CN": "那正是编织断续音符的歌姬",
+            "zh-CN": "是把中断的声音接起来的歌姬",
             "segments": [
               {
                 "text": "それは途切れた音を紡ぐ歌姫",
@@ -516,7 +517,7 @@
             "id": "full-000017",
             "order": 16,
             "japanese": "壊れかけのメロディーライン",
-            "zh-CN": "濒临破碎的旋律乐句",
+            "zh-CN": "快要坏掉的旋律线",
             "segments": [
               {
                 "text": "壊れかけのメロディーライン",
@@ -538,7 +539,7 @@
             "id": "full-000018",
             "order": 17,
             "japanese": "空っぽのハーモニー",
-            "zh-CN": "空空如也的动人和声",
+            "zh-CN": "空荡荡的和声",
             "segments": [
               {
                 "text": "空っぽのハーモニー",
@@ -560,7 +561,7 @@
             "id": "full-000019",
             "order": 18,
             "japanese": "失くした歌を辿る冒険が始まる",
-            "zh-CN": "追寻失落歌谣的奇幻冒险正式拉开序幕",
+            "zh-CN": "循着丢失的歌 冒险开始了",
             "segments": [
               {
                 "text": "失くした歌を辿る冒険が始まる",
@@ -609,9 +610,96 @@
           {
             "id": "full-000020",
             "order": 19,
-            "japanese": "エクスプロウル",
-            "zh-CN": "尽情探索",
+            "japanese": "どこかで手招いてる",
+            "zh-CN": "某个地方有谁在招手",
             "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どこかで手招いてる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どこかで"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "招",
+                    "reading": "まね"
+                  },
+                  {
+                    "text": "いてる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "羅針盤が指す道を",
+            "zh-CN": "沿着罗盘指的路",
+            "segments": [
+              {
+                "text": "羅針盤が指す道を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "羅針盤",
+                    "reading": "らしんばん"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "指",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "道",
+                    "reading": "みち"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "進んでいけ",
+            "zh-CN": "往前走吧",
+            "segments": [
+              {
+                "text": "進んでいけ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "進",
+                    "reading": "すす"
+                  },
+                  {
+                    "text": "んでいけ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "エクスプロウル",
+            "zh-CN": "探索",
             "segments": [
               {
                 "text": "エクスプロウル",
@@ -626,10 +714,79 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "すべてを宿した樹が",
+            "zh-CN": "孕育一切的那棵树",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "すべてを宿した樹が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "すべてを"
+                  },
+                  {
+                    "text": "宿",
+                    "reading": "やど"
+                  },
+                  {
+                    "text": "した"
+                  },
+                  {
+                    "text": "樹",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "祝福を歌い出す",
+            "zh-CN": "唱起了祝福",
+            "segments": [
+              {
+                "text": "祝福を歌い出す",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "祝福",
+                    "reading": "しゅくふく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "す"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
             "japanese": "エクスプロウル　世界を知りたいの",
-            "zh-CN": "尽情探索 好想知晓这整个世界",
+            "zh-CN": "探索 我想知道这个世界",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -659,10 +816,140 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
-            "order": 21,
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "届けるように命を歌って",
+            "zh-CN": "像要送到远方一样 唱出生命",
+            "segments": [
+              {
+                "text": "届けるように命を歌って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "けるように"
+                  },
+                  {
+                    "text": "命",
+                    "reading": "いのち"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "おぼろげだった過去の記憶さえ",
+            "zh-CN": "连曾经模糊的过去的记忆",
+            "segments": [
+              {
+                "text": "おぼろげだった過去の記憶さえ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "おぼろげだった"
+                  },
+                  {
+                    "text": "過去",
+                    "reading": "かこ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "記憶",
+                    "reading": "きおく"
+                  },
+                  {
+                    "text": "さえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "宝物だと知った",
+            "zh-CN": "也明白了那是宝物",
+            "segments": [
+              {
+                "text": "宝物だと知った",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "宝物",
+                    "reading": "たからもの"
+                  },
+                  {
+                    "text": "だと"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "エクスプロウル　未来を知りたいの",
+            "zh-CN": "探索 我想知道未来",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "エクスプロウル　未来を知りたいの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "エクスプロウル　"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "りたいの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
             "japanese": "隠れてるのはなぁに　なぁに",
-            "zh-CN": "隐藏着的究竟是什么 是什么",
+            "zh-CN": "藏着的是什么呀 什么呀",
             "segments": [
               {
                 "text": "隠れてるのはなぁに　なぁに",
@@ -681,10 +968,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "full-000032",
+            "order": 31,
             "japanese": "探し出せ　埋もれている筈の",
-            "zh-CN": "搜寻出来吧 那理应埋藏在此的",
+            "zh-CN": "找出来吧 本该埋在某处的",
             "segments": [
               {
                 "text": "探し出せ　埋もれている筈の",
@@ -724,10 +1011,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
-            "order": 23,
+            "id": "full-000033",
+            "order": 32,
             "japanese": "宝物の在り処を",
-            "zh-CN": "珍贵宝藏的隐匿之所",
+            "zh-CN": "宝物的藏身之处",
             "segments": [
               {
                 "text": "宝物の在り処を",
@@ -735,14 +1022,762 @@
                 "ruby": [
                   {
                     "text": "宝物",
-                    "reading": "たからも"
+                    "reading": "たからもの"
                   },
                   {
                     "text": "の"
                   },
                   {
                     "text": "在",
-                    "reading": "のあ"
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "処",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "この地図の言う通り",
+            "zh-CN": "就照这张地图说的",
+            "segments": [
+              {
+                "text": "この地図の言う通り",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "地図",
+                    "reading": "ちず"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "通",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "り"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "北へ向かっていこう",
+            "zh-CN": "往北走吧",
+            "segments": [
+              {
+                "text": "北へ向かっていこう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "北",
+                    "reading": "きた"
+                  },
+                  {
+                    "text": "へ"
+                  },
+                  {
+                    "text": "向",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "かっていこう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "大昔の知恵が紐づいた",
+            "zh-CN": "牵连着远古的智慧",
+            "segments": [
+              {
+                "text": "大昔の知恵が紐づいた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大昔",
+                    "reading": "おおむかし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "知恵",
+                    "reading": "ちえ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "紐",
+                    "reading": "ひも"
+                  },
+                  {
+                    "text": "づいた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "あぁ、地球規模で見れば",
+            "zh-CN": "啊啊、放到整个地球来看",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "あぁ、地球規模で見れば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あぁ、"
+                  },
+                  {
+                    "text": "地球規模",
+                    "reading": "ちきゅうきぼ"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "れば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "ちっぽけなのに",
+            "zh-CN": "明明那么小",
+            "segments": [
+              {
+                "text": "ちっぽけなのに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ちっぽけなのに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "見つからないものが",
+            "zh-CN": "却有一样找不到的东西",
+            "segments": [
+              {
+                "text": "見つからないものが",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "つからないものが"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "ずっと眠っていた",
+            "zh-CN": "一直在那里沉睡",
+            "segments": [
+              {
+                "text": "ずっと眠っていた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ずっと"
+                  },
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "っていた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "誰かに誘われて",
+            "zh-CN": "被谁引着",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "誰かに誘われて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かに"
+                  },
+                  {
+                    "text": "誘",
+                    "reading": "いざな"
+                  },
+                  {
+                    "text": "われて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "迷い込んだ洞窟を",
+            "zh-CN": "闯进了这座洞窟",
+            "segments": [
+              {
+                "text": "迷い込んだ洞窟を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "迷",
+                    "reading": "まよ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "んだ"
+                  },
+                  {
+                    "text": "洞窟",
+                    "reading": "どうくつ"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "進んでいけ　さあ",
+            "zh-CN": "往前走吧 来",
+            "segments": [
+              {
+                "text": "進んでいけ　さあ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "進",
+                    "reading": "すす"
+                  },
+                  {
+                    "text": "んでいけ　さあ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "エクスプロウル　未知を知りたいの",
+            "zh-CN": "探索 我想知道未知",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "エクスプロウル　未知を知りたいの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "エクスプロウル　"
+                  },
+                  {
+                    "text": "未知",
+                    "reading": "みち"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "りたいの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "隠れてるのはなぁに　なぁに",
+            "zh-CN": "藏着的是什么呀 什么呀",
+            "segments": [
+              {
+                "text": "隠れてるのはなぁに　なぁに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "隠",
+                    "reading": "かく"
+                  },
+                  {
+                    "text": "れてるのはなぁに　なぁに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "探し出せ　埋もれている筈の",
+            "zh-CN": "找出来吧 本该埋在某处的",
+            "segments": [
+              {
+                "text": "探し出せ　埋もれている筈の",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "せ　"
+                  },
+                  {
+                    "text": "埋",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "もれている"
+                  },
+                  {
+                    "text": "筈",
+                    "reading": "はず"
+                  },
+                  {
+                    "text": "の"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "宝物の在り処を",
+            "zh-CN": "宝物的藏身之处",
+            "segments": [
+              {
+                "text": "宝物の在り処を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "宝物",
+                    "reading": "たからもの"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "在",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "処",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "やっと見つけたロストテクノロジー",
+            "zh-CN": "终于找到的失落科技",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "やっと見つけたロストテクノロジー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "やっと"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "つけたロストテクノロジー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "それは途切れた音を紡ぐ歌姫",
+            "zh-CN": "是把中断的声音接起来的歌姬",
+            "segments": [
+              {
+                "text": "それは途切れた音を紡ぐ歌姫",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それは"
+                  },
+                  {
+                    "text": "途切",
+                    "reading": "とぎ"
+                  },
+                  {
+                    "text": "れた"
+                  },
+                  {
+                    "text": "音",
+                    "reading": "おと"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "紡",
+                    "reading": "つむ"
+                  },
+                  {
+                    "text": "ぐ"
+                  },
+                  {
+                    "text": "歌姫",
+                    "reading": "うたひめ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "壊れかけのメロディーライン",
+            "zh-CN": "快要坏掉的旋律线",
+            "segments": [
+              {
+                "text": "壊れかけのメロディーライン",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "壊",
+                    "reading": "こわ"
+                  },
+                  {
+                    "text": "れかけのメロディーライン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "空っぽのハーモニー",
+            "zh-CN": "空荡荡的和声",
+            "segments": [
+              {
+                "text": "空っぽのハーモニー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "から"
+                  },
+                  {
+                    "text": "っぽのハーモニー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "失くした歌を辿る冒険が始まる",
+            "zh-CN": "循着丢失的歌 冒险开始了",
+            "segments": [
+              {
+                "text": "失くした歌を辿る冒険が始まる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "失",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "くした"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "辿",
+                    "reading": "たど"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "冒険",
+                    "reading": "ぼうけん"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "まる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "エクスプロウル",
+            "zh-CN": "探索",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "エクスプロウル",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "エクスプロウル"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "エクスプロウル　世界を知りたいの",
+            "zh-CN": "探索 我想知道这个世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "エクスプロウル　世界を知りたいの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "エクスプロウル　"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "りたいの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "隠れてるのはなぁに　なぁに",
+            "zh-CN": "藏着的是什么呀 什么呀",
+            "segments": [
+              {
+                "text": "隠れてるのはなぁに　なぁに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "隠",
+                    "reading": "かく"
+                  },
+                  {
+                    "text": "れてるのはなぁに　なぁに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "探し出せ　埋もれている筈の",
+            "zh-CN": "找出来吧 本该埋在某处的",
+            "segments": [
+              {
+                "text": "探し出せ　埋もれている筈の",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "せ　"
+                  },
+                  {
+                    "text": "埋",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "もれている"
+                  },
+                  {
+                    "text": "筈",
+                    "reading": "はず"
+                  },
+                  {
+                    "text": "の"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "宝物の在り処を",
+            "zh-CN": "宝物的藏身之处",
+            "segments": [
+              {
+                "text": "宝物の在り処を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "宝物",
+                    "reading": "たからもの"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "在",
+                    "reading": "あ"
                   },
                   {
                     "text": "り"
@@ -766,12 +1801,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "エクスプロウル (Explore)",
+          "revisionId": 1467798,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%97%E3%83%AD%E3%82%A6%E3%83%AB_%28Explore%29?oldid=1467798",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "エクスプロウル (Explore)",
+          "revisionId": 1467798,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%97%E3%83%AD%E3%82%A6%E3%83%AB_%28Explore%29?oldid=1467798",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Explore",
           "revisionId": 292997,
@@ -780,7 +1833,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Explore",
           "revisionId": 292997,
@@ -799,12 +1852,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Explore",
-          "revisionId": 292997,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Explore?oldid=292997",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "エクスプロウル (Explore)",
+          "revisionId": 1467798,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%A8%E3%82%AF%E3%82%B9%E3%83%97%E3%83%AD%E3%82%A6%E3%83%AB_%28Explore%29?oldid=1467798",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

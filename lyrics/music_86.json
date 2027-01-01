@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 86,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:00:44Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T13:17:36Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [
         {
@@ -32,7 +33,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "ふと立ちすくんだ街角　見上げる窮屈な空",
-            "zh-CN": "猛然伫立止步的街角 抬头仰望狭窄逼仄的天空",
+            "zh-CN": "不经意驻足的街角 仰望逼仄的天空",
             "segments": [
               {
                 "text": "ふと立ちすくんだ街角　見上げる窮屈な空",
@@ -84,7 +85,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "オフィスワークのルーティンに　もう息が詰まりそうよ",
-            "zh-CN": "办公室枯燥乏味的日常循环 已经让我快要窒息了啊",
+            "zh-CN": "办公室日复一日的例行公事 闷得我快喘不过气了",
             "segments": [
               {
                 "text": "オフィスワークのルーティンに　もう息が詰まりそうよ",
@@ -118,7 +119,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "ふと迷い込んだ路地裏が　魅力的に映るように",
-            "zh-CN": "宛如不经意间误入的暗巷 显得格外魅惑迷人一般",
+            "zh-CN": "如同误入的小巷 总显得迷人",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -182,10 +183,10 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "刺激的なシチュエーションは　いつも日常の奥にある",
-            "zh-CN": "刺激非凡的情境 总是深藏在日常的最深处",
+            "zh-CN": "刺激的情境 总藏在日常深处",
             "segments": [
               {
-                "text": "刺激的なシチュエーションは　",
+                "text": "刺激的なシチュエーションは",
                 "performerIds": [
                   "歌唱者-25"
                 ],
@@ -195,28 +196,20 @@
                     "reading": "しげきてき"
                   },
                   {
-                    "text": "なシチュエーションは　"
+                    "text": "なシチュエーションは"
                   }
                 ]
               },
               {
-                "text": "いつも",
-                "performerIds": [
-                  "歌唱者-26"
-                ],
-                "ruby": [
-                  {
-                    "text": "いつも"
-                  }
-                ]
-              },
-              {
-                "text": "日常の奥にある",
+                "text": "　いつも日常の奥にある",
                 "performerIds": [
                   "歌唱者-25",
                   "歌唱者-26"
                 ],
                 "ruby": [
+                  {
+                    "text": "　いつも"
+                  },
                   {
                     "text": "日常",
                     "reading": "にちじょう"
@@ -240,7 +233,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "熱を帯びた欲望たちが交差するこの場所で",
-            "zh-CN": "在带着滚烫热度的欲望彼此交织的这个地方",
+            "zh-CN": "就在炽热欲望交错的此地",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -293,7 +286,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "絡み合う熱い視線は　まるで感情のカクテルのよう",
-            "zh-CN": "纠缠交错的炙热视线 宛如调和的情感鸡尾酒一般",
+            "zh-CN": "纠缠的滚烫视线 宛如感情的鸡尾酒",
             "segments": [
               {
                 "text": "絡み合う熱い視線は　まるで感情の",
@@ -368,7 +361,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "甘いムードに酔わされ　真っ逆さまにおちてゆく",
-            "zh-CN": "沉醉在甘甜的氛围中 头朝下一路坠落沉沦",
+            "zh-CN": "被甜蜜的气氛灌醉 一头栽了下去",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -414,7 +407,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "決め込んだつまらない規制も　氷と共に溶けてゆく",
-            "zh-CN": "自我设限的枯燥规矩 也随着冰块一同渐渐消融",
+            "zh-CN": "自我设下的无聊规矩 也随冰块消融",
             "segments": [
               {
                 "text": "決め込んだつまらない規制も　",
@@ -438,7 +431,7 @@
                   },
                   {
                     "text": "規制",
-                    "reading": "るうる"
+                    "reading": "ルール"
                   },
                   {
                     "text": "も　"
@@ -446,7 +439,7 @@
                 ]
               },
               {
-                "text": "氷と共に",
+                "text": "氷と共に溶けてゆく",
                 "performerIds": [
                   "歌唱者-25"
                 ],
@@ -464,16 +457,7 @@
                   },
                   {
                     "text": "に"
-                  }
-                ]
-              },
-              {
-                "text": "溶けてゆく",
-                "performerIds": [
-                  "歌唱者-25",
-                  "歌唱者-26"
-                ],
-                "ruby": [
+                  },
                   {
                     "text": "溶",
                     "reading": "と"
@@ -489,8 +473,469 @@
           {
             "id": "full-000009",
             "order": 8,
+            "japanese": "あなたの運命の女は私で何人目かしら？",
+            "zh-CN": "你命中注定的女人 我是第几个了呢？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "あなたの運命の女は私で何人目かしら？",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "あなたの"
+                  },
+                  {
+                    "text": "運命",
+                    "reading": "うんめい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "女",
+                    "reading": "ヒト"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "にん"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "かしら？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "「一期一会」だなんて安っぽい口説き文句ね",
+            "zh-CN": "说什么「一期一会」 真是老套的情话呢",
+            "segments": [
+              {
+                "text": "「一期一会」だなんて安っぽい口説き文句ね",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "一期一会",
+                    "reading": "いちごいちえ"
+                  },
+                  {
+                    "text": "」だなんて"
+                  },
+                  {
+                    "text": "安",
+                    "reading": "やす"
+                  },
+                  {
+                    "text": "っぽい"
+                  },
+                  {
+                    "text": "口説",
+                    "reading": "くど"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "文句",
+                    "reading": "もんく"
+                  },
+                  {
+                    "text": "ね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "そんな冷めた恋愛観も溶かしきってしまうほどの",
+            "zh-CN": "连这般冷淡的恋爱观 也能彻底融化",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そんな冷めた恋愛観も溶かしきってしまうほどの",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "そんな"
+                  },
+                  {
+                    "text": "冷",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "めた"
+                  },
+                  {
+                    "text": "恋愛",
+                    "reading": "れんあい"
+                  },
+                  {
+                    "text": "観",
+                    "reading": "かん"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "かしきってしまうほどの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "得体のしれない魔力に今日も踊らされてしまいそう",
+            "zh-CN": "今夜又要随那 来历不明的魔力起舞",
+            "segments": [
+              {
+                "text": "得体のしれない魔力に",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "得体",
+                    "reading": "えたい"
+                  },
+                  {
+                    "text": "のしれない"
+                  },
+                  {
+                    "text": "魔力",
+                    "reading": "まりょく"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              },
+              {
+                "text": "今日も踊らされてしまいそう",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "らされてしまいそう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "赤く染まる横顔から胸元に零れる",
+            "zh-CN": "自泛红的侧脸 零落在胸口的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "赤く染まる横顔から胸元に零れる",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "赤",
+                    "reading": "あか"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "染",
+                    "reading": "そ"
+                  },
+                  {
+                    "text": "まる"
+                  },
+                  {
+                    "text": "横顔",
+                    "reading": "よこがお"
+                  },
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "胸元",
+                    "reading": "むなもと"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "零",
+                    "reading": "こぼ"
+                  },
+                  {
+                    "text": "れる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "キミの吐息が僕を惑わせる　後戻り出来ない程に",
+            "zh-CN": "你的吐息令我迷乱 再也无路可退",
+            "segments": [
+              {
+                "text": "キミの吐息が僕を惑わせる　後戻り",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "キミの"
+                  },
+                  {
+                    "text": "吐息",
+                    "reading": "といき"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "惑",
+                    "reading": "まど"
+                  },
+                  {
+                    "text": "わせる　"
+                  },
+                  {
+                    "text": "後戻",
+                    "reading": "あともど"
+                  },
+                  {
+                    "text": "り"
+                  }
+                ]
+              },
+              {
+                "text": "出来ない程",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "出来",
+                    "reading": "でき"
+                  },
+                  {
+                    "text": "ない"
+                  },
+                  {
+                    "text": "程",
+                    "reading": "ほど"
+                  }
+                ]
+              },
+              {
+                "text": "に",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "今宵タイトな私を脱ぎ捨てて裸になる",
+            "zh-CN": "今夜脱下紧绷的自己 一丝不挂",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今宵タイトな私を脱ぎ捨てて裸になる",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "今宵",
+                    "reading": "こよい"
+                  },
+                  {
+                    "text": "タイトな"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "脱",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てて"
+                  },
+                  {
+                    "text": "裸",
+                    "reading": "はだか"
+                  },
+                  {
+                    "text": "になる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "グラス越しに見える世界は　いつもより大胆になる",
+            "zh-CN": "隔着酒杯望见的世界 比往常更加大胆",
+            "segments": [
+              {
+                "text": "グラス越しに見える世界は　",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "グラス"
+                  },
+                  {
+                    "text": "越",
+                    "reading": "ご"
+                  },
+                  {
+                    "text": "しに"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "える"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "は　"
+                  }
+                ]
+              },
+              {
+                "text": "いつも",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "いつも"
+                  }
+                ]
+              },
+              {
+                "text": "より大胆になる",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "より"
+                  },
+                  {
+                    "text": "大胆",
+                    "reading": "だいたん"
+                  },
+                  {
+                    "text": "になる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
             "japanese": "on the rocks",
-            "zh-CN": "加冰纯饮",
+            "zh-CN": "on the rocks",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -509,10 +954,250 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "焦らす仕草で「まだまだ夜はこれから」",
+            "zh-CN": "以撩人的姿态说 「夜晚才刚刚开始」",
+            "segments": [
+              {
+                "text": "焦らす仕草で「まだまだ夜はこれから」",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "焦",
+                    "reading": "じ"
+                  },
+                  {
+                    "text": "らす"
+                  },
+                  {
+                    "text": "仕草",
+                    "reading": "しぐさ"
+                  },
+                  {
+                    "text": "で「まだまだ"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "はこれから」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "ゆっくりとステアしたその後は　強いのがスキ",
+            "zh-CN": "缓缓搅拌之后 我喜欢烈的",
+            "segments": [
+              {
+                "text": "ゆっくりとステアしたその",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "ゆっくりとステアしたその"
+                  }
+                ]
+              },
+              {
+                "text": "後は　",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "後",
+                    "reading": "あと"
+                  },
+                  {
+                    "text": "は　"
+                  }
+                ]
+              },
+              {
+                "text": "強いのがスキ",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "強",
+                    "reading": "つよ"
+                  },
+                  {
+                    "text": "いのがスキ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "熱を帯びた欲望たちが交差するこの部屋で",
+            "zh-CN": "就在炽热欲望交错的这房间",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "熱を帯びた欲望たちが交差するこの部屋で",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "熱",
+                    "reading": "ねつ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "帯",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "びた"
+                  },
+                  {
+                    "text": "欲望",
+                    "reading": "よくぼう"
+                  },
+                  {
+                    "text": "たちが"
+                  },
+                  {
+                    "text": "交差",
+                    "reading": "こうさ"
+                  },
+                  {
+                    "text": "するこの"
+                  },
+                  {
+                    "text": "部屋",
+                    "reading": "へや"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "時を忘れて溺れたいキミと　混ざり合うカクテルのように",
+            "zh-CN": "想与你忘却时间沉溺 如鸡尾酒般交融",
+            "segments": [
+              {
+                "text": "時を忘れて溺れたいキミと　混ざり合う",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れて"
+                  },
+                  {
+                    "text": "溺",
+                    "reading": "おぼ"
+                  },
+                  {
+                    "text": "れたいキミと　"
+                  },
+                  {
+                    "text": "混",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "ざり"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "う"
+                  }
+                ]
+              },
+              {
+                "text": "カクテルの",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "カクテルの"
+                  }
+                ]
+              },
+              {
+                "text": "ように",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "ように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "on the rocks",
+            "zh-CN": "on the rocks",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "on the rocks",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "on the rocks"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
             "japanese": "タイトなドレスを剥ぎ取って裸にして",
-            "zh-CN": "褪去紧身礼裙 将一切彻底袒露",
+            "zh-CN": "剥去紧身的长裙 让我赤裸",
             "segments": [
               {
                 "text": "タイトなドレスを",
@@ -559,10 +1244,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000024",
+            "order": 23,
             "japanese": "今日はシングルよりダブルで　喉元から熱く灼いて",
-            "zh-CN": "今天比起单份更想来双份 从喉头深处炽热灼烧",
+            "zh-CN": "今夜不要单份要双份 自喉间灼热燃烧",
             "segments": [
               {
                 "text": "今日はシングルよりダブルで　",
@@ -580,16 +1265,24 @@
                 ]
               },
               {
-                "text": "喉元から熱く灼いて",
+                "text": "喉元",
                 "performerIds": [
-                  "歌唱者-25",
-                  "歌唱者-26"
+                  "歌唱者-25"
                 ],
                 "ruby": [
                   {
                     "text": "喉元",
                     "reading": "のどもと"
-                  },
+                  }
+                ]
+              },
+              {
+                "text": "から熱く灼いて",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
                   {
                     "text": "から"
                   },
@@ -613,10 +1306,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000025",
+            "order": 24,
             "japanese": "on the rocks",
-            "zh-CN": "加冰纯饮",
+            "zh-CN": "on the rocks",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -635,10 +1328,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000026",
+            "order": 25,
             "japanese": "ムードにほだされ加速する恋の鼓動",
-            "zh-CN": "受情调氛围所感化 恋爱的鼓动不断加速",
+            "zh-CN": "被气氛撩得心软 越跳越快的恋爱心跳",
             "segments": [
               {
                 "text": "ムードにほだされ",
@@ -691,10 +1384,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000027",
+            "order": 26,
             "japanese": "こんな刺激的で熱い夜は　強いのがイイ",
-            "zh-CN": "在这样刺激而炙热的夜晚 还是浓烈的最棒了",
+            "zh-CN": "这般刺激火热的夜 还是烈的才好",
             "segments": [
               {
                 "text": "こんな刺激的で熱い夜",
@@ -707,7 +1400,734 @@
                   },
                   {
                     "text": "刺激的",
-                    "reading": "しんげきてき"
+                    "reading": "しげきてき"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "熱",
+                    "reading": "あつ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  }
+                ]
+              },
+              {
+                "text": "は　強いのがイイ",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "は　"
+                  },
+                  {
+                    "text": "強",
+                    "reading": "つよ"
+                  },
+                  {
+                    "text": "いのがイイ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "ふと立ちすくんだ街角　見上げる窮屈な空",
+            "zh-CN": "不经意驻足的街角 仰望逼仄的天空",
+            "segments": [
+              {
+                "text": "ふと立ちすくんだ街角　見上げる窮屈な空",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ふと"
+                  },
+                  {
+                    "text": "立",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "ちすくんだ"
+                  },
+                  {
+                    "text": "街角",
+                    "reading": "まちかど"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "見上",
+                    "reading": "みあ"
+                  },
+                  {
+                    "text": "げる"
+                  },
+                  {
+                    "text": "窮屈",
+                    "reading": "きゅうくつ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "オフィスワークのルーティンに　もう息が詰まりそうよ",
+            "zh-CN": "办公室日复一日的例行公事 闷得我快喘不过气了",
+            "segments": [
+              {
+                "text": "オフィスワークのルーティンに　もう息が詰まりそうよ",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "オフィスワークのルーティンに　もう"
+                  },
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "詰",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "まりそうよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "ふと迷い込んだ路地裏が　魅力的に映るように",
+            "zh-CN": "如同误入的小巷 总显得迷人",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ふと迷い込んだ路地裏が　魅力的に映るように",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "ふと"
+                  },
+                  {
+                    "text": "迷",
+                    "reading": "まよ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "んだ"
+                  },
+                  {
+                    "text": "路地",
+                    "reading": "ろじ"
+                  },
+                  {
+                    "text": "裏",
+                    "reading": "うら"
+                  },
+                  {
+                    "text": "が　"
+                  },
+                  {
+                    "text": "魅力",
+                    "reading": "みりょく"
+                  },
+                  {
+                    "text": "的",
+                    "reading": "てき"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "映",
+                    "reading": "うつ"
+                  },
+                  {
+                    "text": "るように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "刺激的なシチュエーションは　いつも日常の奥にある",
+            "zh-CN": "刺激的情境 总藏在日常深处",
+            "segments": [
+              {
+                "text": "刺激的なシチュエーションは　",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "刺激的",
+                    "reading": "しげきてき"
+                  },
+                  {
+                    "text": "なシチュエーションは　"
+                  }
+                ]
+              },
+              {
+                "text": "いつも",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "いつも"
+                  }
+                ]
+              },
+              {
+                "text": "日常の奥にある",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "日常",
+                    "reading": "にちじょう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "奥",
+                    "reading": "おく"
+                  },
+                  {
+                    "text": "にある"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "熱を帯びた欲望たちが交差するこの場所で",
+            "zh-CN": "就在炽热欲望交错的此地",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "熱を帯びた欲望たちが交差するこの場所で",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "熱",
+                    "reading": "ねつ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "帯",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "びた"
+                  },
+                  {
+                    "text": "欲望",
+                    "reading": "よくぼう"
+                  },
+                  {
+                    "text": "たちが"
+                  },
+                  {
+                    "text": "交差",
+                    "reading": "こうさ"
+                  },
+                  {
+                    "text": "するこの"
+                  },
+                  {
+                    "text": "場所",
+                    "reading": "ばしょ"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "絡み合う熱い視線は　まるで感情のカクテルのよう",
+            "zh-CN": "纠缠的滚烫视线 宛如感情的鸡尾酒",
+            "segments": [
+              {
+                "text": "絡み合う熱い視線は　まるで感情の",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "絡",
+                    "reading": "から"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "熱",
+                    "reading": "あつ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "視線",
+                    "reading": "しせん"
+                  },
+                  {
+                    "text": "は　まるで"
+                  },
+                  {
+                    "text": "感情",
+                    "reading": "かんじょう"
+                  },
+                  {
+                    "text": "の"
+                  }
+                ]
+              },
+              {
+                "text": "カクテルの",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "カクテルの"
+                  }
+                ]
+              },
+              {
+                "text": "よう",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "よう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "甘いムードに酔わされ　真っ逆さまにおちてゆく",
+            "zh-CN": "被甜蜜的气氛灌醉 一头栽了下去",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "甘いムードに酔わされ　真っ逆さまにおちてゆく",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "甘",
+                    "reading": "あま"
+                  },
+                  {
+                    "text": "いムードに"
+                  },
+                  {
+                    "text": "酔",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "わされ　"
+                  },
+                  {
+                    "text": "真",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っ"
+                  },
+                  {
+                    "text": "逆",
+                    "reading": "さか"
+                  },
+                  {
+                    "text": "さまにおちてゆく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "決め込んだつまらない規制も　氷と共に溶けてゆく",
+            "zh-CN": "自我设下的无聊规矩 也随冰块消融",
+            "segments": [
+              {
+                "text": "決め込んだつまらない規制も　",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "決",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "め"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "んだつまらない"
+                  },
+                  {
+                    "text": "規制",
+                    "reading": "ルール"
+                  },
+                  {
+                    "text": "も　"
+                  }
+                ]
+              },
+              {
+                "text": "氷と共に",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "氷",
+                    "reading": "こおり"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "共",
+                    "reading": "とも"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              },
+              {
+                "text": "溶けてゆく",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "けてゆく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "on the rocks",
+            "zh-CN": "on the rocks",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "on the rocks",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "on the rocks"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "タイトなドレスを剥ぎ取って裸にして",
+            "zh-CN": "剥去紧身的长裙 让我赤裸",
+            "segments": [
+              {
+                "text": "タイトなドレスを",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "タイトなドレスを"
+                  }
+                ]
+              },
+              {
+                "text": "剥ぎ取って裸にして",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "剥",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "取",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "裸",
+                    "reading": "はだか"
+                  },
+                  {
+                    "text": "にして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "今日はシングルよりダブルで　喉元から熱く灼いて",
+            "zh-CN": "今夜不要单份要双份 自喉间灼热燃烧",
+            "segments": [
+              {
+                "text": "今日はシングルよりダブルで　",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "はシングルよりダブルで　"
+                  }
+                ]
+              },
+              {
+                "text": "喉元から熱く灼いて",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "喉元",
+                    "reading": "のどもと"
+                  },
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "熱",
+                    "reading": "あつ"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "灼",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "いて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "on the rocks",
+            "zh-CN": "on the rocks",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "on the rocks",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "on the rocks"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "ムードにほだされ加速する恋の鼓動",
+            "zh-CN": "被气氛撩得心软 越跳越快的恋爱心跳",
+            "segments": [
+              {
+                "text": "ムードにほだされ",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "ムードにほだされ"
+                  }
+                ]
+              },
+              {
+                "text": "加速",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "加速",
+                    "reading": "かそく"
+                  }
+                ]
+              },
+              {
+                "text": "する恋の鼓動",
+                "performerIds": [
+                  "歌唱者-25",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "する"
+                  },
+                  {
+                    "text": "恋",
+                    "reading": "こい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "鼓動",
+                    "reading": "こどう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "こんな刺激的で熱い夜は　強いのがイイ",
+            "zh-CN": "这般刺激火热的夜 还是烈的才好",
+            "segments": [
+              {
+                "text": "こんな刺激的で熱い夜",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "こんな"
+                  },
+                  {
+                    "text": "刺激的",
+                    "reading": "しげきてき"
                   },
                   {
                     "text": "で"
@@ -754,21 +2174,39 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "On the rocks",
-          "revisionId": 326663,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/On_the_rocks?oldid=326663",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1495964,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/On_the_rocks?oldid=1495964",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "On the rocks",
+          "revisionId": 1495964,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/On_the_rocks?oldid=1495964",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "On the rocks",
+          "revisionId": 1495964,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/On_the_rocks?oldid=1495964",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "On the rocks",
           "revisionId": 326663,
@@ -777,7 +2215,16 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "On the rocks",
+          "revisionId": 326663,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/On_the_rocks?oldid=326663",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "On the rocks",
           "revisionId": 326663,
@@ -796,12 +2243,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "On the rocks",
-          "revisionId": 326663,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/On_the_rocks?oldid=326663",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1495964,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/On_the_rocks?oldid=1495964",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

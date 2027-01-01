@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 697,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:02:14Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T14:30:00Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -22,15 +23,15 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "...screen glow, heartbeats blow...",
-            "zh-CN": "屏幕荧光闪烁 心跳剧烈搏动……",
+            "japanese": "Wake with screen glow, heartbeats blow",
+            "zh-CN": "在屏幕的光里醒来 心跳炸响",
             "segments": [
               {
-                "text": "...screen glow, heartbeats blow...",
+                "text": "Wake with screen glow, heartbeats blow",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "...screen glow, heartbeats blow..."
+                    "text": "Wake with screen glow, heartbeats blow"
                   }
                 ]
               }
@@ -40,16 +41,15 @@
           {
             "id": "full-000002",
             "order": 1,
-            "japanese": "Wake with screen glow, heartbeats blow",
-            "zh-CN": "在屏幕的幽暗荧光中醒来 心跳狂乱加速",
-            "stanzaBreakBefore": true,
+            "japanese": "Crawling through the noise already know",
+            "zh-CN": "在早就听腻的噪音里爬行",
             "segments": [
               {
-                "text": "Wake with screen glow, heartbeats blow",
+                "text": "Crawling through the noise already know",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Wake with screen glow, heartbeats blow"
+                    "text": "Crawling through the noise already know"
                   }
                 ]
               }
@@ -59,15 +59,15 @@
           {
             "id": "full-000003",
             "order": 2,
-            "japanese": "Crawling through the noise already know",
-            "zh-CN": "穿梭于喧嚣杂音之间 这一切我早已了然于心",
+            "japanese": "Plastic dreams are in pixel streams",
+            "zh-CN": "塑料做的梦 漂在像素流里",
             "segments": [
               {
-                "text": "Crawling through the noise already know",
+                "text": "Plastic dreams are in pixel streams",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Crawling through the noise already know"
+                    "text": "Plastic dreams are in pixel streams"
                   }
                 ]
               }
@@ -77,337 +77,8 @@
           {
             "id": "full-000004",
             "order": 3,
-            "japanese": "Plastic dreams are in pixel streams",
-            "zh-CN": "虚假塑料的梦想在像素洪流中流淌",
-            "segments": [
-              {
-                "text": "Plastic dreams are in pixel streams",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Plastic dreams are in pixel streams"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000005",
-            "order": 4,
-            "japanese": "Internet Junk Junkie!",
-            "zh-CN": "网络废品瘾君子！",
-            "segments": [
-              {
-                "text": "Internet Junk Junkie!",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Internet Junk Junkie!"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000006",
-            "order": 5,
-            "japanese": "Laughing in chat, but bored in my code.",
-            "zh-CN": "在聊天框里欢声大笑 代码前却感到无聊透顶",
-            "stanzaBreakBefore": true,
-            "segments": [
-              {
-                "text": "Laughing in chat, but bored in my code.",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Laughing in chat, but bored in my code."
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000007",
-            "order": 6,
-            "japanese": "Show the emotion with the memes that I've never seen it",
-            "zh-CN": "用从未谋面的网络热梗伪装情绪",
-            "segments": [
-              {
-                "text": "Show the emotion with the memes that I've never seen it",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Show the emotion with the memes that I've never seen it"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000008",
-            "order": 7,
-            "japanese": "By biting bytes, I lose my real taste",
-            "zh-CN": "吞噬着冰冷的字节 彻底失去了对现实的味觉",
-            "segments": [
-              {
-                "text": "By biting bytes, I lose my real taste",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "By biting bytes, I lose my real taste"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000009",
-            "order": 8,
-            "japanese": "Chasing clout like it's oxygen right now!",
-            "zh-CN": "此刻像渴求氧气一般疯狂追逐着流量！",
-            "segments": [
-              {
-                "text": "Chasing clout like it's oxygen right now!",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Chasing clout like it's oxygen right now!"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000010",
-            "order": 9,
-            "japanese": "To be burst, To be blast",
-            "zh-CN": "轰然炸裂 彻底引爆",
-            "stanzaBreakBefore": true,
-            "segments": [
-              {
-                "text": "To be burst, To be blast",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "To be burst, To be blast"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000011",
-            "order": 10,
-            "japanese": "Living fast in a digital bygone",
-            "zh-CN": "在数字化的旧日时光里飞速苟活",
-            "segments": [
-              {
-                "text": "Living fast in a digital bygone",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Living fast in a digital bygone"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000012",
-            "order": 11,
-            "japanese": "To be worst, To be vast",
-            "zh-CN": "哪怕沦为最糟 哪怕漫无边际",
-            "segments": [
-              {
-                "text": "To be worst, To be vast",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "To be worst, To be vast"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000013",
-            "order": 12,
-            "japanese": "Drifting deep in a broadband trance",
-            "zh-CN": "在宽带网络的恍惚迷幻中深沉漂泊",
-            "segments": [
-              {
-                "text": "Drifting deep in a broadband trance",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Drifting deep in a broadband trance"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000014",
-            "order": 13,
-            "japanese": "To be burst, To be blast",
-            "zh-CN": "轰然炸裂 彻底引爆",
-            "stanzaBreakBefore": true,
-            "segments": [
-              {
-                "text": "To be burst, To be blast",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "To be burst, To be blast"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000015",
-            "order": 14,
-            "japanese": "Signal strong, but the soul won't last",
-            "zh-CN": "信号满格 灵魂却无法长久存续",
-            "segments": [
-              {
-                "text": "Signal strong, but the soul won't last",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Signal strong, but the soul won't last"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000016",
-            "order": 15,
-            "japanese": "To be first, To be last",
-            "zh-CN": "争当第一 抑或沦为末流",
-            "segments": [
-              {
-                "text": "To be first, To be last",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "To be first, To be last"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000017",
-            "order": 16,
-            "japanese": "I'll be glitches in the system of the world",
-            "zh-CN": "我将化作这世界系统中的一处故障乱码",
-            "segments": [
-              {
-                "text": "I'll be glitches in the system of the world",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "I'll be glitches in the system of the world"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000018",
-            "order": 17,
-            "japanese": "Well... Whaat's!? Why my battery dying again??",
-            "zh-CN": "呃……什么鬼！？ 为什么我的电量又见底了？？",
-            "stanzaBreakBefore": true,
-            "segments": [
-              {
-                "text": "Well... Whaat's!? Why my battery dying again??",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Well... Whaat's!? Why my battery dying again??"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000019",
-            "order": 18,
-            "japanese": "Wake with screen glow, heartbeats blow",
-            "zh-CN": "在屏幕的幽暗荧光中醒来 心跳狂乱加速",
-            "stanzaBreakBefore": true,
-            "segments": [
-              {
-                "text": "Wake with screen glow, heartbeats blow",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Wake with screen glow, heartbeats blow"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000020",
-            "order": 19,
-            "japanese": "Crawling through the noise already know",
-            "zh-CN": "穿梭于喧嚣杂音之间 这一切我早已了然于心",
-            "segments": [
-              {
-                "text": "Crawling through the noise already know",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Crawling through the noise already know"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000021",
-            "order": 20,
-            "japanese": "Plastic dreams are in pixel streams",
-            "zh-CN": "虚假塑料的梦想在像素洪流中流淌",
-            "segments": [
-              {
-                "text": "Plastic dreams are in pixel streams",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Plastic dreams are in pixel streams"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000022",
-            "order": 21,
             "japanese": "Selling lies me in dopamine beams",
-            "zh-CN": "在多巴胺的电波束中向我兜售着谎言",
+            "zh-CN": "用多巴胺光束 向我兜售谎言",
             "segments": [
               {
                 "text": "Selling lies me in dopamine beams",
@@ -422,10 +93,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "full-000005",
+            "order": 4,
             "japanese": "Notifications like sirens in night",
-            "zh-CN": "消息提示音宛如深夜刺耳的警报",
+            "zh-CN": "通知像夜里的警报",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -441,10 +112,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
-            "order": 23,
+            "id": "full-000006",
+            "order": 5,
             "japanese": "Dry eyes open but lost my sight",
-            "zh-CN": "睁着干涩的双眼 却早已失去了真正的视力",
+            "zh-CN": "干涩的眼睁着 却什么都看不见",
             "segments": [
               {
                 "text": "Dry eyes open but lost my sight",
@@ -459,10 +130,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "Identity is \"@username\"",
-            "zh-CN": "我的身份不过是一个「@用户名」",
+            "zh-CN": "身份就是「@username」",
             "segments": [
               {
                 "text": "Identity is \"@username\"",
@@ -477,17 +148,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
-            "order": 25,
-            "japanese": "I'm wired tightly web of threads",
-            "zh-CN": "被错综复杂的网络丝线紧紧缠绕捆绑",
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "Internet Junk Junkie!!",
+            "zh-CN": "网络垃圾瘾君子!!",
             "segments": [
               {
-                "text": "I'm wired tightly web of threads",
+                "text": "Internet Junk Junkie!!",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "I'm wired tightly web of threads"
+                    "text": "Internet Junk Junkie!!"
                   }
                 ]
               }
@@ -495,10 +166,83 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
-            "order": 26,
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "Laughing in chat, but bored in my code.",
+            "zh-CN": "在聊天里大笑、代码里却无聊。",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Laughing in chat, but bored in my code.",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Laughing in chat, but bored in my code."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "Show the emotion with the memes that I've never seen it",
+            "zh-CN": "用没见过的梗图表达情绪",
+            "segments": [
+              {
+                "text": "Show the emotion with the memes that I've never seen it",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Show the emotion with the memes that I've never seen it"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "By biting bytes, I lose my real taste",
+            "zh-CN": "啃着字节、丢了真正的味觉",
+            "segments": [
+              {
+                "text": "By biting bytes, I lose my real taste",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "By biting bytes, I lose my real taste"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "Chasing clout like it's oxygen right now!",
+            "zh-CN": "追热度像追氧气 就现在！",
+            "segments": [
+              {
+                "text": "Chasing clout like it's oxygen right now!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Chasing clout like it's oxygen right now!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
             "japanese": "To be burst, To be blast",
-            "zh-CN": "轰然炸裂 彻底引爆",
+            "zh-CN": "想爆、想炸",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -514,10 +258,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
-            "order": 27,
+            "id": "full-000014",
+            "order": 13,
             "japanese": "Living fast in a digital bygone",
-            "zh-CN": "在数字化的旧日时光里飞速苟活",
+            "zh-CN": "在转眼成旧的数字世界里活得飞快",
             "segments": [
               {
                 "text": "Living fast in a digital bygone",
@@ -532,10 +276,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
-            "order": 28,
+            "id": "full-000015",
+            "order": 14,
             "japanese": "To be worst, To be vast",
-            "zh-CN": "哪怕沦为最糟 哪怕漫无边际",
+            "zh-CN": "想烂到底、想大到无边",
             "segments": [
               {
                 "text": "To be worst, To be vast",
@@ -550,10 +294,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
-            "order": 29,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "Drifting deep in a broadband trance",
-            "zh-CN": "在宽带网络的恍惚迷幻中深沉漂泊",
+            "zh-CN": "在宽带的恍惚里越漂越深",
             "segments": [
               {
                 "text": "Drifting deep in a broadband trance",
@@ -568,10 +312,283 @@
             "trailingPerformerIds": []
           },
           {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "To be burst, To be blast",
+            "zh-CN": "想爆、想炸",
+            "segments": [
+              {
+                "text": "To be burst, To be blast",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To be burst, To be blast"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "Signal strong, but the soul won't last",
+            "zh-CN": "信号满格、灵魂却撑不久",
+            "segments": [
+              {
+                "text": "Signal strong, but the soul won't last",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Signal strong, but the soul won't last"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "To be first, To be last",
+            "zh-CN": "想当第一、也想当最后",
+            "segments": [
+              {
+                "text": "To be first, To be last",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To be first, To be last"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "I’ll be glitches in the system of the world",
+            "zh-CN": "我会变成这世界系统里的故障",
+            "segments": [
+              {
+                "text": "I’ll be glitches in the system of the world",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I’ll be glitches in the system of the world"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "Umm… Just one more scroll, Just one more video…",
+            "zh-CN": "唔......就再刷一下、就再看一个......",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Umm… Just one more scroll, Just one more video…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Umm… Just one more scroll, Just one more video…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "Well… Whaat's!?",
+            "zh-CN": "那个......什——么！？",
+            "segments": [
+              {
+                "text": "Well… Whaat's!?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Well… Whaat's!?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "Why my battery dying again??",
+            "zh-CN": "手机怎么又快没电了？？",
+            "segments": [
+              {
+                "text": "Why my battery dying again??",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Why my battery dying again??"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "Wake with screen glow, heartbeats blow",
+            "zh-CN": "在屏幕的光里醒来 心跳炸响",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Wake with screen glow, heartbeats blow",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Wake with screen glow, heartbeats blow"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "Crawling through the noise already know",
+            "zh-CN": "在早就听腻的噪音里爬行",
+            "segments": [
+              {
+                "text": "Crawling through the noise already know",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Crawling through the noise already know"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "Plastic dreams are in pixel streams",
+            "zh-CN": "塑料做的梦 漂在像素流里",
+            "segments": [
+              {
+                "text": "Plastic dreams are in pixel streams",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Plastic dreams are in pixel streams"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "Selling lies me in dopamine beams",
+            "zh-CN": "用多巴胺光束 向我兜售谎言",
+            "segments": [
+              {
+                "text": "Selling lies me in dopamine beams",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Selling lies me in dopamine beams"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "Notifications like sirens in night",
+            "zh-CN": "通知像夜里的警报",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Notifications like sirens in night",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Notifications like sirens in night"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "Dry eyes open but lost my sight",
+            "zh-CN": "干涩的眼睁着 却什么都看不见",
+            "segments": [
+              {
+                "text": "Dry eyes open but lost my sight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Dry eyes open but lost my sight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "Identity is \"@username\"",
+            "zh-CN": "身份就是「@username」",
+            "segments": [
+              {
+                "text": "Identity is \"@username\"",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Identity is \"@username\""
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
             "id": "full-000031",
             "order": 30,
+            "japanese": "I’m wired tightly web of threads",
+            "zh-CN": "被丝线织的网紧紧缠住",
+            "segments": [
+              {
+                "text": "I’m wired tightly web of threads",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I’m wired tightly web of threads"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
             "japanese": "To be burst, To be blast",
-            "zh-CN": "轰然炸裂 彻底引爆",
+            "zh-CN": "想爆、想炸",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -587,17 +604,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000032",
-            "order": 31,
-            "japanese": "Signal strong, but the soul won't last",
-            "zh-CN": "信号满格 灵魂却无法长久存续",
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "Living fast in a digital bygone",
+            "zh-CN": "在转眼成旧的数字世界里活得飞快",
             "segments": [
               {
-                "text": "Signal strong, but the soul won't last",
+                "text": "Living fast in a digital bygone",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Signal strong, but the soul won't last"
+                    "text": "Living fast in a digital bygone"
                   }
                 ]
               }
@@ -605,10 +622,82 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000033",
-            "order": 32,
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "To be worst, To be vast",
+            "zh-CN": "想烂到底、想大到无边",
+            "segments": [
+              {
+                "text": "To be worst, To be vast",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To be worst, To be vast"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "Drifting deep in a broadband trance",
+            "zh-CN": "在宽带的恍惚里越漂越深",
+            "segments": [
+              {
+                "text": "Drifting deep in a broadband trance",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Drifting deep in a broadband trance"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "To be burst, To be blast",
+            "zh-CN": "想爆、想炸",
+            "segments": [
+              {
+                "text": "To be burst, To be blast",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To be burst, To be blast"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "Signal strong, but the soul won’t last",
+            "zh-CN": "信号满格、灵魂却撑不久",
+            "segments": [
+              {
+                "text": "Signal strong, but the soul won’t last",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Signal strong, but the soul won’t last"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
             "japanese": "To be first, To be last",
-            "zh-CN": "争当第一 抑或沦为末流",
+            "zh-CN": "想当第一、也想当最后",
             "segments": [
               {
                 "text": "To be first, To be last",
@@ -623,10 +712,328 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000034",
-            "order": 33,
+            "id": "full-000039",
+            "order": 38,
             "japanese": "I'll be glitches in the system of the world",
-            "zh-CN": "我将化作这世界系统中的一处故障乱码",
+            "zh-CN": "我会变成这世界系统里的故障",
+            "segments": [
+              {
+                "text": "I'll be glitches in the system of the world",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'll be glitches in the system of the world"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "...screen glow, heartbeats blow...",
+            "zh-CN": "......在屏幕的光里醒来 心跳炸响......",
+            "segments": [
+              {
+                "text": "...screen glow, heartbeats blow...",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "...screen glow, heartbeats blow..."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "Wake with screen glow, heartbeats blow",
+            "zh-CN": "在屏幕的光里醒来 心跳炸响",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Wake with screen glow, heartbeats blow",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Wake with screen glow, heartbeats blow"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "Crawling through the noise already know",
+            "zh-CN": "在早就听腻的噪音里爬行",
+            "segments": [
+              {
+                "text": "Crawling through the noise already know",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Crawling through the noise already know"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "Plastic dreams are in pixel streams",
+            "zh-CN": "塑料做的梦 漂在像素流里",
+            "segments": [
+              {
+                "text": "Plastic dreams are in pixel streams",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Plastic dreams are in pixel streams"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "Internet Junk Junkie!",
+            "zh-CN": "网络垃圾瘾君子!",
+            "segments": [
+              {
+                "text": "Internet Junk Junkie!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Internet Junk Junkie!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "Laughing in chat, but bored in my code.",
+            "zh-CN": "在聊天里大笑、代码里却无聊。",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Laughing in chat, but bored in my code.",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Laughing in chat, but bored in my code."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "Show the emotion with the memes that I've never seen it",
+            "zh-CN": "用没见过的梗图表达情绪",
+            "segments": [
+              {
+                "text": "Show the emotion with the memes that I've never seen it",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Show the emotion with the memes that I've never seen it"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "By biting bytes, I lose my real taste",
+            "zh-CN": "啃着字节、丢了真正的味觉",
+            "segments": [
+              {
+                "text": "By biting bytes, I lose my real taste",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "By biting bytes, I lose my real taste"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "Chasing clout like it's oxygen right now!",
+            "zh-CN": "追热度像追氧气 就现在！",
+            "segments": [
+              {
+                "text": "Chasing clout like it's oxygen right now!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Chasing clout like it's oxygen right now!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "To be burst, To be blast",
+            "zh-CN": "想爆、想炸",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "To be burst, To be blast",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To be burst, To be blast"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "Living fast in a digital bygone",
+            "zh-CN": "在转眼成旧的数字世界里活得飞快",
+            "segments": [
+              {
+                "text": "Living fast in a digital bygone",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Living fast in a digital bygone"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "To be worst, To be vast",
+            "zh-CN": "想烂到底、想大到无边",
+            "segments": [
+              {
+                "text": "To be worst, To be vast",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To be worst, To be vast"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "Drifting deep in a broadband trance",
+            "zh-CN": "在宽带的恍惚里越漂越深",
+            "segments": [
+              {
+                "text": "Drifting deep in a broadband trance",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Drifting deep in a broadband trance"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "To be burst, To be blast",
+            "zh-CN": "想爆、想炸",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "To be burst, To be blast",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To be burst, To be blast"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "Signal strong, but the soul won't last",
+            "zh-CN": "信号满格、灵魂却撑不久",
+            "segments": [
+              {
+                "text": "Signal strong, but the soul won't last",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Signal strong, but the soul won't last"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "To be first, To be last",
+            "zh-CN": "想当第一、也想当最后",
+            "segments": [
+              {
+                "text": "To be first, To be last",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To be first, To be last"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "I'll be glitches in the system of the world",
+            "zh-CN": "我会变成这世界系统里的故障",
             "segments": [
               {
                 "text": "I'll be glitches in the system of the world",
@@ -641,10 +1048,321 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000035",
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "Well... Whaat's!? Why my battery dying again??",
+            "zh-CN": "那个......什——么！？ 手机怎么又快没电了？？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Well... Whaat's!? Why my battery dying again??",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Well... Whaat's!? Why my battery dying again??"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "Wake with screen glow, heartbeats blow",
+            "zh-CN": "在屏幕的光里醒来 心跳炸响",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Wake with screen glow, heartbeats blow",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Wake with screen glow, heartbeats blow"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "Crawling through the noise already know",
+            "zh-CN": "在早就听腻的噪音里爬行",
+            "segments": [
+              {
+                "text": "Crawling through the noise already know",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Crawling through the noise already know"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "Plastic dreams are in pixel streams",
+            "zh-CN": "塑料做的梦 漂在像素流里",
+            "segments": [
+              {
+                "text": "Plastic dreams are in pixel streams",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Plastic dreams are in pixel streams"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "Selling lies me in dopamine beams",
+            "zh-CN": "用多巴胺光束 向我兜售谎言",
+            "segments": [
+              {
+                "text": "Selling lies me in dopamine beams",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Selling lies me in dopamine beams"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "Notifications like sirens in night",
+            "zh-CN": "通知像夜里的警报",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Notifications like sirens in night",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Notifications like sirens in night"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "Dry eyes open but lost my sight",
+            "zh-CN": "干涩的眼睁着 却什么都看不见",
+            "segments": [
+              {
+                "text": "Dry eyes open but lost my sight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Dry eyes open but lost my sight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "Identity is \"@username\"",
+            "zh-CN": "身份就是「@username」",
+            "segments": [
+              {
+                "text": "Identity is \"@username\"",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Identity is \"@username\""
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "I'm wired tightly web of threads",
+            "zh-CN": "被丝线织的网紧紧缠住",
+            "segments": [
+              {
+                "text": "I'm wired tightly web of threads",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'm wired tightly web of threads"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "To be burst, To be blast",
+            "zh-CN": "想爆、想炸",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "To be burst, To be blast",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To be burst, To be blast"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
+            "order": 27,
+            "japanese": "Living fast in a digital bygone",
+            "zh-CN": "在转眼成旧的数字世界里活得飞快",
+            "segments": [
+              {
+                "text": "Living fast in a digital bygone",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Living fast in a digital bygone"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000029",
+            "order": 28,
+            "japanese": "To be worst, To be vast",
+            "zh-CN": "想烂到底、想大到无边",
+            "segments": [
+              {
+                "text": "To be worst, To be vast",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To be worst, To be vast"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000030",
+            "order": 29,
+            "japanese": "Drifting deep in a broadband trance",
+            "zh-CN": "在宽带的恍惚里越漂越深",
+            "segments": [
+              {
+                "text": "Drifting deep in a broadband trance",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Drifting deep in a broadband trance"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000031",
+            "order": 30,
+            "japanese": "To be burst, To be blast",
+            "zh-CN": "想爆、想炸",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "To be burst, To be blast",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To be burst, To be blast"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000032",
+            "order": 31,
+            "japanese": "Signal strong, but the soul won't last",
+            "zh-CN": "信号满格、灵魂却撑不久",
+            "segments": [
+              {
+                "text": "Signal strong, but the soul won't last",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Signal strong, but the soul won't last"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000033",
+            "order": 32,
+            "japanese": "To be first, To be last",
+            "zh-CN": "想当第一、也想当最后",
+            "segments": [
+              {
+                "text": "To be first, To be last",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "To be first, To be last"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000034",
+            "order": 33,
+            "japanese": "I'll be glitches in the system of the world",
+            "zh-CN": "我会变成这世界系统里的故障",
+            "segments": [
+              {
+                "text": "I'll be glitches in the system of the world",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'll be glitches in the system of the world"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000035",
             "order": 34,
             "japanese": "To be burst, To be blast",
-            "zh-CN": "轰然炸裂 彻底引爆",
+            "zh-CN": "想爆、想炸",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -666,12 +1384,21 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Internet Junk Junkie",
+          "revisionId": 1492074,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Internet_Junk_Junkie?oldid=1492074",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Internet Junk Junkie",
           "revisionId": 270357,
@@ -690,12 +1417,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Internet Junk Junkie",
-          "revisionId": 270357,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Internet_Junk_Junkie?oldid=270357",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1492074,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Internet_Junk_Junkie?oldid=1492074",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

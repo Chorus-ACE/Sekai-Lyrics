@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 415,
-  "revision": 4,
-  "updatedAt": "2026-10-15T13:44:59Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T13:56:04Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "Hey! そこのキミはラッキーボーイ",
-            "zh-CN": "Hey! 那边的你正是幸运男孩",
+            "zh-CN": "Hey! 那边的你 就是幸运男孩",
             "segments": [
               {
                 "text": "Hey! そこのキミはラッキーボーイ",
@@ -41,7 +42,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "Hey! そこのキミさラッキーガール",
-            "zh-CN": "Hey! 那边的你正是幸运女孩",
+            "zh-CN": "Hey! 那边的你啊 就是幸运女孩",
             "segments": [
               {
                 "text": "Hey! そこのキミさラッキーガール",
@@ -58,15 +59,22 @@
           {
             "id": "full-000003",
             "order": 2,
-            "japanese": "ほら Shakin' ほら Shakin'",
-            "zh-CN": "瞧 Shakin' 瞧 Shakin'",
+            "japanese": "Hey! なにかが起こるスペシャルナイト",
+            "zh-CN": "Hey! 有什么就要发生的特别之夜",
             "segments": [
               {
-                "text": "ほら Shakin' ほら Shakin'",
+                "text": "Hey! なにかが起こるスペシャルナイト",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "ほら Shakin' ほら Shakin'"
+                    "text": "Hey! なにかが"
+                  },
+                  {
+                    "text": "起",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "こるスペシャルナイト"
                   }
                 ]
               }
@@ -76,15 +84,40 @@
           {
             "id": "full-000004",
             "order": 3,
-            "japanese": "Clap Your Hands Up とりあえず",
-            "zh-CN": "Clap Your Hands Up 总之",
+            "japanese": "踊らないか 全て脱ぎ捨てて",
+            "zh-CN": "来跳舞吧 把一切都甩掉",
             "segments": [
               {
-                "text": "Clap Your Hands Up とりあえず",
+                "text": "踊らないか 全て脱ぎ捨てて",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Clap Your Hands Up とりあえず"
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "らないか "
+                  },
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "て"
+                  },
+                  {
+                    "text": "脱",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てて"
                   }
                 ]
               }
@@ -94,8 +127,81 @@
           {
             "id": "full-000005",
             "order": 4,
+            "japanese": "Hey! そこのキミはどりーみんBoy",
+            "zh-CN": "Hey! 那边的你 做着梦的男孩",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Hey! そこのキミはどりーみんBoy",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! そこのキミはどりーみんBoy"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "Hey! そこのキミさどりーみんGirl",
+            "zh-CN": "Hey! 那边的你啊 做着梦的女孩",
+            "segments": [
+              {
+                "text": "Hey! そこのキミさどりーみんGirl",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! そこのキミさどりーみんGirl"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000007",
+            "order": 6,
+            "japanese": "ほらShakin' ほらShakin'",
+            "zh-CN": "来 摇起来 来 摇起来",
+            "segments": [
+              {
+                "text": "ほらShakin' ほらShakin'",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ほらShakin' ほらShakin'"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "Clap your hands upとりあえず",
+            "zh-CN": "拍起手来 先拍再说",
+            "segments": [
+              {
+                "text": "Clap your hands upとりあえず",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Clap your hands upとりあえず"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
             "japanese": "もうなんでもいいや",
-            "zh-CN": "怎样都无所谓啦",
+            "zh-CN": "管它怎样都好啦",
             "segments": [
               {
                 "text": "もうなんでもいいや",
@@ -110,17 +216,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
-            "japanese": "とにかく さぁ ぶっ飛んで",
-            "zh-CN": "总之 来吧 嗨翻全场吧",
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "とにかくさぁぶっ飛んで",
+            "zh-CN": "总之先飞起来吧",
             "segments": [
               {
-                "text": "とにかく さぁ ぶっ飛んで",
+                "text": "とにかくさぁぶっ飛んで",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "とにかく さぁ ぶっ"
+                    "text": "とにかくさぁぶっ"
                   },
                   {
                     "text": "飛",
@@ -135,10 +241,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000011",
+            "order": 10,
             "japanese": "なぜだか分からないけど",
-            "zh-CN": "虽说不知究竟为何",
+            "zh-CN": "虽然不知道为什么",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -161,13 +267,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
-            "japanese": "心が躍ってるんだ",
-            "zh-CN": "心中却在雀跃欢腾",
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "心が踊ってるんだ",
+            "zh-CN": "心却在跳舞",
             "segments": [
               {
-                "text": "心が躍ってるんだ",
+                "text": "心が踊ってるんだ",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -178,7 +284,7 @@
                     "text": "が"
                   },
                   {
-                    "text": "躍",
+                    "text": "踊",
                     "reading": "おど"
                   },
                   {
@@ -190,10 +296,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000013",
+            "order": 12,
             "japanese": "物語が動き出す ほんの一秒前の出来事",
-            "zh-CN": "故事正式启程前短短一秒发生的事",
+            "zh-CN": "故事就要转动起来 就在这前一秒",
             "segments": [
               {
                 "text": "物語が動き出す ほんの一秒前の出来事",
@@ -237,10 +343,946 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "誰にも言えない隠し事も",
+            "zh-CN": "对谁都说不出的秘密也好",
+            "segments": [
+              {
+                "text": "誰にも言えない隠し事も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "にも"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "えない"
+                  },
+                  {
+                    "text": "隠",
+                    "reading": "かく"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "ごと"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "連日流れるバッドニュースも",
+            "zh-CN": "天天播个不停的坏消息也好",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "連日流れるバッドニュースも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "連日流",
+                    "reading": "れんじつなが"
+                  },
+                  {
+                    "text": "れるバッドニュースも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "嫌いなアイツも苦手なあの子も",
+            "zh-CN": "讨厌的家伙也好 合不来的人也好",
+            "segments": [
+              {
+                "text": "嫌いなアイツも苦手なあの子も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "嫌",
+                    "reading": "きら"
+                  },
+                  {
+                    "text": "いなアイツも"
+                  },
+                  {
+                    "text": "苦手",
+                    "reading": "にがて"
+                  },
+                  {
+                    "text": "なあの"
+                  },
+                  {
+                    "text": "子",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "ロケットに乗せて星の彼方",
+            "zh-CN": "都装上火箭 送到星星那头",
+            "segments": [
+              {
+                "text": "ロケットに乗せて星の彼方",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ロケットに"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "せて"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "彼方",
+                    "reading": "かなた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "Hey! そこのキミはラッキーボーイ",
+            "zh-CN": "Hey! 那边的你 就是幸运男孩",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Hey! そこのキミはラッキーボーイ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! そこのキミはラッキーボーイ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "Hey! そこのキミさラッキーガール",
+            "zh-CN": "Hey! 那边的你啊 就是幸运女孩",
+            "segments": [
+              {
+                "text": "Hey! そこのキミさラッキーガール",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! そこのキミさラッキーガール"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "Hey! なにかが変わるスペシャルナイト",
+            "zh-CN": "Hey! 有什么就要改变的特别之夜",
+            "segments": [
+              {
+                "text": "Hey! なにかが変わるスペシャルナイト",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! なにかが"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わるスペシャルナイト"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "踊らないか 全て脱ぎ捨てて",
+            "zh-CN": "来跳舞吧 把一切都甩掉",
+            "segments": [
+              {
+                "text": "踊らないか 全て脱ぎ捨てて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "らないか "
+                  },
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "て"
+                  },
+                  {
+                    "text": "脱",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "Hey! そこのキミはどりーみんBoy",
+            "zh-CN": "Hey! 那边的你 做着梦的男孩",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Hey! そこのキミはどりーみんBoy",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! そこのキミはどりーみんBoy"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "Hey! そこのキミさどりーみんGirl",
+            "zh-CN": "Hey! 那边的你啊 做着梦的女孩",
+            "segments": [
+              {
+                "text": "Hey! そこのキミさどりーみんGirl",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! そこのキミさどりーみんGirl"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "ほらShakin' ほらShakin'",
+            "zh-CN": "来 摇起来 来 摇起来",
+            "segments": [
+              {
+                "text": "ほらShakin' ほらShakin'",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ほらShakin' ほらShakin'"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "Clap your hands upとりあえず",
+            "zh-CN": "拍起手来 先拍再说",
+            "segments": [
+              {
+                "text": "Clap your hands upとりあえず",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Clap your hands upとりあえず"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "もうなんでもいいや",
+            "zh-CN": "管它怎样都好啦",
+            "segments": [
+              {
+                "text": "もうなんでもいいや",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もうなんでもいいや"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "とにかくさぁぶっ飛んで",
+            "zh-CN": "总之先飞起来吧",
+            "segments": [
+              {
+                "text": "とにかくさぁぶっ飛んで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "とにかくさぁぶっ"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "んで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "ガミガミのパパも",
+            "zh-CN": "唠叨个没完的爸爸",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ガミガミのパパも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ガミガミのパパも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "イライライ〜ラのママも",
+            "zh-CN": "气气气～呼呼的妈妈",
+            "segments": [
+              {
+                "text": "イライライ〜ラのママも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "イライライ〜ラのママも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "大人ぶって見下してくるFriendsも！",
+            "zh-CN": "装大人 瞧不起我们的朋友们！",
+            "segments": [
+              {
+                "text": "大人ぶって見下してくるFriendsも！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大人",
+                    "reading": "おとな"
+                  },
+                  {
+                    "text": "ぶって"
+                  },
+                  {
+                    "text": "見下",
+                    "reading": "みくだ"
+                  },
+                  {
+                    "text": "してくるFriendsも！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "今日だけは今夜だけはもう",
+            "zh-CN": "就今天 就今晚 管它呢",
+            "segments": [
+              {
+                "text": "今日だけは今夜だけはもう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "だけは"
+                  },
+                  {
+                    "text": "今夜",
+                    "reading": "こんや"
+                  },
+                  {
+                    "text": "だけはもう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "ロケットに乗せて夢の彼方",
+            "zh-CN": "都装上火箭 送到梦的那头",
+            "segments": [
+              {
+                "text": "ロケットに乗せて夢の彼方",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ロケットに"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "せて"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "彼方",
+                    "reading": "かなた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "Hey! そこのキミはラッキーボーイ",
+            "zh-CN": "Hey! 那边的你 就是幸运男孩",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Hey! そこのキミはラッキーボーイ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! そこのキミはラッキーボーイ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "Hey! そこのキミさラッキーガール",
+            "zh-CN": "Hey! 那边的你啊 就是幸运女孩",
+            "segments": [
+              {
+                "text": "Hey! そこのキミさラッキーガール",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! そこのキミさラッキーガール"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "Hey! なにかが起こるスペシャルナイト",
+            "zh-CN": "Hey! 有什么就要发生的特别之夜",
+            "segments": [
+              {
+                "text": "Hey! なにかが起こるスペシャルナイト",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! なにかが"
+                  },
+                  {
+                    "text": "起",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "こるスペシャルナイト"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "踊らないか 全て脱ぎ捨てて",
+            "zh-CN": "来跳舞吧 把一切都甩掉",
+            "segments": [
+              {
+                "text": "踊らないか 全て脱ぎ捨てて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "らないか "
+                  },
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "て"
+                  },
+                  {
+                    "text": "脱",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "Hey! そこのキミはどりーみんBoy",
+            "zh-CN": "Hey! 那边的你 做着梦的男孩",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Hey! そこのキミはどりーみんBoy",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! そこのキミはどりーみんBoy"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "Hey! そこのキミさどりーみんGirl",
+            "zh-CN": "Hey! 那边的你啊 做着梦的女孩",
+            "segments": [
+              {
+                "text": "Hey! そこのキミさどりーみんGirl",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! そこのキミさどりーみんGirl"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "ほらShakin' ほらShakin'",
+            "zh-CN": "来 摇起来 来 摇起来",
+            "segments": [
+              {
+                "text": "ほらShakin' ほらShakin'",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ほらShakin' ほらShakin'"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "Clap your hands upとりあえず",
+            "zh-CN": "拍起手来 先拍再说",
+            "segments": [
+              {
+                "text": "Clap your hands upとりあえず",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Clap your hands upとりあえず"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "もうなんでもいいや",
+            "zh-CN": "管它怎样都好啦",
+            "segments": [
+              {
+                "text": "もうなんでもいいや",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もうなんでもいいや"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "とにかくさぁぶっ飛んで",
+            "zh-CN": "总之先飞起来吧",
+            "segments": [
+              {
+                "text": "とにかくさぁぶっ飛んで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "とにかくさぁぶっ"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "んで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "Hey! そこのキミはラッキーボーイ",
+            "zh-CN": "Hey! 那边的你 就是幸运男孩",
+            "segments": [
+              {
+                "text": "Hey! そこのキミはラッキーボーイ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! そこのキミはラッキーボーイ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "Hey! そこのキミさラッキーガール",
+            "zh-CN": "Hey! 那边的你啊 就是幸运女孩",
+            "segments": [
+              {
+                "text": "Hey! そこのキミさラッキーガール",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hey! そこのキミさラッキーガール"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "ほら Shakin' ほら Shakin'",
+            "zh-CN": "来 摇起来 来 摇起来",
+            "segments": [
+              {
+                "text": "ほら Shakin' ほら Shakin'",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ほら Shakin' ほら Shakin'"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "Clap Your Hands Up とりあえず",
+            "zh-CN": "拍起手来 先拍再说",
+            "segments": [
+              {
+                "text": "Clap Your Hands Up とりあえず",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Clap Your Hands Up とりあえず"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "もうなんでもいいや",
+            "zh-CN": "管它怎样都好啦",
+            "segments": [
+              {
+                "text": "もうなんでもいいや",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もうなんでもいいや"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "とにかく さぁ ぶっ飛んで",
+            "zh-CN": "总之先飞起来吧",
+            "segments": [
+              {
+                "text": "とにかく さぁ ぶっ飛んで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "とにかく さぁ ぶっ"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "んで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "なぜだか分からないけど",
+            "zh-CN": "虽然不知道为什么",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "なぜだか分からないけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なぜだか"
+                  },
+                  {
+                    "text": "分",
+                    "reading": "わ"
+                  },
+                  {
+                    "text": "からないけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "心が躍ってるんだ",
+            "zh-CN": "心却在跳舞",
+            "segments": [
+              {
+                "text": "心が躍ってるんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "躍",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "ってるんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "物語が動き出す ほんの一秒前の出来事",
+            "zh-CN": "故事就要转动起来 就在这前一秒",
+            "segments": [
+              {
+                "text": "物語が動き出す ほんの一秒前の出来事",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "物語",
+                    "reading": "ものがたり"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "動",
+                    "reading": "うご"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "す ほんの"
+                  },
+                  {
+                    "text": "一秒前",
+                    "reading": "いちびょうまえ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "出来事",
+                    "reading": "できごと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
             "order": 9,
             "japanese": "誰にも言えない隠し事も",
-            "zh-CN": "对谁都无法言说的秘密也好",
+            "zh-CN": "对谁都说不出的秘密也好",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -281,10 +1323,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
+            "id": "game-000011",
             "order": 10,
             "japanese": "連日流れるバッドニュースも",
-            "zh-CN": "连日播报的坏消息也罢",
+            "zh-CN": "天天播个不停的坏消息也好",
             "segments": [
               {
                 "text": "連日流れるバッドニュースも",
@@ -303,10 +1345,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
+            "id": "game-000012",
             "order": 11,
             "japanese": "嫌いなアイツも 苦手なあの子も",
-            "zh-CN": "讨厌的那个家伙 难以应付的那个孩子",
+            "zh-CN": "讨厌的家伙也好 合不来的人也好",
             "segments": [
               {
                 "text": "嫌いなアイツも 苦手なあの子も",
@@ -339,10 +1381,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
+            "id": "game-000013",
             "order": 12,
             "japanese": "ロケットに乗せて星の彼方",
-            "zh-CN": "统统装进火箭发射到群星彼岸",
+            "zh-CN": "都装上火箭 送到星星那头",
             "segments": [
               {
                 "text": "ロケットに乗せて星の彼方",
@@ -375,10 +1417,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
+            "id": "game-000014",
             "order": 13,
             "japanese": "Hey! そこのキミはラッキーボーイ",
-            "zh-CN": "Hey! 那边的你正是幸运男孩",
+            "zh-CN": "Hey! 那边的你 就是幸运男孩",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -394,10 +1436,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
+            "id": "game-000015",
             "order": 14,
             "japanese": "Hey! そこのキミさラッキーガール",
-            "zh-CN": "Hey! 那边的你正是幸运女孩",
+            "zh-CN": "Hey! 那边的你啊 就是幸运女孩",
             "segments": [
               {
                 "text": "Hey! そこのキミさラッキーガール",
@@ -412,10 +1454,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
+            "id": "game-000016",
             "order": 15,
             "japanese": "Hey! なにかが変わるスペシャルナイト",
-            "zh-CN": "Hey! 一切都将改变的特别之夜",
+            "zh-CN": "Hey! 有什么就要改变的特别之夜",
             "segments": [
               {
                 "text": "Hey! なにかが変わるスペシャルナイト",
@@ -437,10 +1479,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
+            "id": "game-000017",
             "order": 16,
             "japanese": "踊らないか 全て脱ぎ捨てて",
-            "zh-CN": "要不要跳支舞 抛开一切束缚",
+            "zh-CN": "来跳舞吧 把一切都甩掉",
             "segments": [
               {
                 "text": "踊らないか 全て脱ぎ捨てて",
@@ -480,10 +1522,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
+            "id": "game-000018",
             "order": 17,
             "japanese": "Hey! そこのキミはどりーみんBoy",
-            "zh-CN": "Hey! 那边的你正是追梦的沉入梦境 Boy",
+            "zh-CN": "Hey! 那边的你 做着梦的男孩",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -499,10 +1541,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
+            "id": "game-000019",
             "order": 18,
             "japanese": "Hey! そこのキミさどりーみんGirl",
-            "zh-CN": "Hey! 那边的你正是追梦的沉入梦境 Girl",
+            "zh-CN": "Hey! 那边的你啊 做着梦的女孩",
             "segments": [
               {
                 "text": "Hey! そこのキミさどりーみんGirl",
@@ -517,10 +1559,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
+            "id": "game-000020",
             "order": 19,
             "japanese": "ほら Shakin' ほら Shakin'",
-            "zh-CN": "瞧 Shakin' 瞧 Shakin'",
+            "zh-CN": "来 摇起来 来 摇起来",
             "segments": [
               {
                 "text": "ほら Shakin' ほら Shakin'",
@@ -535,10 +1577,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
+            "id": "game-000021",
             "order": 20,
             "japanese": "Clap Your Hands Up とりあえず",
-            "zh-CN": "Clap Your Hands Up 总之",
+            "zh-CN": "拍起手来 先拍再说",
             "segments": [
               {
                 "text": "Clap Your Hands Up とりあえず",
@@ -553,10 +1595,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
+            "id": "game-000022",
             "order": 21,
             "japanese": "もうなんでもいいや",
-            "zh-CN": "怎样都无所谓啦",
+            "zh-CN": "管它怎样都好啦",
             "segments": [
               {
                 "text": "もうなんでもいいや",
@@ -571,10 +1613,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
+            "id": "game-000023",
             "order": 22,
             "japanese": "とにかく さぁ ぶっ飛んで",
-            "zh-CN": "总之 来吧 嗨翻全场吧",
+            "zh-CN": "总之先飞起来吧",
             "segments": [
               {
                 "text": "とにかく さぁ ぶっ飛んで",
@@ -608,6 +1650,24 @@
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "ラッキー☆オーブ (Lucky☆Orb)",
+          "revisionId": 1484829,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E2%98%86%E3%82%AA%E3%83%BC%E3%83%96_%28Lucky%E2%98%86Orb%29?oldid=1484829",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "ラッキー☆オーブ (Lucky☆Orb)",
+          "revisionId": 1484829,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E2%98%86%E3%82%AA%E3%83%BC%E3%83%96_%28Lucky%E2%98%86Orb%29?oldid=1484829",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Lucky☆Orb",
           "revisionId": 289133,
@@ -616,7 +1676,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Lucky☆Orb",
           "revisionId": 289133,
@@ -635,12 +1695,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Lucky☆Orb",
-          "revisionId": 289133,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Lucky%E2%98%86Orb?oldid=289133",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "ラッキー☆オーブ (Lucky☆Orb)",
+          "revisionId": 1484829,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E2%98%86%E3%82%AA%E3%83%BC%E3%83%96_%28Lucky%E2%98%86Orb%29?oldid=1484829",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

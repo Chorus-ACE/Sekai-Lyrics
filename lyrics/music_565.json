@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 565,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:56Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T14:13:57Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "自転車をこいであなたとの距離を詰めるのが大体の毎日",
-            "zh-CN": "踩着自行车缩短与你的距离 差不多便是我的日常",
+            "zh-CN": "差不多每一天 我都蹬着单车 一点点追近你",
             "segments": [
               {
                 "text": "自転車をこいであなたとの距離を詰めるのが大体の毎日",
@@ -70,7 +71,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "口遊む昔から聴いていた歌",
-            "zh-CN": "嘴里轻哼着自过去便一直在听的歌谣",
+            "zh-CN": "哼着从小听到大的歌",
             "segments": [
               {
                 "text": "口遊む昔から聴いていた歌",
@@ -109,19 +110,19 @@
           {
             "id": "full-000003",
             "order": 2,
-            "japanese": "恥ずかしがりの私はいつものように揺らしてるキーホルダー",
-            "zh-CN": "害羞腼腆的我一如既往地轻晃着钥匙扣",
+            "japanese": "恥かしがりの私はいつものように揺らしてるキーホルダー",
+            "zh-CN": "害羞的我 又像往常一样摇响钥匙扣",
             "segments": [
               {
-                "text": "恥ずかしがりの私はいつものように揺らしてるキーホルダー",
+                "text": "恥かしがりの私はいつものように揺らしてるキーホルダー",
                 "performerIds": [],
                 "ruby": [
                   {
                     "text": "恥",
-                    "reading": "は"
+                    "reading": "はず"
                   },
                   {
-                    "text": "ずかしがりの"
+                    "text": "かしがりの"
                   },
                   {
                     "text": "私",
@@ -146,7 +147,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "鈴の音で気づいてほしいよ",
-            "zh-CN": "多希望能借由清脆铃声被你注意到啊",
+            "zh-CN": "好想你听见铃声就察觉到啊",
             "segments": [
               {
                 "text": "鈴の音で気づいてほしいよ",
@@ -182,7 +183,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "いたずらっ子みたいな顔して無意識に近づいてこないで",
-            "zh-CN": "可别带着调皮恶作剧般的表情无意识地靠近我呀",
+            "zh-CN": "别像个淘气鬼似的 不经意就凑过来嘛",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -229,7 +230,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "不意打ちは少しだけ苦手みたいだから",
-            "zh-CN": "猝不及防的靠近我似乎有点招架不住呢",
+            "zh-CN": "突然袭击 我好像有点招架不住",
             "segments": [
               {
                 "text": "不意打ちは少しだけ苦手みたいだから",
@@ -264,19 +265,19 @@
           {
             "id": "full-000007",
             "order": 6,
-            "japanese": "恥ずかしがりの私がいつものように身に着けるキーホルダー",
-            "zh-CN": "害羞腼腆的我一如既往随身佩戴的钥匙扣",
+            "japanese": "恥かしがりの私がいつものように身に着けるキーホルダー",
+            "zh-CN": "害羞的我 一如往常把钥匙扣带在身上",
             "segments": [
               {
-                "text": "恥ずかしがりの私がいつものように身に着けるキーホルダー",
+                "text": "恥かしがりの私がいつものように身に着けるキーホルダー",
                 "performerIds": [],
                 "ruby": [
                   {
                     "text": "恥",
-                    "reading": "は"
+                    "reading": "はず"
                   },
                   {
-                    "text": "ずかしがりの"
+                    "text": "かしがりの"
                   },
                   {
                     "text": "私",
@@ -308,7 +309,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "いつか思い出してほしいな",
-            "zh-CN": "希望有朝一日你能回想起来呢",
+            "zh-CN": "希望你总有一天会想起来",
             "segments": [
               {
                 "text": "いつか思い出してほしいな",
@@ -340,7 +341,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "夏が終わる前に変わりたいよ",
-            "zh-CN": "好想在夏日结束前有所改变啊",
+            "zh-CN": "想在夏天结束前 变得不一样",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -384,7 +385,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "もう一歩踏み出してみたいんだ",
-            "zh-CN": "想要尝试再向前迈出一步",
+            "zh-CN": "想再往前迈一步",
             "segments": [
               {
                 "text": "もう一歩踏み出してみたいんだ",
@@ -416,7 +417,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "夏が終わる前に少しだけ",
-            "zh-CN": "在夏日结束之前 哪怕片刻也好",
+            "zh-CN": "在夏天结束前 一点点就好",
             "segments": [
               {
                 "text": "夏が終わる前に少しだけ",
@@ -459,7 +460,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "私に時間をください",
-            "zh-CN": "请分给我一点点时间吧",
+            "zh-CN": "请给我一些时间",
             "segments": [
               {
                 "text": "私に時間をください",
@@ -488,7 +489,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "きっと過ごした日々は透明で",
-            "zh-CN": "共同度过的时光一定透明无暇",
+            "zh-CN": "一起度过的日子一定是透明的",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -528,7 +529,7 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "あっという間の儚い思い出になる",
-            "zh-CN": "转瞬间化作虚幻唯美的回忆",
+            "zh-CN": "转眼就会成为易逝的回忆",
             "segments": [
               {
                 "text": "あっという間の儚い思い出になる",
@@ -574,7 +575,7 @@
             "id": "full-000015",
             "order": 14,
             "japanese": "すっ飛ばして駆けてく風と共に",
-            "zh-CN": "伴随着一掠而过的清风",
+            "zh-CN": "和飞驰而过的风一起",
             "segments": [
               {
                 "text": "すっ飛ばして駆けてく風と共に",
@@ -620,7 +621,7 @@
             "id": "full-000016",
             "order": 15,
             "japanese": "あなたの隣で思い出になる",
-            "zh-CN": "在你的身旁化作永恒的回忆",
+            "zh-CN": "在你身边成为回忆",
             "segments": [
               {
                 "text": "あなたの隣で思い出になる",
@@ -658,8 +659,419 @@
           {
             "id": "full-000017",
             "order": 16,
+            "japanese": "顔を合わせて退屈な想いをさせてしまってごめんね",
+            "zh-CN": "面对面时 总让你觉得无聊 对不起呀",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "顔を合わせて退屈な想いをさせてしまってごめんね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "顔",
+                    "reading": "かお"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "わせて"
+                  },
+                  {
+                    "text": "退屈",
+                    "reading": "たいくつ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いをさせてしまってごめんね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "おしゃべりが少しだけ苦手みたいだから",
+            "zh-CN": "因为我好像不太会聊天",
+            "segments": [
+              {
+                "text": "おしゃべりが少しだけ苦手みたいだから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "おしゃべりが"
+                  },
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "しだけ"
+                  },
+                  {
+                    "text": "苦手",
+                    "reading": "にがて"
+                  },
+                  {
+                    "text": "みたいだから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "泣き虫でなんか面倒な想いをさせてしまってごめんね",
+            "zh-CN": "我是个爱哭鬼 让你费心 对不起呀",
+            "segments": [
+              {
+                "text": "泣き虫でなんか面倒な想いをさせてしまってごめんね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "虫",
+                    "reading": "むし"
+                  },
+                  {
+                    "text": "でなんか"
+                  },
+                  {
+                    "text": "面倒",
+                    "reading": "めんどう"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いをさせてしまってごめんね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "小さい頃からのシーケンス",
+            "zh-CN": "从小就是这个老样子",
+            "segments": [
+              {
+                "text": "小さい頃からのシーケンス",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "小",
+                    "reading": "ちい"
+                  },
+                  {
+                    "text": "さい"
+                  },
+                  {
+                    "text": "頃",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "からのシーケンス"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "いつか大人になって",
+            "zh-CN": "在我们长大以后",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "いつか大人になって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつか"
+                  },
+                  {
+                    "text": "大人",
+                    "reading": "おとな"
+                  },
+                  {
+                    "text": "になって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "お互いを通り過ぎるスピード",
+            "zh-CN": "彼此擦肩而过的速度",
+            "segments": [
+              {
+                "text": "お互いを通り過ぎるスピード",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "互",
+                    "reading": "たが"
+                  },
+                  {
+                    "text": "いを"
+                  },
+                  {
+                    "text": "通",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "過",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ぎるスピード"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "早くなってゆく前に",
+            "zh-CN": "越变越快之前",
+            "segments": [
+              {
+                "text": "早くなってゆく前に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "早",
+                    "reading": "はや"
+                  },
+                  {
+                    "text": "くなってゆく"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "私に時間をください",
+            "zh-CN": "请给我一些时间",
+            "segments": [
+              {
+                "text": "私に時間をください",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "時間",
+                    "reading": "じかん"
+                  },
+                  {
+                    "text": "をください"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "ずっと育てたこの想いは透明",
+            "zh-CN": "一直悄悄养大的这份心意 是透明的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ずっと育てたこの想いは透明",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ずっと"
+                  },
+                  {
+                    "text": "育",
+                    "reading": "そだ"
+                  },
+                  {
+                    "text": "てたこの"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いは"
+                  },
+                  {
+                    "text": "透明",
+                    "reading": "とうめい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "あぁ、どうしてもっと早く言えなかった",
+            "zh-CN": "啊啊、为什么没能早点说出口",
+            "segments": [
+              {
+                "text": "あぁ、どうしてもっと早く言えなかった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あぁ、どうしてもっと"
+                  },
+                  {
+                    "text": "早",
+                    "reading": "はや"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "えなかった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "ずっと昔のかけがえない言葉は",
+            "zh-CN": "很久以前那些无可替代的话",
+            "segments": [
+              {
+                "text": "ずっと昔のかけがえない言葉は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ずっと"
+                  },
+                  {
+                    "text": "昔",
+                    "reading": "むかし"
+                  },
+                  {
+                    "text": "のかけがえない"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "あなたの瞳と思い出になる",
+            "zh-CN": "会和你的眼眸一起成为回忆",
+            "segments": [
+              {
+                "text": "あなたの瞳と思い出になる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あなたの"
+                  },
+                  {
+                    "text": "瞳",
+                    "reading": "ひとみ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "になる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
             "japanese": "自転車をこいであなたとの距離を詰めるのが大体の毎日",
-            "zh-CN": "踩着自行车缩短与你的距离 差不多便是我的日常",
+            "zh-CN": "差不多每一天 我都蹬着单车 一点点追近你",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -704,10 +1116,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000030",
+            "order": 29,
             "japanese": "口遊む昔から聴いていた歌",
-            "zh-CN": "嘴里轻哼着自过去便一直在听的歌谣",
+            "zh-CN": "哼着从小听到大的歌",
             "segments": [
               {
                 "text": "口遊む昔から聴いていた歌",
@@ -744,10 +1156,177 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "恥かしがりの私はいつものように揺らしてるキーホルダー",
+            "zh-CN": "害羞的我 又像往常一样摇响钥匙扣",
+            "segments": [
+              {
+                "text": "恥かしがりの私はいつものように揺らしてるキーホルダー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "恥",
+                    "reading": "はず"
+                  },
+                  {
+                    "text": "かしがりの"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "はいつものように"
+                  },
+                  {
+                    "text": "揺",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "らしてるキーホルダー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "鈴の音で気づいてほしいな…",
+            "zh-CN": "好想你听见铃声就察觉到啊......",
+            "segments": [
+              {
+                "text": "鈴の音で気づいてほしいな…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "鈴",
+                    "reading": "すず"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "音",
+                    "reading": "おと"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "づいてほしいな…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "自転車をこいであなたとの距離を詰めるのが大体の毎日",
+            "zh-CN": "差不多每一天 我都蹬着单车 一点点追近你",
+            "segments": [
+              {
+                "text": "自転車をこいであなたとの距離を詰めるのが大体の毎日",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "自転車",
+                    "reading": "じてんしゃ"
+                  },
+                  {
+                    "text": "をこいであなたとの"
+                  },
+                  {
+                    "text": "距離",
+                    "reading": "きょり"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "詰",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "めるのが"
+                  },
+                  {
+                    "text": "大体",
+                    "reading": "だいたい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "毎日",
+                    "reading": "まいにち"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "口遊む昔から聴いていた歌",
+            "zh-CN": "哼着从小听到大的歌",
+            "segments": [
+              {
+                "text": "口遊む昔から聴いていた歌",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "口遊",
+                    "reading": "くちずさ"
+                  },
+                  {
+                    "text": "む"
+                  },
+                  {
+                    "text": "昔",
+                    "reading": "むかし"
+                  },
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "聴",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "いていた"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
             "japanese": "恥ずかしがりの私はいつものように揺らしてるキーホルダー",
-            "zh-CN": "害羞腼腆的我一如既往地轻晃着钥匙扣",
+            "zh-CN": "害羞的我 又像往常一样摇响钥匙扣",
             "segments": [
               {
                 "text": "恥ずかしがりの私はいつものように揺らしてるキーホルダー",
@@ -780,10 +1359,647 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "鈴の音で気づいてほしいよ",
+            "zh-CN": "好想你听见铃声就察觉到啊",
+            "segments": [
+              {
+                "text": "鈴の音で気づいてほしいよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "鈴",
+                    "reading": "すず"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "音",
+                    "reading": "おと"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "づいてほしいよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "いたずらっ子みたいな顔して無意識に近づいてこないで",
+            "zh-CN": "别像个淘气鬼似的 不经意就凑过来嘛",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "いたずらっ子みたいな顔して無意識に近づいてこないで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いたずらっ"
+                  },
+                  {
+                    "text": "子",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "みたいな"
+                  },
+                  {
+                    "text": "顔",
+                    "reading": "かお"
+                  },
+                  {
+                    "text": "して"
+                  },
+                  {
+                    "text": "無意識",
+                    "reading": "むいしき"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "近",
+                    "reading": "ちか"
+                  },
+                  {
+                    "text": "づいてこないで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "不意打ちは少しだけ苦手みたいだから",
+            "zh-CN": "突然袭击 我好像有点招架不住",
+            "segments": [
+              {
+                "text": "不意打ちは少しだけ苦手みたいだから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "不意打",
+                    "reading": "ふいう"
+                  },
+                  {
+                    "text": "ちは"
+                  },
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "しだけ"
+                  },
+                  {
+                    "text": "苦手",
+                    "reading": "にがて"
+                  },
+                  {
+                    "text": "みたいだから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "恥ずかしがりの私がいつものように身に着けるキーホルダー",
+            "zh-CN": "害羞的我 一如往常把钥匙扣带在身上",
+            "segments": [
+              {
+                "text": "恥ずかしがりの私がいつものように身に着けるキーホルダー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "恥",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "ずかしがりの"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "がいつものように"
+                  },
+                  {
+                    "text": "身",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "着",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "けるキーホルダー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "いつか思い出してほしいな",
+            "zh-CN": "希望你总有一天会想起来",
+            "segments": [
+              {
+                "text": "いつか思い出してほしいな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつか"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "してほしいな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "夏が終わる前に変わりたいよ",
+            "zh-CN": "想在夏天结束前 变得不一样",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "夏が終わる前に変わりたいよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "夏",
+                    "reading": "なつ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わる"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わりたいよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "もう一歩踏み出してみたいんだ",
+            "zh-CN": "想再往前迈一步",
+            "segments": [
+              {
+                "text": "もう一歩踏み出してみたいんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "一歩踏",
+                    "reading": "いっぽふ"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "してみたいんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "夏が終わる前に少しだけ",
+            "zh-CN": "在夏天结束前 一点点就好",
+            "segments": [
+              {
+                "text": "夏が終わる前に少しだけ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "夏",
+                    "reading": "なつ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わる"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "しだけ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "私に時間をください",
+            "zh-CN": "请给我一些时间",
+            "segments": [
+              {
+                "text": "私に時間をください",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "時間",
+                    "reading": "じかん"
+                  },
+                  {
+                    "text": "をください"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "きっと過ごした日々は透明で",
+            "zh-CN": "一起度过的日子一定是透明的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "きっと過ごした日々は透明で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きっと"
+                  },
+                  {
+                    "text": "過",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ごした"
+                  },
+                  {
+                    "text": "日々",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "透明",
+                    "reading": "とうめい"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "あっという間の儚い思い出になる",
+            "zh-CN": "转眼就会成为易逝的回忆",
+            "segments": [
+              {
+                "text": "あっという間の儚い思い出になる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あっという"
+                  },
+                  {
+                    "text": "間",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "儚",
+                    "reading": "はかな"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "になる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "すっ飛ばして駆けてく風と共に",
+            "zh-CN": "和飞驰而过的风一起",
+            "segments": [
+              {
+                "text": "すっ飛ばして駆けてく風と共に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "すっ"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ばして"
+                  },
+                  {
+                    "text": "駆",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "けてく"
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "共",
+                    "reading": "とも"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "あなたの隣で思い出になる",
+            "zh-CN": "在你身边成为回忆",
+            "segments": [
+              {
+                "text": "あなたの隣で思い出になる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あなたの"
+                  },
+                  {
+                    "text": "隣",
+                    "reading": "となり"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "になる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "自転車をこいであなたとの距離を詰めるのが大体の毎日",
+            "zh-CN": "差不多每一天 我都蹬着单车 一点点追近你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "自転車をこいであなたとの距離を詰めるのが大体の毎日",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "自転車",
+                    "reading": "じてんしゃ"
+                  },
+                  {
+                    "text": "をこいであなたとの"
+                  },
+                  {
+                    "text": "距離",
+                    "reading": "きょり"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "詰",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "めるのが"
+                  },
+                  {
+                    "text": "大体",
+                    "reading": "だいたい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "毎日",
+                    "reading": "まいにち"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "口遊む昔から聴いていた歌",
+            "zh-CN": "哼着从小听到大的歌",
+            "segments": [
+              {
+                "text": "口遊む昔から聴いていた歌",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "口遊",
+                    "reading": "くちずさ"
+                  },
+                  {
+                    "text": "む"
+                  },
+                  {
+                    "text": "昔",
+                    "reading": "むかし"
+                  },
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "聴",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "いていた"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "恥ずかしがりの私はいつものように揺らしてるキーホルダー",
+            "zh-CN": "害羞的我 又像往常一样摇响钥匙扣",
+            "segments": [
+              {
+                "text": "恥ずかしがりの私はいつものように揺らしてるキーホルダー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "恥",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "ずかしがりの"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "はいつものように"
+                  },
+                  {
+                    "text": "揺",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "らしてるキーホルダー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
             "order": 19,
             "japanese": "鈴の音で気づいてほしいな…",
-            "zh-CN": "多希望能借由清脆铃声被你注意到呢……",
+            "zh-CN": "好想你听见铃声就察觉到啊......",
             "segments": [
               {
                 "text": "鈴の音で気づいてほしいな…",
@@ -822,12 +2038,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "夏に透明 (Natsu ni Toumei)",
+          "revisionId": 1458683,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%A4%8F%E3%81%AB%E9%80%8F%E6%98%8E_%28Natsu_ni_Toumei%29?oldid=1458683",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "夏に透明 (Natsu ni Toumei)",
+          "revisionId": 1458683,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%A4%8F%E3%81%AB%E9%80%8F%E6%98%8E_%28Natsu_ni_Toumei%29?oldid=1458683",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Natsu ni Toumei",
           "revisionId": 289194,
@@ -836,7 +2070,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Natsu ni Toumei",
           "revisionId": 289194,
@@ -855,12 +2089,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Natsu ni Toumei",
-          "revisionId": 289194,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Natsu_ni_Toumei?oldid=289194",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "夏に透明 (Natsu ni Toumei)",
+          "revisionId": 1458683,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%A4%8F%E3%81%AB%E9%80%8F%E6%98%8E_%28Natsu_ni_Toumei%29?oldid=1458683",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

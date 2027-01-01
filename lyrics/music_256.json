@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 256,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:13Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T13:34:32Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "半径85センチが　この手の届く距離",
-            "zh-CN": "半径85公分是 这双手能够触及的距离",
+            "zh-CN": "半径85厘米 是这双手够得到的距离",
             "segments": [
               {
                 "text": "半径85センチが　この手の届く距離",
@@ -63,7 +64,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "今から振り回しますので　離れていてください",
-            "zh-CN": "从现在开始我要挥臂旋转了 请稍微离我远一点",
+            "zh-CN": "接下来要抡起双臂了 请离得远一些",
             "segments": [
               {
                 "text": "今から振り回しますので　離れていてください",
@@ -105,12 +106,12 @@
           {
             "id": "full-000003",
             "order": 2,
-            "japanese": "ただ回る事が楽しかった",
-            "zh-CN": "曾经觉得仅仅是旋转就很快乐",
+            "japanese": "ただ回る事が楽しかった　このままでいたかった",
+            "zh-CN": "光是旋转便满心欢喜 真想一直这样下去",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "ただ回る事が楽しかった",
+                "text": "ただ回る事が楽しかった　このままでいたかった",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -135,7 +136,7 @@
                     "reading": "たの"
                   },
                   {
-                    "text": "しかった"
+                    "text": "しかった　このままでいたかった"
                   }
                 ]
               }
@@ -145,29 +146,11 @@
           {
             "id": "full-000004",
             "order": 3,
-            "japanese": "このままでいたかった",
-            "zh-CN": "曾想一直保持那个模样",
+            "japanese": "ただ回る事を続けていたら　止まり方を忘れていた",
+            "zh-CN": "就这样一圈圈转下去 早已忘了如何停下",
             "segments": [
               {
-                "text": "このままでいたかった",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "このままでいたかった"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000005",
-            "order": 4,
-            "japanese": "ただ回る事を続けていたら",
-            "zh-CN": "只要一直持续不停地旋转下去",
-            "segments": [
-              {
-                "text": "ただ回る事を続けていたら",
+                "text": "ただ回る事を続けていたら　止まり方を忘れていた",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -192,23 +175,8 @@
                     "reading": "つづ"
                   },
                   {
-                    "text": "けていたら"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000006",
-            "order": 5,
-            "japanese": "止まり方を忘れていた",
-            "zh-CN": "便逐渐忘记了停下来的方法",
-            "segments": [
-              {
-                "text": "止まり方を忘れていた",
-                "performerIds": [],
-                "ruby": [
+                    "text": "けていたら　"
+                  },
                   {
                     "text": "止",
                     "reading": "と"
@@ -236,14 +204,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
-            "japanese": "周りの仲間達が",
-            "zh-CN": "看着身旁的伙伴们",
-            "stanzaBreakBefore": true,
+            "id": "full-000005",
+            "order": 4,
+            "japanese": "周りの仲間達が　自分より上手く回れるのを",
+            "zh-CN": "眼看身边的伙伴们 转得都比自己漂亮",
             "segments": [
               {
-                "text": "周りの仲間達が",
+                "text": "周りの仲間達が　自分より上手く回れるのを",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -258,23 +225,8 @@
                     "reading": "なかまたち"
                   },
                   {
-                    "text": "が"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000008",
-            "order": 7,
-            "japanese": "自分より上手く回れるのを",
-            "zh-CN": "转得比自己更加出色漂亮",
-            "segments": [
-              {
-                "text": "自分より上手く回れるのを",
-                "performerIds": [],
-                "ruby": [
+                    "text": "が　"
+                  },
                   {
                     "text": "自分",
                     "reading": "じぶん"
@@ -284,7 +236,7 @@
                   },
                   {
                     "text": "上手",
-                    "reading": "るうま"
+                    "reading": "うま"
                   },
                   {
                     "text": "く"
@@ -302,13 +254,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
-            "japanese": "仕方ないと一言",
-            "zh-CN": "只是轻叹一句无可奈何",
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "仕方ないと一言　つぶやいて諦めたフリをしていた",
+            "zh-CN": "丢下一句「没办法啊」 假装自己已经死心",
             "segments": [
               {
-                "text": "仕方ないと一言",
+                "text": "仕方ないと一言　つぶやいて諦めたフリをしていた",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -321,24 +273,9 @@
                   {
                     "text": "一言",
                     "reading": "ひとこと"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000010",
-            "order": 9,
-            "japanese": "つぶやいて諦めたフリをしていた",
-            "zh-CN": "自顾自低声呢喃装作放弃的模样",
-            "segments": [
-              {
-                "text": "つぶやいて諦めたフリをしていた",
-                "performerIds": [],
-                "ruby": [
+                  },
                   {
-                    "text": "つぶやいて"
+                    "text": "　つぶやいて"
                   },
                   {
                     "text": "諦",
@@ -353,10 +290,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "半径250センチは　この手の届く距離",
-            "zh-CN": "半径250公分是 这双手能够触及的距离",
+            "zh-CN": "半径250厘米 也是这双手够得到的距离",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -394,10 +331,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000008",
+            "order": 7,
             "japanese": "今から動き回りますので　離れていてください",
-            "zh-CN": "从现在开始我要到处旋转移动了 请稍微离我远一点",
+            "zh-CN": "接下来要四处转动了 请离得远一些",
             "segments": [
               {
                 "text": "今から動き回りますので　離れていてください",
@@ -437,10 +374,291 @@
             "trailingPerformerIds": []
           },
           {
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "から回る事も楽しかった　このままでいたかった",
+            "zh-CN": "就算空转也满心欢喜 真想一直这样下去",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "から回る事も楽しかった　このままでいたかった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しかった　このままでいたかった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "から回る事を続けていたら　報われると信じていた",
+            "zh-CN": "就这样一圈圈空转着 相信终会有所回报",
+            "segments": [
+              {
+                "text": "から回る事を続けていたら　報われると信じていた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けていたら　"
+                  },
+                  {
+                    "text": "報",
+                    "reading": "むく"
+                  },
+                  {
+                    "text": "われると"
+                  },
+                  {
+                    "text": "信",
+                    "reading": "しん"
+                  },
+                  {
+                    "text": "じていた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "周りの仲間達は　自分より高く回れるから",
+            "zh-CN": "只因身边的伙伴们 转得都比自己更高",
+            "segments": [
+              {
+                "text": "周りの仲間達は　自分より高く回れるから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "周",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "りの"
+                  },
+                  {
+                    "text": "仲間",
+                    "reading": "なかま"
+                  },
+                  {
+                    "text": "達",
+                    "reading": "たち"
+                  },
+                  {
+                    "text": "は　"
+                  },
+                  {
+                    "text": "自分",
+                    "reading": "じぶん"
+                  },
+                  {
+                    "text": "より"
+                  },
+                  {
+                    "text": "高",
+                    "reading": "たか"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "れるから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "下から眺めるのは　首が痛いと拗ねたフリをしていた",
+            "zh-CN": "便说仰得脖子好疼 假装自己闹了别扭",
+            "segments": [
+              {
+                "text": "下から眺めるのは　首が痛いと拗ねたフリをしていた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "下",
+                    "reading": "した"
+                  },
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "眺",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "めるのは　"
+                  },
+                  {
+                    "text": "首",
+                    "reading": "くび"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "痛",
+                    "reading": "いた"
+                  },
+                  {
+                    "text": "いと"
+                  },
+                  {
+                    "text": "拗",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ねたフリをしていた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
             "id": "full-000013",
             "order": 12,
+            "japanese": "半径5200センチは　この手の届く距離",
+            "zh-CN": "半径5200厘米 也是这双手够得到的距离",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "半径5200センチは　この手の届く距離",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "半径",
+                    "reading": "はんけい"
+                  },
+                  {
+                    "text": "5200センチは　この"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "距離",
+                    "reading": "きょり"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "今から飛び回りますので　離れていてください",
+            "zh-CN": "接下来要腾空飞旋了 请离得远一些",
+            "segments": [
+              {
+                "text": "今から飛び回りますので　離れていてください",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "び"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "りますので　"
+                  },
+                  {
+                    "text": "離",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "れていてください"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
             "japanese": "どうでしょう？　昔の自分が見たら褒めてくれるかな",
-            "zh-CN": "感觉如何呢？ 过去的自己若是看见了会夸奖我吗",
+            "zh-CN": "如何呢？ 若从前的自己看见 会不会夸上一句",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -484,10 +702,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "目が回り軸もぶれてるけど",
-            "zh-CN": "虽说头晕目眩轴心也早已偏离晃动",
+            "zh-CN": "虽然已经头晕眼花 连轴心也摇摇晃晃",
             "segments": [
               {
                 "text": "目が回り軸もぶれてるけど",
@@ -520,14 +738,14 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
-            "japanese": "23.4度傾いて眺めた街並みは",
-            "zh-CN": "倾斜着23.4度所眺望到的街景",
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "23.4度傾いて眺めた町並みは",
+            "zh-CN": "倾斜着23.4度 望见的那片街景",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "23.4度傾いて眺めた街並みは",
+                "text": "23.4度傾いて眺めた町並みは",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -552,12 +770,8 @@
                     "text": "めた"
                   },
                   {
-                    "text": "街",
-                    "reading": "まち"
-                  },
-                  {
-                    "text": "並",
-                    "reading": "な"
+                    "text": "町並",
+                    "reading": "まちな"
                   },
                   {
                     "text": "みは"
@@ -568,10 +782,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000018",
+            "order": 17,
             "japanese": "いつの間にか見た事のない色に染まっていた",
-            "zh-CN": "不知不觉间早已染上了未曾见过的色彩",
+            "zh-CN": "不知不觉间已染上 从未见过的颜色",
             "segments": [
               {
                 "text": "いつの間にか見た事のない色に染まっていた",
@@ -621,10 +835,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000019",
+            "order": 18,
             "japanese": "半径6300キロは　この手の届く距離",
-            "zh-CN": "半径6300公里是 这双手能够触及的距离",
+            "zh-CN": "半径6300公里 也是这双手够得到的距离",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -662,10 +876,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000020",
+            "order": 19,
             "japanese": "今ならできる気がしますので　離れていてください",
-            "zh-CN": "感觉若是现在的自己定能做得到 请稍微离我远一点",
+            "zh-CN": "总觉得如今能做到了 请离得远一些",
             "segments": [
               {
                 "text": "今ならできる気がしますので　離れていてください",
@@ -698,10 +912,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000021",
+            "order": 20,
             "japanese": "半径85センチが　この手の届く距離",
-            "zh-CN": "半径85公分是 这双手能够触及的距离",
+            "zh-CN": "半径85厘米 是这双手够得到的距离",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -739,10 +953,790 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "いつの日か回り疲れた時は　側にいてください",
+            "zh-CN": "若有一天转得累了 请留在我的身旁",
+            "segments": [
+              {
+                "text": "いつの日か回り疲れた時は　側にいてください",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつの"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "か"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "疲",
+                    "reading": "つか"
+                  },
+                  {
+                    "text": "れた"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "は　"
+                  },
+                  {
+                    "text": "側",
+                    "reading": "そば"
+                  },
+                  {
+                    "text": "にいてください"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "半径85センチが　この手の届く距離",
+            "zh-CN": "半径85厘米 是这双手够得到的距离",
+            "segments": [
+              {
+                "text": "半径85センチが　この手の届く距離",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "半径",
+                    "reading": "はんけい"
+                  },
+                  {
+                    "text": "85センチが　この"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "距離",
+                    "reading": "きょり"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "今から振り回しますので　離れていてください",
+            "zh-CN": "接下来要抡起双臂了 请离得远一些",
+            "segments": [
+              {
+                "text": "今から振り回しますので　離れていてください",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "振",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "しますので　"
+                  },
+                  {
+                    "text": "離",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "れていてください"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "ただ回る事が楽しかった",
+            "zh-CN": "光是旋转便满心欢喜",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ただ回る事が楽しかった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ただ"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しかった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "このままでいたかった",
+            "zh-CN": "真想一直这样下去",
+            "segments": [
+              {
+                "text": "このままでいたかった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "このままでいたかった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "ただ回る事を続けていたら",
+            "zh-CN": "就这样一圈圈转下去",
+            "segments": [
+              {
+                "text": "ただ回る事を続けていたら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ただ"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けていたら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "止まり方を忘れていた",
+            "zh-CN": "早已忘了如何停下",
+            "segments": [
+              {
+                "text": "止まり方を忘れていた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "まり"
+                  },
+                  {
+                    "text": "方",
+                    "reading": "かた"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れていた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "周りの仲間達が",
+            "zh-CN": "眼看身边的伙伴们",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "周りの仲間達が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "周",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "りの"
+                  },
+                  {
+                    "text": "仲間達",
+                    "reading": "なかまたち"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "自分より上手く回れるのを",
+            "zh-CN": "转得都比自己漂亮",
+            "segments": [
+              {
+                "text": "自分より上手く回れるのを",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "自分",
+                    "reading": "じぶん"
+                  },
+                  {
+                    "text": "より"
+                  },
+                  {
+                    "text": "上手",
+                    "reading": "うま"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "れるのを"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "仕方ないと一言",
+            "zh-CN": "丢下一句「没办法啊」",
+            "segments": [
+              {
+                "text": "仕方ないと一言",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "仕方",
+                    "reading": "しかた"
+                  },
+                  {
+                    "text": "ないと"
+                  },
+                  {
+                    "text": "一言",
+                    "reading": "ひとこと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "つぶやいて諦めたフリをしていた",
+            "zh-CN": "假装自己已经死心",
+            "segments": [
+              {
+                "text": "つぶやいて諦めたフリをしていた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "つぶやいて"
+                  },
+                  {
+                    "text": "諦",
+                    "reading": "あきら"
+                  },
+                  {
+                    "text": "めたフリをしていた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "半径250センチは　この手の届く距離",
+            "zh-CN": "半径250厘米 也是这双手够得到的距离",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "半径250センチは　この手の届く距離",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "半径",
+                    "reading": "はんけい"
+                  },
+                  {
+                    "text": "250センチは　この"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "距離",
+                    "reading": "きょり"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "今から動き回りますので　離れていてください",
+            "zh-CN": "接下来要四处转动了 请离得远一些",
+            "segments": [
+              {
+                "text": "今から動き回りますので　離れていてください",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "動",
+                    "reading": "うご"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "りますので　"
+                  },
+                  {
+                    "text": "離",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "れていてください"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "どうでしょう？　昔の自分が見たら褒めてくれるかな",
+            "zh-CN": "如何呢？ 若从前的自己看见 会不会夸上一句",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どうでしょう？　昔の自分が見たら褒めてくれるかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どうでしょう？　"
+                  },
+                  {
+                    "text": "昔",
+                    "reading": "むかし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "自分",
+                    "reading": "じぶん"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "たら"
+                  },
+                  {
+                    "text": "褒",
+                    "reading": "ほ"
+                  },
+                  {
+                    "text": "めてくれるかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "目が回り軸もぶれてるけど",
+            "zh-CN": "虽然已经头晕眼花 连轴心也摇摇晃晃",
+            "segments": [
+              {
+                "text": "目が回り軸もぶれてるけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "軸",
+                    "reading": "じく"
+                  },
+                  {
+                    "text": "もぶれてるけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "23.4度傾いて眺めた街並みは",
+            "zh-CN": "倾斜着23.4度 望见的那片街景",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "23.4度傾いて眺めた街並みは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "23.4"
+                  },
+                  {
+                    "text": "度",
+                    "reading": "ど"
+                  },
+                  {
+                    "text": "傾",
+                    "reading": "かたむ"
+                  },
+                  {
+                    "text": "いて"
+                  },
+                  {
+                    "text": "眺",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "めた"
+                  },
+                  {
+                    "text": "街",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "並",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "みは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "いつの間にか見た事のない色に染まっていた",
+            "zh-CN": "不知不觉间已染上 从未见过的颜色",
+            "segments": [
+              {
+                "text": "いつの間にか見た事のない色に染まっていた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつの"
+                  },
+                  {
+                    "text": "間",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "にか"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "た"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "のない"
+                  },
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "染",
+                    "reading": "そ"
+                  },
+                  {
+                    "text": "まっていた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "半径6300キロは　この手の届く距離",
+            "zh-CN": "半径6300公里 也是这双手够得到的距离",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "半径6300キロは　この手の届く距離",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "半径",
+                    "reading": "はんけい"
+                  },
+                  {
+                    "text": "6300キロは　この"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "距離",
+                    "reading": "きょり"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "今ならできる気がしますので　離れていてください",
+            "zh-CN": "总觉得如今能做到了 请离得远一些",
+            "segments": [
+              {
+                "text": "今ならできる気がしますので　離れていてください",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "ならできる"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "がしますので　"
+                  },
+                  {
+                    "text": "離",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "れていてください"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "半径85センチが　この手の届く距離",
+            "zh-CN": "半径85厘米 是这双手够得到的距离",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "半径85センチが　この手の届く距離",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "半径",
+                    "reading": "はんけい"
+                  },
+                  {
+                    "text": "85センチが　この"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "距離",
+                    "reading": "きょり"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
             "order": 19,
             "japanese": "いつの日か回り疲れた時は　側にいてください",
-            "zh-CN": "倘若终有一天我转累了 届时还请陪伴在我身旁",
+            "zh-CN": "若有一天转得累了 请留在我的身旁",
             "segments": [
               {
                 "text": "いつの日か回り疲れた時は　側にいてください",
@@ -798,12 +1792,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "ダブルラリアット (Double Lariat)",
+          "revisionId": 1496577,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%83%A9%E3%83%AA%E3%82%A2%E3%83%83%E3%83%88_%28Double_Lariat%29?oldid=1496577",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "ダブルラリアット (Double Lariat)",
+          "revisionId": 1496577,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%83%A9%E3%83%AA%E3%82%A2%E3%83%83%E3%83%88_%28Double_Lariat%29?oldid=1496577",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Double Lariat",
           "revisionId": 288944,
@@ -812,7 +1824,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Double Lariat",
           "revisionId": 288944,
@@ -831,12 +1843,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Double Lariat",
-          "revisionId": 288944,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Double_Lariat?oldid=288944",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "ダブルラリアット (Double Lariat)",
+          "revisionId": 1496577,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%80%E3%83%96%E3%83%AB%E3%83%A9%E3%83%AA%E3%82%A2%E3%83%83%E3%83%88_%28Double_Lariat%29?oldid=1496577",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

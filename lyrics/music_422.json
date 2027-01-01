@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 422,
-  "revision": 3,
-  "updatedAt": "2026-08-23T11:21:58Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T13:56:55Z",
   "state": "complete",
   "renditions": [
     {
@@ -45,7 +45,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "また外れた今朝の晴れ予報",
-            "zh-CN": "今早的晴天预报又落空了",
+            "zh-CN": "今早的晴天预报 又没报准",
             "segments": [
               {
                 "text": "また外れた",
@@ -98,7 +98,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "汗をかいた見慣れた赤信号",
-            "zh-CN": "冒着汗水司空见惯的红灯",
+            "zh-CN": "出了一身汗 又是那盏看惯的红灯",
             "segments": [
               {
                 "text": "汗をかいた",
@@ -141,7 +141,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "冷たいのはわたしの右肩",
-            "zh-CN": "渐感冰凉的是我的右肩",
+            "zh-CN": "凉凉的 是我的右肩",
             "segments": [
               {
                 "text": "冷たいのは",
@@ -180,7 +180,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "まだ不慣れなあなたの⻩色い傘",
-            "zh-CN": "仍未习惯的你的黄色雨伞",
+            "zh-CN": "在你那把还用不惯的黄伞下",
             "segments": [
               {
                 "text": "まだ不慣れな",
@@ -211,14 +211,14 @@
                   },
                   {
                     "text": "⻩色",
-                    "reading": "き"
+                    "reading": "きいろ"
                   },
                   {
                     "text": "い"
                   },
                   {
                     "text": "傘",
-                    "reading": "ろいかさ"
+                    "reading": "かさ"
                   }
                 ]
               }
@@ -229,7 +229,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "いっせえので",
-            "zh-CN": "预备 齐步走",
+            "zh-CN": "预备——起",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -252,7 +252,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "跳んで越した水溜りを",
-            "zh-CN": "跃身跳过的积水洼",
+            "zh-CN": "我们一起跳过的水洼",
             "segments": [
               {
                 "text": "跳んで越した水溜りを",
@@ -291,7 +291,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "いつかきっと懐かしむでしょう",
-            "zh-CN": "以后一定也会深深怀念吧",
+            "zh-CN": "总有一天 也会令人怀念吧",
             "segments": [
               {
                 "text": "いつかきっと懐かしむでしょう",
@@ -319,7 +319,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "物語みたいだね (いっせえので)",
-            "zh-CN": "就像故事一样呢 (预备 齐步走)",
+            "zh-CN": "像故事一样呢 (预备——起)",
             "segments": [
               {
                 "text": "物語みたい",
@@ -368,7 +368,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "この先でずっと待っている悲しみも",
-            "zh-CN": "哪怕前方一直等候着悲伤",
+            "zh-CN": "就连在前面一直等着的悲伤",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -422,7 +422,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "拭った後には笑っていてほしいから (ah)",
-            "zh-CN": "也希望在擦干泪水后能看到你的笑容 (ah)",
+            "zh-CN": "也希望你擦干之后能笑 (ah)",
             "segments": [
               {
                 "text": "拭った後には笑っていてほしいから ",
@@ -476,11 +476,11 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "貴方を呼ぶの (oh, aah...)",
-            "zh-CN": "我呼唤着你 (oh, aah...)",
+            "zh-CN": "所以我呼唤你 (oh, aah......)",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "貴方を呼ぶの ",
+                "text": "貴方を呼ぶの (oh, ",
                 "performerIds": [
                   "歌唱者-05"
                 ],
@@ -497,18 +497,7 @@
                     "reading": "よ"
                   },
                   {
-                    "text": "ぶの "
-                  }
-                ]
-              },
-              {
-                "text": "(oh, ",
-                "performerIds": [
-                  "歌唱者-05"
-                ],
-                "ruby": [
-                  {
-                    "text": "(oh, "
+                    "text": "ぶの (oh, "
                   }
                 ]
               },
@@ -531,7 +520,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "眠れなくてあなたにかけた電話",
-            "zh-CN": "辗转难眠给你拨去电话",
+            "zh-CN": "睡不着 给你打了电话",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -560,7 +549,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "眠れないのは貴方も同じで",
-            "zh-CN": "彻夜未眠的你也一样",
+            "zh-CN": "原来你也一样睡不着",
             "segments": [
               {
                 "text": "眠れないのは貴方も同じで",
@@ -598,7 +587,7 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "夜の音がごまかしていたんだ",
-            "zh-CN": "夜晚的声音将这一切掩盖",
+            "zh-CN": "夜里的声响 悄悄掩住了",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -630,7 +619,7 @@
             "id": "full-000015",
             "order": 14,
             "japanese": "表と裏の境界線",
-            "zh-CN": "正反两面的边界线",
+            "zh-CN": "表与里的界线",
             "segments": [
               {
                 "text": "表と裏の境界線",
@@ -666,7 +655,7 @@
             "id": "full-000016",
             "order": 15,
             "japanese": "見つけられたのはそう",
-            "zh-CN": "能够被发觉正是因为",
+            "zh-CN": "之所以能找到它",
             "segments": [
               {
                 "text": "見つけられたのはそう",
@@ -690,7 +679,7 @@
             "id": "full-000017",
             "order": 16,
             "japanese": "あなたが黙っていたから (haa~)",
-            "zh-CN": "你一直保持着沉默 (haa~)",
+            "zh-CN": "是因为你没有说话 (haa~)",
             "segments": [
               {
                 "text": "あなたが",
@@ -737,7 +726,7 @@
             "id": "full-000018",
             "order": 17,
             "japanese": "ほどいた髪は戻らないわ",
-            "zh-CN": "解开的头发无法复原",
+            "zh-CN": "解开的头发 已经回不去了",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -772,7 +761,7 @@
             "id": "full-000019",
             "order": 18,
             "japanese": "夜明け前の色になびかせてた",
-            "zh-CN": "拂动在破晓前夕的色泽中",
+            "zh-CN": "就任它在破晓前的天色里飘扬",
             "segments": [
               {
                 "text": "夜明け前の色になびかせてた",
@@ -810,7 +799,7 @@
             "id": "full-000020",
             "order": 19,
             "japanese": "立ち止まったわたしの不安も",
-            "zh-CN": "止步不前的我的不安",
+            "zh-CN": "停下脚步的我 连同那份不安",
             "segments": [
               {
                 "text": "立ち止まったわたしの不安も",
@@ -847,17 +836,17 @@
           {
             "id": "full-000021",
             "order": 20,
-            "japanese": "⻄の満ちた月に話したから",
-            "zh-CN": "也尽数向西边圆满的明月倾诉了",
+            "japanese": "西の満ちた月に話したから",
+            "zh-CN": "也都说给了西边的满月听",
             "segments": [
               {
-                "text": "⻄の満ちた月に話したから",
+                "text": "西の満ちた月に話したから",
                 "performerIds": [
                   "歌唱者-08"
                 ],
                 "ruby": [
                   {
-                    "text": "⻄",
+                    "text": "西",
                     "reading": "にし"
                   },
                   {
@@ -893,7 +882,7 @@
             "id": "full-000022",
             "order": 21,
             "japanese": "今、朝が来るわ",
-            "zh-CN": "现在，清晨降临了",
+            "zh-CN": "此刻、清晨就要来了",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -933,7 +922,7 @@
             "id": "full-000023",
             "order": 22,
             "japanese": "いっせえので",
-            "zh-CN": "预备 齐步走",
+            "zh-CN": "预备——起",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -958,7 +947,7 @@
             "id": "full-000024",
             "order": 23,
             "japanese": "跳んで越した白い線よ",
-            "zh-CN": "跃身跳过的白线啊",
+            "zh-CN": "我们一起跳过的白线啊",
             "segments": [
               {
                 "text": "跳んで越した白い線よ",
@@ -1004,7 +993,7 @@
             "id": "full-000025",
             "order": 24,
             "japanese": "いつか遥かな飛行機雲",
-            "zh-CN": "总有一天会成为遥远尾迹云",
+            "zh-CN": "总有一天会成为遥远的飞机云",
             "segments": [
               {
                 "text": "いつか遥かな飛行機雲",
@@ -1036,7 +1025,7 @@
             "id": "full-000026",
             "order": 25,
             "japanese": "つかめない理由だね (いっせえので)",
-            "zh-CN": "无法触及的理由吧 (预备 齐步走)",
+            "zh-CN": "这就是抓不住它的缘故吧 (预备——起)",
             "segments": [
               {
                 "text": "つかめない理由だね ",
@@ -1079,7 +1068,7 @@
             "id": "full-000027",
             "order": 26,
             "japanese": "葉の先で⻘く光った雫ひとつ",
-            "zh-CN": "叶片尖端闪耀着蓝光的一滴露水",
+            "zh-CN": "叶尖上闪着青光的一滴水珠",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1141,7 +1130,7 @@
             "id": "full-000028",
             "order": 27,
             "japanese": "あがった雨には息をのむ祈りを (woah)",
-            "zh-CN": "对放晴的雨水送上屏息的祈愿 (woah)",
+            "zh-CN": "向停了的雨 献上屏息的祈祷 (woah)",
             "segments": [
               {
                 "text": "あがった雨には息をのむ祈りを ",
@@ -1198,7 +1187,7 @@
             "id": "full-000029",
             "order": 28,
             "japanese": "呼ぶ声の方へ",
-            "zh-CN": "奔向呼唤之声的方向",
+            "zh-CN": "朝着呼唤我的声音走去",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1259,7 +1248,7 @@
             "id": "full-000031",
             "order": 30,
             "japanese": "haa, haa...",
-            "zh-CN": "haa, haa...",
+            "zh-CN": "haa, haa......",
             "segments": [
               {
                 "text": "haa, haa...",
@@ -1288,7 +1277,7 @@
             "id": "game-000001",
             "order": 0,
             "japanese": "また外れた今朝の晴れ予報",
-            "zh-CN": "今早的晴天预报又落空了",
+            "zh-CN": "今早的晴天预报 又没报准",
             "segments": [
               {
                 "text": "また外れた",
@@ -1341,7 +1330,7 @@
             "id": "game-000002",
             "order": 1,
             "japanese": "汗をかいた見慣れた赤信号",
-            "zh-CN": "冒着汗水司空见惯的红灯",
+            "zh-CN": "出了一身汗 又是那盏看惯的红灯",
             "segments": [
               {
                 "text": "汗をかいた",
@@ -1384,7 +1373,7 @@
             "id": "game-000003",
             "order": 2,
             "japanese": "冷たいのはわたしの右肩",
-            "zh-CN": "渐感冰凉的是我的右肩",
+            "zh-CN": "凉凉的 是我的右肩",
             "segments": [
               {
                 "text": "冷たいのは",
@@ -1423,7 +1412,7 @@
             "id": "game-000004",
             "order": 3,
             "japanese": "まだ不慣れなあなたの⻩色い傘",
-            "zh-CN": "仍未习惯的你的黄色雨伞",
+            "zh-CN": "在你那把还用不惯的黄伞下",
             "segments": [
               {
                 "text": "まだ不慣れな",
@@ -1454,14 +1443,14 @@
                   },
                   {
                     "text": "⻩色",
-                    "reading": "き"
+                    "reading": "きいろ"
                   },
                   {
                     "text": "い"
                   },
                   {
                     "text": "傘",
-                    "reading": "ろいかさ"
+                    "reading": "かさ"
                   }
                 ]
               }
@@ -1472,7 +1461,7 @@
             "id": "game-000005",
             "order": 4,
             "japanese": "いっせえので",
-            "zh-CN": "预备 齐步走",
+            "zh-CN": "预备——起",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1497,7 +1486,7 @@
             "id": "game-000006",
             "order": 5,
             "japanese": "跳んで越した白い線よ",
-            "zh-CN": "跃身跳过的白线啊",
+            "zh-CN": "我们一起跳过的白线啊",
             "segments": [
               {
                 "text": "跳んで越した白い線よ",
@@ -1543,7 +1532,7 @@
             "id": "game-000007",
             "order": 6,
             "japanese": "いつか遥かな飛行機雲",
-            "zh-CN": "总有一天会成为遥远尾迹云",
+            "zh-CN": "总有一天会成为遥远的飞机云",
             "segments": [
               {
                 "text": "いつか遥かな飛行機雲",
@@ -1575,7 +1564,7 @@
             "id": "game-000008",
             "order": 7,
             "japanese": "つかめない理由だね (いっせえので)",
-            "zh-CN": "无法触及的理由吧 (预备 齐步走)",
+            "zh-CN": "这就是抓不住它的缘故吧 (预备——起)",
             "segments": [
               {
                 "text": "つかめない理由だね ",
@@ -1618,7 +1607,7 @@
             "id": "game-000009",
             "order": 8,
             "japanese": "葉の先で⻘く光った雫ひとつ",
-            "zh-CN": "叶片尖端闪耀着蓝光的一滴露水",
+            "zh-CN": "叶尖上闪着青光的一滴水珠",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1680,7 +1669,7 @@
             "id": "game-000010",
             "order": 9,
             "japanese": "あがった雨には息をのむ祈りを (woah)",
-            "zh-CN": "对放晴的雨水送上屏息的祈愿 (woah)",
+            "zh-CN": "向停了的雨 献上屏息的祈祷 (woah)",
             "segments": [
               {
                 "text": "あがった雨には息をのむ祈りを ",
@@ -1737,7 +1726,7 @@
             "id": "game-000011",
             "order": 10,
             "japanese": "呼ぶ声の方へ",
-            "zh-CN": "奔向呼唤之声的方向",
+            "zh-CN": "朝着呼唤我的声音走去",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1798,7 +1787,7 @@
             "id": "game-000013",
             "order": 12,
             "japanese": "haa, haa...",
-            "zh-CN": "haa, haa...",
+            "zh-CN": "haa, haa......",
             "segments": [
               {
                 "text": "haa, haa...",
@@ -1838,10 +1827,7 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
-        ],
-        [
-          "Game Version"
+          "SEKAI Version"
         ]
       ],
       "provenance": [
@@ -1865,33 +1851,6 @@
         },
         {
           "component": "renditions/sekai/full_ruby",
-          "provider": "sekaipedia",
-          "title": "JUMPIN' OVER !",
-          "revisionId": 337414,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/JUMPIN%27_OVER_%21?oldid=337414",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_text",
-          "provider": "sekaipedia",
-          "title": "JUMPIN' OVER !",
-          "revisionId": 337414,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/JUMPIN%27_OVER_%21?oldid=337414",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_performer_segmentation",
-          "provider": "sekaipedia",
-          "title": "JUMPIN' OVER !",
-          "revisionId": 337414,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/JUMPIN%27_OVER_%21?oldid=337414",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_ruby",
           "provider": "sekaipedia",
           "title": "JUMPIN' OVER !",
           "revisionId": 337414,

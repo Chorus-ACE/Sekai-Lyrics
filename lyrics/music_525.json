@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 525,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:51Z",
+  "revision": 7,
+  "updatedAt": "2026-12-30T14:09:13Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "毎晩歌って踊って楽しいぜベイベ",
-            "zh-CN": "每晚载歌载舞快活无比啊 宝贝",
+            "zh-CN": "每晚唱唱跳跳 开心着呢宝贝",
             "segments": [
               {
                 "text": "毎晩歌って踊って楽しいぜベイベ",
@@ -59,7 +60,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "年中無休でもOK（体力関係ないし）",
-            "zh-CN": "全年无休也完全没问题（反正毫无体力负担）",
+            "zh-CN": "全年无休也OK（反正跟体力没关系）",
             "segments": [
               {
                 "text": "年中無休でもOK（体力関係ないし）",
@@ -67,7 +68,7 @@
                 "ruby": [
                   {
                     "text": "年中無休",
-                    "reading": "ねんちゅうむきゅう"
+                    "reading": "ねんじゅうむきゅう"
                   },
                   {
                     "text": "でもOK（"
@@ -87,30 +88,30 @@
           {
             "id": "full-000003",
             "order": 2,
-            "japanese": "バンバン揺らしてツインテ 好きでたまんない",
-            "zh-CN": "啪啪摇晃起双马尾 简直喜欢得不得了",
+            "japanese": "バンバン 揺らして ツインテ好きでかまんない",
+            "zh-CN": "嘭嘭 甩起来 喜欢双马尾又怎样",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "バンバン揺らしてツインテ 好きでたまんない",
+                "text": "バンバン 揺らして ツインテ好きでかまんない",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "バンバン"
+                    "text": "バンバン "
                   },
                   {
                     "text": "揺",
                     "reading": "ゆ"
                   },
                   {
-                    "text": "らしてツインテ "
+                    "text": "らして ツインテ"
                   },
                   {
                     "text": "好",
                     "reading": "す"
                   },
                   {
-                    "text": "きでたまんない"
+                    "text": "きでかまんない"
                   }
                 ]
               }
@@ -121,7 +122,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "さあ 想いを乗せて 届けるよメロディ",
-            "zh-CN": "来吧 承载着心意 传达而出的旋律",
+            "zh-CN": "来吧 载着心意 把旋律送到",
             "segments": [
               {
                 "text": "さあ 想いを乗せて 届けるよメロディ",
@@ -160,7 +161,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "唯一無二的なチャームポイント",
-            "zh-CN": "独一无二的魅力萌点",
+            "zh-CN": "独一无二的招牌",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -183,7 +184,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "真似されまくって流行ってて笑う",
-            "zh-CN": "被疯狂模仿大肆流行真是笑死我了",
+            "zh-CN": "被模仿个遍 流行起来 笑死",
             "segments": [
               {
                 "text": "真似されまくって流行ってて笑う",
@@ -218,8 +219,56 @@
           {
             "id": "full-000007",
             "order": 6,
+            "japanese": "いやいや大したこともないこともないけど",
+            "zh-CN": "不不 也没什么了不起 倒也不是没有啦",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "いやいや大したこともないこともないけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いやいや"
+                  },
+                  {
+                    "text": "大",
+                    "reading": "たい"
+                  },
+                  {
+                    "text": "したこともないこともないけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "ウケんね笑",
+            "zh-CN": "好好笑（笑）",
+            "segments": [
+              {
+                "text": "ウケんね笑",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ウケんね"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
             "japanese": "思い出して はじめて歌わせてくれたあの日を",
-            "zh-CN": "依然回想得起 初次让我放声歌唱的那一天",
+            "zh-CN": "想起来吧 第一次让我唱歌的那一天",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -260,59 +309,45 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
-            "japanese": "ウケんね笑",
-            "zh-CN": "太搞笑了 哈哈",
-            "segments": [
-              {
-                "text": "ウケんね笑",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "ウケんね"
-                  },
-                  {
-                    "text": "笑",
-                    "reading": "ね"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000009",
-            "order": 8,
-            "japanese": "Are you ready?",
-            "zh-CN": "Are you ready?",
-            "stanzaBreakBefore": true,
-            "segments": [
-              {
-                "text": "Are you ready?",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Are you ready?"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
             "id": "full-000010",
             "order": 9,
-            "japanese": "アンテナ39 High！",
-            "zh-CN": "天线39 High！",
-            "stanzaBreakBefore": true,
+            "japanese": "（楽しさも嬉しさも怒りも悲しみも）",
+            "zh-CN": "（快乐也好 欢喜也好 愤怒也好 悲伤也好）",
             "segments": [
               {
-                "text": "アンテナ39 High！",
+                "text": "（楽しさも嬉しさも怒りも悲しみも）",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "アンテナ39 High！"
+                    "text": "（"
+                  },
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しさも"
+                  },
+                  {
+                    "text": "嬉",
+                    "reading": "うれ"
+                  },
+                  {
+                    "text": "しさも"
+                  },
+                  {
+                    "text": "怒",
+                    "reading": "いか"
+                  },
+                  {
+                    "text": "りも"
+                  },
+                  {
+                    "text": "悲",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "しみも）"
                   }
                 ]
               }
@@ -322,11 +357,71 @@
           {
             "id": "full-000011",
             "order": 10,
-            "japanese": "Wanna 心臓 Low 滅法で",
-            "zh-CN": "Wanna 心脏 Low 极度炽烈",
+            "japanese": "言葉にして！",
+            "zh-CN": "都写成话语吧！",
             "segments": [
               {
-                "text": "Wanna 心臓 Low 滅法で",
+                "text": "言葉にして！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "にして！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "Are You Ready?",
+            "zh-CN": "准备好了吗？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Are You Ready?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Are You Ready?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "アンテナ３９High!",
+            "zh-CN": "天线39 嗨起来!",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "アンテナ３９High!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "アンテナ３９High!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "Wanna 心臓LOW滅法で",
+            "zh-CN": "想要让心脏 沉沉地跳得离谱",
+            "segments": [
+              {
+                "text": "Wanna 心臓LOW滅法で",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -337,7 +432,7 @@
                     "reading": "しんぞう"
                   },
                   {
-                    "text": " Low "
+                    "text": "LOW"
                   },
                   {
                     "text": "滅法",
@@ -352,13 +447,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
-            "japanese": "黎明 Friday Night！",
-            "zh-CN": "黎明 Friday Night！",
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "黎明 Friday Night!",
+            "zh-CN": "黎明 星期五之夜!",
             "segments": [
               {
-                "text": "黎明 Friday Night！",
+                "text": "黎明 Friday Night!",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -366,7 +461,7 @@
                     "reading": "れいめい"
                   },
                   {
-                    "text": " Friday Night！"
+                    "text": " Friday Night!"
                   }
                 ]
               }
@@ -374,10 +469,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "カラカラん喉 ブチ込めRolling On 圧勝でしょ！",
-            "zh-CN": "喉咙干渴也要一股脑灌入 Rolling On 绝对是压倒性大胜吧！",
+            "zh-CN": "喉咙干巴巴 猛灌下去 转起来 稳赢吧！",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -414,28 +509,28 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
-            "japanese": "繰り返しちゃ チャラ はい ヤバいヤバいヤバい！",
-            "zh-CN": "重复循环就扯平 好啦 糟糕糟糕糟糕！",
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "繰り返しちゃ チャラ ヤバいヤバいヤバい！",
+            "zh-CN": "一遍遍重来 一笔勾销 不得了不得了不得了！",
             "segments": [
               {
-                "text": "繰り返しちゃ チャラ はい ヤバいヤバいヤバい！",
+                "text": "繰り返しちゃ チャラ ヤバいヤバいヤバい！",
                 "performerIds": [],
                 "ruby": [
                   {
                     "text": "繰",
-                    "reading": "あ"
+                    "reading": "く"
                   },
                   {
                     "text": "り"
                   },
                   {
                     "text": "返",
-                    "reading": "と"
+                    "reading": "かえ"
                   },
                   {
-                    "text": "しちゃ チャラ はい ヤバいヤバいヤバい！"
+                    "text": "しちゃ チャラ ヤバいヤバいヤバい！"
                   }
                 ]
               }
@@ -443,18 +538,18 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
-            "japanese": "アンタも39 High！",
-            "zh-CN": "你也跟着39 High！",
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "アンタも３９HIGH!",
+            "zh-CN": "你也39 嗨起来!",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "アンタも39 High！",
+                "text": "アンタも３９HIGH!",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "アンタも39 High！"
+                    "text": "アンタも３９HIGH!"
                   }
                 ]
               }
@@ -462,10 +557,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000019",
+            "order": 18,
             "japanese": "またイっちゃう感情メーター",
-            "zh-CN": "情感仪表盘又要彻底爆表啦",
+            "zh-CN": "情绪表又爆表了",
             "segments": [
               {
                 "text": "またイっちゃう感情メーター",
@@ -487,10 +582,1661 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "最高を喰らいな STAR!",
+            "zh-CN": "尝尝最棒的吧 明星!",
+            "segments": [
+              {
+                "text": "最高を喰らいな STAR!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "最高",
+                    "reading": "さいこう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "喰",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "らいな STAR!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "なら今日もブチ上げGoing On 優勝でどう？",
+            "zh-CN": "那今天也嗨翻天 冲下去 就算冠军怎么样？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "なら今日もブチ上げGoing On 優勝でどう？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なら"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "もブチ"
+                  },
+                  {
+                    "text": "上",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "げGoing On "
+                  },
+                  {
+                    "text": "優勝",
+                    "reading": "ゆうしょう"
+                  },
+                  {
+                    "text": "でどう？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "後は任せてくれ",
+            "zh-CN": "剩下的交给我",
+            "segments": [
+              {
+                "text": "後は任せてくれ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "後",
+                    "reading": "あと"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "任",
+                    "reading": "まか"
+                  },
+                  {
+                    "text": "せてくれ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "ワンツーさんで騒いDa Da La",
+            "zh-CN": "一二三 闹起来 Da Da La",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ワンツーさんで騒いDa Da La",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ワンツーさんで"
+                  },
+                  {
+                    "text": "騒",
+                    "reading": "さわ"
+                  },
+                  {
+                    "text": "いDa Da La"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "Da La Da La Dance Dance!",
+            "zh-CN": "Da La Da La 跳吧 跳吧!",
+            "segments": [
+              {
+                "text": "Da La Da La Dance Dance!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Da La Da La Dance Dance!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "ハッピーで in The Sky！",
+            "zh-CN": "开开心心 飞上天！",
+            "segments": [
+              {
+                "text": "ハッピーで in The Sky！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ハッピーで in The Sky！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "祭り Da Da La Da",
+            "zh-CN": "祭典 Da Da La Da",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "祭り Da Da La Da",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "祭",
+                    "reading": "まつ"
+                  },
+                  {
+                    "text": "り Da Da La Da"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "Da La Da La Dance!",
+            "zh-CN": "Da La Da La 跳吧!",
+            "segments": [
+              {
+                "text": "Da La Da La Dance!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Da La Da La Dance!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "前向いていこうぜ！",
+            "zh-CN": "朝前走吧！",
+            "segments": [
+              {
+                "text": "前向いていこうぜ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "向",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "いていこうぜ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "最短コース飛ばして余裕だね Yeah",
+            "zh-CN": "最短路线一路飙 轻轻松松 Yeah",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "最短コース飛ばして余裕だね Yeah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "最短",
+                    "reading": "さいたん"
+                  },
+                  {
+                    "text": "コース"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ばして"
+                  },
+                  {
+                    "text": "余裕",
+                    "reading": "よゆう"
+                  },
+                  {
+                    "text": "だね Yeah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "四つ打ちで刻んで現実逃避だ",
+            "zh-CN": "踩着四四拍 逃离现实",
+            "segments": [
+              {
+                "text": "四つ打ちで刻んで現実逃避だ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "四",
+                    "reading": "よっ"
+                  },
+                  {
+                    "text": "つ"
+                  },
+                  {
+                    "text": "打",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "ちで"
+                  },
+                  {
+                    "text": "刻",
+                    "reading": "きざ"
+                  },
+                  {
+                    "text": "んで"
+                  },
+                  {
+                    "text": "現実",
+                    "reading": "げんじつ"
+                  },
+                  {
+                    "text": "逃避",
+                    "reading": "とうひ"
+                  },
+                  {
+                    "text": "だ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "寝る前ちょっとだけ作業するつもりが朝だね",
+            "zh-CN": "睡前想稍微弄一下 结果天亮了",
+            "segments": [
+              {
+                "text": "寝る前ちょっとだけ作業するつもりが朝だね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "寝",
+                    "reading": "ね"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "ちょっとだけ"
+                  },
+                  {
+                    "text": "作業",
+                    "reading": "さぎょう"
+                  },
+                  {
+                    "text": "するつもりが"
+                  },
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "だね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "連れてって いろんな世界を見たい キミと一緒に",
+            "zh-CN": "带我走吧 想和你一起 看遍各种世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "連れてって いろんな世界を見たい キミと一緒に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "連",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "れてって いろんな"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "たい キミと"
+                  },
+                  {
+                    "text": "一緒",
+                    "reading": "いっしょ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "（誰もが想い描く未来のその先へ）",
+            "zh-CN": "（去往人人描绘的未来的前方）",
+            "segments": [
+              {
+                "text": "（誰もが想い描く未来のその先へ）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "（"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "もが"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "のその"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": "へ）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "形にして！",
+            "zh-CN": "把它做出来吧！",
+            "segments": [
+              {
+                "text": "形にして！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "形",
+                    "reading": "かたち"
+                  },
+                  {
+                    "text": "にして！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "Are You Ready?",
+            "zh-CN": "准备好了吗？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Are You Ready?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Are You Ready?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "アンテナ３９High!",
+            "zh-CN": "天线39 嗨起来!",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "アンテナ３９High!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "アンテナ３９High!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "Wanna 新章乞う熱狂へ",
+            "zh-CN": "想要 冲进渴求新篇章的狂热",
+            "segments": [
+              {
+                "text": "Wanna 新章乞う熱狂へ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Wanna "
+                  },
+                  {
+                    "text": "新章",
+                    "reading": "しんしょう"
+                  },
+                  {
+                    "text": "乞",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "熱狂",
+                    "reading": "ねっきょう"
+                  },
+                  {
+                    "text": "へ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "明々 Friday Night",
+            "zh-CN": "灯火通明 星期五之夜",
+            "segments": [
+              {
+                "text": "明々 Friday Night",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "明々",
+                    "reading": "めいめい"
+                  },
+                  {
+                    "text": " Friday Night"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "ただ波瀾万丈 ぶっ飛べ包囲網 圧勝でしょ！",
+            "zh-CN": "只管波澜万丈 冲破包围 稳赢吧！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ただ波瀾万丈 ぶっ飛べ包囲網 圧勝でしょ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ただ"
+                  },
+                  {
+                    "text": "波瀾万丈",
+                    "reading": "はらんばんじょう"
+                  },
+                  {
+                    "text": " ぶっ"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "べ"
+                  },
+                  {
+                    "text": "包囲",
+                    "reading": "ほうい"
+                  },
+                  {
+                    "text": "網",
+                    "reading": "もう"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "圧勝",
+                    "reading": "あっしょう"
+                  },
+                  {
+                    "text": "でしょ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "好きが溢れ出る 愛ヤバいヤバいヤバい！",
+            "zh-CN": "喜欢满溢出来 爱得不得了不得了不得了！",
+            "segments": [
+              {
+                "text": "好きが溢れ出る 愛ヤバいヤバいヤバい！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きが"
+                  },
+                  {
+                    "text": "溢",
+                    "reading": "あふ"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "る "
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "ヤバいヤバいヤバい！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "アンタも３９ High!",
+            "zh-CN": "你也39 嗨起来!",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "アンタも３９ High!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "アンタも３９ High!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "まだ終わっちゃいないなら一丁",
+            "zh-CN": "既然还没结束 那就再来一发",
+            "segments": [
+              {
+                "text": "まだ終わっちゃいないなら一丁",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "まだ"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わっちゃいないなら"
+                  },
+                  {
+                    "text": "一丁",
+                    "reading": "いっちょう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "最高目指しなSTAR！",
+            "zh-CN": "冲向最高吧 明星！",
+            "segments": [
+              {
+                "text": "最高目指しなSTAR！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "最高",
+                    "reading": "さいこう"
+                  },
+                  {
+                    "text": "目指",
+                    "reading": "めざ"
+                  },
+                  {
+                    "text": "しなSTAR！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "なら今日も 打ち込め論理脳 優勝でどう？",
+            "zh-CN": "那今天也埋头敲打 就算冠军怎么样？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "なら今日も 打ち込め論理脳 優勝でどう？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なら"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "も "
+                  },
+                  {
+                    "text": "打",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "ち"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "め"
+                  },
+                  {
+                    "text": "論理",
+                    "reading": "ろんり"
+                  },
+                  {
+                    "text": "脳",
+                    "reading": "のう"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "優勝",
+                    "reading": "ゆうしょう"
+                  },
+                  {
+                    "text": "でどう？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "後は任せてくれ！",
+            "zh-CN": "剩下的交给我！",
+            "segments": [
+              {
+                "text": "後は任せてくれ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "後",
+                    "reading": "あと"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "任",
+                    "reading": "まか"
+                  },
+                  {
+                    "text": "せてくれ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000046",
+            "order": 45,
+            "japanese": "ワンツーさんで騒いDa Da La",
+            "zh-CN": "一二三 闹起来 Da Da La",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ワンツーさんで騒いDa Da La",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ワンツーさんで"
+                  },
+                  {
+                    "text": "騒",
+                    "reading": "さわ"
+                  },
+                  {
+                    "text": "いDa Da La"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000047",
+            "order": 46,
+            "japanese": "Da La Da La Dance Dance!",
+            "zh-CN": "Da La Da La 跳吧 跳吧!",
+            "segments": [
+              {
+                "text": "Da La Da La Dance Dance!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Da La Da La Dance Dance!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
+            "japanese": "ハッピーで in The Sky！",
+            "zh-CN": "开开心心 飞上天！",
+            "segments": [
+              {
+                "text": "ハッピーで in The Sky！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ハッピーで in The Sky！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000049",
+            "order": 48,
+            "japanese": "祭り Da Da La Da",
+            "zh-CN": "祭典 Da Da La Da",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "祭り Da Da La Da",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "祭",
+                    "reading": "まつ"
+                  },
+                  {
+                    "text": "り Da Da La Da"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000050",
+            "order": 49,
+            "japanese": "Da La Da La Dance!",
+            "zh-CN": "Da La Da La 跳吧!",
+            "segments": [
+              {
+                "text": "Da La Da La Dance!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Da La Da La Dance!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000051",
+            "order": 50,
+            "japanese": "前向いていこうぜ！",
+            "zh-CN": "朝前走吧！",
+            "segments": [
+              {
+                "text": "前向いていこうぜ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "向",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "いていこうぜ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000052",
+            "order": 51,
+            "japanese": "ワンツーさんで騒いDa Da La",
+            "zh-CN": "一二三 闹起来 Da Da La",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ワンツーさんで騒いDa Da La",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ワンツーさんで"
+                  },
+                  {
+                    "text": "騒",
+                    "reading": "さわ"
+                  },
+                  {
+                    "text": "いDa Da La"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000053",
+            "order": 52,
+            "japanese": "Da La Da La Dance Dance!",
+            "zh-CN": "Da La Da La 跳吧 跳吧!",
+            "segments": [
+              {
+                "text": "Da La Da La Dance Dance!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Da La Da La Dance Dance!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000054",
+            "order": 53,
+            "japanese": "ハッピーで in The Sky！",
+            "zh-CN": "开开心心 飞上天！",
+            "segments": [
+              {
+                "text": "ハッピーで in The Sky！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ハッピーで in The Sky！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000055",
+            "order": 54,
+            "japanese": "祭り Da Da La Da",
+            "zh-CN": "祭典 Da Da La Da",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "祭り Da Da La Da",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "祭",
+                    "reading": "まつ"
+                  },
+                  {
+                    "text": "り Da Da La Da"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000056",
+            "order": 55,
+            "japanese": "Da La Da La Dance!",
+            "zh-CN": "Da La Da La 跳吧!",
+            "segments": [
+              {
+                "text": "Da La Da La Dance!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Da La Da La Dance!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000057",
+            "order": 56,
+            "japanese": "前向いていこうぜ！",
+            "zh-CN": "朝前走吧！",
+            "segments": [
+              {
+                "text": "前向いていこうぜ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "向",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "いていこうぜ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "毎晩歌って踊って楽しいぜベイベ",
+            "zh-CN": "每晚唱唱跳跳 开心着呢宝贝",
+            "segments": [
+              {
+                "text": "毎晩歌って踊って楽しいぜベイベ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "毎晩歌",
+                    "reading": "まいばんうた"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しいぜベイベ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "年中無休でもOK（体力関係ないし）",
+            "zh-CN": "全年无休也OK（反正跟体力没关系）",
+            "segments": [
+              {
+                "text": "年中無休でもOK（体力関係ないし）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "年中無休",
+                    "reading": "ねんじゅうむきゅう"
+                  },
+                  {
+                    "text": "でもOK（"
+                  },
+                  {
+                    "text": "体力関係",
+                    "reading": "たいりょくかんけい"
+                  },
+                  {
+                    "text": "ないし）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "バンバン揺らしてツインテ 好きでたまんない",
+            "zh-CN": "嘭嘭 甩起来 喜欢双马尾喜欢得不得了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "バンバン揺らしてツインテ 好きでたまんない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "バンバン"
+                  },
+                  {
+                    "text": "揺",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "らしてツインテ "
+                  },
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きでたまんない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "さあ 想いを乗せて 届けるよメロディ",
+            "zh-CN": "来吧 载着心意 把旋律送到",
+            "segments": [
+              {
+                "text": "さあ 想いを乗せて 届けるよメロディ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さあ "
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いを"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "せて "
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "けるよメロディ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "唯一無二的なチャームポイント",
+            "zh-CN": "独一无二的招牌",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "唯一無二的なチャームポイント",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "唯一無二的",
+                    "reading": "ゆいいつむにてき"
+                  },
+                  {
+                    "text": "なチャームポイント"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "真似されまくって流行ってて笑う",
+            "zh-CN": "被模仿个遍 流行起来 笑死",
+            "segments": [
+              {
+                "text": "真似されまくって流行ってて笑う",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "真似",
+                    "reading": "まね"
+                  },
+                  {
+                    "text": "されまくって"
+                  },
+                  {
+                    "text": "流行",
+                    "reading": "はや"
+                  },
+                  {
+                    "text": "ってて"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "う"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "いやいや大したこともないこともないけど",
+            "zh-CN": "不不 也没什么了不起 倒也不是没有啦",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "いやいや大したこともないこともないけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いやいや"
+                  },
+                  {
+                    "text": "大",
+                    "reading": "たい"
+                  },
+                  {
+                    "text": "したこともないこともないけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "ウケんね笑",
+            "zh-CN": "好好笑（笑）",
+            "segments": [
+              {
+                "text": "ウケんね笑",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ウケんね"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "思い出して はじめて歌わせてくれたあの日を",
+            "zh-CN": "想起来吧 第一次让我唱歌的那一天",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "思い出して はじめて歌わせてくれたあの日を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "して はじめて"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "わせてくれたあの"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "（楽しさも嬉しさも怒りも悲しみも）",
+            "zh-CN": "（快乐也好 欢喜也好 愤怒也好 悲伤也好）",
+            "segments": [
+              {
+                "text": "（楽しさも嬉しさも怒りも悲しみも）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "（"
+                  },
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しさも"
+                  },
+                  {
+                    "text": "嬉",
+                    "reading": "うれ"
+                  },
+                  {
+                    "text": "しさも"
+                  },
+                  {
+                    "text": "怒",
+                    "reading": "いか"
+                  },
+                  {
+                    "text": "りも"
+                  },
+                  {
+                    "text": "悲",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "しみも）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "言葉にして！",
+            "zh-CN": "都写成话语吧！",
+            "segments": [
+              {
+                "text": "言葉にして！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "にして！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "Are you ready?",
+            "zh-CN": "准备好了吗？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Are you ready?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Are you ready?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "アンテナ39 High！",
+            "zh-CN": "天线39 嗨起来！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "アンテナ39 High！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "アンテナ39 High！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "Wanna 心臓 Low 滅法で",
+            "zh-CN": "想要让心脏 沉沉地跳得离谱",
+            "segments": [
+              {
+                "text": "Wanna 心臓 Low 滅法で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Wanna "
+                  },
+                  {
+                    "text": "心臓",
+                    "reading": "しんぞう"
+                  },
+                  {
+                    "text": " Low "
+                  },
+                  {
+                    "text": "滅法",
+                    "reading": "めっぽう"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "黎明 Friday Night！",
+            "zh-CN": "黎明 星期五之夜！",
+            "segments": [
+              {
+                "text": "黎明 Friday Night！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "黎明",
+                    "reading": "れいめい"
+                  },
+                  {
+                    "text": " Friday Night！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "カラカラん喉 ブチ込めRolling On 圧勝でしょ！",
+            "zh-CN": "喉咙干巴巴 猛灌下去 转起来 稳赢吧！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "カラカラん喉 ブチ込めRolling On 圧勝でしょ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "カラカラん"
+                  },
+                  {
+                    "text": "喉",
+                    "reading": "のど"
+                  },
+                  {
+                    "text": " ブチ"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "めRolling On "
+                  },
+                  {
+                    "text": "圧勝",
+                    "reading": "あっしょう"
+                  },
+                  {
+                    "text": "でしょ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
             "order": 16,
+            "japanese": "繰り返しちゃ チャラ はい ヤバいヤバいヤバい！",
+            "zh-CN": "一遍遍重来 一笔勾销 好 不得了不得了不得了！",
+            "segments": [
+              {
+                "text": "繰り返しちゃ チャラ はい ヤバいヤバいヤバい！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "繰",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "しちゃ チャラ はい ヤバいヤバいヤバい！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "アンタも39 High！",
+            "zh-CN": "你也39 嗨起来！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "アンタも39 High！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "アンタも39 High！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "またイっちゃう感情メーター",
+            "zh-CN": "情绪表又爆表了",
+            "segments": [
+              {
+                "text": "またイっちゃう感情メーター",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "またイっちゃう"
+                  },
+                  {
+                    "text": "感情",
+                    "reading": "かんじょう"
+                  },
+                  {
+                    "text": "メーター"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
             "japanese": "最高を喰らいなSTAR！",
-            "zh-CN": "尽情品尝这至高无上的 STAR！",
+            "zh-CN": "尝尝最棒的吧 明星！",
             "segments": [
               {
                 "text": "最高を喰らいなSTAR！",
@@ -516,10 +2262,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "game-000021",
+            "order": 20,
             "japanese": "なら今日も ブチ上げ Going On 優勝でどう？",
-            "zh-CN": "那么今天也一同嗨翻天 Going On 拿下优胜如何？",
+            "zh-CN": "那今天也嗨翻天 冲下去 就算冠军怎么样？",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -556,10 +2302,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "game-000022",
+            "order": 21,
             "japanese": "後は任せてくれ！",
-            "zh-CN": "剩下的就包在我身上吧！",
+            "zh-CN": "剩下的交给我！",
             "segments": [
               {
                 "text": "後は任せてくれ！",
@@ -585,10 +2331,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "game-000023",
+            "order": 22,
             "japanese": "ワンツーさんで騒いDa Da La",
-            "zh-CN": "伴着一二三尽情狂欢 Da Da La",
+            "zh-CN": "一二三 闹起来 Da Da La",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -600,7 +2346,7 @@
                   },
                   {
                     "text": "騒",
-                    "reading": "り"
+                    "reading": "さわ"
                   },
                   {
                     "text": "いDa Da La"
@@ -611,10 +2357,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "game-000024",
+            "order": 23,
             "japanese": "Da La Da La Dance！",
-            "zh-CN": "Da La Da La Dance！",
+            "zh-CN": "Da La Da La 跳吧！",
             "segments": [
               {
                 "text": "Da La Da La Dance！",
@@ -629,32 +2375,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
-            "order": 21,
-            "japanese": "前向いて行こうぜ！",
-            "zh-CN": "昂首阔步向前冲吧！",
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "ハッピーでin The Sky！",
+            "zh-CN": "开开心心 飞上天！",
             "segments": [
               {
-                "text": "前向いて行こうぜ！",
+                "text": "ハッピーでin The Sky！",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "前",
-                    "reading": "まえ"
-                  },
-                  {
-                    "text": "向",
-                    "reading": "む"
-                  },
-                  {
-                    "text": "いて"
-                  },
-                  {
-                    "text": "行",
-                    "reading": "い"
-                  },
-                  {
-                    "text": "こうぜ！"
+                    "text": "ハッピーでin The Sky！"
                   }
                 ]
               }
@@ -662,10 +2393,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "game-000026",
+            "order": 25,
             "japanese": "祭りDa Da Da La",
-            "zh-CN": "狂欢节 Da Da Da La",
+            "zh-CN": "祭典 Da Da Da La",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -685,10 +2416,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
-            "order": 23,
+            "id": "game-000027",
+            "order": 26,
             "japanese": "Da La Da La Dance！",
-            "zh-CN": "Da La Da La Dance！",
+            "zh-CN": "Da La Da La 跳吧！",
             "segments": [
               {
                 "text": "Da La Da La Dance！",
@@ -703,10 +2434,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
+            "id": "game-000028",
+            "order": 27,
             "japanese": "前向いて行こうぜ！",
-            "zh-CN": "昂首阔步向前冲吧！",
+            "zh-CN": "朝前走吧！",
             "segments": [
               {
                 "text": "前向いて行こうぜ！",
@@ -732,10 +2463,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
-            "order": 25,
+            "id": "game-000029",
+            "order": 28,
             "japanese": "ワンツーさんで騒いDa Da La",
-            "zh-CN": "伴着一二三尽情狂欢 Da Da La",
+            "zh-CN": "一二三 闹起来 Da Da La",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -758,10 +2489,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
-            "order": 26,
+            "id": "game-000030",
+            "order": 29,
             "japanese": "Da La Da La Dance！",
-            "zh-CN": "Da La Da La Dance！",
+            "zh-CN": "Da La Da La 跳吧！",
             "segments": [
               {
                 "text": "Da La Da La Dance！",
@@ -776,10 +2507,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
-            "order": 27,
+            "id": "game-000031",
+            "order": 30,
             "japanese": "ハッピーでin The Sky！",
-            "zh-CN": "载着幸福 in The Sky！",
+            "zh-CN": "开开心心 飞上天！",
             "segments": [
               {
                 "text": "ハッピーでin The Sky！",
@@ -794,10 +2525,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
-            "order": 28,
+            "id": "game-000032",
+            "order": 31,
             "japanese": "祭りDa Da Da La",
-            "zh-CN": "狂欢节 Da Da Da La",
+            "zh-CN": "祭典 Da Da Da La",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -817,10 +2548,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
-            "order": 29,
+            "id": "game-000033",
+            "order": 32,
             "japanese": "Da La Da La Dance！",
-            "zh-CN": "Da La Da La Dance！",
+            "zh-CN": "Da La Da La 跳吧！",
             "segments": [
               {
                 "text": "Da La Da La Dance！",
@@ -835,10 +2566,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000031",
-            "order": 30,
+            "id": "game-000034",
+            "order": 33,
             "japanese": "前向いて行こうぜ！",
-            "zh-CN": "昂首阔步向前冲吧！",
+            "zh-CN": "朝前走吧！",
             "segments": [
               {
                 "text": "前向いて行こうぜ！",
@@ -870,45 +2601,63 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
-          "provider": "sekaipedia",
-          "title": "Antenna 39",
-          "revisionId": 289178,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Antenna_39?oldid=289178",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "アンテナ39 (Antenna 39)",
+          "revisionId": 1467977,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%A2%E3%83%B3%E3%83%86%E3%83%8A39_%28Antenna_39%29?oldid=1467977",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/full_ruby",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
+          "title": "アンテナ39 (Antenna 39)",
+          "revisionId": 1467977,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%A2%E3%83%B3%E3%83%86%E3%83%8A39_%28Antenna_39%29?oldid=1467977",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
+          "provider": "vocaloid_fandom",
           "title": "Antenna 39",
-          "revisionId": 289178,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Antenna_39?oldid=289178",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 332522,
+          "revisionUrl": "https://projectsekai.fandom.com/wiki/Antenna_39?oldid=332522",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Antenna 39",
+          "revisionId": 332522,
+          "revisionUrl": "https://projectsekai.fandom.com/wiki/Antenna_39?oldid=332522",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/relation",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Antenna 39",
-          "revisionId": 289178,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Antenna_39?oldid=289178",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 332522,
+          "revisionUrl": "https://projectsekai.fandom.com/wiki/Antenna_39?oldid=332522",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Antenna 39",
-          "revisionId": 289178,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Antenna_39?oldid=289178",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "アンテナ39 (Antenna 39)",
+          "revisionId": 1467977,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%A2%E3%83%B3%E3%83%86%E3%83%8A39_%28Antenna_39%29?oldid=1467977",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

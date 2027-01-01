@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 223,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:08Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:26:32Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "ひとり灰色の丘　乾いた枯草踏みしめて",
-            "zh-CN": "孤身一人伫立在灰色的丘陵 踏碎干涸枯萎的荒草",
+            "zh-CN": "独自在灰色的山丘 踏过干枯的草",
             "segments": [
               {
                 "text": "ひとり灰色の丘　乾いた枯草踏みしめて",
@@ -69,7 +70,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "思い巡らせる　空の彼方に",
-            "zh-CN": "思绪翻涌飞扬 飘向苍穹的彼方",
+            "zh-CN": "思绪飘向 天空的彼方",
             "segments": [
               {
                 "text": "思い巡らせる　空の彼方に",
@@ -112,7 +113,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "風に揺れる花びら　柔らかなあなたの微笑み",
-            "zh-CN": "随风摇曳的花瓣 宛如你温柔浅浅的微笑",
+            "zh-CN": "风中摇曳的花瓣 你温柔的微笑",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -163,7 +164,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "淡い記憶のかけら　セピア色の向こうの幻",
-            "zh-CN": "浅淡的记忆碎片 泛黄老照片背后的幻影",
+            "zh-CN": "淡淡的记忆碎片 泛黄旧影那头的幻象",
             "segments": [
               {
                 "text": "淡い記憶のかけら　セピア色の向こうの幻",
@@ -209,12 +210,12 @@
           {
             "id": "full-000005",
             "order": 4,
-            "japanese": "誰も知らない歌を奏でよう",
-            "zh-CN": "奏响那首无人知晓的赞歌吧",
+            "japanese": "誰も知らない　歌を奏でよう",
+            "zh-CN": "弹起那首无人知晓的歌吧",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "誰も知らない歌を奏でよう",
+                "text": "誰も知らない　歌を奏でよう",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -229,7 +230,7 @@
                     "reading": "し"
                   },
                   {
-                    "text": "らない"
+                    "text": "らない　"
                   },
                   {
                     "text": "歌",
@@ -253,11 +254,11 @@
           {
             "id": "full-000006",
             "order": 5,
-            "japanese": "この身が錆びて停まろうとも",
-            "zh-CN": "纵使这副身躯生锈停转",
+            "japanese": "この身が錆びて　停まろうとも",
+            "zh-CN": "纵使此身锈蚀 停止转动",
             "segments": [
               {
-                "text": "この身が錆びて停まろうとも",
+                "text": "この身が錆びて　停まろうとも",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -275,7 +276,7 @@
                     "reading": "さ"
                   },
                   {
-                    "text": "びて"
+                    "text": "びて　"
                   },
                   {
                     "text": "停",
@@ -292,11 +293,11 @@
           {
             "id": "full-000007",
             "order": 6,
-            "japanese": "崩れかけた墓標に歌い続けよう",
-            "zh-CN": "也要朝着几欲崩塌的墓碑继续歌唱",
+            "japanese": "崩れかけた墓標に　歌い続けよう",
+            "zh-CN": "也要对着将塌的墓碑 一直唱下去",
             "segments": [
               {
-                "text": "崩れかけた墓標に歌い続けよう",
+                "text": "崩れかけた墓標に　歌い続けよう",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -311,7 +312,7 @@
                     "reading": "ぼひょう"
                   },
                   {
-                    "text": "に"
+                    "text": "に　"
                   },
                   {
                     "text": "歌",
@@ -335,15 +336,15 @@
           {
             "id": "full-000008",
             "order": 7,
-            "japanese": "あなたの残した歌を",
-            "zh-CN": "唱响你所留下的那首歌",
+            "japanese": "あなたの　残した歌を",
+            "zh-CN": "唱你留下的那首歌",
             "segments": [
               {
-                "text": "あなたの残した歌を",
+                "text": "あなたの　残した歌を",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "あなたの"
+                    "text": "あなたの　"
                   },
                   {
                     "text": "残",
@@ -368,7 +369,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "この体は全て　作り物でしかないけど",
-            "zh-CN": "纵然这具身躯全部 不过是由人工造物拼凑而成",
+            "zh-CN": "这副身躯的一切 都不过是造出来的",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -415,7 +416,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "この心はせめて　歌に捧げていよう",
-            "zh-CN": "至少将这颗心 永远奉献给歌声吧",
+            "zh-CN": "至少这颗心 要一直献给歌",
             "segments": [
               {
                 "text": "この心はせめて　歌に捧げていよう",
@@ -453,12 +454,424 @@
           {
             "id": "full-000011",
             "order": 10,
-            "japanese": "あなたと出逢ったすみれの丘も",
-            "zh-CN": "与你相逢的那座开满紫罗兰的山丘",
+            "japanese": "沈む夕陽に向かう　色あせたギターを片手に",
+            "zh-CN": "面向西沉的落日 一手拿着褪色的吉他",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "あなたと出逢ったすみれの丘も",
+                "text": "沈む夕陽に向かう　色あせたギターを片手に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "沈",
+                    "reading": "しず"
+                  },
+                  {
+                    "text": "む"
+                  },
+                  {
+                    "text": "夕陽",
+                    "reading": "ゆうひ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "向",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "かう　"
+                  },
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "あせたギターを"
+                  },
+                  {
+                    "text": "片手",
+                    "reading": "かたて"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "響くこだまに踊る　影法師",
+            "zh-CN": "随回声起舞的 是我的影子",
+            "segments": [
+              {
+                "text": "響くこだまに踊る　影法師",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "くこだまに"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "る　"
+                  },
+                  {
+                    "text": "影法師",
+                    "reading": "かげぼうし"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "擦り切れた指先は　光を鈍く照り返して",
+            "zh-CN": "磨损的指尖 暗暗地映着光",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "擦り切れた指先は　光を鈍く照り返して",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "擦",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "切",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "れた"
+                  },
+                  {
+                    "text": "指先",
+                    "reading": "ゆびさき"
+                  },
+                  {
+                    "text": "は　"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひかり"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "鈍",
+                    "reading": "にぶ"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "照",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "して"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "口ずさむメロディは　風に乗って空の向こうまで",
+            "zh-CN": "低声哼起的旋律 乘着风飘到天空那头",
+            "segments": [
+              {
+                "text": "口ずさむメロディは　風に乗って空の向こうまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "口",
+                    "reading": "くち"
+                  },
+                  {
+                    "text": "ずさむメロディは　"
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "向",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "こうまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "かすかに軋む　銀の歯車",
+            "zh-CN": "银色的齿轮 轻轻地吱呀作响",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "かすかに軋む　銀の歯車",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "かすかに"
+                  },
+                  {
+                    "text": "軋",
+                    "reading": "きし"
+                  },
+                  {
+                    "text": "む　"
+                  },
+                  {
+                    "text": "銀",
+                    "reading": "ぎん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "歯車",
+                    "reading": "はぐるま"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "響いてゆく　鈍色の鼓動",
+            "zh-CN": "铅灰色的心跳 渐渐回荡",
+            "segments": [
+              {
+                "text": "響いてゆく　鈍色の鼓動",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "いてゆく　"
+                  },
+                  {
+                    "text": "鈍色",
+                    "reading": "にびいろ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "鼓動",
+                    "reading": "こどう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "ガラスの瞳に　映るこの空は",
+            "zh-CN": "映在玻璃眼眸里的这片天空",
+            "segments": [
+              {
+                "text": "ガラスの瞳に　映るこの空は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ガラスの"
+                  },
+                  {
+                    "text": "瞳",
+                    "reading": "ひとみ"
+                  },
+                  {
+                    "text": "に　"
+                  },
+                  {
+                    "text": "映",
+                    "reading": "うつ"
+                  },
+                  {
+                    "text": "るこの"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "どんな　まやかしだろう",
+            "zh-CN": "究竟是怎样的假象",
+            "segments": [
+              {
+                "text": "どんな　まやかしだろう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どんな　まやかしだろう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "この月の下で　もうめぐり逢うこともないけど",
+            "zh-CN": "在这轮月下 再也不会与你重逢",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この月の下で　もうめぐり逢うこともないけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "月",
+                    "reading": "つき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "下",
+                    "reading": "した"
+                  },
+                  {
+                    "text": "で　もうめぐり"
+                  },
+                  {
+                    "text": "逢",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "うこともないけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "この空に向かって　歌い続けていよう",
+            "zh-CN": "我仍要向着这片天空 一直唱下去",
+            "segments": [
+              {
+                "text": "この空に向かって　歌い続けていよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "向",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "かって　"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けていよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "あなたと出逢った　すみれの丘も",
+            "zh-CN": "就连与你相遇的紫罗兰山丘",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "あなたと出逢った　すみれの丘も",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -469,7 +882,7 @@
                     "reading": "であ"
                   },
                   {
-                    "text": "ったすみれの"
+                    "text": "った　すみれの"
                   },
                   {
                     "text": "丘",
@@ -484,13 +897,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
-            "japanese": "幾千の夜に灰色の亡骸",
-            "zh-CN": "也已在千万个漫漫长夜中化作灰色的残骸",
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "幾千の夜に　灰色の亡骸",
+            "zh-CN": "也在几千个夜里 成了灰色的遗骸",
             "segments": [
               {
-                "text": "幾千の夜に灰色の亡骸",
+                "text": "幾千の夜に　灰色の亡骸",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -505,7 +918,7 @@
                     "reading": "よる"
                   },
                   {
-                    "text": "に"
+                    "text": "に　"
                   },
                   {
                     "text": "灰色",
@@ -524,10 +937,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000023",
+            "order": 22,
             "japanese": "この体は全て　作り物でしかないけど",
-            "zh-CN": "纵然这具身躯全部 不过是由人工造物拼凑而成",
+            "zh-CN": "这副身躯的一切 都不过是造出来的",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -571,10 +984,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000024",
+            "order": 23,
             "japanese": "この心はせめて　歌に捧げていよう",
-            "zh-CN": "至少将这颗心 永远奉献给歌声吧",
+            "zh-CN": "至少这颗心 要一直献给歌",
             "segments": [
               {
                 "text": "この心はせめて　歌に捧げていよう",
@@ -610,10 +1023,693 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "この月の下で　もうめぐり逢うこともないけど",
+            "zh-CN": "在这轮月下 再也不会与你重逢",
+            "segments": [
+              {
+                "text": "この月の下で　もうめぐり逢うこともないけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "月",
+                    "reading": "つき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "下",
+                    "reading": "した"
+                  },
+                  {
+                    "text": "で　もうめぐり"
+                  },
+                  {
+                    "text": "逢",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "うこともないけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "この空に向かって　歌い続けていよう",
+            "zh-CN": "我仍要向着这片天空 一直唱下去",
+            "segments": [
+              {
+                "text": "この空に向かって　歌い続けていよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "向",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "かって　"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けていよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "ひとり灰色の丘　乾いた枯草踏みしめて",
+            "zh-CN": "独自在灰色的山丘 踏过干枯的草",
+            "segments": [
+              {
+                "text": "ひとり灰色の丘　乾いた枯草踏みしめて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ひとり"
+                  },
+                  {
+                    "text": "灰色",
+                    "reading": "はいいろ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "丘",
+                    "reading": "おか"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "乾",
+                    "reading": "かわ"
+                  },
+                  {
+                    "text": "いた"
+                  },
+                  {
+                    "text": "枯草踏",
+                    "reading": "かれくさふ"
+                  },
+                  {
+                    "text": "みしめて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "思い巡らせる　空の彼方に",
+            "zh-CN": "思绪飘向 天空的彼方",
+            "segments": [
+              {
+                "text": "思い巡らせる　空の彼方に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "巡",
+                    "reading": "めぐ"
+                  },
+                  {
+                    "text": "らせる　"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "彼方",
+                    "reading": "かなた"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "風に揺れる花びら　柔らかなあなたの微笑み",
+            "zh-CN": "风中摇曳的花瓣 你温柔的微笑",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "風に揺れる花びら　柔らかなあなたの微笑み",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "揺",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "花",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "びら　"
+                  },
+                  {
+                    "text": "柔",
+                    "reading": "やわ"
+                  },
+                  {
+                    "text": "らかなあなたの"
+                  },
+                  {
+                    "text": "微笑",
+                    "reading": "ほほえ"
+                  },
+                  {
+                    "text": "み"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "淡い記憶のかけら　セピア色の向こうの幻",
+            "zh-CN": "淡淡的记忆碎片 泛黄旧影那头的幻象",
+            "segments": [
+              {
+                "text": "淡い記憶のかけら　セピア色の向こうの幻",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "淡",
+                    "reading": "あわ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "記憶",
+                    "reading": "きおく"
+                  },
+                  {
+                    "text": "のかけら　セピア"
+                  },
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "向",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "こうの"
+                  },
+                  {
+                    "text": "幻",
+                    "reading": "まぼろし"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "誰も知らない歌を奏でよう",
+            "zh-CN": "弹起那首无人知晓的歌吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "誰も知らない歌を奏でよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "らない"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "この身が錆びて停まろうとも",
+            "zh-CN": "纵使此身锈蚀 停止转动",
+            "segments": [
+              {
+                "text": "この身が錆びて停まろうとも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "身",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "錆",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "びて"
+                  },
+                  {
+                    "text": "停",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "まろうとも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "崩れかけた墓標に歌い続けよう",
+            "zh-CN": "也要对着将塌的墓碑 一直唱下去",
+            "segments": [
+              {
+                "text": "崩れかけた墓標に歌い続けよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "崩",
+                    "reading": "くず"
+                  },
+                  {
+                    "text": "れかけた"
+                  },
+                  {
+                    "text": "墓標",
+                    "reading": "ぼひょう"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "あなたの残した歌を",
+            "zh-CN": "唱你留下的那首歌",
+            "segments": [
+              {
+                "text": "あなたの残した歌を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あなたの"
+                  },
+                  {
+                    "text": "残",
+                    "reading": "のこ"
+                  },
+                  {
+                    "text": "した"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "この体は全て　作り物でしかないけど",
+            "zh-CN": "这副身躯的一切 都不过是造出来的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この体は全て　作り物でしかないけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "体",
+                    "reading": "からだ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "て　"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "物",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "でしかないけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "この心はせめて　歌に捧げていよう",
+            "zh-CN": "至少这颗心 要一直献给歌",
+            "segments": [
+              {
+                "text": "この心はせめて　歌に捧げていよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "はせめて　"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "捧",
+                    "reading": "ささ"
+                  },
+                  {
+                    "text": "げていよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "あなたと出逢ったすみれの丘も",
+            "zh-CN": "就连与你相遇的紫罗兰山丘",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "あなたと出逢ったすみれの丘も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あなたと"
+                  },
+                  {
+                    "text": "出逢",
+                    "reading": "であ"
+                  },
+                  {
+                    "text": "ったすみれの"
+                  },
+                  {
+                    "text": "丘",
+                    "reading": "おか"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "幾千の夜に灰色の亡骸",
+            "zh-CN": "也在几千个夜里 成了灰色的遗骸",
+            "segments": [
+              {
+                "text": "幾千の夜に灰色の亡骸",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "幾千",
+                    "reading": "いくせん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "灰色",
+                    "reading": "はいいろ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "亡骸",
+                    "reading": "なきがら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "この体は全て　作り物でしかないけど",
+            "zh-CN": "这副身躯的一切 都不过是造出来的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この体は全て　作り物でしかないけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "体",
+                    "reading": "からだ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "て　"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "物",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "でしかないけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "この心はせめて　歌に捧げていよう",
+            "zh-CN": "至少这颗心 要一直献给歌",
+            "segments": [
+              {
+                "text": "この心はせめて　歌に捧げていよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "はせめて　"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "捧",
+                    "reading": "ささ"
+                  },
+                  {
+                    "text": "げていよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
             "order": 14,
             "japanese": "この月の下で　もうめぐり逢うこともないけど",
-            "zh-CN": "纵然在这片皎洁月光下 再也无法与你重逢",
+            "zh-CN": "在这轮月下 再也不会与你重逢",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -650,10 +1746,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
+            "id": "game-000016",
             "order": 15,
             "japanese": "この空に向かって　歌い続けていよう",
-            "zh-CN": "我也会仰望着这片天空 永远为你放声歌唱",
+            "zh-CN": "我仍要向着这片天空 一直唱下去",
             "segments": [
               {
                 "text": "この空に向かって　歌い続けていよう",
@@ -702,12 +1798,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "千年の独奏歌 (Sennen no Dokusouka)",
+          "revisionId": 1468661,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%8D%83%E5%B9%B4%E3%81%AE%E7%8B%AC%E5%A5%8F%E6%AD%8C_%28Sennen_no_Dokusouka%29?oldid=1468661",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "千年の独奏歌 (Sennen no Dokusouka)",
+          "revisionId": 1468661,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%8D%83%E5%B9%B4%E3%81%AE%E7%8B%AC%E5%A5%8F%E6%AD%8C_%28Sennen_no_Dokusouka%29?oldid=1468661",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Sennen no Dokusouka",
           "revisionId": 288934,
@@ -716,7 +1830,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Sennen no Dokusouka",
           "revisionId": 288934,
@@ -735,12 +1849,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Sennen no Dokusouka",
-          "revisionId": 288934,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Sennen_no_Dokusouka?oldid=288934",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "千年の独奏歌 (Sennen no Dokusouka)",
+          "revisionId": 1468661,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%8D%83%E5%B9%B4%E3%81%AE%E7%8B%AC%E5%A5%8F%E6%AD%8C_%28Sennen_no_Dokusouka%29?oldid=1468661",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

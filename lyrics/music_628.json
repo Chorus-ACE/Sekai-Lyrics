@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 628,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:02:05Z",
+  "revision": 5,
+  "updatedAt": "2026-12-27T13:55:17Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -22,11 +23,11 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "ねえあたし知ってるよ　きみがひとり\"XX\"してるの知ってるよ",
-            "zh-CN": "喂 我全都知道哦 知道你正独自一人做着“XX”的事哦",
+            "japanese": "ねえあたし知ってるよ　きみがひとり“XX”してるの知ってるよ",
+            "zh-CN": "我说啊 我都知道哦 你一个人在“XX” 我都知道哦",
             "segments": [
               {
-                "text": "ねえあたし知ってるよ　きみがひとり\"XX\"してるの知ってるよ",
+                "text": "ねえあたし知ってるよ　きみがひとり“XX”してるの知ってるよ",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -37,7 +38,7 @@
                     "reading": "し"
                   },
                   {
-                    "text": "ってるよ　きみがひとり\"XX\"してるの"
+                    "text": "ってるよ　きみがひとり“XX”してるの"
                   },
                   {
                     "text": "知",
@@ -55,7 +56,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "ビクンビクン震えてさ　声もダダ漏れなんだわ",
-            "zh-CN": "浑身一颤一颤地发抖 声音也全都毫无保留地漏出来了呢",
+            "zh-CN": "一颤一颤地发着抖 声音也全都漏出来啦",
             "segments": [
               {
                 "text": "ビクンビクン震えてさ　声もダダ漏れなんだわ",
@@ -94,8 +95,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "正直に言っちゃえよ　バレてるんだし言っちゃえよ　効いてんの？",
-            "zh-CN": "老老实实招认了吧 反正都败露了干脆说出来嘛 见效了吗？",
-            "stanzaBreakBefore": true,
+            "zh-CN": "老实说了吧 反正都露馅了 就说了吧 戳中你了？",
             "segments": [
               {
                 "text": "正直に言っちゃえよ　バレてるんだし言っちゃえよ　効いてんの？",
@@ -138,7 +138,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "普通普通　恥ずかしい？みんな隠しているだけ",
-            "zh-CN": "很普通很正常 觉得害羞？大家不过是暗自藏起来罢了",
+            "zh-CN": "正常 正常 害羞了？ 大家只是都瞒着不说",
             "segments": [
               {
                 "text": "普通普通　恥ずかしい？みんな隠しているだけ",
@@ -173,8 +173,1648 @@
           {
             "id": "full-000005",
             "order": 4,
+            "japanese": "ねえあたし知ってるよ　きみがひとり“涙”してるの知ってるよ",
+            "zh-CN": "我说啊 我都知道哦 你一个人在“流泪” 我都知道哦",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ねえあたし知ってるよ　きみがひとり“涙”してるの知ってるよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねえあたし"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ってるよ　きみがひとり“"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "”してるの"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ってるよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "グスングスン凹んでさ　弱音ヒトカラ in the night",
+            "zh-CN": "抽抽搭搭地消沉着 一个人K歌 唱着泄气话 in the night",
+            "segments": [
+              {
+                "text": "グスングスン凹んでさ　弱音ヒトカラ in the night",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "グスングスン"
+                  },
+                  {
+                    "text": "凹",
+                    "reading": "へこ"
+                  },
+                  {
+                    "text": "んでさ　"
+                  },
+                  {
+                    "text": "弱音",
+                    "reading": "よわね"
+                  },
+                  {
+                    "text": "ヒトカラ in the night"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000007",
+            "order": 6,
+            "japanese": "朝が来るまで一緒コース　もっと泣いたって",
+            "zh-CN": "通宵场陪你到天亮 哭得再凶也无妨",
+            "segments": [
+              {
+                "text": "朝が来るまで一緒コース　もっと泣いたって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "来",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "るまで"
+                  },
+                  {
+                    "text": "一緒",
+                    "reading": "いっしょ"
+                  },
+                  {
+                    "text": "コース　もっと"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いたって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "何度だって受け止めてあげる",
+            "zh-CN": "不管多少次 我都照单全收",
+            "segments": [
+              {
+                "text": "何度だって受け止めてあげる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "度",
+                    "reading": "ど"
+                  },
+                  {
+                    "text": "だって"
+                  },
+                  {
+                    "text": "受",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "めてあげる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "もう我慢しないでいっぱい出してね",
+            "zh-CN": "别再忍着了 尽情释放出来吧",
+            "segments": [
+              {
+                "text": "もう我慢しないでいっぱい出してね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "我慢",
+                    "reading": "がまん"
+                  },
+                  {
+                    "text": "しないでいっぱい"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "してね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "MWAH!",
+            "zh-CN": "MWAH!",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "MWAH!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "MWAH!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "お願い　きみが欲しいの",
+            "zh-CN": "求求你 我想要你",
+            "segments": [
+              {
+                "text": "お願い　きみが欲しいの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "い　きみが"
+                  },
+                  {
+                    "text": "欲",
+                    "reading": "ほ"
+                  },
+                  {
+                    "text": "しいの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "慰めさせてシェイクシェイク　愛の才能で",
+            "zh-CN": "让我来安慰你 Shake Shake 用这爱的天赋",
+            "segments": [
+              {
+                "text": "慰めさせてシェイクシェイク　愛の才能で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "慰",
+                    "reading": "なぐさ"
+                  },
+                  {
+                    "text": "めさせてシェイクシェイク　"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "才能",
+                    "reading": "さいのう"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "泣いてくれなきゃ　涸れてしまう　濡れていたい",
+            "zh-CN": "你不为我哭 我就要干涸了 好想一直湿漉漉的",
+            "segments": [
+              {
+                "text": "泣いてくれなきゃ　涸れてしまう　濡れていたい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いてくれなきゃ　"
+                  },
+                  {
+                    "text": "涸",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "れてしまう　"
+                  },
+                  {
+                    "text": "濡",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "れていたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "ねえいいでしょう？　舐め取って　飲み干したいんだってば",
+            "zh-CN": "好不好嘛？ 我就是想把它舔净 喝到一滴不剩嘛",
+            "segments": [
+              {
+                "text": "ねえいいでしょう？　舐め取って　飲み干したいんだってば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねえいいでしょう？　"
+                  },
+                  {
+                    "text": "舐",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "め"
+                  },
+                  {
+                    "text": "取",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "って　"
+                  },
+                  {
+                    "text": "飲",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "干",
+                    "reading": "ほ"
+                  },
+                  {
+                    "text": "したいんだってば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "MWAH!",
+            "zh-CN": "MWAH!",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "MWAH!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "MWAH!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "お願い　きみが欲しいの",
+            "zh-CN": "求求你 我想要你",
+            "segments": [
+              {
+                "text": "お願い　きみが欲しいの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "い　きみが"
+                  },
+                  {
+                    "text": "欲",
+                    "reading": "ほ"
+                  },
+                  {
+                    "text": "しいの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "頼り散らしてシックラブ　なんて最高ね",
+            "zh-CN": "依赖到无可救药的病态之爱 真是棒极了",
+            "segments": [
+              {
+                "text": "頼り散らしてシックラブ　なんて最高ね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "頼",
+                    "reading": "たよ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "散",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "らしてシックラブ　なんて"
+                  },
+                  {
+                    "text": "最高",
+                    "reading": "さいこう"
+                  },
+                  {
+                    "text": "ね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "分けてくれなきゃ　君の“痛い”感じていたい",
+            "zh-CN": "你得分给我才行 我想一直感受你的“痛”",
+            "segments": [
+              {
+                "text": "分けてくれなきゃ　君の“痛い”感じていたい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "分",
+                    "reading": "わ"
+                  },
+                  {
+                    "text": "けてくれなきゃ　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の“"
+                  },
+                  {
+                    "text": "痛",
+                    "reading": "いた"
+                  },
+                  {
+                    "text": "い”"
+                  },
+                  {
+                    "text": "感",
+                    "reading": "かん"
+                  },
+                  {
+                    "text": "じていたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "ねえいいでしょう？　吸い取って　救いたいんだってば",
+            "zh-CN": "好不好嘛？ 我就是想把它吸走 让你得救嘛",
+            "segments": [
+              {
+                "text": "ねえいいでしょう？　吸い取って　救いたいんだってば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねえいいでしょう？　"
+                  },
+                  {
+                    "text": "吸",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "取",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "って　"
+                  },
+                  {
+                    "text": "救",
+                    "reading": "すく"
+                  },
+                  {
+                    "text": "いたいんだってば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "見たいの　きみの中",
+            "zh-CN": "好想看 你的深处",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "見たいの　きみの中",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "たいの　きみの"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "ねえあたし知ってるよ　きみがひとり悔しがってんの知ってるよ",
+            "zh-CN": "我说啊 我都知道哦 你一个人在不甘心 我都知道哦",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ねえあたし知ってるよ　きみがひとり悔しがってんの知ってるよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねえあたし"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ってるよ　きみがひとり"
+                  },
+                  {
+                    "text": "悔",
+                    "reading": "くや"
+                  },
+                  {
+                    "text": "しがってんの"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ってるよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "ズキュンズキュン高まるじゃん　きみを推すことをやめない",
+            "zh-CN": "砰砰直击我心 情绪节节高涨 我不会停止推你",
+            "segments": [
+              {
+                "text": "ズキュンズキュン高まるじゃん　きみを推すことをやめない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ズキュンズキュン"
+                  },
+                  {
+                    "text": "高",
+                    "reading": "たか"
+                  },
+                  {
+                    "text": "まるじゃん　きみを"
+                  },
+                  {
+                    "text": "推",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "すことをやめない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "ねえあたし知ってるよ　きみはできる子　知ってるよ",
+            "zh-CN": "我说啊 我都知道哦 你很能干的 我都知道哦",
+            "segments": [
+              {
+                "text": "ねえあたし知ってるよ　きみはできる子　知ってるよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねえあたし"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ってるよ　きみはできる"
+                  },
+                  {
+                    "text": "子",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ってるよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "つらい時は弱いくらいで丁度いい　あたしそれでも好きだよ",
+            "zh-CN": "难过的时候 软弱一点刚刚好 就算那样我也喜欢你哦",
+            "segments": [
+              {
+                "text": "つらい時は弱いくらいで丁度いい　あたしそれでも好きだよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "つらい"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "弱",
+                    "reading": "よわ"
+                  },
+                  {
+                    "text": "いくらいで"
+                  },
+                  {
+                    "text": "丁度",
+                    "reading": "ちょうど"
+                  },
+                  {
+                    "text": "いい　あたしそれでも"
+                  },
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きだよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "MWAH!",
+            "zh-CN": "MWAH!",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "MWAH!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "MWAH!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "お願い　きみが欲しいの",
+            "zh-CN": "求求你 我想要你",
+            "segments": [
+              {
+                "text": "お願い　きみが欲しいの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "い　きみが"
+                  },
+                  {
+                    "text": "欲",
+                    "reading": "ほ"
+                  },
+                  {
+                    "text": "しいの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "名前を呼んでよ　いつだって会いに参上",
+            "zh-CN": "喊出我的名字吧 我随时驾到来见你",
+            "segments": [
+              {
+                "text": "名前を呼んでよ　いつだって会いに参上",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "名前",
+                    "reading": "なまえ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "呼",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "んでよ　いつだって"
+                  },
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "いに"
+                  },
+                  {
+                    "text": "参上",
+                    "reading": "さんじょう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "きみはひとりだ　だから歌う「ひとりじゃない」",
+            "zh-CN": "你是一个人 所以我歌唱「你不是一个人」",
+            "segments": [
+              {
+                "text": "きみはひとりだ　だから歌う「ひとりじゃない」",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きみはひとりだ　だから"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "う「ひとりじゃない」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "もういいでしょう",
+            "zh-CN": "已经可以了吧",
+            "segments": [
+              {
+                "text": "もういいでしょう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もういいでしょう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "ソロプレイはお仕舞いなんだってば",
+            "zh-CN": "都说了 单人游戏到此为止啦",
+            "segments": [
+              {
+                "text": "ソロプレイはお仕舞いなんだってば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ソロプレイはお"
+                  },
+                  {
+                    "text": "仕舞",
+                    "reading": "しま"
+                  },
+                  {
+                    "text": "いなんだってば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "きみが病めるときも　あたし側にいるわ",
+            "zh-CN": "在你患病之时 我也会守在你身旁",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "きみが病めるときも　あたし側にいるわ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きみが"
+                  },
+                  {
+                    "text": "病",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "めるときも　あたし"
+                  },
+                  {
+                    "text": "側",
+                    "reading": "そば"
+                  },
+                  {
+                    "text": "にいるわ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "いつも見守っているわ　そうよ　怖くないのよ",
+            "zh-CN": "我一直都在看着你 没错 没什么好怕的哦",
+            "segments": [
+              {
+                "text": "いつも見守っているわ　そうよ　怖くないのよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつも"
+                  },
+                  {
+                    "text": "見守",
+                    "reading": "みまも"
+                  },
+                  {
+                    "text": "っているわ　そうよ　"
+                  },
+                  {
+                    "text": "怖",
+                    "reading": "こわ"
+                  },
+                  {
+                    "text": "くないのよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "MWAH!",
+            "zh-CN": "MWAH!",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "MWAH!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "MWAH!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "お願い　きみが欲しいの",
+            "zh-CN": "求求你 我想要你",
+            "segments": [
+              {
+                "text": "お願い　きみが欲しいの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "い　きみが"
+                  },
+                  {
+                    "text": "欲",
+                    "reading": "ほ"
+                  },
+                  {
+                    "text": "しいの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "慰めさせてシェイクシェイク　愛の才能で",
+            "zh-CN": "让我来安慰你 Shake Shake 用这爱的天赋",
+            "segments": [
+              {
+                "text": "慰めさせてシェイクシェイク　愛の才能で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "慰",
+                    "reading": "なぐさ"
+                  },
+                  {
+                    "text": "めさせてシェイクシェイク　"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "才能",
+                    "reading": "さいのう"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "泣いてくれなきゃ　涸れてしまう　濡れていたい",
+            "zh-CN": "你不为我哭 我就要干涸了 好想一直湿漉漉的",
+            "segments": [
+              {
+                "text": "泣いてくれなきゃ　涸れてしまう　濡れていたい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いてくれなきゃ　"
+                  },
+                  {
+                    "text": "涸",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "れてしまう　"
+                  },
+                  {
+                    "text": "濡",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "れていたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "ねえいいでしょう？　舐め取って　飲み干したいんだってば",
+            "zh-CN": "好不好嘛？ 我就是想把它舔净 喝到一滴不剩嘛",
+            "segments": [
+              {
+                "text": "ねえいいでしょう？　舐め取って　飲み干したいんだってば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねえいいでしょう？　"
+                  },
+                  {
+                    "text": "舐",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "め"
+                  },
+                  {
+                    "text": "取",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "って　"
+                  },
+                  {
+                    "text": "飲",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "干",
+                    "reading": "ほ"
+                  },
+                  {
+                    "text": "したいんだってば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "MWAH!",
+            "zh-CN": "MWAH!",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "MWAH!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "MWAH!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "お願い　きみが欲しいの",
+            "zh-CN": "求求你 我想要你",
+            "segments": [
+              {
+                "text": "お願い　きみが欲しいの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "い　きみが"
+                  },
+                  {
+                    "text": "欲",
+                    "reading": "ほ"
+                  },
+                  {
+                    "text": "しいの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "頼り散らしてシックラブ　なんて最高ね",
+            "zh-CN": "依赖到无可救药的病态之爱 真是棒极了",
+            "segments": [
+              {
+                "text": "頼り散らしてシックラブ　なんて最高ね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "頼",
+                    "reading": "たよ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "散",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "らしてシックラブ　なんて"
+                  },
+                  {
+                    "text": "最高",
+                    "reading": "さいこう"
+                  },
+                  {
+                    "text": "ね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "分けてくれなきゃ　君の“痛い”感じていたい　覗いていたい",
+            "zh-CN": "你得分给我才行 我想一直感受你的“痛” 想一直偷看你",
+            "segments": [
+              {
+                "text": "分けてくれなきゃ　君の“痛い”感じていたい　覗いていたい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "分",
+                    "reading": "わ"
+                  },
+                  {
+                    "text": "けてくれなきゃ　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の“"
+                  },
+                  {
+                    "text": "痛",
+                    "reading": "いた"
+                  },
+                  {
+                    "text": "い”"
+                  },
+                  {
+                    "text": "感",
+                    "reading": "かん"
+                  },
+                  {
+                    "text": "じていたい　"
+                  },
+                  {
+                    "text": "覗",
+                    "reading": "のぞ"
+                  },
+                  {
+                    "text": "いていたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "吸い取って　救いたいんだってば",
+            "zh-CN": "我就是想把它吸走 让你得救嘛",
+            "segments": [
+              {
+                "text": "吸い取って　救いたいんだってば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "吸",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "取",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "って　"
+                  },
+                  {
+                    "text": "救",
+                    "reading": "すく"
+                  },
+                  {
+                    "text": "いたいんだってば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "ねえあたし知ってるよ　きみがひとり“涙”してるの知ってるよ",
+            "zh-CN": "我说啊 我都知道哦 你一个人在“流泪” 我都知道哦",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ねえあたし知ってるよ　きみがひとり“涙”してるの知ってるよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねえあたし"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ってるよ　きみがひとり“"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "”してるの"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ってるよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "グスングスン凹んでさ　弱音ヒトカラ in the night",
+            "zh-CN": "抽抽搭搭地消沉着 一个人K歌 唱着泄气话 in the night",
+            "segments": [
+              {
+                "text": "グスングスン凹んでさ　弱音ヒトカラ in the night",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "グスングスン"
+                  },
+                  {
+                    "text": "凹",
+                    "reading": "へこ"
+                  },
+                  {
+                    "text": "んでさ　"
+                  },
+                  {
+                    "text": "弱音",
+                    "reading": "よわね"
+                  },
+                  {
+                    "text": "ヒトカラ in the night"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "朝が来るまで一緒コース　もっと泣いたって",
+            "zh-CN": "通宵场陪你到天亮 哭得再凶也无妨",
+            "segments": [
+              {
+                "text": "朝が来るまで一緒コース　もっと泣いたって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "来",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "るまで"
+                  },
+                  {
+                    "text": "一緒",
+                    "reading": "いっしょ"
+                  },
+                  {
+                    "text": "コース　もっと"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いたって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000046",
+            "order": 45,
+            "japanese": "何度だって受け止めてあげる",
+            "zh-CN": "不管多少次 我都照单全收",
+            "segments": [
+              {
+                "text": "何度だって受け止めてあげる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "度",
+                    "reading": "ど"
+                  },
+                  {
+                    "text": "だって"
+                  },
+                  {
+                    "text": "受",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "めてあげる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000047",
+            "order": 46,
+            "japanese": "もう我慢しないで出してってば",
+            "zh-CN": "都叫你别忍着了 快释放出来嘛",
+            "segments": [
+              {
+                "text": "もう我慢しないで出してってば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "我慢",
+                    "reading": "がまん"
+                  },
+                  {
+                    "text": "しないで"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "してってば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
+            "japanese": "さあ",
+            "zh-CN": "来吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "さあ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さあ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "ねえあたし知ってるよ　きみがひとり\"XX\"してるの知ってるよ",
+            "zh-CN": "我说啊 我都知道哦 你一个人在“XX” 我都知道哦",
+            "segments": [
+              {
+                "text": "ねえあたし知ってるよ　きみがひとり\"XX\"してるの知ってるよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねえあたし"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ってるよ　きみがひとり\"XX\"してるの"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ってるよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "ビクンビクン震えてさ　声もダダ漏れなんだわ",
+            "zh-CN": "一颤一颤地发着抖 声音也全都漏出来啦",
+            "segments": [
+              {
+                "text": "ビクンビクン震えてさ　声もダダ漏れなんだわ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ビクンビクン"
+                  },
+                  {
+                    "text": "震",
+                    "reading": "ふる"
+                  },
+                  {
+                    "text": "えてさ　"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "もダダ"
+                  },
+                  {
+                    "text": "漏",
+                    "reading": "も"
+                  },
+                  {
+                    "text": "れなんだわ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "正直に言っちゃえよ　バレてるんだし言っちゃえよ　効いてんの？",
+            "zh-CN": "老实说了吧 反正都露馅了 就说了吧 戳中你了？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "正直に言っちゃえよ　バレてるんだし言っちゃえよ　効いてんの？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "正直",
+                    "reading": "しょうじき"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "っちゃえよ　バレてるんだし"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "っちゃえよ　"
+                  },
+                  {
+                    "text": "効",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "いてんの？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "普通普通　恥ずかしい？みんな隠しているだけ",
+            "zh-CN": "正常 正常 害羞了？ 大家只是都瞒着不说",
+            "segments": [
+              {
+                "text": "普通普通　恥ずかしい？みんな隠しているだけ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "普通普通",
+                    "reading": "ふつうふつう"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "恥",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "ずかしい？みんな"
+                  },
+                  {
+                    "text": "隠",
+                    "reading": "かく"
+                  },
+                  {
+                    "text": "しているだけ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
             "japanese": "ねえあたし知ってるよ　きみがひとり\"涙\"してるの知ってるよ",
-            "zh-CN": "喂 我全都知道哦 知道你正独自一人默默“垂泪”哦",
+            "zh-CN": "我说啊 我都知道哦 你一个人在“流泪” 我都知道哦",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -211,10 +1851,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
+            "id": "game-000006",
             "order": 5,
             "japanese": "グスングスン凹んでさ　弱音ヒトカラ in the night",
-            "zh-CN": "抽抽搭搭地失落沮丧 深夜里在独自唱K宣泄软弱 深夜之中",
+            "zh-CN": "抽抽搭搭地消沉着 一个人K歌 唱着泄气话 in the night",
             "segments": [
               {
                 "text": "グスングスン凹んでさ　弱音ヒトカラ in the night",
@@ -243,10 +1883,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
+            "id": "game-000007",
             "order": 6,
             "japanese": "朝が来るまで一緒コース　もっと泣いたって　何度だって受け止めて",
-            "zh-CN": "直到黎明破晓前与你相伴套餐 尽情哭泣吧 无论多少次我都会悉数接纳",
+            "zh-CN": "通宵场陪你到天亮 哭得再凶也无妨 不管多少次 我都",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -308,10 +1948,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
+            "id": "game-000008",
             "order": 7,
             "japanese": "あげるもう我慢しないでいっぱい出してね",
-            "zh-CN": "给你温柔 不要再死死忍耐了尽情宣泄出来吧",
+            "zh-CN": "照单全收 别再忍着了 尽情释放出来吧",
             "segments": [
               {
                 "text": "あげるもう我慢しないでいっぱい出してね",
@@ -340,10 +1980,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
+            "id": "game-000009",
             "order": 8,
             "japanese": "MWAH! お願い　きみが欲しいの",
-            "zh-CN": "MWAH! 拜托了 我好想要你",
+            "zh-CN": "MWAH! 求求你 我想要你",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -373,10 +2013,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
+            "id": "game-000010",
             "order": 9,
             "japanese": "頼り散らしてシックラブ　なんて最高ね",
-            "zh-CN": "肆意依赖病态之爱 简直太棒了呢",
+            "zh-CN": "依赖到无可救药的病态之爱 真是棒极了",
             "segments": [
               {
                 "text": "頼り散らしてシックラブ　なんて最高ね",
@@ -409,10 +2049,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
+            "id": "game-000011",
             "order": 10,
             "japanese": "分けてくれなきゃ　君の\"痛い\"感じていたい　ねえいいでしょう？",
-            "zh-CN": "要是不分给我一点 我想感受你的“痛楚” 喂 这样可以吧？",
+            "zh-CN": "你得分给我才行 我想一直感受你的“痛” 好不好嘛？",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -453,10 +2093,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
+            "id": "game-000012",
             "order": 11,
             "japanese": "吸い取って　救いたいんだってば",
-            "zh-CN": "我是说想把你的痛苦统统吸走拯救你啊",
+            "zh-CN": "我就是想把它吸走 让你得救嘛",
             "segments": [
               {
                 "text": "吸い取って　救いたいんだってば",
@@ -489,10 +2129,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
+            "id": "game-000013",
             "order": 12,
             "japanese": "見たいの...",
-            "zh-CN": "好想看……",
+            "zh-CN": "好想看......",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -512,10 +2152,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
+            "id": "game-000014",
             "order": 13,
             "japanese": "きみの中",
-            "zh-CN": "你的内在",
+            "zh-CN": "你的深处",
             "segments": [
               {
                 "text": "きみの中",
@@ -534,10 +2174,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
+            "id": "game-000015",
             "order": 14,
             "japanese": "見たいの...",
-            "zh-CN": "好想看……",
+            "zh-CN": "好想看......",
             "segments": [
               {
                 "text": "見たいの...",
@@ -556,10 +2196,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
+            "id": "game-000016",
             "order": 15,
             "japanese": "ねえあたし知ってるよ　きみがひとり悔しがってんの知ってるよ",
-            "zh-CN": "喂 我全都知道哦 知道你正独自一人满心不甘哦",
+            "zh-CN": "我说啊 我都知道哦 你一个人在不甘心 我都知道哦",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -596,10 +2236,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
+            "id": "game-000017",
             "order": 16,
             "japanese": "ズキュンズキュン高まるじゃん　きみを推すことをやめない",
-            "zh-CN": "怦然心动情绪高涨 我绝不会停止对你的应援",
+            "zh-CN": "砰砰直击我心 情绪节节高涨 我不会停止推你",
             "segments": [
               {
                 "text": "ズキュンズキュン高まるじゃん　きみを推すことをやめない",
@@ -628,10 +2268,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
+            "id": "game-000018",
             "order": 17,
             "japanese": "ねえあたし知ってるよ　きみはできる子　知ってるよ",
-            "zh-CN": "喂 我全都知道哦 知道你是个能干的好孩子哦",
+            "zh-CN": "我说啊 我都知道哦 你很能干的 我都知道哦",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -668,10 +2308,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
+            "id": "game-000019",
             "order": 18,
             "japanese": "つらい時は弱いくらいで丁度いい　あたしそれでも好きだよ",
-            "zh-CN": "痛苦的时候稍微示弱一下刚刚好 就算那样我也依旧喜欢你哦",
+            "zh-CN": "难过的时候 软弱一点刚刚好 就算那样我也喜欢你哦",
             "segments": [
               {
                 "text": "つらい時は弱いくらいで丁度いい　あたしそれでも好きだよ",
@@ -714,10 +2354,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
+            "id": "game-000020",
             "order": 19,
             "japanese": "MWAH! お願い　きみが欲しいの",
-            "zh-CN": "MWAH! 拜托了 我好想要你",
+            "zh-CN": "MWAH! 求求你 我想要你",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -747,10 +2387,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
+            "id": "game-000021",
             "order": 20,
             "japanese": "慰めさせてシェイクシェイク　愛の才能で",
-            "zh-CN": "让我好好安慰你 摇晃释怀 凭借爱的才能",
+            "zh-CN": "让我来安慰你 Shake Shake 用这爱的天赋",
             "segments": [
               {
                 "text": "慰めさせてシェイクシェイク　愛の才能で",
@@ -783,10 +2423,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
+            "id": "game-000022",
             "order": 21,
             "japanese": "泣いてくれなきゃ　涸れてしまう　濡れていたい　ねえいいでしょう？",
-            "zh-CN": "要是不为我哭泣 就会彻底枯竭 想被浸湿润泽 喂 这样可以吧？",
+            "zh-CN": "你不为我哭 我就要干涸了 好想一直湿漉漉的 好不好嘛？",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -820,10 +2460,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
+            "id": "game-000023",
             "order": 22,
             "japanese": "舐め取って　飲み干したいんだってば",
-            "zh-CN": "我是说想将你的泪水统统舔尽一饮而尽啊",
+            "zh-CN": "我就是想把它舔净 喝到一滴不剩嘛",
             "segments": [
               {
                 "text": "舐め取って　飲み干したいんだってば",
@@ -863,10 +2503,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
+            "id": "game-000024",
             "order": 23,
             "japanese": "MWAH! お願い　きみが欲しいの",
-            "zh-CN": "MWAH! 拜托了 我好想要你",
+            "zh-CN": "MWAH! 求求你 我想要你",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -896,10 +2536,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
+            "id": "game-000025",
             "order": 24,
             "japanese": "頼り散らしてシックラブ　なんて最高ね",
-            "zh-CN": "肆意依赖病态之爱 简直太棒了呢",
+            "zh-CN": "依赖到无可救药的病态之爱 真是棒极了",
             "segments": [
               {
                 "text": "頼り散らしてシックラブ　なんて最高ね",
@@ -932,10 +2572,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
+            "id": "game-000026",
             "order": 25,
             "japanese": "分けてくれなきゃ　君の\"痛い\"感じていたい　覗いていたい",
-            "zh-CN": "要是不分给我一点 我想感受你的“痛楚” 想窥探你的内心",
+            "zh-CN": "你得分给我才行 我想一直感受你的“痛” 想一直偷看你",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -983,10 +2623,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
+            "id": "game-000027",
             "order": 26,
             "japanese": "吸い取って　救いたいんだってば",
-            "zh-CN": "我是说想把你的痛苦统统吸走拯救你啊",
+            "zh-CN": "我就是想把它吸走 让你得救嘛",
             "segments": [
               {
                 "text": "吸い取って　救いたいんだってば",
@@ -1019,10 +2659,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
+            "id": "game-000028",
             "order": 27,
             "japanese": "ねえあたし知ってるよ　きみがひとり\"涙\"してるの知ってるよ",
-            "zh-CN": "喂 我全都知道哦 知道你正独自一人默默“垂泪”哦",
+            "zh-CN": "我说啊 我都知道哦 你一个人在“流泪” 我都知道哦",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1059,10 +2699,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
+            "id": "game-000029",
             "order": 28,
             "japanese": "グスングスン凹んでさ　弱音ヒトカラ in the night",
-            "zh-CN": "抽抽搭搭地失落沮丧 深夜里在独自唱K宣泄软弱 深夜之中",
+            "zh-CN": "抽抽搭搭地消沉着 一个人K歌 唱着泄气话 in the night",
             "segments": [
               {
                 "text": "グスングスン凹んでさ　弱音ヒトカラ in the night",
@@ -1091,10 +2731,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
+            "id": "game-000030",
             "order": 29,
             "japanese": "朝が来るまで一緒コース　もっと泣いたって　何度だって受け止めて",
-            "zh-CN": "直到黎明破晓前与你相伴套餐 尽情哭泣吧 无论多少次我都会悉数接纳",
+            "zh-CN": "通宵场陪你到天亮 哭得再凶也无妨 不管多少次 我都",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1156,10 +2796,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000031",
+            "id": "game-000031",
             "order": 30,
             "japanese": "あげる　もう我慢しないで出してってば",
-            "zh-CN": "给你温柔 不要再死死忍耐了给我统统宣泄出来啊",
+            "zh-CN": "照单全收 都叫你别忍着了 快释放出来嘛",
             "segments": [
               {
                 "text": "あげる　もう我慢しないで出してってば",
@@ -1194,12 +2834,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "モニタリング (Monitoring)",
+          "revisionId": 1498512,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B0_%28Monitoring%29?oldid=1498512",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "モニタリング (Monitoring)",
+          "revisionId": 1498512,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B0_%28Monitoring%29?oldid=1498512",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Monitoring",
           "revisionId": 313038,
@@ -1208,7 +2866,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Monitoring",
           "revisionId": 313038,
@@ -1227,12 +2885,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Monitoring",
-          "revisionId": 313038,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Monitoring?oldid=313038",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "モニタリング (Monitoring)",
+          "revisionId": 1498512,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%A2%E3%83%8B%E3%82%BF%E3%83%AA%E3%83%B3%E3%82%B0_%28Monitoring%29?oldid=1498512",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

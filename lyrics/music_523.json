@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 523,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:51Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T14:08:58Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "小さな窓の中",
-            "zh-CN": "在狭小的窗扉之中",
+            "zh-CN": "小小的窗口里",
             "segments": [
               {
                 "text": "小さな窓の中",
@@ -56,7 +57,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "流れる光景を",
-            "zh-CN": "窗外流转掠过的光景",
+            "zh-CN": "流过的景象",
             "segments": [
               {
                 "text": "流れる光景を",
@@ -85,7 +86,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "ぼんやり眺めてた",
-            "zh-CN": "我只是怔怔地凝望着",
+            "zh-CN": "我只是呆呆地望着",
             "segments": [
               {
                 "text": "ぼんやり眺めてた",
@@ -110,7 +111,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "僕には馴染めない",
-            "zh-CN": "我无法融入其中",
+            "zh-CN": "我融不进去",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -140,7 +141,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "僕には似合わない",
-            "zh-CN": "那并不适合我",
+            "zh-CN": "也不适合我",
             "segments": [
               {
                 "text": "僕には似合わない",
@@ -169,7 +170,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "ただそう思ってたんだ",
-            "zh-CN": "我曾经只是这般认为",
+            "zh-CN": "我只是这样以为",
             "segments": [
               {
                 "text": "ただそう思ってたんだ",
@@ -194,7 +195,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "出会う前は…",
-            "zh-CN": "在与你相遇之前……",
+            "zh-CN": "在遇见你之前......",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -224,7 +225,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "胸おどる姿と",
-            "zh-CN": "令人雀跃欢欣的身影",
+            "zh-CN": "令人雀跃的身影",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -254,7 +255,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "心に染み入るその声",
-            "zh-CN": "与沁入心扉的那道歌声",
+            "zh-CN": "和渗进心里的歌声",
             "segments": [
               {
                 "text": "心に染み入るその声",
@@ -294,7 +295,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "遠く離れていても",
-            "zh-CN": "纵然相隔遥远",
+            "zh-CN": "就算相隔遥远",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -324,7 +325,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "遮られていても",
-            "zh-CN": "纵然重重受阻",
+            "zh-CN": "就算有所阻隔",
             "segments": [
               {
                 "text": "遮られていても",
@@ -346,7 +347,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "僕へと届く君のレゾナンス",
-            "zh-CN": "你那抵达我心底的共鸣",
+            "zh-CN": "也传到我这里 你的共鸣",
             "segments": [
               {
                 "text": "僕へと届く君のレゾナンス",
@@ -382,7 +383,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "明るいときの声も",
-            "zh-CN": "无论欢欣明朗时的声音",
+            "zh-CN": "明朗时的声音也好",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -412,7 +413,7 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "暗いときの声も",
-            "zh-CN": "还是低落黯淡时的声音",
+            "zh-CN": "低沉时的声音也好",
             "segments": [
               {
                 "text": "暗いときの声も",
@@ -441,7 +442,7 @@
             "id": "full-000015",
             "order": 14,
             "japanese": "何故だろう誰の声より響くんだ",
-            "zh-CN": "不知为何却比任何人的声音都更加响亮动人",
+            "zh-CN": "不知为何 比谁的声音都更动人",
             "segments": [
               {
                 "text": "何故だろう誰の声より響くんだ",
@@ -483,8 +484,515 @@
           {
             "id": "full-000016",
             "order": 15,
+            "japanese": "不思議だけど",
+            "zh-CN": "虽然不可思议",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "不思議だけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "不思議",
+                    "reading": "ふしぎ"
+                  },
+                  {
+                    "text": "だけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "君の声が聞こえるだけで",
+            "zh-CN": "只要听见你的声音",
+            "segments": [
+              {
+                "text": "君の声が聞こえるだけで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "聞",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "こえるだけで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "僕の感情をゆさぶる",
+            "zh-CN": "我的感情就被撼动",
+            "segments": [
+              {
+                "text": "僕の感情をゆさぶる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "感情",
+                    "reading": "かんじょう"
+                  },
+                  {
+                    "text": "をゆさぶる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "君へと伝えたい",
+            "zh-CN": "想告诉你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "君へと伝えたい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "へと"
+                  },
+                  {
+                    "text": "伝",
+                    "reading": "つた"
+                  },
+                  {
+                    "text": "えたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "君へと届けたい",
+            "zh-CN": "想送到你那里",
+            "segments": [
+              {
+                "text": "君へと届けたい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "へと"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "けたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "言葉書き連ねたんだ",
+            "zh-CN": "一行又一行地写下了话语",
+            "segments": [
+              {
+                "text": "言葉書き連ねたんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "書",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "連",
+                    "reading": "つら"
+                  },
+                  {
+                    "text": "ねたんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "僕には慣れてない",
+            "zh-CN": "我并不习惯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "僕には慣れてない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "には"
+                  },
+                  {
+                    "text": "慣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "れてない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "僕にはらしくない",
+            "zh-CN": "也不像我",
+            "segments": [
+              {
+                "text": "僕にはらしくない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "にはらしくない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "君宛のメッセージ",
+            "zh-CN": "写给你的讯息",
+            "segments": [
+              {
+                "text": "君宛のメッセージ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "宛",
+                    "reading": "あて"
+                  },
+                  {
+                    "text": "のメッセージ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "胸はずむリズムと",
+            "zh-CN": "雀跃的节奏",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "胸はずむリズムと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "胸",
+                    "reading": "むね"
+                  },
+                  {
+                    "text": "はずむリズムと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "心から溢れ出るメロディ",
+            "zh-CN": "从心里涌出的旋律",
+            "segments": [
+              {
+                "text": "心から溢れ出るメロディ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "溢",
+                    "reading": "あふ"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "るメロディ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "遠く離れていても",
+            "zh-CN": "就算相隔遥远",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "遠く離れていても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "離",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "れていても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "遮られていても",
+            "zh-CN": "就算有所阻隔",
+            "segments": [
+              {
+                "text": "遮られていても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "遮",
+                    "reading": "さえぎ"
+                  },
+                  {
+                    "text": "られていても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "君へと届け僕のレゾナンス",
+            "zh-CN": "传到你那里吧 我的共鸣",
+            "segments": [
+              {
+                "text": "君へと届け僕のレゾナンス",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "へと"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "のレゾナンス"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "明るいときの声も",
+            "zh-CN": "明朗时的声音也好",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "明るいときの声も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "明",
+                    "reading": "あか"
+                  },
+                  {
+                    "text": "るいときの"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "暗いときの声も",
+            "zh-CN": "低沉时的声音也好",
+            "segments": [
+              {
+                "text": "暗いときの声も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "暗",
+                    "reading": "くら"
+                  },
+                  {
+                    "text": "いときの"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "何故だろう誰の声より響くんだ",
+            "zh-CN": "不知为何 比谁的声音都更动人",
+            "segments": [
+              {
+                "text": "何故だろう誰の声より響くんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何故",
+                    "reading": "なぜ"
+                  },
+                  {
+                    "text": "だろう"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "より"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "くんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
             "japanese": "不思議だよね",
-            "zh-CN": "真的很不可思议呢",
+            "zh-CN": "很奇妙吧",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -504,10 +1012,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000034",
+            "order": 33,
             "japanese": "二人の言葉が重なって",
-            "zh-CN": "彼此的话语交织重叠",
+            "zh-CN": "两个人的话语重叠",
             "segments": [
               {
                 "text": "二人の言葉が重なって",
@@ -540,10 +1048,588 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "君の感情と歌声と僕の心ふるわす",
+            "zh-CN": "震动着你的感情、歌声和我的心",
+            "segments": [
+              {
+                "text": "君の感情と歌声と僕の心ふるわす",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "感情",
+                    "reading": "かんじょう"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "ふるわす"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "小さな窓の中",
+            "zh-CN": "小小的窗口里",
+            "segments": [
+              {
+                "text": "小さな窓の中",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "小",
+                    "reading": "ちい"
+                  },
+                  {
+                    "text": "さな"
+                  },
+                  {
+                    "text": "窓",
+                    "reading": "まど"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "流れる光景を",
+            "zh-CN": "流过的景象",
+            "segments": [
+              {
+                "text": "流れる光景を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "流",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "光景",
+                    "reading": "こうけい"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "ぼんやり眺めてた",
+            "zh-CN": "我只是呆呆地望着",
+            "segments": [
+              {
+                "text": "ぼんやり眺めてた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ぼんやり"
+                  },
+                  {
+                    "text": "眺",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "めてた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "僕には馴染めない",
+            "zh-CN": "我融不进去",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "僕には馴染めない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "には"
+                  },
+                  {
+                    "text": "馴染",
+                    "reading": "なじ"
+                  },
+                  {
+                    "text": "めない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "僕には似合わない",
+            "zh-CN": "也不适合我",
+            "segments": [
+              {
+                "text": "僕には似合わない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "には"
+                  },
+                  {
+                    "text": "似合",
+                    "reading": "にあ"
+                  },
+                  {
+                    "text": "わない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "ただそう思ってたんだ",
+            "zh-CN": "我只是这样以为",
+            "segments": [
+              {
+                "text": "ただそう思ってたんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ただそう"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "ってたんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "出会う前は…",
+            "zh-CN": "在遇见你之前......",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "出会う前は…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "出会",
+                    "reading": "であ"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "は…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "胸おどる姿と",
+            "zh-CN": "令人雀跃的身影",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "胸おどる姿と",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "胸",
+                    "reading": "むね"
+                  },
+                  {
+                    "text": "おどる"
+                  },
+                  {
+                    "text": "姿",
+                    "reading": "すがた"
+                  },
+                  {
+                    "text": "と"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "心に染み入るその声",
+            "zh-CN": "和渗进心里的歌声",
+            "segments": [
+              {
+                "text": "心に染み入るその声",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "染",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "入",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "るその"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "遠く離れていても",
+            "zh-CN": "就算相隔遥远",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "遠く離れていても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "離",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "れていても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "遮られていても",
+            "zh-CN": "就算有所阻隔",
+            "segments": [
+              {
+                "text": "遮られていても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "遮",
+                    "reading": "さえぎ"
+                  },
+                  {
+                    "text": "られていても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "僕へと届く君のレゾナンス",
+            "zh-CN": "也传到我这里 你的共鸣",
+            "segments": [
+              {
+                "text": "僕へと届く君のレゾナンス",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "へと"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "のレゾナンス"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "明るいときの声も",
+            "zh-CN": "明朗时的声音也好",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "明るいときの声も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "明",
+                    "reading": "あか"
+                  },
+                  {
+                    "text": "るいときの"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "暗いときの声も",
+            "zh-CN": "低沉时的声音也好",
+            "segments": [
+              {
+                "text": "暗いときの声も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "暗",
+                    "reading": "くら"
+                  },
+                  {
+                    "text": "いときの"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "何故だろう誰の声より響くんだ",
+            "zh-CN": "不知为何 比谁的声音都更动人",
+            "segments": [
+              {
+                "text": "何故だろう誰の声より響くんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何故",
+                    "reading": "なぜ"
+                  },
+                  {
+                    "text": "だろう"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "より"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "くんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "不思議だよね",
+            "zh-CN": "很奇妙吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "不思議だよね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "不思議",
+                    "reading": "ふしぎ"
+                  },
+                  {
+                    "text": "だよね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "二人の言葉が重なって",
+            "zh-CN": "两个人的话语重叠",
+            "segments": [
+              {
+                "text": "二人の言葉が重なって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "二人",
+                    "reading": "ふたり"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "重",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": "なって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
             "order": 17,
             "japanese": "君の感情と歌声と僕の心ふるわす",
-            "zh-CN": "你的情感与歌声将我的心灵深深撼动",
+            "zh-CN": "震动着你的感情、歌声和我的心",
             "segments": [
               {
                 "text": "君の感情と歌声と僕の心ふるわす",
@@ -596,12 +1682,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "きみとぼくのレゾナンス (Kimi to Boku no Resonance)",
+          "revisionId": 1451664,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%8D%E3%81%BF%E3%81%A8%E3%81%BC%E3%81%8F%E3%81%AE%E3%83%AC%E3%82%BE%E3%83%8A%E3%83%B3%E3%82%B9_%28Kimi_to_Boku_no_Resonance%29?oldid=1451664",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "きみとぼくのレゾナンス (Kimi to Boku no Resonance)",
+          "revisionId": 1451664,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%8D%E3%81%BF%E3%81%A8%E3%81%BC%E3%81%8F%E3%81%AE%E3%83%AC%E3%82%BE%E3%83%8A%E3%83%B3%E3%82%B9_%28Kimi_to_Boku_no_Resonance%29?oldid=1451664",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Kimi to Boku no Resonance",
           "revisionId": 289177,
@@ -610,7 +1714,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Kimi to Boku no Resonance",
           "revisionId": 289177,
@@ -629,12 +1733,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Kimi to Boku no Resonance",
-          "revisionId": 289177,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Kimi_to_Boku_no_Resonance?oldid=289177",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "きみとぼくのレゾナンス (Kimi to Boku no Resonance)",
+          "revisionId": 1451664,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%8D%E3%81%BF%E3%81%A8%E3%81%BC%E3%81%8F%E3%81%AE%E3%83%AC%E3%82%BE%E3%83%8A%E3%83%B3%E3%82%B9_%28Kimi_to_Boku_no_Resonance%29?oldid=1451664",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

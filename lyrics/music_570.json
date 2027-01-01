@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 570,
-  "revision": 4,
-  "updatedAt": "2026-08-23T12:01:57Z",
+  "revision": 6,
+  "updatedAt": "2026-12-22T22:36:59Z",
   "state": "complete",
   "renditions": [
     {
@@ -480,22 +480,22 @@
           {
             "id": "full-000017",
             "order": 16,
-            "japanese": "いつ間にか変わる景色に",
+            "japanese": "いつの間にか変わる景色に",
             "zh-CN": "面对不知不觉间悄然变化的风景",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "いつ間にか変わる景色に",
+                "text": "いつの間にか変わる景色に",
                 "performerIds": [
                   "歌唱者-25"
                 ],
                 "ruby": [
                   {
-                    "text": "いつ"
+                    "text": "いつの"
                   },
                   {
                     "text": "間",
-                    "reading": "のま"
+                    "reading": "ま"
                   },
                   {
                     "text": "にか"
@@ -1427,7 +1427,7 @@
                   },
                   {
                     "text": "気付",
-                    "reading": "きず"
+                    "reading": "きづ"
                   },
                   {
                     "text": "いたよ"
@@ -2622,7 +2622,7 @@
                 "ruby": [
                   {
                     "text": "気付",
-                    "reading": "きず"
+                    "reading": "きづ"
                   },
                   {
                     "text": "いた"
@@ -3952,22 +3952,22 @@
           {
             "id": "game-000017",
             "order": 16,
-            "japanese": "いつ間にか変わる景色に",
+            "japanese": "いつの間にか変わる景色に",
             "zh-CN": "面对不知不觉间悄然变化的风景",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "いつ間にか変わる景色に",
+                "text": "いつの間にか変わる景色に",
                 "performerIds": [
                   "歌唱者-25"
                 ],
                 "ruby": [
                   {
-                    "text": "いつ"
+                    "text": "いつの"
                   },
                   {
                     "text": "間",
-                    "reading": "のま"
+                    "reading": "ま"
                   },
                   {
                     "text": "にか"
@@ -4811,11 +4811,7 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
-        ],
-        [
-          "Game Version",
-          "SEKAI"
+          "SEKAI Version"
         ]
       ],
       "provenance": [
@@ -4839,33 +4835,6 @@
         },
         {
           "component": "renditions/sekai/full_ruby",
-          "provider": "sekaipedia",
-          "title": "Star",
-          "revisionId": 334667,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Star?oldid=334667",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_text",
-          "provider": "sekaipedia",
-          "title": "Star",
-          "revisionId": 334667,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Star?oldid=334667",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_performer_segmentation",
-          "provider": "sekaipedia",
-          "title": "Star",
-          "revisionId": 334667,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Star?oldid=334667",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_ruby",
           "provider": "sekaipedia",
           "title": "Star",
           "revisionId": 334667,
@@ -5382,22 +5351,22 @@
           {
             "id": "game-000017",
             "order": 16,
-            "japanese": "いつ間にか変わる景色に",
+            "japanese": "いつの間にか変わる景色に",
             "zh-CN": "面对不知不觉间悄然变化的风景",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "いつ間にか変わる景色に",
+                "text": "いつの間にか変わる景色に",
                 "performerIds": [
                   "歌唱者-25"
                 ],
                 "ruby": [
                   {
-                    "text": "いつ"
+                    "text": "いつの"
                   },
                   {
                     "text": "間",
-                    "reading": "のま"
+                    "reading": "ま"
                   },
                   {
                     "text": "にか"
@@ -6197,8 +6166,7 @@
       },
       "sourceTabPaths": [
         [
-          "Game Version",
-          "VIRTUAL SINGER"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [

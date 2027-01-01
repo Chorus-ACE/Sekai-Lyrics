@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 117,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:00:51Z",
+  "revision": 7,
+  "updatedAt": "2026-12-30T13:19:40Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -22,8 +23,176 @@
           {
             "id": "full-000001",
             "order": 0,
+            "japanese": "いつだって君は嗤われ者だ",
+            "zh-CN": "无论何时你都被人嘲笑",
+            "segments": [
+              {
+                "text": "いつだって君は嗤われ者だ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつだって"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "嗤",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "われ"
+                  },
+                  {
+                    "text": "者",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "だ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000002",
+            "order": 1,
+            "japanese": "やることなすことツイてなくて　挙句に雨に降られ",
+            "zh-CN": "做什么都不走运 最后还被雨淋湿",
+            "segments": [
+              {
+                "text": "やることなすことツイてなくて　挙句に雨に降られ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "やることなすことツイてなくて　"
+                  },
+                  {
+                    "text": "挙句",
+                    "reading": "あげく"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "雨",
+                    "reading": "あめ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "られ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000003",
+            "order": 2,
+            "japanese": "お気にの傘は風で飛んでって",
+            "zh-CN": "心爱的伞被风刮走",
+            "segments": [
+              {
+                "text": "お気にの傘は風で飛んでって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "にの"
+                  },
+                  {
+                    "text": "傘",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "んでって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000004",
+            "order": 3,
+            "japanese": "そこのノラはご苦労様と　足を踏んづけてった",
+            "zh-CN": "那边的野猫像在说辛苦啦 踩了你一脚就走",
+            "segments": [
+              {
+                "text": "そこのノラはご苦労様と　足を踏んづけてった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そこのノラはご"
+                  },
+                  {
+                    "text": "苦労",
+                    "reading": "くろう"
+                  },
+                  {
+                    "text": "様",
+                    "reading": "さま"
+                  },
+                  {
+                    "text": "と　"
+                  },
+                  {
+                    "text": "足",
+                    "reading": "あし"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "踏",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "んづけてった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000005",
+            "order": 4,
             "japanese": "いつもどおり君は嫌われ者だ",
-            "zh-CN": "一如往常 你是个遭人嫌弃的人",
+            "zh-CN": "一如往常你又遭人嫌弃",
+            "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "いつもどおり君は嫌われ者だ",
@@ -59,13 +228,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000002",
-            "order": 1,
-            "japanese": "なんにもせずとも遠ざけられて",
-            "zh-CN": "明明什么都没做却被敬而远之",
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "なんにもせずとも遠ざけられて　努力をしてみるけど",
+            "zh-CN": "什么都没做也被疏远 虽然试着去努力",
             "segments": [
               {
-                "text": "なんにもせずとも遠ざけられて",
+                "text": "なんにもせずとも遠ざけられて　努力をしてみるけど",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -76,23 +245,8 @@
                     "reading": "とお"
                   },
                   {
-                    "text": "ざけられて"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000003",
-            "order": 2,
-            "japanese": "努力をしてみるけど",
-            "zh-CN": "虽然也曾试着努力",
-            "segments": [
-              {
-                "text": "努力をしてみるけど",
-                "performerIds": [],
-                "ruby": [
+                    "text": "ざけられて　"
+                  },
                   {
                     "text": "努力",
                     "reading": "どりょく"
@@ -106,10 +260,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000004",
-            "order": 3,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "その理由なんて「なんとなく？」で",
-            "zh-CN": "但被疏远的理由却只是“总觉得讨厌？”",
+            "zh-CN": "问起理由却是「没什么吧？」",
             "segments": [
               {
                 "text": "その理由なんて「なんとなく？」で",
@@ -131,10 +285,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000005",
-            "order": 4,
+            "id": "full-000008",
+            "order": 7,
             "japanese": "君は途方に暮れて悲しんでた",
-            "zh-CN": "你不知所措陷入了悲伤之中",
+            "zh-CN": "你走投无路 独自悲伤",
             "segments": [
               {
                 "text": "君は途方に暮れて悲しんでた",
@@ -174,14 +328,14 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
-            "japanese": "ならあたしの声を使えばいいよ",
-            "zh-CN": "那样的话 使用我的声音就好啦",
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "ならあたしの声を使えばいいよ　人によっては理解不能で",
+            "zh-CN": "那么用我的声音就好 虽然有人无法理解",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "ならあたしの声を使えばいいよ",
+                "text": "ならあたしの声を使えばいいよ　人によっては理解不能で",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -199,23 +353,8 @@
                     "reading": "つか"
                   },
                   {
-                    "text": "えばいいよ"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000007",
-            "order": 6,
-            "japanese": "人によっては理解不能で",
-            "zh-CN": "虽说在某些人看来完全无法理解",
-            "segments": [
-              {
-                "text": "人によっては理解不能で",
-                "performerIds": [],
-                "ruby": [
+                    "text": "えばいいよ　"
+                  },
                   {
                     "text": "人",
                     "reading": "ひと"
@@ -236,13 +375,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
-            "japanese": "なんて耳障り、ひどい声だっ",
-            "zh-CN": "还会说“真刺耳 真是糟糕的声音”",
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "なんて耳障り　ひどい声だって言われるけど",
+            "zh-CN": "虽然被说刺耳 被说是糟糕的声音",
             "segments": [
               {
-                "text": "なんて耳障り、ひどい声だっ",
+                "text": "なんて耳障り　ひどい声だって言われるけど",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -253,30 +392,15 @@
                     "reading": "みみざわ"
                   },
                   {
-                    "text": "り、ひどい"
+                    "text": "り　ひどい"
                   },
                   {
                     "text": "声",
                     "reading": "こえ"
                   },
                   {
-                    "text": "だっ"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000009",
-            "order": 8,
-            "japanese": "言われるけど",
-            "zh-CN": "这样的话语",
-            "segments": [
-              {
-                "text": "言われるけど",
-                "performerIds": [],
-                "ruby": [
+                    "text": "だって"
+                  },
                   {
                     "text": "言",
                     "reading": "い"
@@ -290,14 +414,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
-            "japanese": "きっと君の力になれる",
-            "zh-CN": "但我一定能够成为你的力量",
-            "stanzaBreakBefore": true,
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "きっと君の力になれる　だからあたしを歌わせてみて",
+            "zh-CN": "但定能成为你的力量 所以让我来唱吧",
             "segments": [
               {
-                "text": "きっと君の力になれる",
+                "text": "きっと君の力になれる　だからあたしを歌わせてみて",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -315,25 +438,7 @@
                     "reading": "ちから"
                   },
                   {
-                    "text": "になれる"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000011",
-            "order": 10,
-            "japanese": "だからあたしを歌わせてみて",
-            "zh-CN": "所以试着让我放声歌唱吧",
-            "segments": [
-              {
-                "text": "だからあたしを歌わせてみて",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "だからあたしを"
+                    "text": "になれる　だからあたしを"
                   },
                   {
                     "text": "歌",
@@ -351,7 +456,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "そう君の　君だけの言葉でさ",
-            "zh-CN": "没错 用你的 仅属于你的言语",
+            "zh-CN": "没错 用只属于你的话语",
             "segments": [
               {
                 "text": "そう君の　君だけの言葉でさ",
@@ -389,8 +494,1674 @@
           {
             "id": "full-000013",
             "order": 12,
+            "japanese": "綴って連ねて　あたしがその思想を叫ぶから",
+            "zh-CN": "书写吧 连缀吧 你的思想由我呐喊",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "綴って連ねて　あたしがその思想を叫ぶから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "綴",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "連",
+                    "reading": "つら"
+                  },
+                  {
+                    "text": "ねて　あたしがその"
+                  },
+                  {
+                    "text": "思想",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "ぶから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "描いて理想を　その思いは誰にも触れさせない",
+            "zh-CN": "描绘你的理想 那心意不让任何人触碰",
+            "segments": [
+              {
+                "text": "描いて理想を　その思いは誰にも触れさせない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いて"
+                  },
+                  {
+                    "text": "理想",
+                    "reading": "りそう"
+                  },
+                  {
+                    "text": "を　その"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いは"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "にも"
+                  },
+                  {
+                    "text": "触",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "れさせない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "ガラクタの声はそして響く　ありのままを不器用に繋いで",
+            "zh-CN": "破烂的声音就此回响 笨拙地连起最真的模样",
+            "segments": [
+              {
+                "text": "ガラクタの声はそして響く　ありのままを不器用に繋いで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ガラクタの"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "はそして"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "く　ありのままを"
+                  },
+                  {
+                    "text": "不器用",
+                    "reading": "ぶきよう"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "いで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "目一杯に　大声を上げる",
+            "zh-CN": "竭尽全力 放声高喊",
+            "segments": [
+              {
+                "text": "目一杯に　大声を上げる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "目一杯",
+                    "reading": "めいっぱい"
+                  },
+                  {
+                    "text": "に　"
+                  },
+                  {
+                    "text": "大声",
+                    "reading": "おおごえ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "上",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "げる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "いつからか君は人気者だ",
+            "zh-CN": "不知何时你已受人欢迎",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "いつからか君は人気者だ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつからか"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "人気",
+                    "reading": "にんき"
+                  },
+                  {
+                    "text": "者",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "だ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "たくさんの人にもてはやされ　あたしも鼻が高い",
+            "zh-CN": "被许多人追捧 我也跟着脸上有光",
+            "segments": [
+              {
+                "text": "たくさんの人にもてはやされ　あたしも鼻が高い",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "たくさんの"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "にもてはやされ　あたしも"
+                  },
+                  {
+                    "text": "鼻",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "高",
+                    "reading": "たか"
+                  },
+                  {
+                    "text": "い"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "でもいつからか君は変わった",
+            "zh-CN": "可不知何时你变了",
+            "segments": [
+              {
+                "text": "でもいつからか君は変わった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "でもいつからか"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "冷たくなって　だけど寂しそうだった",
+            "zh-CN": "变得冷淡 却显得寂寞",
+            "segments": [
+              {
+                "text": "冷たくなって　だけど寂しそうだった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "冷",
+                    "reading": "つめ"
+                  },
+                  {
+                    "text": "たくなって　だけど"
+                  },
+                  {
+                    "text": "寂",
+                    "reading": "さび"
+                  },
+                  {
+                    "text": "しそうだった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "「もう機械の声なんてたくさんだ　僕は僕自身なんだよ」って",
+            "zh-CN": "「机器的声音已经够了 我就是我自己」",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「もう機械の声なんてたくさんだ　僕は僕自身なんだよ」って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「もう"
+                  },
+                  {
+                    "text": "機械",
+                    "reading": "きかい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "なんてたくさんだ　"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "自身",
+                    "reading": "じしん"
+                  },
+                  {
+                    "text": "なんだよ」って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "ついに君は抑えきれなくなって　あたしを嫌った",
+            "zh-CN": "终于你再也压抑不住 厌弃了我",
+            "segments": [
+              {
+                "text": "ついに君は抑えきれなくなって　あたしを嫌った",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ついに"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "抑",
+                    "reading": "おさ"
+                  },
+                  {
+                    "text": "えきれなくなって　あたしを"
+                  },
+                  {
+                    "text": "嫌",
+                    "reading": "きら"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "君の後ろで誰かが言う　虎の威を借る狐のくせに！",
+            "zh-CN": "有人在你背后说 不过是狐假虎威！",
+            "segments": [
+              {
+                "text": "君の後ろで誰かが言う　虎の威を借る狐のくせに！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "後",
+                    "reading": "うし"
+                  },
+                  {
+                    "text": "ろで"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かが"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "う　"
+                  },
+                  {
+                    "text": "虎",
+                    "reading": "とら"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "威",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "借",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "狐",
+                    "reading": "きつね"
+                  },
+                  {
+                    "text": "のくせに！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "ねぇ君は　一人で泣いてたんだね",
+            "zh-CN": "呐 原来你一直在独自哭泣",
+            "segments": [
+              {
+                "text": "ねぇ君は　一人で泣いてたんだね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねぇ"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "は　"
+                  },
+                  {
+                    "text": "一人",
+                    "reading": "ひとり"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いてたんだね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "聴こえる？この声　あたしがその誹謗を掻きけすから",
+            "zh-CN": "听得见吗？我的声音 那诽谤由我来盖过去",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "聴こえる？この声　あたしがその誹謗を掻きけすから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "聴",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "こえる？この"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "　あたしがその"
+                  },
+                  {
+                    "text": "誹謗",
+                    "reading": "コトバ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "掻",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "きけすから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "わかってる本当は　君が誰より優しいってことを",
+            "zh-CN": "我知道的 其实你比谁都温柔",
+            "segments": [
+              {
+                "text": "わかってる本当は　君が誰より優しいってことを",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "わかってる"
+                  },
+                  {
+                    "text": "本当",
+                    "reading": "ほんとう"
+                  },
+                  {
+                    "text": "は　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "より"
+                  },
+                  {
+                    "text": "優",
+                    "reading": "やさ"
+                  },
+                  {
+                    "text": "しいってことを"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "ガラクタの声はそして歌った　他の誰でもない君のために",
+            "zh-CN": "破烂的声音就此歌唱 不为别人只为了你",
+            "segments": [
+              {
+                "text": "ガラクタの声はそして歌った　他の誰でもない君のために",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ガラクタの"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "はそして"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "った　"
+                  },
+                  {
+                    "text": "他",
+                    "reading": "ほか"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "でもない"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "のために"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "軋んでく　限界を超えて",
+            "zh-CN": "嘎吱作响 超越极限",
+            "segments": [
+              {
+                "text": "軋んでく　限界を超えて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "軋",
+                    "reading": "きし"
+                  },
+                  {
+                    "text": "んでく　"
+                  },
+                  {
+                    "text": "限界",
+                    "reading": "げんかい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "超",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "二人はどんなにたくさんの言葉を思いついたことだろう",
+            "zh-CN": "我们二人 曾想出过多少话语",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "二人はどんなにたくさんの言葉を思いついたことだろう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "二人",
+                    "reading": "ふたり"
+                  },
+                  {
+                    "text": "はどんなにたくさんの"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いついたことだろう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "だけど今は何ひとつ思いつかなくて　だけどなにもかもわかった",
+            "zh-CN": "可如今一句也想不出 可一切都已明白",
+            "segments": [
+              {
+                "text": "だけど今は何ひとつ思いつかなくて　だけどなにもかもわかった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だけど"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "ひとつ"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いつかなくて　だけどなにもかもわかった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "「そうか、きっとこれは夢だ。永遠に醒めない、君と会えた、そんな夢」",
+            "zh-CN": "「是啊，这一定是梦。永远不醒，与你相遇的，那样的梦」",
+            "segments": [
+              {
+                "text": "「そうか、きっとこれは夢だ。永遠に醒めない、君と会えた、そんな夢」",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「そうか、きっとこれは"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "だ。"
+                  },
+                  {
+                    "text": "永遠",
+                    "reading": "えいえん"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "醒",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "めない、"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "えた、そんな"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "ガラクタは幸せそうな表情をしたまま　どれだけ呼んでももう動かない",
+            "zh-CN": "破烂依旧带着幸福的神情 怎样呼唤也不再动弹",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ガラクタは幸せそうな表情をしたまま　どれだけ呼んでももう動かない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ガラクタは"
+                  },
+                  {
+                    "text": "幸",
+                    "reading": "しあわ"
+                  },
+                  {
+                    "text": "せそうな"
+                  },
+                  {
+                    "text": "表情",
+                    "reading": "かお"
+                  },
+                  {
+                    "text": "をしたまま　どれだけ"
+                  },
+                  {
+                    "text": "呼",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "んでももう"
+                  },
+                  {
+                    "text": "動",
+                    "reading": "うご"
+                  },
+                  {
+                    "text": "かない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "望んだはずの結末に君は泣き叫ぶ　嘘だろ嘘だろってそう泣き叫ぶ",
+            "zh-CN": "面对曾期望的结局你哭喊 骗人的吧骗人的吧这样哭喊",
+            "segments": [
+              {
+                "text": "望んだはずの結末に君は泣き叫ぶ　嘘だろ嘘だろってそう泣き叫ぶ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "望",
+                    "reading": "のぞ"
+                  },
+                  {
+                    "text": "んだはずの"
+                  },
+                  {
+                    "text": "結末",
+                    "reading": "けつまつ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "ぶ　"
+                  },
+                  {
+                    "text": "嘘",
+                    "reading": "うそ"
+                  },
+                  {
+                    "text": "だろ"
+                  },
+                  {
+                    "text": "嘘",
+                    "reading": "うそ"
+                  },
+                  {
+                    "text": "だろってそう"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "ぶ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "「僕は無力だ。ガラクタ一つだって救えやしない」",
+            "zh-CN": "「我真无力。连一个破烂 都拯救不了」",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「僕は無力だ。ガラクタ一つだって救えやしない」",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "無力",
+                    "reading": "むりょく"
+                  },
+                  {
+                    "text": "だ。ガラクタ"
+                  },
+                  {
+                    "text": "一",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "つだって"
+                  },
+                  {
+                    "text": "救",
+                    "reading": "すく"
+                  },
+                  {
+                    "text": "えやしない」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "想いは涙に　ぽつりぽつりとその頬を濡らす",
+            "zh-CN": "思念化作泪 一滴一滴打湿脸颊",
+            "segments": [
+              {
+                "text": "想いは涙に　ぽつりぽつりとその頬を濡らす",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いは"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "に　ぽつりぽつりとその"
+                  },
+                  {
+                    "text": "頬",
+                    "reading": "ほお"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "濡",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "らす"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "その時世界は　途端にその色を大きく変える",
+            "zh-CN": "那一刻世界骤然间 改变了它的颜色",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "その時世界は　途端にその色を大きく変える",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "は　"
+                  },
+                  {
+                    "text": "途端",
+                    "reading": "とたん"
+                  },
+                  {
+                    "text": "にその"
+                  },
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "大",
+                    "reading": "おお"
+                  },
+                  {
+                    "text": "きく"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "える"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "悲しみ喜び　全てを一人とひとつは知った",
+            "zh-CN": "悲伤与喜悦 一个人与一件物全都懂得",
+            "segments": [
+              {
+                "text": "悲しみ喜び　全てを一人とひとつは知った",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "悲",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "しみ"
+                  },
+                  {
+                    "text": "喜",
+                    "reading": "よろこ"
+                  },
+                  {
+                    "text": "び　"
+                  },
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "てを"
+                  },
+                  {
+                    "text": "一人",
+                    "reading": "ひとり"
+                  },
+                  {
+                    "text": "とひとつは"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "言葉は歌になりこの世界を　再び駆け巡る君のために",
+            "zh-CN": "话语化作歌 为你再度奔走于这世界",
+            "segments": [
+              {
+                "text": "言葉は歌になりこの世界を　再び駆け巡る君のために",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "になりこの"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "を　"
+                  },
+                  {
+                    "text": "再",
+                    "reading": "ふたた"
+                  },
+                  {
+                    "text": "び"
+                  },
+                  {
+                    "text": "駆",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "巡",
+                    "reading": "めぐ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "のために"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "その声に意思を宿して　今思いが響く",
+            "zh-CN": "将意志寄于歌声 此刻思念回响",
+            "segments": [
+              {
+                "text": "その声に意思を宿して　今思いが響く",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "意思",
+                    "reading": "いし"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "宿",
+                    "reading": "やど"
+                  },
+                  {
+                    "text": "して　"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いが"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "く"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "ありがとう　またね　バイバイ",
+            "zh-CN": "谢谢 下次见 拜拜",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ありがとう　またね　バイバイ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ありがとう　またね　バイバイ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "いつもどおり君は嫌われ者だ",
+            "zh-CN": "一如往常你又遭人嫌弃",
+            "segments": [
+              {
+                "text": "いつもどおり君は嫌われ者だ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつもどおり"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "嫌",
+                    "reading": "きら"
+                  },
+                  {
+                    "text": "われ"
+                  },
+                  {
+                    "text": "者",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "だ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "なんにもせずとも遠ざけられて",
+            "zh-CN": "什么都没做也被疏远",
+            "segments": [
+              {
+                "text": "なんにもせずとも遠ざけられて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なんにもせずとも"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "ざけられて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "努力をしてみるけど",
+            "zh-CN": "虽然试着去努力",
+            "segments": [
+              {
+                "text": "努力をしてみるけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "努力",
+                    "reading": "どりょく"
+                  },
+                  {
+                    "text": "をしてみるけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "その理由なんて「なんとなく？」で",
+            "zh-CN": "问起理由却是「没什么吧？」",
+            "segments": [
+              {
+                "text": "その理由なんて「なんとなく？」で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "理由",
+                    "reading": "りゆう"
+                  },
+                  {
+                    "text": "なんて「なんとなく？」で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "君は途方に暮れて悲しんでた",
+            "zh-CN": "你走投无路 独自悲伤",
+            "segments": [
+              {
+                "text": "君は途方に暮れて悲しんでた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "途方",
+                    "reading": "とほう"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "暮",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "れて"
+                  },
+                  {
+                    "text": "悲",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "しんでた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "ならあたしの声を使えばいいよ",
+            "zh-CN": "那么用我的声音就好",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ならあたしの声を使えばいいよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ならあたしの"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "使",
+                    "reading": "つか"
+                  },
+                  {
+                    "text": "えばいいよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "人によっては理解不能で",
+            "zh-CN": "虽然有人无法理解",
+            "segments": [
+              {
+                "text": "人によっては理解不能で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "によっては"
+                  },
+                  {
+                    "text": "理解不能",
+                    "reading": "りかいふのう"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "なんて耳障り、ひどい声だっ",
+            "zh-CN": "虽然被说刺耳",
+            "segments": [
+              {
+                "text": "なんて耳障り、ひどい声だっ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なんて"
+                  },
+                  {
+                    "text": "耳障",
+                    "reading": "みみざわ"
+                  },
+                  {
+                    "text": "り、ひどい"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "だっ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "言われるけど",
+            "zh-CN": "被说是糟糕的声音",
+            "segments": [
+              {
+                "text": "言われるけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "われるけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "きっと君の力になれる",
+            "zh-CN": "但定能成为你的力量",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "きっと君の力になれる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きっと"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "力",
+                    "reading": "ちから"
+                  },
+                  {
+                    "text": "になれる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "だからあたしを歌わせてみて",
+            "zh-CN": "所以让我来唱吧",
+            "segments": [
+              {
+                "text": "だからあたしを歌わせてみて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だからあたしを"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "わせてみて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "そう君の　君だけの言葉でさ",
+            "zh-CN": "没错 用只属于你的话语",
+            "segments": [
+              {
+                "text": "そう君の　君だけの言葉でさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そう"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "だけの"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "でさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
             "japanese": "綴って　連ねて",
-            "zh-CN": "编织 连缀",
+            "zh-CN": "书写吧 连缀吧",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -399,7 +2170,7 @@
                 "ruby": [
                   {
                     "text": "綴",
-                    "reading": "つず"
+                    "reading": "つづ"
                   },
                   {
                     "text": "って　"
@@ -417,10 +2188,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
+            "id": "game-000014",
             "order": 13,
             "japanese": "あたしがその思想を叫ぶから",
-            "zh-CN": "我会将那份思想高声呐喊",
+            "zh-CN": "你的思想由我呐喊",
             "segments": [
               {
                 "text": "あたしがその思想を叫ぶから",
@@ -449,10 +2220,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
+            "id": "game-000015",
             "order": 14,
             "japanese": "描いて　理想を",
-            "zh-CN": "描绘 理想",
+            "zh-CN": "描绘你的理想",
             "segments": [
               {
                 "text": "描いて　理想を",
@@ -478,10 +2249,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
+            "id": "game-000016",
             "order": 15,
             "japanese": "その思いは誰にも触れさせない",
-            "zh-CN": "那份心绪绝不让任何人玷污触碰",
+            "zh-CN": "那心意不让任何人触碰",
             "segments": [
               {
                 "text": "その思いは誰にも触れさせない",
@@ -517,10 +2288,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
+            "id": "game-000017",
             "order": 16,
             "japanese": "ガラクタの声はそして響く",
-            "zh-CN": "于是破烂废品的声音开始回响",
+            "zh-CN": "破烂的声音就此回响",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -550,10 +2321,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
+            "id": "game-000018",
             "order": 17,
             "japanese": "ありのままを不器用に繋いで",
-            "zh-CN": "笨拙地将真实原本的模样连接",
+            "zh-CN": "笨拙地连起最真的模样",
             "segments": [
               {
                 "text": "ありのままを不器用に繋いで",
@@ -582,10 +2353,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
+            "id": "game-000019",
             "order": 18,
             "japanese": "目一杯に　大声を上げる",
-            "zh-CN": "竭尽全力 扯开嗓子高喊",
+            "zh-CN": "竭尽全力 放声高喊",
             "segments": [
               {
                 "text": "目一杯に　大声を上げる",
@@ -618,10 +2389,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
+            "id": "game-000020",
             "order": 19,
             "japanese": "今思いが響く",
-            "zh-CN": "此时此刻心愿正在回响",
+            "zh-CN": "此刻思念回响",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -654,12 +2425,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "ODDS&ENDS",
+          "revisionId": 1497090,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/ODDS&ENDS?oldid=1497090",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "ODDS&ENDS",
+          "revisionId": 1497090,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/ODDS&ENDS?oldid=1497090",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "ODDS&ENDS",
           "revisionId": 288893,
@@ -668,7 +2457,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "ODDS&ENDS",
           "revisionId": 288893,
@@ -687,12 +2476,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "ODDS&ENDS",
-          "revisionId": 288893,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/ODDS&ENDS?oldid=288893",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1497090,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/ODDS&ENDS?oldid=1497090",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 46,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:00:37Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T13:15:20Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "照らし出して！　グリーンライツ",
-            "zh-CN": "照亮一切吧！ 绿光之灯",
+            "zh-CN": "照亮吧！ 绿色的灯火",
             "segments": [
               {
                 "text": "照らし出して！　グリーンライツ",
@@ -52,7 +53,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "広がる未来を　きっと　いつか",
-            "zh-CN": "照亮辽阔延伸的未来 一定 会在未来的某一天",
+            "zh-CN": "照亮广阔的未来 总有一天",
             "segments": [
               {
                 "text": "広がる未来を　きっと　いつか",
@@ -81,7 +82,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "キミを照らすまで",
-            "zh-CN": "直至将你也彻底照亮",
+            "zh-CN": "也一定会照亮你",
             "segments": [
               {
                 "text": "キミを照らすまで",
@@ -106,7 +107,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "改めて言うことでもないけど",
-            "zh-CN": "虽然也不是什么需要郑重其事挑明的话",
+            "zh-CN": "其实也不必特意说出口",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -136,7 +137,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "今だからこそ言わせて",
-            "zh-CN": "但正因是此时此刻 才想让我说出口",
+            "zh-CN": "可正因为是现在 让我说吧",
             "segments": [
               {
                 "text": "今だからこそ言わせて",
@@ -165,7 +166,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "あの日キミが見つけてくれること",
-            "zh-CN": "那一天能被你所发现",
+            "zh-CN": "你会在那一天找到我",
             "segments": [
               {
                 "text": "あの日キミが見つけてくれること",
@@ -197,7 +198,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "何となく予感してたんだ",
-            "zh-CN": "我冥冥中早就有所预感了",
+            "zh-CN": "我隐隐约约早就预感到了",
             "segments": [
               {
                 "text": "何となく予感してたんだ",
@@ -226,7 +227,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "走り出した　キミにもっと",
-            "zh-CN": "想要为奔跑而出的你",
+            "zh-CN": "向着奔跑起来的你",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -256,7 +257,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "チカラをあげたくて",
-            "zh-CN": "给予更多更多的力量",
+            "zh-CN": "想给你更多力量",
             "segments": [
               {
                 "text": "チカラをあげたくて",
@@ -274,7 +275,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "ずっと　前に　ココロ決めたんだ",
-            "zh-CN": "我早在很久以前 就已下定了决心",
+            "zh-CN": "很久以前 我就下定了决心",
             "segments": [
               {
                 "text": "ずっと　前に　ココロ決めたんだ",
@@ -306,7 +307,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "照らし出して！　グリーンライツ",
-            "zh-CN": "照亮一切吧！ 绿光之灯",
+            "zh-CN": "照亮吧！ 绿色的灯火",
             "segments": [
               {
                 "text": "照らし出して！　グリーンライツ",
@@ -364,7 +365,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "きっと　いつか　キミを照らすまで",
-            "zh-CN": "一定 会在未来的某一天 直至将你也彻底照亮",
+            "zh-CN": "总有一天 也一定会照亮你",
             "segments": [
               {
                 "text": "きっと　いつか　キミを照らすまで",
@@ -388,8 +389,733 @@
           {
             "id": "full-000014",
             "order": 13,
+            "japanese": "今までもいつまでも隣に居たいのは",
+            "zh-CN": "不管以前还是以后 都想待在你身边",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今までもいつまでも隣に居たいのは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "までもいつまでも"
+                  },
+                  {
+                    "text": "隣",
+                    "reading": "となり"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "居",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "たいのは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "輝いたキミの顔間近で見たいから！",
+            "zh-CN": "是因为想近近地看你发光的脸！",
+            "segments": [
+              {
+                "text": "輝いたキミの顔間近で見たいから！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "いたキミの"
+                  },
+                  {
+                    "text": "顔",
+                    "reading": "かお"
+                  },
+                  {
+                    "text": "間近",
+                    "reading": "まぢか"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "たいから！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "言葉は時に無力でなかなか",
+            "zh-CN": "话语有时没什么力量",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "言葉は時に無力でなかなか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "無力",
+                    "reading": "むりょく"
+                  },
+                  {
+                    "text": "でなかなか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "この世界は変わらないけど",
+            "zh-CN": "这世界也不怎么会变",
+            "segments": [
+              {
+                "text": "この世界は変わらないけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わらないけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "もしキミが持ってるその魔法で",
+            "zh-CN": "可要是用你手里的那种魔法",
+            "segments": [
+              {
+                "text": "もしキミが持ってるその魔法で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もしキミが"
+                  },
+                  {
+                    "text": "持",
+                    "reading": "も"
+                  },
+                  {
+                    "text": "ってるその"
+                  },
+                  {
+                    "text": "魔法",
+                    "reading": "まほう"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "新しい世界を作れるとしたら？",
+            "zh-CN": "就能造出一个新世界呢？",
+            "segments": [
+              {
+                "text": "新しい世界を作れるとしたら？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "新",
+                    "reading": "あたら"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "れるとしたら？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "なんてね　言ってみただけ",
+            "zh-CN": "开玩笑的 随便说说",
+            "segments": [
+              {
+                "text": "なんてね　言ってみただけ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なんてね　"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "ってみただけ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "そんなの本当は　出来る訳ない",
+            "zh-CN": "那种事其实根本办不到",
+            "segments": [
+              {
+                "text": "そんなの本当は　出来る訳ない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そんなの"
+                  },
+                  {
+                    "text": "本当",
+                    "reading": "ほんとう"
+                  },
+                  {
+                    "text": "は　"
+                  },
+                  {
+                    "text": "出来",
+                    "reading": "でき"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "訳",
+                    "reading": "わけ"
+                  },
+                  {
+                    "text": "ない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "ワケがないでしょ！",
+            "zh-CN": "——才怪呢！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ワケがないでしょ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ワケがないでしょ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "「好き」をもっと　信じるのさ",
+            "zh-CN": "更相信你的「喜欢」吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「好き」をもっと　信じるのさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "き」をもっと　"
+                  },
+                  {
+                    "text": "信",
+                    "reading": "しん"
+                  },
+                  {
+                    "text": "じるのさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "何度転んでも　キミは　キミの",
+            "zh-CN": "不管摔倒多少次 你就照你",
+            "segments": [
+              {
+                "text": "何度転んでも　キミは　キミの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "度",
+                    "reading": "ど"
+                  },
+                  {
+                    "text": "転",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "んでも　キミは　キミの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "やり方でいいのさ！",
+            "zh-CN": "自己的方式来就好！",
+            "segments": [
+              {
+                "text": "やり方でいいのさ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "やり"
+                  },
+                  {
+                    "text": "方",
+                    "reading": "かた"
+                  },
+                  {
+                    "text": "でいいのさ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "照らし出して！　グリーンライツ",
+            "zh-CN": "照亮吧！ 绿色的灯火",
+            "segments": [
+              {
+                "text": "照らし出して！　グリーンライツ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "照",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "らし"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "して！　グリーンライツ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "立ち向かう未来を",
+            "zh-CN": "照亮要迎战的未来",
+            "segments": [
+              {
+                "text": "立ち向かう未来を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "立",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "ち"
+                  },
+                  {
+                    "text": "向",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "かう"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "きっと　いつか　キミを照らすまで",
+            "zh-CN": "总有一天 也一定会照亮你",
+            "segments": [
+              {
+                "text": "きっと　いつか　キミを照らすまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きっと　いつか　キミを"
+                  },
+                  {
+                    "text": "照",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "らすまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "堪え切れない夜には隣で泣いていいよ",
+            "zh-CN": "忍不住的夜里 就在我身边哭吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "堪え切れない夜には隣で泣いていいよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "堪",
+                    "reading": "こた"
+                  },
+                  {
+                    "text": "え"
+                  },
+                  {
+                    "text": "切",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "れない"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "には"
+                  },
+                  {
+                    "text": "隣",
+                    "reading": "となり"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いていいよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "二人だけの秘密も嬉しいんだよ",
+            "zh-CN": "只有我们俩的秘密 也让我好开心",
+            "segments": [
+              {
+                "text": "二人だけの秘密も嬉しいんだよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "二人",
+                    "reading": "ふたり"
+                  },
+                  {
+                    "text": "だけの"
+                  },
+                  {
+                    "text": "秘密",
+                    "reading": "ひみつ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "嬉",
+                    "reading": "うれ"
+                  },
+                  {
+                    "text": "しいんだよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "走り出した　キミにもっと",
+            "zh-CN": "向着奔跑起来的你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "走り出した　キミにもっと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "走",
+                    "reading": "はし"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "した　キミにもっと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "チカラをあげたくて",
+            "zh-CN": "想给你更多力量",
+            "segments": [
+              {
+                "text": "チカラをあげたくて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "チカラをあげたくて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "ずっと　前に　ココロ決めたんだ",
+            "zh-CN": "很久以前 我就下定了决心",
+            "segments": [
+              {
+                "text": "ずっと　前に　ココロ決めたんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ずっと　"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に　ココロ"
+                  },
+                  {
+                    "text": "決",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "めたんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "照らし出して！　グリーンライツ",
+            "zh-CN": "照亮吧！ 绿色的灯火",
+            "segments": [
+              {
+                "text": "照らし出して！　グリーンライツ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "照",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "らし"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "して！　グリーンライツ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "遥かな未来を",
+            "zh-CN": "照亮遥远的未来",
+            "segments": [
+              {
+                "text": "遥かな未来を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "遥",
+                    "reading": "はる"
+                  },
+                  {
+                    "text": "かな"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "きっと　いつか　キミを照らすまで",
+            "zh-CN": "总有一天 也一定会照亮你",
+            "segments": [
+              {
+                "text": "きっと　いつか　キミを照らすまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きっと　いつか　キミを"
+                  },
+                  {
+                    "text": "照",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "らすまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
             "japanese": "振り返ると遠く手を振ってくれるキミも",
-            "zh-CN": "回首望去 在远方向我挥手的你也好",
+            "zh-CN": "回过头 远处向我挥手的你",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -437,10 +1163,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000038",
+            "order": 37,
             "japanese": "この先のどこかで出会えるキミも",
-            "zh-CN": "在这前方的某处即将相遇的你也好",
+            "zh-CN": "往后会在某处遇见的你",
             "segments": [
               {
                 "text": "この先のどこかで出会えるキミも",
@@ -469,10 +1195,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000039",
+            "order": 38,
             "japanese": "誰にも真似できない　あなたを抱きしめて",
-            "zh-CN": "紧紧拥抱无人能够仿效的专属于你的模样",
+            "zh-CN": "都是谁也模仿不来的你 我要紧紧抱住",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -506,10 +1232,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000040",
+            "order": 39,
             "japanese": "虹色の輝き　間近で見たいから！",
-            "zh-CN": "因为我想要在近旁亲眼见证那道虹彩般的光辉！",
+            "zh-CN": "因为想近近地看那七彩的光！",
             "segments": [
               {
                 "text": "虹色の輝き　間近で見たいから！",
@@ -531,7 +1257,544 @@
                   },
                   {
                     "text": "間近",
-                    "reading": "まじか"
+                    "reading": "まぢか"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "たいから！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "照らし出して！　グリーンライツ",
+            "zh-CN": "照亮吧！ 绿色的灯火",
+            "segments": [
+              {
+                "text": "照らし出して！　グリーンライツ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "照",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "らし"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "して！　グリーンライツ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "広がる未来を　きっと　いつか",
+            "zh-CN": "照亮广阔的未来 总有一天",
+            "segments": [
+              {
+                "text": "広がる未来を　きっと　いつか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "広",
+                    "reading": "ひろ"
+                  },
+                  {
+                    "text": "がる"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "を　きっと　いつか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "キミを照らすまで",
+            "zh-CN": "也一定会照亮你",
+            "segments": [
+              {
+                "text": "キミを照らすまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キミを"
+                  },
+                  {
+                    "text": "照",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "らすまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "改めて言うことでもないけど",
+            "zh-CN": "其实也不必特意说出口",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "改めて言うことでもないけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "改",
+                    "reading": "あらた"
+                  },
+                  {
+                    "text": "めて"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "うことでもないけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "今だからこそ言わせて",
+            "zh-CN": "可正因为是现在 让我说吧",
+            "segments": [
+              {
+                "text": "今だからこそ言わせて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "だからこそ"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "わせて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "あの日キミが見つけてくれること",
+            "zh-CN": "你会在那一天找到我",
+            "segments": [
+              {
+                "text": "あの日キミが見つけてくれること",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あの"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "キミが"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "つけてくれること"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "何となく予感してたんだ",
+            "zh-CN": "我隐隐约约早就预感到了",
+            "segments": [
+              {
+                "text": "何となく予感してたんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "となく"
+                  },
+                  {
+                    "text": "予感",
+                    "reading": "よかん"
+                  },
+                  {
+                    "text": "してたんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "走り出した　キミにもっと",
+            "zh-CN": "向着奔跑起来的你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "走り出した　キミにもっと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "走",
+                    "reading": "はし"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "した　キミにもっと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "チカラをあげたくて",
+            "zh-CN": "想给你更多力量",
+            "segments": [
+              {
+                "text": "チカラをあげたくて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "チカラをあげたくて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "ずっと　前に　ココロ決めたんだ",
+            "zh-CN": "很久以前 我就下定了决心",
+            "segments": [
+              {
+                "text": "ずっと　前に　ココロ決めたんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ずっと　"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に　ココロ"
+                  },
+                  {
+                    "text": "決",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "めたんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "照らし出して！　グリーンライツ",
+            "zh-CN": "照亮吧！ 绿色的灯火",
+            "segments": [
+              {
+                "text": "照らし出して！　グリーンライツ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "照",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "らし"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "して！　グリーンライツ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "遥かな未来を",
+            "zh-CN": "照亮遥远的未来",
+            "segments": [
+              {
+                "text": "遥かな未来を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "遥",
+                    "reading": "はる"
+                  },
+                  {
+                    "text": "かな"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "きっと　いつか　キミを照らすまで",
+            "zh-CN": "总有一天 也一定会照亮你",
+            "segments": [
+              {
+                "text": "きっと　いつか　キミを照らすまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きっと　いつか　キミを"
+                  },
+                  {
+                    "text": "照",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "らすまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "振り返ると遠く手を振ってくれるキミも",
+            "zh-CN": "回过头 远处向我挥手的你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "振り返ると遠く手を振ってくれるキミも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "振",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "ると"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "振",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "ってくれるキミも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "この先のどこかで出会えるキミも",
+            "zh-CN": "往后会在某处遇见的你",
+            "segments": [
+              {
+                "text": "この先のどこかで出会えるキミも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": "のどこかで"
+                  },
+                  {
+                    "text": "出会",
+                    "reading": "であ"
+                  },
+                  {
+                    "text": "えるキミも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "誰にも真似できない　あなたを抱きしめて",
+            "zh-CN": "都是谁也模仿不来的你 我要紧紧抱住",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "誰にも真似できない　あなたを抱きしめて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "にも"
+                  },
+                  {
+                    "text": "真似",
+                    "reading": "まね"
+                  },
+                  {
+                    "text": "できない　あなたを"
+                  },
+                  {
+                    "text": "抱",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "きしめて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "虹色の輝き　間近で見たいから！",
+            "zh-CN": "因为想近近地看那七彩的光！",
+            "segments": [
+              {
+                "text": "虹色の輝き　間近で見たいから！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "虹色",
+                    "reading": "にじいろ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "き　"
+                  },
+                  {
+                    "text": "間近",
+                    "reading": "まぢか"
                   },
                   {
                     "text": "で"
@@ -555,12 +1818,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "グリーンライツ・セレナーデ (Greenlights Serenade)",
+          "revisionId": 1484838,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%84%E3%83%BB%E3%82%BB%E3%83%AC%E3%83%8A%E3%83%BC%E3%83%87_%28Greenlights_Serenade%29?oldid=1484838",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "グリーンライツ・セレナーデ (Greenlights Serenade)",
+          "revisionId": 1484838,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%84%E3%83%BB%E3%82%BB%E3%83%AC%E3%83%8A%E3%83%BC%E3%83%87_%28Greenlights_Serenade%29?oldid=1484838",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Greenlights Serenade",
           "revisionId": 287537,
@@ -569,7 +1850,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Greenlights Serenade",
           "revisionId": 287537,
@@ -588,12 +1869,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Greenlights Serenade",
-          "revisionId": 287537,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Greenlights_Serenade?oldid=287537",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "グリーンライツ・セレナーデ (Greenlights Serenade)",
+          "revisionId": 1484838,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%A9%E3%82%A4%E3%83%84%E3%83%BB%E3%82%BB%E3%83%AC%E3%83%8A%E3%83%BC%E3%83%87_%28Greenlights_Serenade%29?oldid=1484838",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

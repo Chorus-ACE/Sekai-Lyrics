@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 685,
-  "revision": 4,
-  "updatedAt": "2026-10-14T16:48:00Z",
+  "revision": 7,
+  "updatedAt": "2026-12-30T14:28:26Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "(Ready, set, go!)",
-            "zh-CN": "(Ready, set, go!)",
+            "zh-CN": "（各就各位, 预备, 跑!）",
             "segments": [
               {
                 "text": "(Ready, set, go!)",
@@ -41,7 +42,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "つまんないよ ドクソウじゃ",
-            "zh-CN": "独奏未免太无趣了吧",
+            "zh-CN": "一个人独跑 多没意思",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -60,7 +61,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "駆け引きは もう降参？",
-            "zh-CN": "心理博弈这就打算认输投降了吗？",
+            "zh-CN": "你来我往的较量 这就投降了？",
             "segments": [
               {
                 "text": "駆け引きは もう降参？",
@@ -96,7 +97,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "キミにはついてこれそうかい？",
-            "zh-CN": "凭你的速度跟得上我吗？",
+            "zh-CN": "你跟得上吗？",
             "segments": [
               {
                 "text": "キミにはついてこれそうかい？",
@@ -114,7 +115,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "We never stop, never stop yeah",
-            "zh-CN": "We never stop, never stop yeah",
+            "zh-CN": "我们从不停下, 从不停下 yeah",
             "segments": [
               {
                 "text": "We never stop, never stop yeah",
@@ -132,8 +133,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "瞬きもできないSpeed",
-            "zh-CN": "连眨眼都不容许的极致 Speed",
-            "stanzaBreakBefore": true,
+            "zh-CN": "眨眼都来不及的速度",
             "segments": [
               {
                 "text": "瞬きもできないSpeed",
@@ -155,7 +155,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "開幕 Escape from the city",
-            "zh-CN": "拉开序幕 Escape from the city",
+            "zh-CN": "开幕 逃离这座城市",
             "segments": [
               {
                 "text": "開幕 Escape from the city",
@@ -177,7 +177,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "焦げそうな 競争心に",
-            "zh-CN": "滚烫如灼烧般的狂暴竞争心",
+            "zh-CN": "朝着快要烧焦的好胜心",
             "segments": [
               {
                 "text": "焦げそうな 競争心に",
@@ -206,7 +206,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "We never stop, never stop yeah",
-            "zh-CN": "We never stop, never stop yeah",
+            "zh-CN": "我们从不停下, 从不停下 yeah",
             "segments": [
               {
                 "text": "We never stop, never stop yeah",
@@ -224,7 +224,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "叩き込め Our jet jet shockwave",
-            "zh-CN": "狠狠轰入 Our jet jet shockwave",
+            "zh-CN": "轰进去吧 我们的喷射喷射冲击波",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -254,7 +254,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "鼓膜揺らした",
-            "zh-CN": "震撼耳膜的",
+            "zh-CN": "震动鼓膜的",
             "segments": [
               {
                 "text": "鼓膜揺らした",
@@ -276,7 +276,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "青い一瞬のサージ Say",
-            "zh-CN": "湛蓝刹那之浪涌 Say",
+            "zh-CN": "蓝色一瞬的电涌 来喊",
             "segments": [
               {
                 "text": "青い一瞬のサージ Say",
@@ -305,8 +305,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "(Feel the heat, go!) 音速を超えた",
-            "zh-CN": "(Feel the heat, go!) 超越了音速",
-            "stanzaBreakBefore": true,
+            "zh-CN": "（感受热度, 冲!） 超越了音速",
             "segments": [
               {
                 "text": "(Feel the heat, go!) 音速を超えた",
@@ -338,7 +337,7 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "(Feel the beat, go!) Place even higher",
-            "zh-CN": "(Feel the beat, go!) Place even higher",
+            "zh-CN": "（感受节拍, 冲!） 去往更高处",
             "segments": [
               {
                 "text": "(Feel the beat, go!) Place even higher",
@@ -356,7 +355,7 @@
             "id": "full-000015",
             "order": 14,
             "japanese": "(Feel the speed, go!) どうだ 見えそうかい",
-            "zh-CN": "(Feel the speed, go!) 怎么样 看得清吗",
+            "zh-CN": "（感受速度, 冲!） 怎么样 看得见吗",
             "segments": [
               {
                 "text": "(Feel the speed, go!) どうだ 見えそうかい",
@@ -381,7 +380,7 @@
             "id": "full-000016",
             "order": 15,
             "japanese": "交差する進化",
-            "zh-CN": "彼此交错的进化",
+            "zh-CN": "交错的进化",
             "segments": [
               {
                 "text": "交差する進化",
@@ -407,7 +406,7 @@
             "id": "full-000017",
             "order": 16,
             "japanese": "Whoo 電光刹歌 轟音で 奏でて駆っちゃって Yeah",
-            "zh-CN": "Whoo 电光刹歌 伴随轰鸣巨响 尽情奏响狂飙吧 Yeah",
+            "zh-CN": "Whoo 电光刹歌 用轰鸣奏响 放手去驰骋吧 Yeah",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -462,7 +461,7 @@
             "id": "full-000018",
             "order": 17,
             "japanese": "止まらない歌と 大気圏駆けた残像 Oh oh",
-            "zh-CN": "永不停歇的歌声 与划破大气层的残像 Oh oh",
+            "zh-CN": "停不下的歌 冲过大气层的残影 Oh oh",
             "segments": [
               {
                 "text": "止まらない歌と 大気圏駆けた残像 Oh oh",
@@ -505,7 +504,7 @@
             "id": "full-000019",
             "order": 18,
             "japanese": "Whoo Like a laser ノンストップで 誰も追いつけない光景",
-            "zh-CN": "Whoo Like a laser 永不停歇 谁也无法企及的绝景",
+            "zh-CN": "Whoo 像激光一样不停歇 谁也追不上的光景",
             "segments": [
               {
                 "text": "Whoo Like a laser ノンストップで 誰も追いつけない光景",
@@ -541,7 +540,7 @@
             "id": "full-000020",
             "order": 19,
             "japanese": "叫んだ絶唱の反響を いいよ 置き去りにして",
-            "zh-CN": "呐喊绝唱的回响 没关系 就将其远远甩在身后",
+            "zh-CN": "绝唱的回响 没关系 甩在身后吧",
             "segments": [
               {
                 "text": "叫んだ絶唱の反響を いいよ 置き去りにして",
@@ -590,8 +589,482 @@
           {
             "id": "full-000021",
             "order": 20,
+            "japanese": "目眩みたいだ くらくら",
+            "zh-CN": "像是目眩 天旋地转",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "目眩みたいだ くらくら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "目眩",
+                    "reading": "めまい"
+                  },
+                  {
+                    "text": "みたいだ くらくら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "惑星中にまばゆい Blue Blur",
+            "zh-CN": "照亮整颗星球的 蓝色疾影",
+            "segments": [
+              {
+                "text": "惑星中にまばゆい Blue Blur",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "惑星",
+                    "reading": "わくせい"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "じゅう"
+                  },
+                  {
+                    "text": "にまばゆい Blue Blur"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "溶かしてしまいそうさ",
+            "zh-CN": "好像要把一切融化",
+            "segments": [
+              {
+                "text": "溶かしてしまいそうさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "かしてしまいそうさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "We never stop, never stop yeah",
+            "zh-CN": "我们从不停下, 从不停下 yeah",
+            "segments": [
+              {
+                "text": "We never stop, never stop yeah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We never stop, never stop yeah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "安全地帯じゃ無謀に勝てない",
+            "zh-CN": "躲在安全地带 赢不了不要命的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "安全地帯じゃ無謀に勝てない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "安全",
+                    "reading": "あんぜん"
+                  },
+                  {
+                    "text": "地帯",
+                    "reading": "ちたい"
+                  },
+                  {
+                    "text": "じゃ"
+                  },
+                  {
+                    "text": "無謀",
+                    "reading": "むぼう"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "勝",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "てない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "踏み込んでみな",
+            "zh-CN": "有胆就踩进来试试",
+            "segments": [
+              {
+                "text": "踏み込んでみな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "踏",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "んでみな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "Beyond the Terminal Velocity Say",
+            "zh-CN": "越过终极速度 来喊",
+            "segments": [
+              {
+                "text": "Beyond the Terminal Velocity Say",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Beyond the Terminal Velocity Say"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "(Feel the heat, go!) 音速の先は",
+            "zh-CN": "（感受热度, 冲!） 音速的前方",
+            "segments": [
+              {
+                "text": "(Feel the heat, go!) 音速の先は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Feel the heat, go!) "
+                  },
+                  {
+                    "text": "音速",
+                    "reading": "おんそく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "(Feel the beat, go!) Our stage that you look up",
+            "zh-CN": "（感受节拍, 冲!） 是你仰望的我们的舞台",
+            "segments": [
+              {
+                "text": "(Feel the beat, go!) Our stage that you look up",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Feel the beat, go!) Our stage that you look up"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "(Feel the speed, go!) さあ準備はいいかい",
+            "zh-CN": "（感受速度, 冲!） 来吧 准备好了吗",
+            "segments": [
+              {
+                "text": "(Feel the speed, go!) さあ準備はいいかい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Feel the speed, go!) さあ"
+                  },
+                  {
+                    "text": "準備",
+                    "reading": "じゅんび"
+                  },
+                  {
+                    "text": "はいいかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "キミを襲う聖歌",
+            "zh-CN": "扑向你的圣歌",
+            "segments": [
+              {
+                "text": "キミを襲う聖歌",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キミを"
+                  },
+                  {
+                    "text": "襲",
+                    "reading": "おそ"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "聖歌",
+                    "reading": "せいか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "Whoo 電光刹歌 アスファルト刻んで 吼っちゃって Yeah",
+            "zh-CN": "Whoo 电光刹歌 碾过柏油路 尽情咆哮吧 Yeah",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Whoo 電光刹歌 アスファルト刻んで 吼っちゃって Yeah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Whoo "
+                  },
+                  {
+                    "text": "電光",
+                    "reading": "でんこう"
+                  },
+                  {
+                    "text": "刹歌",
+                    "reading": "せっか"
+                  },
+                  {
+                    "text": " アスファルト"
+                  },
+                  {
+                    "text": "刻",
+                    "reading": "きざ"
+                  },
+                  {
+                    "text": "んで "
+                  },
+                  {
+                    "text": "吼",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "っちゃって Yeah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "この世界の頂上 コンマ1秒を決めよう Oh oh",
+            "zh-CN": "在这世界之巅 决出0.1秒吧 Oh oh",
+            "segments": [
+              {
+                "text": "この世界の頂上 コンマ1秒を決めよう Oh oh",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "頂上",
+                    "reading": "ちょうじょう"
+                  },
+                  {
+                    "text": " コンマ1"
+                  },
+                  {
+                    "text": "秒",
+                    "reading": "びょう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "決",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "めよう Oh oh"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "Whoo 追い越してみな お行儀よくじゃ譲んないぜ No lane",
+            "zh-CN": "Whoo 超过我试试 规规矩矩可不让道哦 一条道都不让",
+            "segments": [
+              {
+                "text": "Whoo 追い越してみな お行儀よくじゃ譲んないぜ No lane",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Whoo "
+                  },
+                  {
+                    "text": "追",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "越",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "してみな お"
+                  },
+                  {
+                    "text": "行儀",
+                    "reading": "ぎょうぎ"
+                  },
+                  {
+                    "text": "よくじゃ"
+                  },
+                  {
+                    "text": "譲",
+                    "reading": "ゆず"
+                  },
+                  {
+                    "text": "んないぜ No lane"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "フロンティアの果てへ  ボクらの響く方へ",
+            "zh-CN": "去往边境尽头 去往我们回响的方向",
+            "segments": [
+              {
+                "text": "フロンティアの果てへ  ボクらの響く方へ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "フロンティアの"
+                  },
+                  {
+                    "text": "果",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "てへ  ボクらの"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "方",
+                    "reading": "ほう"
+                  },
+                  {
+                    "text": "へ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "Follow us フィナーレまで",
+            "zh-CN": "跟上我们 直到终章",
+            "segments": [
+              {
+                "text": "Follow us フィナーレまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Follow us フィナーレまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
             "japanese": "(Ride the sonic wave)",
-            "zh-CN": "(Ride the sonic wave)",
+            "zh-CN": "（乘上音速之浪）",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -607,11 +1080,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
-            "order": 21,
+            "id": "full-000038",
+            "order": 37,
             "japanese": "As we play",
-            "zh-CN": "As we play",
-            "stanzaBreakBefore": true,
+            "zh-CN": "随着我们的演奏",
             "segments": [
               {
                 "text": "As we play",
@@ -626,10 +1098,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "full-000039",
+            "order": 38,
             "japanese": "あぁ まだ諦めてないんだね",
-            "zh-CN": "啊啊 看来你还完全没有放弃呢",
+            "zh-CN": "哦 你还没放弃啊",
             "segments": [
               {
                 "text": "あぁ まだ諦めてないんだね",
@@ -651,10 +1123,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
-            "order": 23,
+            "id": "full-000040",
+            "order": 39,
             "japanese": "Ride the sonic wave",
-            "zh-CN": "Ride the sonic wave",
+            "zh-CN": "乘上音速之浪",
             "segments": [
               {
                 "text": "Ride the sonic wave",
@@ -669,13 +1141,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
-            "japanese": "じゃあ見せてくれ",
-            "zh-CN": "那么就展现给我看吧",
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "じゃあ見せてくれ your way",
+            "zh-CN": "那就让我看看 你的跑法",
             "segments": [
               {
-                "text": "じゃあ見せてくれ",
+                "text": "じゃあ見せてくれ your way",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -686,7 +1158,7 @@
                     "reading": "み"
                   },
                   {
-                    "text": "せてくれ"
+                    "text": "せてくれ your way"
                   }
                 ]
               }
@@ -694,46 +1166,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
-            "order": 25,
-            "japanese": "your way your way your way",
-            "zh-CN": "your way your way your way",
-            "segments": [
-              {
-                "text": "your way your way your way",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "your way your way your way"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000027",
-            "order": 26,
-            "japanese": "Oh oh, oh",
-            "zh-CN": "Oh oh, oh",
-            "segments": [
-              {
-                "text": "Oh oh, oh",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Oh oh, oh"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000028",
-            "order": 27,
+            "id": "full-000042",
+            "order": 41,
             "japanese": "（穿った、カウントダウン）",
-            "zh-CN": "（精准洞悉的，倒计时）",
+            "zh-CN": "（贯穿了、倒计时）",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -756,10 +1192,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
-            "order": 28,
+            "id": "full-000043",
+            "order": 42,
             "japanese": "（イナヅマ、点火）",
-            "zh-CN": "（闪电惊雷，点火）",
+            "zh-CN": "（闪电、点火）",
             "segments": [
               {
                 "text": "（イナヅマ、点火）",
@@ -781,10 +1217,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
-            "order": 29,
+            "id": "full-000044",
+            "order": 43,
             "japanese": "（3-2-1 デンコウセッカ）",
-            "zh-CN": "（3-2-1 电光石火）",
+            "zh-CN": "（3-2-1 电光刹歌）",
             "segments": [
               {
                 "text": "（3-2-1 デンコウセッカ）",
@@ -799,10 +1235,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000031",
-            "order": 30,
+            "id": "full-000045",
+            "order": 44,
             "japanese": "Whoo 電光刹歌 轟音で 奏でて駆っちゃって Yeah",
-            "zh-CN": "Whoo 电光刹歌 伴随轰鸣巨响 尽情奏响狂飙吧 Yeah",
+            "zh-CN": "Whoo 电光刹歌 用轰鸣奏响 放手去驰骋吧 Yeah",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -854,10 +1290,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000032",
-            "order": 31,
+            "id": "full-000046",
+            "order": 45,
             "japanese": "止まらない歌と 大気圏駆けた残像 Oh oh",
-            "zh-CN": "永不停歇的歌声 与划破大气层的残像 Oh oh",
+            "zh-CN": "停不下的歌 冲过大气层的残影 Oh oh",
             "segments": [
               {
                 "text": "止まらない歌と 大気圏駆けた残像 Oh oh",
@@ -897,10 +1333,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000033",
-            "order": 32,
+            "id": "full-000047",
+            "order": 46,
             "japanese": "Whoo Like a laser ノンストップで 誰も追いつけない光景",
-            "zh-CN": "Whoo Like a laser 永不停歇 谁也无法企及的绝景",
+            "zh-CN": "Whoo 像激光一样不停歇 谁也追不上的光景",
             "segments": [
               {
                 "text": "Whoo Like a laser ノンストップで 誰も追いつけない光景",
@@ -933,10 +1369,945 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000034",
-            "order": 33,
+            "id": "full-000048",
+            "order": 47,
             "japanese": "叫んだ絶唱の反響を いいよ 置き去りにして",
-            "zh-CN": "呐喊绝唱的回响 没关系 就将其远远甩在身后",
+            "zh-CN": "绝唱的回响 没关系 甩在身后吧",
+            "segments": [
+              {
+                "text": "叫んだ絶唱の反響を いいよ 置き去りにして",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "んだ"
+                  },
+                  {
+                    "text": "絶唱",
+                    "reading": "ぜっしょう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "反響",
+                    "reading": "はんきょう"
+                  },
+                  {
+                    "text": "を いいよ "
+                  },
+                  {
+                    "text": "置",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "去",
+                    "reading": "ざ"
+                  },
+                  {
+                    "text": "りにして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "(Ready, set, go!)",
+            "zh-CN": "（各就各位, 预备, 跑!）",
+            "segments": [
+              {
+                "text": "(Ready, set, go!)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Ready, set, go!)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "つまんないよ ドクソウじゃ",
+            "zh-CN": "一个人独跑 多没意思",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "つまんないよ ドクソウじゃ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "つまんないよ ドクソウじゃ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "駆け引きは もう降参？",
+            "zh-CN": "你来我往的较量 这就投降了？",
+            "segments": [
+              {
+                "text": "駆け引きは もう降参？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "駆",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "引",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "きは もう"
+                  },
+                  {
+                    "text": "降参",
+                    "reading": "こうさん"
+                  },
+                  {
+                    "text": "？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "キミにはついてこれそうかい？",
+            "zh-CN": "你跟得上吗？",
+            "segments": [
+              {
+                "text": "キミにはついてこれそうかい？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キミにはついてこれそうかい？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "We never stop, never stop yeah",
+            "zh-CN": "我们从不停下, 从不停下 yeah",
+            "segments": [
+              {
+                "text": "We never stop, never stop yeah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We never stop, never stop yeah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "瞬きもできないSpeed",
+            "zh-CN": "眨眼都来不及的速度",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "瞬きもできないSpeed",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "瞬",
+                    "reading": "まばた"
+                  },
+                  {
+                    "text": "きもできないSpeed"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "開幕 Escape from the city",
+            "zh-CN": "开幕 逃离这座城市",
+            "segments": [
+              {
+                "text": "開幕 Escape from the city",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "開幕",
+                    "reading": "かいまく"
+                  },
+                  {
+                    "text": " Escape from the city"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "焦げそうな 競争心に",
+            "zh-CN": "朝着快要烧焦的好胜心",
+            "segments": [
+              {
+                "text": "焦げそうな 競争心に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "焦",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "げそうな "
+                  },
+                  {
+                    "text": "競争心",
+                    "reading": "きょうそうしん"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "We never stop, never stop yeah",
+            "zh-CN": "我们从不停下, 从不停下 yeah",
+            "segments": [
+              {
+                "text": "We never stop, never stop yeah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We never stop, never stop yeah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "叩き込め Our jet jet shockwave",
+            "zh-CN": "轰进去吧 我们的喷射喷射冲击波",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "叩き込め Our jet jet shockwave",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "叩",
+                    "reading": "たた"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "め Our jet jet shockwave"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "鼓膜揺らした",
+            "zh-CN": "震动鼓膜的",
+            "segments": [
+              {
+                "text": "鼓膜揺らした",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "鼓膜揺",
+                    "reading": "こまくゆ"
+                  },
+                  {
+                    "text": "らした"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "青い一瞬のサージ Say",
+            "zh-CN": "蓝色一瞬的电涌 来喊",
+            "segments": [
+              {
+                "text": "青い一瞬のサージ Say",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "青",
+                    "reading": "あお"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "一瞬",
+                    "reading": "いっしゅん"
+                  },
+                  {
+                    "text": "のサージ Say"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "(Feel the heat, go!) 音速を超えた",
+            "zh-CN": "（感受热度, 冲!） 超越了音速",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "(Feel the heat, go!) 音速を超えた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Feel the heat, go!) "
+                  },
+                  {
+                    "text": "音速",
+                    "reading": "おんそく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "超",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "(Feel the beat, go!) Place even higher",
+            "zh-CN": "（感受节拍, 冲!） 去往更高处",
+            "segments": [
+              {
+                "text": "(Feel the beat, go!) Place even higher",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Feel the beat, go!) Place even higher"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "(Feel the speed, go!) どうだ 見えそうかい",
+            "zh-CN": "（感受速度, 冲!） 怎么样 看得见吗",
+            "segments": [
+              {
+                "text": "(Feel the speed, go!) どうだ 見えそうかい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Feel the speed, go!) どうだ "
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "えそうかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "交差する進化",
+            "zh-CN": "交错的进化",
+            "segments": [
+              {
+                "text": "交差する進化",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "交差",
+                    "reading": "こうさ"
+                  },
+                  {
+                    "text": "する"
+                  },
+                  {
+                    "text": "進化",
+                    "reading": "しんか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "Whoo 電光刹歌 轟音で 奏でて駆っちゃって Yeah",
+            "zh-CN": "Whoo 电光刹歌 用轰鸣奏响 放手去驰骋吧 Yeah",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Whoo 電光刹歌 轟音で 奏でて駆っちゃって Yeah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Whoo "
+                  },
+                  {
+                    "text": "電光",
+                    "reading": "でんこう"
+                  },
+                  {
+                    "text": "刹",
+                    "reading": "せっ"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "か"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "轟音",
+                    "reading": "ごうおん"
+                  },
+                  {
+                    "text": "で "
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でて"
+                  },
+                  {
+                    "text": "駆",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "っちゃって Yeah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "止まらない歌と 大気圏駆けた残像 Oh oh",
+            "zh-CN": "停不下的歌 冲过大气层的残影 Oh oh",
+            "segments": [
+              {
+                "text": "止まらない歌と 大気圏駆けた残像 Oh oh",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "まらない"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "と "
+                  },
+                  {
+                    "text": "大気圏駆",
+                    "reading": "たいきけんか"
+                  },
+                  {
+                    "text": "けた"
+                  },
+                  {
+                    "text": "残像",
+                    "reading": "ざんぞう"
+                  },
+                  {
+                    "text": " Oh oh"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "Whoo Like a laser ノンストップで 誰も追いつけない光景",
+            "zh-CN": "Whoo 像激光一样不停歇 谁也追不上的光景",
+            "segments": [
+              {
+                "text": "Whoo Like a laser ノンストップで 誰も追いつけない光景",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Whoo Like a laser ノンストップで "
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "追",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "いつけない"
+                  },
+                  {
+                    "text": "光景",
+                    "reading": "こうけい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "叫んだ絶唱の反響を いいよ 置き去りにして",
+            "zh-CN": "绝唱的回响 没关系 甩在身后吧",
+            "segments": [
+              {
+                "text": "叫んだ絶唱の反響を いいよ 置き去りにして",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "んだ"
+                  },
+                  {
+                    "text": "絶唱",
+                    "reading": "ぜっしょう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "反響",
+                    "reading": "はんきょう"
+                  },
+                  {
+                    "text": "を いいよ "
+                  },
+                  {
+                    "text": "置",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "去",
+                    "reading": "ざ"
+                  },
+                  {
+                    "text": "りにして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "(Ride the sonic wave)",
+            "zh-CN": "（乘上音速之浪）",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "(Ride the sonic wave)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Ride the sonic wave)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "As we play",
+            "zh-CN": "随着我们的演奏",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "As we play",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "As we play"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "あぁ まだ諦めてないんだね",
+            "zh-CN": "哦 你还没放弃啊",
+            "segments": [
+              {
+                "text": "あぁ まだ諦めてないんだね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あぁ まだ"
+                  },
+                  {
+                    "text": "諦",
+                    "reading": "あきら"
+                  },
+                  {
+                    "text": "めてないんだね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "Ride the sonic wave",
+            "zh-CN": "乘上音速之浪",
+            "segments": [
+              {
+                "text": "Ride the sonic wave",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Ride the sonic wave"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "じゃあ見せてくれ your way",
+            "zh-CN": "那就让我看看 你的跑法",
+            "segments": [
+              {
+                "text": "じゃあ見せてくれ your way",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "じゃあ"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "せてくれ your way"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "（穿った、カウントダウン）",
+            "zh-CN": "（贯穿了、倒计时）",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "（穿った、カウントダウン）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "（"
+                  },
+                  {
+                    "text": "穿",
+                    "reading": "うが"
+                  },
+                  {
+                    "text": "った、カウントダウン）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "（イナヅマ、点火）",
+            "zh-CN": "（闪电、点火）",
+            "segments": [
+              {
+                "text": "（イナヅマ、点火）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "（イナヅマ、"
+                  },
+                  {
+                    "text": "点火",
+                    "reading": "てんか"
+                  },
+                  {
+                    "text": "）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
+            "order": 27,
+            "japanese": "（3-2-1 デンコウセッカ）",
+            "zh-CN": "（3-2-1 电光刹歌）",
+            "segments": [
+              {
+                "text": "（3-2-1 デンコウセッカ）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "（3-2-1 デンコウセッカ）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000029",
+            "order": 28,
+            "japanese": "Whoo 電光刹歌 轟音で 奏でて駆っちゃって Yeah",
+            "zh-CN": "Whoo 电光刹歌 用轰鸣奏响 放手去驰骋吧 Yeah",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Whoo 電光刹歌 轟音で 奏でて駆っちゃって Yeah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Whoo "
+                  },
+                  {
+                    "text": "電光",
+                    "reading": "でんこう"
+                  },
+                  {
+                    "text": "刹",
+                    "reading": "せっ"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "か"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "轟音",
+                    "reading": "ごうおん"
+                  },
+                  {
+                    "text": "で "
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でて"
+                  },
+                  {
+                    "text": "駆",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "っちゃって Yeah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000030",
+            "order": 29,
+            "japanese": "止まらない歌と 大気圏駆けた残像 Oh oh",
+            "zh-CN": "停不下的歌 冲过大气层的残影 Oh oh",
+            "segments": [
+              {
+                "text": "止まらない歌と 大気圏駆けた残像 Oh oh",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "まらない"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "と "
+                  },
+                  {
+                    "text": "大気圏駆",
+                    "reading": "たいきけんか"
+                  },
+                  {
+                    "text": "けた"
+                  },
+                  {
+                    "text": "残像",
+                    "reading": "ざんぞう"
+                  },
+                  {
+                    "text": " Oh oh"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000031",
+            "order": 30,
+            "japanese": "Whoo Like a laser ノンストップで 誰も追いつけない光景",
+            "zh-CN": "Whoo 像激光一样不停歇 谁也追不上的光景",
+            "segments": [
+              {
+                "text": "Whoo Like a laser ノンストップで 誰も追いつけない光景",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Whoo Like a laser ノンストップで "
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "追",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "いつけない"
+                  },
+                  {
+                    "text": "光景",
+                    "reading": "こうけい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000032",
+            "order": 31,
+            "japanese": "叫んだ絶唱の反響を いいよ 置き去りにして",
+            "zh-CN": "绝唱的回响 没关系 甩在身后吧",
             "segments": [
               {
                 "text": "叫んだ絶唱の反響を いいよ 置き去りにして",
@@ -995,19 +2366,37 @@
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "電光刹歌 (Denkoh Sekka)",
+          "revisionId": 1491530,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E9%9B%BB%E5%85%89%E5%88%B9%E6%AD%8C_%28Denkoh_Sekka%29?oldid=1491530",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "電光刹歌 (Denkoh Sekka)",
+          "revisionId": 1491530,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E9%9B%BB%E5%85%89%E5%88%B9%E6%AD%8C_%28Denkoh_Sekka%29?oldid=1491530",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Denkoh Sekka",
-          "revisionId": 289236,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Denkoh_Sekka?oldid=289236",
+          "revisionId": 342783,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Denkoh_Sekka?oldid=342783",
           "licenseName": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Denkoh Sekka",
-          "revisionId": 289236,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Denkoh_Sekka?oldid=289236",
+          "revisionId": 342783,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Denkoh_Sekka?oldid=342783",
           "licenseName": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
@@ -1015,19 +2404,19 @@
           "component": "renditions/vocaloid/relation",
           "provider": "sekaipedia",
           "title": "Denkoh Sekka",
-          "revisionId": 289236,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Denkoh_Sekka?oldid=289236",
+          "revisionId": 342783,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Denkoh_Sekka?oldid=342783",
           "licenseName": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Denkoh Sekka",
-          "revisionId": 289236,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Denkoh_Sekka?oldid=289236",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "電光刹歌 (Denkoh Sekka)",
+          "revisionId": 1491530,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E9%9B%BB%E5%85%89%E5%88%B9%E6%AD%8C_%28Denkoh_Sekka%29?oldid=1491530",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

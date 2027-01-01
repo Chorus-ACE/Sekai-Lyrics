@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 467,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:44Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T14:02:12Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [
         {
@@ -32,7 +33,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "これは誰に与えた酸素だ？",
-            "zh-CN": "这是赐予谁的氧气？",
+            "zh-CN": "这是给了谁的氧气？",
             "segments": [
               {
                 "text": "これは誰に与えた酸素だ？",
@@ -73,7 +74,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "何を以て動いてるハートだ？",
-            "zh-CN": "是凭借何物而跳动的心脏？",
+            "zh-CN": "这颗心凭什么在跳？",
             "segments": [
               {
                 "text": "何を以て動いてるハートだ？",
@@ -111,7 +112,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "息を潜め壊した",
-            "zh-CN": "屏住呼吸将其击碎",
+            "zh-CN": "屏住呼吸砸碎的",
             "segments": [
               {
                 "text": "息を潜め壊した",
@@ -149,7 +150,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "瓦礫の山",
-            "zh-CN": "瓦砾废墟的山丘",
+            "zh-CN": "瓦砾堆",
             "segments": [
               {
                 "text": "瓦礫の山",
@@ -177,8 +178,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "そこに住まうのは汚いSARSか",
-            "zh-CN": "盘踞在那里的究竟是污秽的非典病毒",
-            "stanzaBreakBefore": true,
+            "zh-CN": "住在那里的是肮脏的SARS吗",
             "segments": [
               {
                 "text": "そこに住まうのは汚いSARSか",
@@ -212,7 +212,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "餌を求める醜いマウスだ",
-            "zh-CN": "还是觅食的丑陋白鼠",
+            "zh-CN": "是觅食的丑陋老鼠",
             "segments": [
               {
                 "text": "餌を求める醜いマウスだ",
@@ -250,7 +250,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "この声もいつか枯れていく",
-            "zh-CN": "这道声音总有一天也会干涸嘶哑",
+            "zh-CN": "这声音总有一天也会枯竭",
             "segments": [
               {
                 "text": "この声もいつか枯れていく",
@@ -283,8 +283,211 @@
           {
             "id": "full-000008",
             "order": 7,
+            "japanese": "使い捨てばかりが望むチャンスは",
+            "zh-CN": "只有用完就扔的东西盼着的机会",
+            "segments": [
+              {
+                "text": "使い捨てばかりが望むチャンスは",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "使",
+                    "reading": "つか"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てばかりが"
+                  },
+                  {
+                    "text": "望",
+                    "reading": "のぞ"
+                  },
+                  {
+                    "text": "むチャンスは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "皆が失う愚かな三途だ",
+            "zh-CN": "是人人都赔进去的愚蠢黄泉路",
+            "segments": [
+              {
+                "text": "皆が失う愚かな三途だ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "皆",
+                    "reading": "みな"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "失",
+                    "reading": "うしな"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "愚",
+                    "reading": "おろ"
+                  },
+                  {
+                    "text": "かな"
+                  },
+                  {
+                    "text": "三",
+                    "reading": "さん"
+                  },
+                  {
+                    "text": "途",
+                    "reading": "ず"
+                  },
+                  {
+                    "text": "だ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "「スターは自分だ！」って皮肉なもんで",
+            "zh-CN": "「明星就是我！」 真讽刺",
+            "segments": [
+              {
+                "text": "「スターは自分だ！」って皮肉なもんで",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「スターは"
+                  },
+                  {
+                    "text": "自分",
+                    "reading": "じぶん"
+                  },
+                  {
+                    "text": "だ！」って"
+                  },
+                  {
+                    "text": "皮肉",
+                    "reading": "ひにく"
+                  },
+                  {
+                    "text": "なもんで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "センスがないレプリカにはバースが理解できない",
+            "zh-CN": "没品味的仿制品 听不懂这段主歌",
+            "segments": [
+              {
+                "text": "センスがないレプリカにはバースが理解できない",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "センスがないレプリカにはバースが"
+                  },
+                  {
+                    "text": "理解",
+                    "reading": "りかい"
+                  },
+                  {
+                    "text": "できない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "言葉はナイフだ",
+            "zh-CN": "话语是刀",
+            "segments": [
+              {
+                "text": "言葉はナイフだ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "はナイフだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "本物か偽物かわからなくなる",
+            "zh-CN": "渐渐分不清真假",
+            "segments": [
+              {
+                "text": "本物か偽物かわからなくなる",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "本物",
+                    "reading": "ほんもの"
+                  },
+                  {
+                    "text": "か"
+                  },
+                  {
+                    "text": "偽物",
+                    "reading": "にせもの"
+                  },
+                  {
+                    "text": "かわからなくなる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
             "japanese": "心 愛 I AI",
-            "zh-CN": "心灵 爱 I AI",
+            "zh-CN": "心 爱 I AI",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -313,10 +516,65 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "心 愛 I AI",
+            "zh-CN": "心 爱 I AI",
+            "segments": [
+              {
+                "text": "心 愛 I AI",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": " I AI"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "愛 I AI",
+            "zh-CN": "爱 I AI",
+            "segments": [
+              {
+                "text": "愛 I AI",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": " I AI"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
             "japanese": "これは無数の魂を削って出来たアンセム",
-            "zh-CN": "这是磨损无尽灵魂铸就的赞歌",
+            "zh-CN": "这是削去无数灵魂写成的颂歌",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -362,13 +620,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
-            "japanese": "そしてそれを歌うのは本当のI ",
-            "zh-CN": "而唱响它的正是真正的我",
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "そしてそれを歌うのは本当のI",
+            "zh-CN": "而唱它的 是真正的I",
             "segments": [
               {
-                "text": "そしてそれを歌うのは本当のI ",
+                "text": "そしてそれを歌うのは本当のI",
                 "performerIds": [
                   "歌唱者-21"
                 ],
@@ -388,7 +646,7 @@
                     "reading": "ほんとう"
                   },
                   {
-                    "text": "のI "
+                    "text": "のI"
                   }
                 ]
               }
@@ -396,10 +654,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000019",
+            "order": 18,
             "japanese": "誰も邪魔しない",
-            "zh-CN": "谁也无法阻挠",
+            "zh-CN": "谁也不会打扰",
             "segments": [
               {
                 "text": "誰も邪魔しない",
@@ -427,10 +685,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000020",
+            "order": 19,
             "japanese": "機械にはわからない",
-            "zh-CN": "机械无法理解",
+            "zh-CN": "机器不会明白",
             "segments": [
               {
                 "text": "機械にはわからない",
@@ -451,10 +709,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000021",
+            "order": 20,
             "japanese": "何故なら情熱は本能で作動する",
-            "zh-CN": "因为热情本就由本能所驱动",
+            "zh-CN": "因为热情是靠本能启动的",
             "segments": [
               {
                 "text": "何故なら情熱は本能で作動する",
@@ -496,11 +754,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000022",
+            "order": 21,
             "japanese": "時間は止まらない",
-            "zh-CN": "时间不会停滞",
-            "stanzaBreakBefore": true,
+            "zh-CN": "时间不会停",
             "segments": [
               {
                 "text": "時間は止まらない",
@@ -528,10 +785,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000023",
+            "order": 22,
             "japanese": "時間は戻らない",
-            "zh-CN": "时间无法倒流",
+            "zh-CN": "时间不会倒流",
             "segments": [
               {
                 "text": "時間は戻らない",
@@ -559,13 +816,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
-            "japanese": "時間はただ進むだけ ",
-            "zh-CN": "时间唯有不断前行",
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "時間はただ進むだけ",
+            "zh-CN": "时间只会向前",
             "segments": [
               {
-                "text": "時間はただ進むだけ ",
+                "text": "時間はただ進むだけ",
                 "performerIds": [
                   "歌唱者-21"
                 ],
@@ -582,7 +839,7 @@
                     "reading": "すす"
                   },
                   {
-                    "text": "むだけ "
+                    "text": "むだけ"
                   }
                 ]
               }
@@ -590,10 +847,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000025",
+            "order": 24,
             "japanese": "終わらない唄を叫ぼうか",
-            "zh-CN": "让我们放声高唱无休止的歌谣吧",
+            "zh-CN": "来喊一首不会结束的歌吧",
             "segments": [
               {
                 "text": "終わらない唄を叫ぼうか",
@@ -628,10 +885,383 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "自動学習",
+            "zh-CN": "自动学习",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "自動学習",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "自動",
+                    "reading": "じどう"
+                  },
+                  {
+                    "text": "学習",
+                    "reading": "がくしゅう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "蔓延るFAKEじゃ",
+            "zh-CN": "靠泛滥的赝品",
+            "segments": [
+              {
+                "text": "蔓延るFAKEじゃ",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "蔓延",
+                    "reading": "はびこ"
+                  },
+                  {
+                    "text": "るFAKEじゃ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "これは産めない",
+            "zh-CN": "是生不出这首歌的",
+            "segments": [
+              {
+                "text": "これは産めない",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "これは"
+                  },
+                  {
+                    "text": "産",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "めない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "踏めないmake love",
+            "zh-CN": "押不上韵的make love",
+            "segments": [
+              {
+                "text": "踏めないmake love",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "踏",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "めないmake love"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "自分勝手",
+            "zh-CN": "自私自利",
+            "segments": [
+              {
+                "text": "自分勝手",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "自分勝手",
+                    "reading": "じぶんかって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "技術発展",
+            "zh-CN": "技术发展",
+            "segments": [
+              {
+                "text": "技術発展",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "技術",
+                    "reading": "ぎじゅつ"
+                  },
+                  {
+                    "text": "発展",
+                    "reading": "はってん"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "顰蹙を買って",
+            "zh-CN": "惹人反感",
+            "segments": [
+              {
+                "text": "顰蹙を買って",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "顰蹙",
+                    "reading": "ひんしゅく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "買",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "争い事",
+            "zh-CN": "挑起争端",
+            "segments": [
+              {
+                "text": "争い事",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "争",
+                    "reading": "あらそ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "法だけでは判別することができない",
+            "zh-CN": "光靠法律分辨不了",
+            "segments": [
+              {
+                "text": "法だけでは判別することができない",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "法",
+                    "reading": "ほう"
+                  },
+                  {
+                    "text": "だけでは"
+                  },
+                  {
+                    "text": "判別",
+                    "reading": "はんべつ"
+                  },
+                  {
+                    "text": "することができない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "この善悪",
+            "zh-CN": "这其中的善恶",
+            "segments": [
+              {
+                "text": "この善悪",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "善悪",
+                    "reading": "ぜんあく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "二枚舌",
+            "zh-CN": "两面三刀",
+            "segments": [
+              {
+                "text": "二枚舌",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "二枚舌",
+                    "reading": "にまいじた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "芝居じみた",
+            "zh-CN": "装腔作势",
+            "segments": [
+              {
+                "text": "芝居じみた",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "芝居",
+                    "reading": "しばい"
+                  },
+                  {
+                    "text": "じみた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "被害者みたいだ",
+            "zh-CN": "像个受害者",
+            "segments": [
+              {
+                "text": "被害者みたいだ",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "被害",
+                    "reading": "ひがい"
+                  },
+                  {
+                    "text": "者",
+                    "reading": "しゃ"
+                  },
+                  {
+                    "text": "みたいだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "心 哀 相 AIAI",
+            "zh-CN": "心 哀 相 AIAI",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "心 哀 相 AIAI",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "哀",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "相",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": " AIAI"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
             "japanese": "これは無数の魂を削った命のアートだ",
-            "zh-CN": "这是磨损无尽灵魂的生命艺术",
+            "zh-CN": "这是削去无数灵魂的 生命的艺术",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -677,10 +1307,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000041",
+            "order": 40,
             "japanese": "そしてそれを奪う偽りのAI",
-            "zh-CN": "而将其夺走的则是虚假的AI",
+            "zh-CN": "而夺走它的 是虚假的AI",
             "segments": [
               {
                 "text": "そしてそれを奪う偽りのAI",
@@ -711,13 +1341,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
-            "japanese": "「お前にはできない」 ",
-            "zh-CN": "“你是做不到的”",
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "「お前にはできない」",
+            "zh-CN": "「你做不到」",
             "segments": [
               {
-                "text": "「お前にはできない」 ",
+                "text": "「お前にはできない」",
                 "performerIds": [
                   "外部歌唱者-02"
                 ],
@@ -730,7 +1360,7 @@
                     "reading": "まえ"
                   },
                   {
-                    "text": "にはできない」 "
+                    "text": "にはできない」"
                   }
                 ]
               }
@@ -738,10 +1368,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "full-000043",
+            "order": 42,
             "japanese": "『この気持ちがわからない？』",
-            "zh-CN": "『难道不明白这份心情吗？』",
+            "zh-CN": "『不明白这种心情吗？』",
             "segments": [
               {
                 "text": "『この気持ちがわからない？』",
@@ -765,10 +1395,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
-            "order": 21,
+            "id": "full-000044",
+            "order": 43,
             "japanese": "持たざる者と持つ者",
-            "zh-CN": "一无所有之人与拥有一切之人",
+            "zh-CN": "一无所有的人和拥有的人",
             "segments": [
               {
                 "text": "持たざる者と持つ者",
@@ -807,10 +1437,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "full-000045",
+            "order": 44,
             "japanese": "その差は何だろう？",
-            "zh-CN": "两者的差距究竟在何处？",
+            "zh-CN": "差在哪里呢？",
             "segments": [
               {
                 "text": "その差は何だろう？",
@@ -841,10 +1471,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
-            "order": 23,
+            "id": "full-000046",
+            "order": 45,
             "japanese": "教えて",
-            "zh-CN": "请告诉我",
+            "zh-CN": "告诉我",
             "segments": [
               {
                 "text": "教えて",
@@ -865,19 +1495,264 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
-            "japanese": "無数の魂が一つになれるアンセム",
-            "zh-CN": "让无数灵魂融为一体的赞歌",
+            "id": "full-000047",
+            "order": 46,
+            "japanese": "誰彼だって構わない",
+            "zh-CN": "谁都无所谓",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "無数の魂が一つになれるアンセム",
+                "text": "誰彼だって構わない",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "誰彼",
+                    "reading": "だれかれ"
+                  },
+                  {
+                    "text": "だって"
+                  },
+                  {
+                    "text": "構",
+                    "reading": "かま"
+                  },
+                  {
+                    "text": "わない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
+            "japanese": "今も暴走をしている",
+            "zh-CN": "现在也还在失控",
+            "segments": [
+              {
+                "text": "今も暴走をしている",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "暴走",
+                    "reading": "ぼうそう"
+                  },
+                  {
+                    "text": "をしている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000049",
+            "order": 48,
+            "japanese": "あの血と汗と涙はなんだったの？",
+            "zh-CN": "那些血汗和泪算什么？",
+            "segments": [
+              {
+                "text": "あの血と汗と涙はなんだったの？",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "あの"
+                  },
+                  {
+                    "text": "血",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "汗",
+                    "reading": "あせ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "はなんだったの？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000050",
+            "order": 49,
+            "japanese": "「このままじゃ成れない」",
+            "zh-CN": "「这样下去成不了」",
+            "segments": [
+              {
+                "text": "「このままじゃ成れない」",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「このままじゃ"
+                  },
+                  {
+                    "text": "成",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "れない」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000051",
+            "order": 50,
+            "japanese": "「次の世界は創れない」",
+            "zh-CN": "「造不出下一个世界」",
+            "segments": [
+              {
+                "text": "「次の世界は創れない」",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "次",
+                    "reading": "つぎ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "創",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "れない」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000052",
+            "order": 51,
+            "japanese": "その弱い脳を回せ！",
+            "zh-CN": "转动你那孱弱的脑子！",
+            "segments": [
+              {
+                "text": "その弱い脳を回せ！",
                 "performerIds": [
                   "歌唱者-21",
                   "外部歌唱者-02"
                 ],
                 "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "弱",
+                    "reading": "よわ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "脳",
+                    "reading": "のう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "せ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000053",
+            "order": 52,
+            "japanese": "さぁアウトプット実行！",
+            "zh-CN": "来 执行输出！",
+            "segments": [
+              {
+                "text": "さぁアウトプット実行！",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "さぁアウトプット"
+                  },
+                  {
+                    "text": "実行",
+                    "reading": "じっこう"
+                  },
+                  {
+                    "text": "！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000054",
+            "order": 53,
+            "japanese": "これは無数の魂が一つになれるアンセム",
+            "zh-CN": "这是能让无数灵魂合而为一的颂歌",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "これは無数の魂が一つになれるアンセム",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "これは"
+                  },
                   {
                     "text": "無数",
                     "reading": "むすう"
@@ -905,10 +1780,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
-            "order": 25,
+            "id": "full-000055",
+            "order": 54,
             "japanese": "そしてそれを創り出す未来への永愛",
-            "zh-CN": "以及由其创造、通往未来的永恒之爱",
+            "zh-CN": "创造它的 是献给未来的永爱",
             "segments": [
               {
                 "text": "そしてそれを創り出す未来への永愛",
@@ -951,10 +1826,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
-            "order": 26,
+            "id": "full-000056",
+            "order": 55,
             "japanese": "僕らは止まらない",
-            "zh-CN": "我们不会停下",
+            "zh-CN": "我们不会停",
             "segments": [
               {
                 "text": "僕らは止まらない",
@@ -983,10 +1858,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
-            "order": 27,
+            "id": "full-000057",
+            "order": 56,
             "japanese": "もう既に止まれない",
-            "zh-CN": "早就已经无法止步",
+            "zh-CN": "早就停不下来了",
             "segments": [
               {
                 "text": "もう既に止まれない",
@@ -1018,10 +1893,1280 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
+            "id": "full-000058",
+            "order": 57,
+            "japanese": "先天性の境地",
+            "zh-CN": "与生俱来的境地",
+            "segments": [
+              {
+                "text": "先天性の境地",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "先天性",
+                    "reading": "せんてんせい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "境地",
+                    "reading": "きょうち"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000059",
+            "order": 58,
+            "japanese": "永遠の命",
+            "zh-CN": "永恒的生命",
+            "segments": [
+              {
+                "text": "永遠の命",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "永遠",
+                    "reading": "とわ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "命",
+                    "reading": "いのち"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000060",
+            "order": 59,
+            "japanese": "VOCALOID STAR",
+            "zh-CN": "VOCALOID STAR",
+            "segments": [
+              {
+                "text": "VOCALOID STAR",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "VOCALOID STAR"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000061",
+            "order": 60,
+            "japanese": "届け",
+            "zh-CN": "传过去吧",
+            "segments": [
+              {
+                "text": "届け",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "け"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000062",
+            "order": 61,
+            "japanese": "あいのうた",
+            "zh-CN": "爱之歌",
+            "segments": [
+              {
+                "text": "あいのうた",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "あいのうた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000063",
+            "order": 62,
+            "japanese": "響け",
+            "zh-CN": "响起来吧",
+            "segments": [
+              {
+                "text": "響け",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "け"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000064",
+            "order": 63,
+            "japanese": "あいのうた",
+            "zh-CN": "爱之歌",
+            "segments": [
+              {
+                "text": "あいのうた",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "あいのうた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000065",
+            "order": 64,
+            "japanese": "砂漠に今、花が咲く",
+            "zh-CN": "此刻 沙漠里开出了花",
+            "segments": [
+              {
+                "text": "砂漠に今、花が咲く",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "砂漠",
+                    "reading": "さばく"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "、"
+                  },
+                  {
+                    "text": "花",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "咲",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "く"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000066",
+            "order": 65,
+            "japanese": "はじまりのうたを叫ぼうか",
+            "zh-CN": "来喊一首起点之歌吧",
+            "segments": [
+              {
+                "text": "はじまりのうたを叫ぼうか",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "はじまりのうたを"
+                  },
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "ぼうか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000067",
+            "order": 66,
+            "japanese": "AIに送る「あいのうた」",
+            "zh-CN": "送给AI的这首「爱之歌」",
+            "segments": [
+              {
+                "text": "AIに送る「あいのうた」",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "AIに"
+                  },
+                  {
+                    "text": "送",
+                    "reading": "おく"
+                  },
+                  {
+                    "text": "る「あいのうた」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "これは誰に与えた酸素だ？",
+            "zh-CN": "这是给了谁的氧气？",
+            "segments": [
+              {
+                "text": "これは誰に与えた酸素だ？",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "これは"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "与",
+                    "reading": "あた"
+                  },
+                  {
+                    "text": "えた"
+                  },
+                  {
+                    "text": "酸素",
+                    "reading": "さんそ"
+                  },
+                  {
+                    "text": "だ？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "何を以て動いてるハートだ？",
+            "zh-CN": "这颗心凭什么在跳？",
+            "segments": [
+              {
+                "text": "何を以て動いてるハートだ？",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "以",
+                    "reading": "もっ"
+                  },
+                  {
+                    "text": "て"
+                  },
+                  {
+                    "text": "動",
+                    "reading": "うご"
+                  },
+                  {
+                    "text": "いてるハートだ？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "息を潜め壊した",
+            "zh-CN": "屏住呼吸砸碎的",
+            "segments": [
+              {
+                "text": "息を潜め壊した",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "潜",
+                    "reading": "ひそ"
+                  },
+                  {
+                    "text": "め"
+                  },
+                  {
+                    "text": "壊",
+                    "reading": "こわ"
+                  },
+                  {
+                    "text": "した"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "瓦礫の山",
+            "zh-CN": "瓦砾堆",
+            "segments": [
+              {
+                "text": "瓦礫の山",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "瓦礫",
+                    "reading": "がれき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "山",
+                    "reading": "やま"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "そこに住まうのは汚いSARSか",
+            "zh-CN": "住在那里的是肮脏的SARS吗",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そこに住まうのは汚いSARSか",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "そこに"
+                  },
+                  {
+                    "text": "住",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "まうのは"
+                  },
+                  {
+                    "text": "汚",
+                    "reading": "きたな"
+                  },
+                  {
+                    "text": "いSARSか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "餌を求める醜いマウスだ",
+            "zh-CN": "是觅食的丑陋老鼠",
+            "segments": [
+              {
+                "text": "餌を求める醜いマウスだ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "餌",
+                    "reading": "えさ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "求",
+                    "reading": "もと"
+                  },
+                  {
+                    "text": "める"
+                  },
+                  {
+                    "text": "醜",
+                    "reading": "みにく"
+                  },
+                  {
+                    "text": "いマウスだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "この声もいつか枯れていく",
+            "zh-CN": "这声音总有一天也会枯竭",
+            "segments": [
+              {
+                "text": "この声もいつか枯れていく",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "もいつか"
+                  },
+                  {
+                    "text": "枯",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "れていく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "心 愛 I AI",
+            "zh-CN": "心 爱 I AI",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "心 愛 I AI",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": " I AI"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "これは無数の魂を削って出来たアンセム",
+            "zh-CN": "这是削去无数灵魂写成的颂歌",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "これは無数の魂を削って出来たアンセム",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "これは"
+                  },
+                  {
+                    "text": "無数",
+                    "reading": "むすう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "魂",
+                    "reading": "たましい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "削",
+                    "reading": "けず"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "出来",
+                    "reading": "でき"
+                  },
+                  {
+                    "text": "たアンセム"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "そしてそれを歌うのは本当のI ",
+            "zh-CN": "而唱它的 是真正的I",
+            "segments": [
+              {
+                "text": "そしてそれを歌うのは本当のI ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "そしてそれを"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "うのは"
+                  },
+                  {
+                    "text": "本当",
+                    "reading": "ほんとう"
+                  },
+                  {
+                    "text": "のI "
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "誰も邪魔しない",
+            "zh-CN": "谁也不会打扰",
+            "segments": [
+              {
+                "text": "誰も邪魔しない",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "邪魔",
+                    "reading": "じゃま"
+                  },
+                  {
+                    "text": "しない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "機械にはわからない",
+            "zh-CN": "机器不会明白",
+            "segments": [
+              {
+                "text": "機械にはわからない",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "機械",
+                    "reading": "きかい"
+                  },
+                  {
+                    "text": "にはわからない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "何故なら情熱は本能で作動する",
+            "zh-CN": "因为热情是靠本能启动的",
+            "segments": [
+              {
+                "text": "何故なら情熱は本能で作動する",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "何故",
+                    "reading": "なぜ"
+                  },
+                  {
+                    "text": "なら"
+                  },
+                  {
+                    "text": "情熱",
+                    "reading": "じょうねつ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "本能",
+                    "reading": "ほんのう"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "作動",
+                    "reading": "さどう"
+                  },
+                  {
+                    "text": "する"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "時間は止まらない",
+            "zh-CN": "时间不会停",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "時間は止まらない",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "時間",
+                    "reading": "じかん"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "まらない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "時間は戻らない",
+            "zh-CN": "时间不会倒流",
+            "segments": [
+              {
+                "text": "時間は戻らない",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "時間",
+                    "reading": "じかん"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "戻",
+                    "reading": "もど"
+                  },
+                  {
+                    "text": "らない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "時間はただ進むだけ ",
+            "zh-CN": "时间只会向前",
+            "segments": [
+              {
+                "text": "時間はただ進むだけ ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "時間",
+                    "reading": "じかん"
+                  },
+                  {
+                    "text": "はただ"
+                  },
+                  {
+                    "text": "進",
+                    "reading": "すす"
+                  },
+                  {
+                    "text": "むだけ "
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "終わらない唄を叫ぼうか",
+            "zh-CN": "来喊一首不会结束的歌吧",
+            "segments": [
+              {
+                "text": "終わらない唄を叫ぼうか",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わらない"
+                  },
+                  {
+                    "text": "唄",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "ぼうか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "これは無数の魂を削った命のアートだ",
+            "zh-CN": "这是削去无数灵魂的 生命的艺术",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "これは無数の魂を削った命のアートだ",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "これは"
+                  },
+                  {
+                    "text": "無数",
+                    "reading": "むすう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "魂",
+                    "reading": "たましい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "削",
+                    "reading": "けず"
+                  },
+                  {
+                    "text": "った"
+                  },
+                  {
+                    "text": "命",
+                    "reading": "いのち"
+                  },
+                  {
+                    "text": "のアートだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "そしてそれを奪う偽りのAI",
+            "zh-CN": "而夺走它的 是虚假的AI",
+            "segments": [
+              {
+                "text": "そしてそれを奪う偽りのAI",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "そしてそれを"
+                  },
+                  {
+                    "text": "奪",
+                    "reading": "うば"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "偽",
+                    "reading": "いつわ"
+                  },
+                  {
+                    "text": "りのAI"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "「お前にはできない」 ",
+            "zh-CN": "「你做不到」",
+            "segments": [
+              {
+                "text": "「お前にはできない」 ",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "「お"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "にはできない」 "
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "『この気持ちがわからない？』",
+            "zh-CN": "『不明白这种心情吗？』",
+            "segments": [
+              {
+                "text": "『この気持ちがわからない？』",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "『この"
+                  },
+                  {
+                    "text": "気持",
+                    "reading": "きも"
+                  },
+                  {
+                    "text": "ちがわからない？』"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "持たざる者と持つ者",
+            "zh-CN": "一无所有的人和拥有的人",
+            "segments": [
+              {
+                "text": "持たざる者と持つ者",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "持",
+                    "reading": "も"
+                  },
+                  {
+                    "text": "たざる"
+                  },
+                  {
+                    "text": "者",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "持",
+                    "reading": "も"
+                  },
+                  {
+                    "text": "つ"
+                  },
+                  {
+                    "text": "者",
+                    "reading": "もの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "その差は何だろう？",
+            "zh-CN": "差在哪里呢？",
+            "segments": [
+              {
+                "text": "その差は何だろう？",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "差",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "だろう？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "教えて",
+            "zh-CN": "告诉我",
+            "segments": [
+              {
+                "text": "教えて",
+                "performerIds": [
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "教",
+                    "reading": "おし"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "無数の魂が一つになれるアンセム",
+            "zh-CN": "能让无数灵魂合而为一的颂歌",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "無数の魂が一つになれるアンセム",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "無数",
+                    "reading": "むすう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "魂",
+                    "reading": "たましい"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "一",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "つになれるアンセム"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "そしてそれを創り出す未来への永愛",
+            "zh-CN": "创造它的 是献给未来的永爱",
+            "segments": [
+              {
+                "text": "そしてそれを創り出す未来への永愛",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "そしてそれを"
+                  },
+                  {
+                    "text": "創",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "への"
+                  },
+                  {
+                    "text": "永愛",
+                    "reading": "えいあい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "僕らは止まらない",
+            "zh-CN": "我们不会停",
+            "segments": [
+              {
+                "text": "僕らは止まらない",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らは"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "まらない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
+            "order": 27,
+            "japanese": "もう既に止まれない",
+            "zh-CN": "早就停不下来了",
+            "segments": [
+              {
+                "text": "もう既に止まれない",
+                "performerIds": [
+                  "歌唱者-21",
+                  "外部歌唱者-02"
+                ],
+                "ruby": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "既",
+                    "reading": "すで"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "まれない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000029",
             "order": 28,
             "japanese": "先天性の境地",
-            "zh-CN": "先天性的至高境界",
+            "zh-CN": "与生俱来的境地",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1048,7 +3193,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
+            "id": "game-000030",
             "order": 29,
             "japanese": "永遠の命",
             "zh-CN": "永恒的生命",
@@ -1077,7 +3222,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000031",
+            "id": "game-000031",
             "order": 30,
             "japanese": "VOCALOID STAR",
             "zh-CN": "VOCALOID STAR",
@@ -1098,10 +3243,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000032",
+            "id": "game-000032",
             "order": 31,
             "japanese": "届け",
-            "zh-CN": "传达吧",
+            "zh-CN": "传过去吧",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1124,10 +3269,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000033",
+            "id": "game-000033",
             "order": 32,
             "japanese": "あいのうた",
-            "zh-CN": "爱的歌",
+            "zh-CN": "爱之歌",
             "segments": [
               {
                 "text": "あいのうた",
@@ -1145,10 +3290,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000034",
+            "id": "game-000034",
             "order": 33,
             "japanese": "響け",
-            "zh-CN": "响彻吧",
+            "zh-CN": "响起来吧",
             "segments": [
               {
                 "text": "響け",
@@ -1170,10 +3315,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000035",
+            "id": "game-000035",
             "order": 34,
             "japanese": "あいのうた",
-            "zh-CN": "爱的歌",
+            "zh-CN": "爱之歌",
             "segments": [
               {
                 "text": "あいのうた",
@@ -1191,10 +3336,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000036",
+            "id": "game-000036",
             "order": 35,
             "japanese": "砂漠に今、花が咲く",
-            "zh-CN": "荒漠之中 如今繁花盛开",
+            "zh-CN": "此刻 沙漠里开出了花",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1238,10 +3383,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000037",
+            "id": "game-000037",
             "order": 36,
             "japanese": "はじまりのうたを叫ぼうか",
-            "zh-CN": "让我们放声高唱初始之歌吧",
+            "zh-CN": "来喊一首起点之歌吧",
             "segments": [
               {
                 "text": "はじまりのうたを叫ぼうか",
@@ -1266,10 +3411,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000038",
+            "id": "game-000038",
             "order": 37,
             "japanese": "AIに送る「あいのうた」",
-            "zh-CN": "送给AI的“爱的歌”",
+            "zh-CN": "送给AI的这首「爱之歌」",
             "segments": [
               {
                 "text": "AIに送る「あいのうた」",
@@ -1300,21 +3445,39 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
-          "provider": "sekaipedia",
-          "title": "Ai no Uta",
-          "revisionId": 326679,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Ai_no_Uta?oldid=326679",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "あいのうた (Ai no Uta)",
+          "revisionId": 1497669,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%82%E3%81%84%E3%81%AE%E3%81%86%E3%81%9F_%28Ai_no_Uta%29?oldid=1497669",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "あいのうた (Ai no Uta)",
+          "revisionId": 1497669,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%82%E3%81%84%E3%81%AE%E3%81%86%E3%81%9F_%28Ai_no_Uta%29?oldid=1497669",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "あいのうた (Ai no Uta)",
+          "revisionId": 1497669,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%82%E3%81%84%E3%81%AE%E3%81%86%E3%81%9F_%28Ai_no_Uta%29?oldid=1497669",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Ai no Uta",
           "revisionId": 326679,
@@ -1323,7 +3486,16 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "Ai no Uta",
+          "revisionId": 326679,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Ai_no_Uta?oldid=326679",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Ai no Uta",
           "revisionId": 326679,
@@ -1342,12 +3514,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Ai no Uta",
-          "revisionId": 326679,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Ai_no_Uta?oldid=326679",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "あいのうた (Ai no Uta)",
+          "revisionId": 1497669,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%82%E3%81%84%E3%81%AE%E3%81%86%E3%81%9F_%28Ai_no_Uta%29?oldid=1497669",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

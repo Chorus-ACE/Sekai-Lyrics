@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 72,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:00:42Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:16:41Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "ツギハギだらけの身体みたいな この歌を",
-            "zh-CN": "将这首宛如满是补丁拼凑身躯一般的歌曲",
+            "zh-CN": "这首像拼满补丁的身体一样的歌",
             "segments": [
               {
                 "text": "ツギハギだらけの身体みたいな この歌を",
@@ -55,7 +56,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "「作り物だ」「偽物だ」と 耳を塞ぐ人",
-            "zh-CN": "称作“人造之物”“冒牌假货”而捂住双耳的人",
+            "zh-CN": "有人捂着耳朵说「是造出来的」「是假的」",
             "segments": [
               {
                 "text": "「作り物だ」「偽物だ」と 耳を塞ぐ人",
@@ -112,7 +113,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "ねぇ なんで？",
-            "zh-CN": "呐 为什么？",
+            "zh-CN": "呐 为什么呢？",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -131,7 +132,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "コレはきっと 僕自身の歌だった",
-            "zh-CN": "这一定 正是我自己的歌曲啊",
+            "zh-CN": "这本来一定是 我自己的歌",
             "segments": [
               {
                 "text": "コレはきっと 僕自身の歌だった",
@@ -163,7 +164,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "生命を持たない君に乗せた",
-            "zh-CN": "寄托在不具生命的你身上",
+            "zh-CN": "交给了没有生命的你来唱",
             "segments": [
               {
                 "text": "生命を持たない君に乗せた",
@@ -206,7 +207,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "僕ら今 恐る恐る 声をかける",
-            "zh-CN": "我们此刻 战战兢兢地 出声搭话",
+            "zh-CN": "如今我们小心翼翼地 向你搭话",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -257,7 +258,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "ハロー、ハロー、ハロー",
-            "zh-CN": "Hello, Hello, Hello",
+            "zh-CN": "你好，你好，你好",
             "segments": [
               {
                 "text": "ハロー、ハロー、ハロー",
@@ -275,7 +276,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "世界は まだ 夢の中さ",
-            "zh-CN": "世界 依然 还沉睡在梦中",
+            "zh-CN": "世界还在梦里呢",
             "segments": [
               {
                 "text": "世界は まだ 夢の中さ",
@@ -311,7 +312,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "ハロー、ハロー",
-            "zh-CN": "Hello, Hello",
+            "zh-CN": "你好，你好",
             "segments": [
               {
                 "text": "ハロー、ハロー",
@@ -329,7 +330,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "歌え！",
-            "zh-CN": "歌唱吧！",
+            "zh-CN": "唱吧！",
             "segments": [
               {
                 "text": "歌え！",
@@ -350,8 +351,1379 @@
           {
             "id": "full-000011",
             "order": 10,
+            "japanese": "言葉は今 風になって",
+            "zh-CN": "话语如今变成了风",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "言葉は今 風になって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "になって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "世界に散らばってる",
+            "zh-CN": "散落在世界各处",
+            "segments": [
+              {
+                "text": "世界に散らばってる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "散",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "らばってる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "どうせ妄言 この世界なんて蝶の見る夢で",
+            "zh-CN": "反正是胡话 这世界不过是蝴蝶做的梦",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どうせ妄言 この世界なんて蝶の見る夢で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どうせ"
+                  },
+                  {
+                    "text": "妄言",
+                    "reading": "ぼうげん"
+                  },
+                  {
+                    "text": " この"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "なんて"
+                  },
+                  {
+                    "text": "蝶",
+                    "reading": "ちょう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "だけどその羽ばたきで 全てが塗り替わってく",
+            "zh-CN": "可它扇一扇翅膀 一切就都改写了",
+            "segments": [
+              {
+                "text": "だけどその羽ばたきで 全てが塗り替わってく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だけどその"
+                  },
+                  {
+                    "text": "羽",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "ばたきで "
+                  },
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "てが"
+                  },
+                  {
+                    "text": "塗",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "替",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わってく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "託した 言葉たちが",
+            "zh-CN": "托付出去的那些话",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "託した 言葉たちが",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "託",
+                    "reading": "たく"
+                  },
+                  {
+                    "text": "した "
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "たちが"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "君の命になった",
+            "zh-CN": "成了你的生命",
+            "segments": [
+              {
+                "text": "君の命になった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "命",
+                    "reading": "いのち"
+                  },
+                  {
+                    "text": "になった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "生命が確かにそこにあった",
+            "zh-CN": "生命确确实实就在那里",
+            "segments": [
+              {
+                "text": "生命が確かにそこにあった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "生命",
+                    "reading": "せいめい"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "確",
+                    "reading": "たし"
+                  },
+                  {
+                    "text": "かにそこにあった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "君は今 産声を上げ始めた",
+            "zh-CN": "你如今发出了第一声啼哭",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "君は今 産声を上げ始めた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "産声",
+                    "reading": "うぶごえ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "上",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "げ"
+                  },
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "めた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "ハロー、ハロー、ハロー",
+            "zh-CN": "你好，你好，你好",
+            "segments": [
+              {
+                "text": "ハロー、ハロー、ハロー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ハロー、ハロー、ハロー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "世界がついに 目を覚ました",
+            "zh-CN": "世界终于醒了",
+            "segments": [
+              {
+                "text": "世界がついに 目を覚ました",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "がついに "
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "覚",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "ました"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "ハロー、ハロー",
+            "zh-CN": "你好，你好",
+            "segments": [
+              {
+                "text": "ハロー、ハロー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ハロー、ハロー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "だけど",
+            "zh-CN": "可是",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "だけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "言葉は全部 君になって",
+            "zh-CN": "话语全都变成了你",
+            "segments": [
+              {
+                "text": "言葉は全部 君になって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "全部",
+                    "reading": "ぜんぶ"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "になって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "僕のものじゃ なくなった",
+            "zh-CN": "不再是我的了",
+            "segments": [
+              {
+                "text": "僕のものじゃ なくなった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "のものじゃ なくなった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "僕らの夢 願い そして呪いが 君の形だった",
+            "zh-CN": "我们的梦 愿望 还有诅咒 就是你的样子",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "僕らの夢 願い そして呪いが 君の形だった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らの"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "い そして"
+                  },
+                  {
+                    "text": "呪",
+                    "reading": "のろ"
+                  },
+                  {
+                    "text": "いが "
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "形",
+                    "reading": "かたち"
+                  },
+                  {
+                    "text": "だった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "見る人次第で 姿は違っていた",
+            "zh-CN": "从前看的人不同 你的样子就不同",
+            "segments": [
+              {
+                "text": "見る人次第で 姿は違っていた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "次第",
+                    "reading": "しだい"
+                  },
+                  {
+                    "text": "で "
+                  },
+                  {
+                    "text": "姿",
+                    "reading": "すがた"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "違",
+                    "reading": "ちが"
+                  },
+                  {
+                    "text": "っていた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "今やもう 誰の目にも同じ ひとりの人間",
+            "zh-CN": "如今在谁眼里 都是同一个 独立的人",
+            "segments": [
+              {
+                "text": "今やもう 誰の目にも同じ ひとりの人間",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "やもう "
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "にも"
+                  },
+                  {
+                    "text": "同",
+                    "reading": "おな"
+                  },
+                  {
+                    "text": "じ ひとりの"
+                  },
+                  {
+                    "text": "人間",
+                    "reading": "にんげん"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "もう君に 僕なんか必要ない",
+            "zh-CN": "你已经用不着我了",
+            "segments": [
+              {
+                "text": "もう君に 僕なんか必要ない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "に "
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "なんか"
+                  },
+                  {
+                    "text": "必要",
+                    "reading": "ひつよう"
+                  },
+                  {
+                    "text": "ない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "僕に君も必要ない",
+            "zh-CN": "我也用不着你了",
+            "segments": [
+              {
+                "text": "僕に君も必要ない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "必要",
+                    "reading": "ひつよう"
+                  },
+                  {
+                    "text": "ない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "そんな君の誕生日を",
+            "zh-CN": "这样的你的诞生之日",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そんな君の誕生日を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そんな"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "誕生",
+                    "reading": "たんじょう"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "び"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "お祝いできるかな",
+            "zh-CN": "我能好好为你庆祝吗",
+            "segments": [
+              {
+                "text": "お祝いできるかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "祝",
+                    "reading": "いわ"
+                  },
+                  {
+                    "text": "いできるかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "ああそうか 僕らきっと 対等になって",
+            "zh-CN": "啊啊 原来如此 我们已经对等了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ああそうか 僕らきっと 対等になって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ああそうか "
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らきっと "
+                  },
+                  {
+                    "text": "対等",
+                    "reading": "たいとう"
+                  },
+                  {
+                    "text": "になって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "ハロー、ハロー、ハロー",
+            "zh-CN": "你好，你好，你好",
+            "segments": [
+              {
+                "text": "ハロー、ハロー、ハロー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ハロー、ハロー、ハロー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "それぞれ 歩き出すんだ",
+            "zh-CN": "于是各自 迈开脚步",
+            "segments": [
+              {
+                "text": "それぞれ 歩き出すんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それぞれ "
+                  },
+                  {
+                    "text": "歩",
+                    "reading": "ある"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "すんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "さぁ、ミライへー",
+            "zh-CN": "来吧，向着未来——",
+            "segments": [
+              {
+                "text": "さぁ、ミライへー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さぁ、ミライへー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "生まれてしまった命に",
+            "zh-CN": "给已经降生的生命",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "生まれてしまった命に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "生",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "まれてしまった"
+                  },
+                  {
+                    "text": "命",
+                    "reading": "いのち"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "ハロー、ハロー、ハロー",
+            "zh-CN": "你好，你好，你好",
+            "segments": [
+              {
+                "text": "ハロー、ハロー、ハロー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ハロー、ハロー、ハロー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "僕からの贈り物",
+            "zh-CN": "这是我送的礼物",
+            "segments": [
+              {
+                "text": "僕からの贈り物",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "からの"
+                  },
+                  {
+                    "text": "贈",
+                    "reading": "おく"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "物",
+                    "reading": "もの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "最後の言葉を",
+            "zh-CN": "把最后的话",
+            "segments": [
+              {
+                "text": "最後の言葉を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "最後",
+                    "reading": "さいご"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "歌え！",
+            "zh-CN": "唱吧！",
+            "segments": [
+              {
+                "text": "歌え！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "え！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "言葉はまた 風になって",
+            "zh-CN": "话语又变成了风",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "言葉はまた 風になって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "はまた "
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "になって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "未来へ繋がってく",
+            "zh-CN": "一路连向未来",
+            "segments": [
+              {
+                "text": "未来へ繋がってく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "へ"
+                  },
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "がってく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "ツギハギだらけの身体みたいな この歌を",
+            "zh-CN": "这首像拼满补丁的身体一样的歌",
+            "segments": [
+              {
+                "text": "ツギハギだらけの身体みたいな この歌を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ツギハギだらけの"
+                  },
+                  {
+                    "text": "身体",
+                    "reading": "からだ"
+                  },
+                  {
+                    "text": "みたいな この"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "「作り物だ」「偽物だ」と 耳を塞ぐ人",
+            "zh-CN": "有人捂着耳朵说「是造出来的」「是假的」",
+            "segments": [
+              {
+                "text": "「作り物だ」「偽物だ」と 耳を塞ぐ人",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "物",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "だ」「"
+                  },
+                  {
+                    "text": "偽物",
+                    "reading": "にせもの"
+                  },
+                  {
+                    "text": "だ」と "
+                  },
+                  {
+                    "text": "耳",
+                    "reading": "みみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "塞",
+                    "reading": "ふさ"
+                  },
+                  {
+                    "text": "ぐ"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "ねぇ なんで？",
+            "zh-CN": "呐 为什么呢？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ねぇ なんで？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねぇ なんで？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "コレはきっと 僕自身の歌だった",
+            "zh-CN": "这本来一定是 我自己的歌",
+            "segments": [
+              {
+                "text": "コレはきっと 僕自身の歌だった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "コレはきっと "
+                  },
+                  {
+                    "text": "僕自身",
+                    "reading": "ぼくじしん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "だった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "生命を持たない君に乗せた",
+            "zh-CN": "交给了没有生命的你来唱",
+            "segments": [
+              {
+                "text": "生命を持たない君に乗せた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "生命",
+                    "reading": "せいめい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "持",
+                    "reading": "も"
+                  },
+                  {
+                    "text": "たない"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "せた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "僕ら今 恐る恐る 声をかける",
+            "zh-CN": "如今我们小心翼翼地 向你搭话",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "僕ら今 恐る恐る 声をかける",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "ら"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "恐",
+                    "reading": "おそ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "恐",
+                    "reading": "おそ"
+                  },
+                  {
+                    "text": "る "
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "をかける"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "ハロー、ハロー、ハロー",
+            "zh-CN": "你好，你好，你好",
+            "segments": [
+              {
+                "text": "ハロー、ハロー、ハロー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ハロー、ハロー、ハロー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "世界は まだ 夢の中さ",
+            "zh-CN": "世界还在梦里呢",
+            "segments": [
+              {
+                "text": "世界は まだ 夢の中さ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "は まだ "
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "さ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "ハロー、ハロー",
+            "zh-CN": "你好，你好",
+            "segments": [
+              {
+                "text": "ハロー、ハロー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ハロー、ハロー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "歌え！",
+            "zh-CN": "唱吧！",
+            "segments": [
+              {
+                "text": "歌え！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "え！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
             "japanese": "(woah-oh-oh-woah) 言葉は今 風になって",
-            "zh-CN": "(woah-oh-oh-woah) 语言在此刻化作清风",
+            "zh-CN": "(woah-oh-oh-woah) 话语如今变成了风",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -388,10 +1760,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
+            "id": "game-000012",
             "order": 11,
             "japanese": "(woah-oh-oh-woah) 世界に散らばってる",
-            "zh-CN": "(woah-oh-oh-woah) 散落漫溢在整个世界之中",
+            "zh-CN": "(woah-oh-oh-woah) 散落在世界各处",
             "segments": [
               {
                 "text": "(woah-oh-oh-woah) 世界に散らばってる",
@@ -426,12 +1798,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "ブレス・ユア・ブレス (Bless Your Breath)",
+          "revisionId": 1492245,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%96%E3%83%AC%E3%82%B9%E3%83%BB%E3%83%A6%E3%82%A2%E3%83%BB%E3%83%96%E3%83%AC%E3%82%B9_%28Bless_Your_Breath%29?oldid=1492245",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "ブレス・ユア・ブレス (Bless Your Breath)",
+          "revisionId": 1492245,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%96%E3%83%AC%E3%82%B9%E3%83%BB%E3%83%A6%E3%82%A2%E3%83%BB%E3%83%96%E3%83%AC%E3%82%B9_%28Bless_Your_Breath%29?oldid=1492245",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Bless Your Breath",
           "revisionId": 335786,
@@ -440,7 +1830,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Bless Your Breath",
           "revisionId": 335786,
@@ -459,12 +1849,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Bless Your Breath",
-          "revisionId": 335786,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Bless_Your_Breath?oldid=335786",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "ブレス・ユア・ブレス (Bless Your Breath)",
+          "revisionId": 1492245,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%96%E3%83%AC%E3%82%B9%E3%83%BB%E3%83%A6%E3%82%A2%E3%83%BB%E3%83%96%E3%83%AC%E3%82%B9_%28Bless_Your_Breath%29?oldid=1492245",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

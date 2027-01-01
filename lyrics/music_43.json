@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 43,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:00:37Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:14:58Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -22,15 +23,15 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "La La La La La La",
-            "zh-CN": "La La La La La La",
+            "japanese": "NEXT NEST",
+            "zh-CN": "NEXT NEST",
             "segments": [
               {
-                "text": "La La La La La La",
+                "text": "NEXT NEST",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "La La La La La La"
+                    "text": "NEXT NEST"
                   }
                 ]
               }
@@ -40,44 +41,8 @@
           {
             "id": "full-000002",
             "order": 1,
-            "japanese": "La La La...",
-            "zh-CN": "La La La...",
-            "segments": [
-              {
-                "text": "La La La...",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "La La La..."
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000003",
-            "order": 2,
-            "japanese": "(NEXT NEST)",
-            "zh-CN": "（下一个巢穴）",
-            "segments": [
-              {
-                "text": "(NEXT NEST)",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "(NEXT NEST)"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000004",
-            "order": 3,
             "japanese": "「御機嫌いかが？」誰かの声がして",
-            "zh-CN": "“近来可好？”耳边传来不知是谁的声音",
+            "zh-CN": "「最近好吗？」 不知是谁的声音",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -114,10 +79,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000005",
-            "order": 4,
+            "id": "full-000003",
+            "order": 2,
             "japanese": "消し忘れのモニター　眩しいよ",
-            "zh-CN": "忘记关掉的显示器 晃得令人眼花",
+            "zh-CN": "忘了关的显示器 好刺眼啊",
             "segments": [
               {
                 "text": "消し忘れのモニター　眩しいよ",
@@ -150,10 +115,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000004",
+            "order": 3,
             "japanese": "理由も無く　目を瞑るのに飽きて",
-            "zh-CN": "毫无缘由地 厌倦了一味紧闭双眼",
+            "zh-CN": "没来由地闭着眼 闭到腻了",
             "segments": [
               {
                 "text": "理由も無く　目を瞑るのに飽きて",
@@ -200,10 +165,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000005",
+            "order": 4,
             "japanese": "僕らは電磁波に　蝕まれていく",
-            "zh-CN": "我们逐渐被电磁波所侵蚀瓦解",
+            "zh-CN": "我们被电磁波 一点点侵蚀",
             "segments": [
               {
                 "text": "僕らは電磁波に　蝕まれていく",
@@ -236,10 +201,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000006",
+            "order": 5,
             "japanese": "気になる明日のお天気の情報は",
-            "zh-CN": "令人在意的明日天气预报资讯",
+            "zh-CN": "想知道的明天的天气",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -280,10 +245,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "世界中どこだって　分かるけど",
-            "zh-CN": "哪怕身处世界各地都能轻易知晓",
+            "zh-CN": "世界上哪里的都查得到",
             "segments": [
               {
                 "text": "世界中どこだって　分かるけど",
@@ -309,10 +274,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000008",
+            "order": 7,
             "japanese": "剥き出しの僕を　見つけてほしく無いから",
-            "zh-CN": "但正因不想让毫无防备的自己被发现",
+            "zh-CN": "可我不想被人找到 毫无遮掩的自己",
             "segments": [
               {
                 "text": "剥き出しの僕を　見つけてほしく無いから",
@@ -359,10 +324,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000009",
+            "order": 8,
             "japanese": "スタンス＋算数　それでディスタンス",
-            "zh-CN": "姿态＋算术 借此丈量出距离",
+            "zh-CN": "姿态＋盘算 等于距离",
             "segments": [
               {
                 "text": "スタンス＋算数　それでディスタンス",
@@ -384,10 +349,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000010",
+            "order": 9,
             "japanese": "日々の隙間　生産の見返り",
-            "zh-CN": "日常的缝隙 生产的回报",
+            "zh-CN": "日子的缝隙 生产的回报",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -428,10 +393,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000011",
+            "order": 10,
             "japanese": "感覚の剥離　雨の匂い",
-            "zh-CN": "感觉的剥离 雨水的气息",
+            "zh-CN": "感觉的剥离 雨的气味",
             "segments": [
               {
                 "text": "感覚の剥離　雨の匂い",
@@ -471,10 +436,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000012",
+            "order": 11,
             "japanese": "きっと繰り返し繰り返し傷ついても",
-            "zh-CN": "哪怕一次又一次不断受尽伤害",
+            "zh-CN": "一定 就算一遍又一遍地受伤",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -525,10 +490,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000013",
+            "order": 12,
             "japanese": "帰る場所見つけようともがいてる",
-            "zh-CN": "也在苦苦挣扎寻觅着归宿之所",
+            "zh-CN": "也还在挣扎着 想找到能回去的地方",
             "segments": [
               {
                 "text": "帰る場所見つけようともがいてる",
@@ -554,10 +519,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000014",
+            "order": 13,
             "japanese": "トランクに詰めた衝動が",
-            "zh-CN": "填满行李箱的躁动与冲动",
+            "zh-CN": "塞满行李箱的冲动",
             "segments": [
               {
                 "text": "トランクに詰めた衝動が",
@@ -586,17 +551,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
-            "japanese": "NEXT NEST NEXT NEST",
-            "zh-CN": "下一个巢穴 下一个巢穴",
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "ネクストネスト、ネクストネスト",
+            "zh-CN": "Next Nest，Next Nest",
             "segments": [
               {
-                "text": "NEXT NEST NEXT NEST",
+                "text": "ネクストネスト、ネクストネスト",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "NEXT NEST NEXT NEST"
+                    "text": "ネクストネスト、ネクストネスト"
                   }
                 ]
               }
@@ -604,10 +569,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "空を覆うビルが1つ増えても",
-            "zh-CN": "哪怕遮蔽天空的大楼又增添了一座",
+            "zh-CN": "就算遮住天空的楼 又多了一栋",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -641,10 +606,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000017",
+            "order": 16,
             "japanese": "自分の置き場にまだ困ってる",
-            "zh-CN": "我却依然不知该将自己安放在何处",
+            "zh-CN": "我还是不知道 该把自己搁在哪",
             "segments": [
               {
                 "text": "自分の置き場にまだ困ってる",
@@ -684,10 +649,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000018",
+            "order": 17,
             "japanese": "終わらない居場所探し",
-            "zh-CN": "永无止境的归宿寻觅之旅",
+            "zh-CN": "没完没了地 找容身的地方",
             "segments": [
               {
                 "text": "終わらない居場所探し",
@@ -713,10 +678,1394 @@
             "trailingPerformerIds": []
           },
           {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "ネクストネスト、ネクストネスト",
+            "zh-CN": "Next Nest，Next Nest",
+            "segments": [
+              {
+                "text": "ネクストネスト、ネクストネスト",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ネクストネスト、ネクストネスト"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "NEXT NEST",
+            "zh-CN": "NEXT NEST",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "NEXT NEST",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "NEXT NEST"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
             "id": "full-000021",
             "order": 20,
+            "japanese": "「おかわりいかが？」誰かの声がして",
+            "zh-CN": "「再来一份吗？」 不知是谁的声音",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「おかわりいかが？」誰かの声がして",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「おかわりいかが？」"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かの"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "がして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "穴の空いた傘を　身構えて",
+            "zh-CN": "撑着破了洞的伞 摆好架势",
+            "segments": [
+              {
+                "text": "穴の空いた傘を　身構えて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "穴",
+                    "reading": "あな"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "いた"
+                  },
+                  {
+                    "text": "傘",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": "を　"
+                  },
+                  {
+                    "text": "身構",
+                    "reading": "みがま"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "広げたノベル　目を落とすのに飽きて",
+            "zh-CN": "摊开的小说 低头看到腻了",
+            "segments": [
+              {
+                "text": "広げたノベル　目を落とすのに飽きて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "広",
+                    "reading": "ひろ"
+                  },
+                  {
+                    "text": "げたノベル　"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "とすのに"
+                  },
+                  {
+                    "text": "飽",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "きて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "僕らは電磁波に　繋がれていく",
+            "zh-CN": "我们被电磁波 一点点系住",
+            "segments": [
+              {
+                "text": "僕らは電磁波に　繋がれていく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らは"
+                  },
+                  {
+                    "text": "電磁波",
+                    "reading": "でんじは"
+                  },
+                  {
+                    "text": "に　"
+                  },
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "がれていく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "愛想よく手を振る　無機質なアバターや",
+            "zh-CN": "殷勤挥手的 冷冰冰的虚拟形象",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "愛想よく手を振る　無機質なアバターや",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "愛想",
+                    "reading": "あいそ"
+                  },
+                  {
+                    "text": "よく"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "振",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "る　"
+                  },
+                  {
+                    "text": "無機質",
+                    "reading": "むきしつ"
+                  },
+                  {
+                    "text": "なアバターや"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "頭に入らない　名刺の束",
+            "zh-CN": "还有记不进脑子的 一沓沓名片",
+            "segments": [
+              {
+                "text": "頭に入らない　名刺の束",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "頭",
+                    "reading": "あたま"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "入",
+                    "reading": "はい"
+                  },
+                  {
+                    "text": "らない　"
+                  },
+                  {
+                    "text": "名刺",
+                    "reading": "めいし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "束",
+                    "reading": "たば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "どんな複雑に　パスワードかけていても",
+            "zh-CN": "密码设得再复杂",
+            "segments": [
+              {
+                "text": "どんな複雑に　パスワードかけていても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どんな"
+                  },
+                  {
+                    "text": "複雑",
+                    "reading": "ふくざつ"
+                  },
+                  {
+                    "text": "に　パスワードかけていても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "魂はそこには　居着かないでしょ",
+            "zh-CN": "灵魂也不会在那儿住下来吧",
+            "segments": [
+              {
+                "text": "魂はそこには　居着かないでしょ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "魂",
+                    "reading": "たましい"
+                  },
+                  {
+                    "text": "はそこには　"
+                  },
+                  {
+                    "text": "居着",
+                    "reading": "いつ"
+                  },
+                  {
+                    "text": "かないでしょ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "日々の隙間　生産の見返り",
+            "zh-CN": "日子的缝隙 生产的回报",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "日々の隙間　生産の見返り",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "日々",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "隙間",
+                    "reading": "すきま"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "生産",
+                    "reading": "せいさん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "見返",
+                    "reading": "みかえ"
+                  },
+                  {
+                    "text": "り"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "感覚の剥離　雨の匂い",
+            "zh-CN": "感觉的剥离 雨的气味",
+            "segments": [
+              {
+                "text": "感覚の剥離　雨の匂い",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "感覚",
+                    "reading": "かんかく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "剥離",
+                    "reading": "はくり"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "雨",
+                    "reading": "あめ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "匂",
+                    "reading": "にお"
+                  },
+                  {
+                    "text": "い"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "きっと繰り返し繰り返し傷ついても",
+            "zh-CN": "一定 就算一遍又一遍地受伤",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "きっと繰り返し繰り返し傷ついても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きっと"
+                  },
+                  {
+                    "text": "繰",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "繰",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "傷",
+                    "reading": "きず"
+                  },
+                  {
+                    "text": "ついても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "みんな寂しさにうなされている",
+            "zh-CN": "大家都被寂寞魇住了",
+            "segments": [
+              {
+                "text": "みんな寂しさにうなされている",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "みんな"
+                  },
+                  {
+                    "text": "寂",
+                    "reading": "さび"
+                  },
+                  {
+                    "text": "しさにうなされている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "キャラに無い作り笑顔が",
+            "zh-CN": "不像自己的假笑",
+            "segments": [
+              {
+                "text": "キャラに無い作り笑顔が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キャラに"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "笑顔",
+                    "reading": "えがお"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "ネクストネスト、ネクストネスト",
+            "zh-CN": "Next Nest，Next Nest",
+            "segments": [
+              {
+                "text": "ネクストネスト、ネクストネスト",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ネクストネスト、ネクストネスト"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "空を覆うビルが1つ増えても",
+            "zh-CN": "就算遮住天空的楼 又多了一栋",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "空を覆うビルが1つ増えても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "覆",
+                    "reading": "おお"
+                  },
+                  {
+                    "text": "うビルが1つ"
+                  },
+                  {
+                    "text": "増",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "えても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "足の組み方にまだ迷ってる",
+            "zh-CN": "还在犹豫 腿该怎么跷",
+            "segments": [
+              {
+                "text": "足の組み方にまだ迷ってる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "足",
+                    "reading": "あし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "組",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "方",
+                    "reading": "かた"
+                  },
+                  {
+                    "text": "にまだ"
+                  },
+                  {
+                    "text": "迷",
+                    "reading": "まよ"
+                  },
+                  {
+                    "text": "ってる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "「まぜて」が言えない　僕らの",
+            "zh-CN": "说不出「带我一个」的 我们的",
+            "segments": [
+              {
+                "text": "「まぜて」が言えない　僕らの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「まぜて」が"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "えない　"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "ネクストネスト、ネクストネスト",
+            "zh-CN": "Next Nest，Next Nest",
+            "segments": [
+              {
+                "text": "ネクストネスト、ネクストネスト",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ネクストネスト、ネクストネスト"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "La La La La La La",
+            "zh-CN": "La La La La La La",
+            "segments": [
+              {
+                "text": "La La La La La La",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "La La La La La La"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "La La La...",
+            "zh-CN": "La La La......",
+            "segments": [
+              {
+                "text": "La La La...",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "La La La..."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "(NEXT NEST)",
+            "zh-CN": "(NEXT NEST)",
+            "segments": [
+              {
+                "text": "(NEXT NEST)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(NEXT NEST)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "「御機嫌いかが？」誰かの声がして",
+            "zh-CN": "「最近好吗？」 不知是谁的声音",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「御機嫌いかが？」誰かの声がして",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "御機嫌",
+                    "reading": "ごきげん"
+                  },
+                  {
+                    "text": "いかが？」"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かの"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "がして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "消し忘れのモニター　眩しいよ",
+            "zh-CN": "忘了关的显示器 好刺眼啊",
+            "segments": [
+              {
+                "text": "消し忘れのモニター　眩しいよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "消",
+                    "reading": "け"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れのモニター　"
+                  },
+                  {
+                    "text": "眩",
+                    "reading": "まぶ"
+                  },
+                  {
+                    "text": "しいよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "理由も無く　目を瞑るのに飽きて",
+            "zh-CN": "没来由地闭着眼 闭到腻了",
+            "segments": [
+              {
+                "text": "理由も無く　目を瞑るのに飽きて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "理由",
+                    "reading": "りゆう"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "く　"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "瞑",
+                    "reading": "つむ"
+                  },
+                  {
+                    "text": "るのに"
+                  },
+                  {
+                    "text": "飽",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "きて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "僕らは電磁波に　蝕まれていく",
+            "zh-CN": "我们被电磁波 一点点侵蚀",
+            "segments": [
+              {
+                "text": "僕らは電磁波に　蝕まれていく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らは"
+                  },
+                  {
+                    "text": "電磁波",
+                    "reading": "でんじは"
+                  },
+                  {
+                    "text": "に　"
+                  },
+                  {
+                    "text": "蝕",
+                    "reading": "むしば"
+                  },
+                  {
+                    "text": "まれていく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "気になる明日のお天気の情報は",
+            "zh-CN": "想知道的明天的天气",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "気になる明日のお天気の情報は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "になる"
+                  },
+                  {
+                    "text": "明日",
+                    "reading": "あす"
+                  },
+                  {
+                    "text": "のお"
+                  },
+                  {
+                    "text": "天気",
+                    "reading": "てんき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "情報",
+                    "reading": "じょうほう"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "世界中どこだって　分かるけど",
+            "zh-CN": "世界上哪里的都查得到",
+            "segments": [
+              {
+                "text": "世界中どこだって　分かるけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "世界中",
+                    "reading": "せかいじゅう"
+                  },
+                  {
+                    "text": "どこだって　"
+                  },
+                  {
+                    "text": "分",
+                    "reading": "わ"
+                  },
+                  {
+                    "text": "かるけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "剥き出しの僕を　見つけてほしく無いから",
+            "zh-CN": "可我不想被人找到 毫无遮掩的自己",
+            "segments": [
+              {
+                "text": "剥き出しの僕を　見つけてほしく無いから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "剥",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "しの"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "を　"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "つけてほしく"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "スタンス＋算数　それでディスタンス",
+            "zh-CN": "姿态＋盘算 等于距离",
+            "segments": [
+              {
+                "text": "スタンス＋算数　それでディスタンス",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "スタンス＋"
+                  },
+                  {
+                    "text": "算数",
+                    "reading": "さんすう"
+                  },
+                  {
+                    "text": "　それでディスタンス"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "日々の隙間　生産の見返り",
+            "zh-CN": "日子的缝隙 生产的回报",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "日々の隙間　生産の見返り",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "日々",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "隙間",
+                    "reading": "すきま"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "生産",
+                    "reading": "せいさん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "見返",
+                    "reading": "みかえ"
+                  },
+                  {
+                    "text": "り"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "感覚の剥離　雨の匂い",
+            "zh-CN": "感觉的剥离 雨的气味",
+            "segments": [
+              {
+                "text": "感覚の剥離　雨の匂い",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "感覚",
+                    "reading": "かんかく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "剥離",
+                    "reading": "はくり"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "雨",
+                    "reading": "あめ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "匂",
+                    "reading": "にお"
+                  },
+                  {
+                    "text": "い"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "きっと繰り返し繰り返し傷ついても",
+            "zh-CN": "一定 就算一遍又一遍地受伤",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "きっと繰り返し繰り返し傷ついても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きっと"
+                  },
+                  {
+                    "text": "繰",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "繰",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "傷",
+                    "reading": "きず"
+                  },
+                  {
+                    "text": "ついても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "帰る場所見つけようともがいてる",
+            "zh-CN": "也还在挣扎着 想找到能回去的地方",
+            "segments": [
+              {
+                "text": "帰る場所見つけようともがいてる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "帰",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "場所見",
+                    "reading": "ばしょみ"
+                  },
+                  {
+                    "text": "つけようともがいてる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "トランクに詰めた衝動が",
+            "zh-CN": "塞满行李箱的冲动",
+            "segments": [
+              {
+                "text": "トランクに詰めた衝動が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "トランクに"
+                  },
+                  {
+                    "text": "詰",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "めた"
+                  },
+                  {
+                    "text": "衝動",
+                    "reading": "しょうどう"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
             "japanese": "NEXT NEST NEXT NEST",
-            "zh-CN": "下一个巢穴 下一个巢穴",
+            "zh-CN": "NEXT NEST NEXT NEST",
+            "segments": [
+              {
+                "text": "NEXT NEST NEXT NEST",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "NEXT NEST NEXT NEST"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "空を覆うビルが1つ増えても",
+            "zh-CN": "就算遮住天空的楼 又多了一栋",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "空を覆うビルが1つ増えても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "覆",
+                    "reading": "おお"
+                  },
+                  {
+                    "text": "うビルが1つ"
+                  },
+                  {
+                    "text": "増",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "えても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "自分の置き場にまだ困ってる",
+            "zh-CN": "我还是不知道 该把自己搁在哪",
+            "segments": [
+              {
+                "text": "自分の置き場にまだ困ってる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "自分",
+                    "reading": "じぶん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "置",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "場",
+                    "reading": "ば"
+                  },
+                  {
+                    "text": "にまだ"
+                  },
+                  {
+                    "text": "困",
+                    "reading": "こま"
+                  },
+                  {
+                    "text": "ってる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "終わらない居場所探し",
+            "zh-CN": "没完没了地 找容身的地方",
+            "segments": [
+              {
+                "text": "終わらない居場所探し",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わらない"
+                  },
+                  {
+                    "text": "居場所探",
+                    "reading": "いばしょさが"
+                  },
+                  {
+                    "text": "し"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "NEXT NEST NEXT NEST",
+            "zh-CN": "NEXT NEST NEXT NEST",
             "segments": [
               {
                 "text": "NEXT NEST NEXT NEST",
@@ -737,12 +2086,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "ネクストネスト (Next Nest)",
+          "revisionId": 1458986,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%8D%E3%82%AF%E3%82%B9%E3%83%88%E3%83%8D%E3%82%B9%E3%83%88_%28Next_Nest%29?oldid=1458986",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "ネクストネスト (Next Nest)",
+          "revisionId": 1458986,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%8D%E3%82%AF%E3%82%B9%E3%83%88%E3%83%8D%E3%82%B9%E3%83%88_%28Next_Nest%29?oldid=1458986",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "NEXT NEST",
           "revisionId": 287532,
@@ -751,7 +2118,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "NEXT NEST",
           "revisionId": 287532,
@@ -770,12 +2137,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "NEXT NEST",
-          "revisionId": 287532,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/NEXT_NEST?oldid=287532",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "ネクストネスト (Next Nest)",
+          "revisionId": 1458986,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%8D%E3%82%AF%E3%82%B9%E3%83%88%E3%83%8D%E3%82%B9%E3%83%88_%28Next_Nest%29?oldid=1458986",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

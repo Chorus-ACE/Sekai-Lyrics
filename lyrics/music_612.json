@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 612,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:02:03Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T14:19:32Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "キラリ光る 白い雪が",
-            "zh-CN": "闪烁微光的 皑皑白雪",
+            "zh-CN": "闪闪发亮的白雪",
             "segments": [
               {
                 "text": "キラリ光る 白い雪が",
@@ -62,7 +63,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "少しずつ街を染めてゆく",
-            "zh-CN": "正一点点将街市染上纯白",
+            "zh-CN": "一点点染白街道",
             "segments": [
               {
                 "text": "少しずつ街を染めてゆく",
@@ -98,7 +99,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "さぁ 二人で奏でるメロディー",
-            "zh-CN": "来吧 两人共同奏响的旋律",
+            "zh-CN": "来吧 去寻找两个人",
             "segments": [
               {
                 "text": "さぁ 二人で奏でるメロディー",
@@ -130,7 +131,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "探しに出かけよう",
-            "zh-CN": "出发前去细细寻觅吧",
+            "zh-CN": "一起奏响的旋律",
             "segments": [
               {
                 "text": "探しに出かけよう",
@@ -159,7 +160,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "この冬 最後の雪が",
-            "zh-CN": "这个冬季 最后的飞雪",
+            "zh-CN": "这个冬天最后的雪",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -199,7 +200,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "僕らの街に舞い降りた",
-            "zh-CN": "翩然降临在我们的街市",
+            "zh-CN": "飘落在我们的街上",
             "segments": [
               {
                 "text": "僕らの街に舞い降りた",
@@ -242,7 +243,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "二人が歩いた道の",
-            "zh-CN": "两人并肩走过的道路上",
+            "zh-CN": "两个人走过的路上",
             "segments": [
               {
                 "text": "二人が歩いた道の",
@@ -278,7 +279,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "足跡は消えてしまう",
-            "zh-CN": "留下的足迹渐渐消融不见",
+            "zh-CN": "脚印都要被雪盖掉了",
             "segments": [
               {
                 "text": "足跡は消えてしまう",
@@ -307,8 +308,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "冷たい空気吸い込んで",
-            "zh-CN": "深深吸入冰冷清冽的空气",
-            "stanzaBreakBefore": true,
+            "zh-CN": "吸进一口冰冷的空气",
             "segments": [
               {
                 "text": "冷たい空気吸い込んで",
@@ -344,7 +344,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "泣き出しそうな空を見た",
-            "zh-CN": "仰望几欲垂泪的天空",
+            "zh-CN": "望着快要哭出来的天空",
             "segments": [
               {
                 "text": "泣き出しそうな空を見た",
@@ -387,7 +387,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "明日の朝には二人",
-            "zh-CN": "明天清晨我们两人",
+            "zh-CN": "到了明天早上 两个人",
             "segments": [
               {
                 "text": "明日の朝には二人",
@@ -420,7 +420,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "別々の場所へ歩き出す",
-            "zh-CN": "便将迈向各自不同的远方",
+            "zh-CN": "就要走向不同的地方",
             "segments": [
               {
                 "text": "別々の場所へ歩き出す",
@@ -463,8 +463,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "臆病すぎた僕は",
-            "zh-CN": "曾经太过胆怯懦弱的我",
-            "stanzaBreakBefore": true,
+            "zh-CN": "太过胆小的我",
             "segments": [
               {
                 "text": "臆病すぎた僕は",
@@ -493,7 +492,7 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "大事なことも言えず",
-            "zh-CN": "连最重要的话语都没能说出口",
+            "zh-CN": "连重要的话也没说出口",
             "segments": [
               {
                 "text": "大事なことも言えず",
@@ -522,7 +521,7 @@
             "id": "full-000015",
             "order": 14,
             "japanese": "震える君のその手を",
-            "zh-CN": "甚至连你那颤抖的双手",
+            "zh-CN": "你那双颤抖的手",
             "segments": [
               {
                 "text": "震える君のその手を",
@@ -558,7 +557,7 @@
             "id": "full-000016",
             "order": 15,
             "japanese": "握ることさえも。。。",
-            "zh-CN": "也没能鼓起勇气紧紧握住……",
+            "zh-CN": "连握住都......",
             "segments": [
               {
                 "text": "握ることさえも。。。",
@@ -580,7 +579,7 @@
             "id": "full-000017",
             "order": 16,
             "japanese": "キラリ光る 白い雪が",
-            "zh-CN": "闪烁微光的 皑皑白雪",
+            "zh-CN": "闪闪发亮的白雪",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -619,8 +618,835 @@
           {
             "id": "full-000018",
             "order": 17,
+            "japanese": "少しずつ街を染めてゆく",
+            "zh-CN": "一点点染白街道",
+            "segments": [
+              {
+                "text": "少しずつ街を染めてゆく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "しずつ"
+                  },
+                  {
+                    "text": "街",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "染",
+                    "reading": "そ"
+                  },
+                  {
+                    "text": "めてゆく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "さぁ 二人で奏でるメロディー",
+            "zh-CN": "来吧 去寻找两个人",
+            "segments": [
+              {
+                "text": "さぁ 二人で奏でるメロディー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さぁ "
+                  },
+                  {
+                    "text": "二人",
+                    "reading": "ふたり"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でるメロディー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "探しに出かけよう",
+            "zh-CN": "一起奏响的旋律",
+            "segments": [
+              {
+                "text": "探しに出かけよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "しに"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "かけよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "長い夢が覚める前に",
+            "zh-CN": "趁漫长的梦还没醒",
+            "segments": [
+              {
+                "text": "長い夢が覚める前に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "長",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "覚",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "める"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "この思い君に届けたい",
+            "zh-CN": "想把这份心意送到你那里",
+            "segments": [
+              {
+                "text": "この思い君に届けたい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "けたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "きっと、また新しい歌声が",
+            "zh-CN": "一定、还会有新的歌声",
+            "segments": [
+              {
+                "text": "きっと、また新しい歌声が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きっと、また"
+                  },
+                  {
+                    "text": "新",
+                    "reading": "あたら"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "この空に舞い降りる",
+            "zh-CN": "飘落到这片天空",
+            "segments": [
+              {
+                "text": "この空に舞い降りる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "舞",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "りる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "この冬 最後の風が",
+            "zh-CN": "这个冬天最后的风",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この冬 最後の風が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "冬",
+                    "reading": "ふゆ"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "最後",
+                    "reading": "さいご"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "僕らの街を吹き抜けた",
+            "zh-CN": "吹过我们的街道",
+            "segments": [
+              {
+                "text": "僕らの街を吹き抜けた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らの"
+                  },
+                  {
+                    "text": "街",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "吹",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "抜",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "けた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "枯れ木に宿る蕾が",
+            "zh-CN": "枯枝上结出的花苞",
+            "segments": [
+              {
+                "text": "枯れ木に宿る蕾が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "枯",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "木",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "宿",
+                    "reading": "やど"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "蕾",
+                    "reading": "つぼみ"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "春の訪れを告げる",
+            "zh-CN": "宣告春天来了",
+            "segments": [
+              {
+                "text": "春の訪れを告げる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "春",
+                    "reading": "はる"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "訪",
+                    "reading": "おとず"
+                  },
+                  {
+                    "text": "れを"
+                  },
+                  {
+                    "text": "告",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "げる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "おどけた顔で誤魔化して",
+            "zh-CN": "你做个鬼脸糊弄过去",
+            "segments": [
+              {
+                "text": "おどけた顔で誤魔化して",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "おどけた"
+                  },
+                  {
+                    "text": "顔",
+                    "reading": "かお"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "誤魔化",
+                    "reading": "ごまか"
+                  },
+                  {
+                    "text": "して"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "うつむく僕を揶揄った",
+            "zh-CN": "逗着低头的我",
+            "segments": [
+              {
+                "text": "うつむく僕を揶揄った",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "うつむく"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "揶揄",
+                    "reading": "からか"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "去年の冬より少し",
+            "zh-CN": "比去年冬天",
+            "segments": [
+              {
+                "text": "去年の冬より少し",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "去年",
+                    "reading": "きょねん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "冬",
+                    "reading": "ふゆ"
+                  },
+                  {
+                    "text": "より"
+                  },
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "し"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "大人びた君のその笑顔",
+            "zh-CN": "更成熟了一点的 你的笑容",
+            "segments": [
+              {
+                "text": "大人びた君のその笑顔",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大人",
+                    "reading": "おとな"
+                  },
+                  {
+                    "text": "びた"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "のその"
+                  },
+                  {
+                    "text": "笑顔",
+                    "reading": "えがお"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "不器用すぎた僕は",
+            "zh-CN": "太过笨拙的我",
+            "segments": [
+              {
+                "text": "不器用すぎた僕は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "不器用",
+                    "reading": "ぶきよう"
+                  },
+                  {
+                    "text": "すぎた"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "大事なこと見落とし",
+            "zh-CN": "看漏了重要的事",
+            "segments": [
+              {
+                "text": "大事なこと見落とし",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大事",
+                    "reading": "だいじ"
+                  },
+                  {
+                    "text": "なこと"
+                  },
+                  {
+                    "text": "見落",
+                    "reading": "みお"
+                  },
+                  {
+                    "text": "とし"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "こぼれる君の涙に",
+            "zh-CN": "连你落下的眼泪",
+            "segments": [
+              {
+                "text": "こぼれる君の涙に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "こぼれる"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "気づくことさえもできなくて",
+            "zh-CN": "都没能察觉......",
+            "segments": [
+              {
+                "text": "気づくことさえもできなくて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "づくことさえもできなくて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "キラリ落ちる白い雪が",
+            "zh-CN": "闪闪落下的白雪",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "キラリ落ちる白い雪が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キラリ"
+                  },
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ちる"
+                  },
+                  {
+                    "text": "白",
+                    "reading": "しろ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "少しずつ頬を染めてゆく",
+            "zh-CN": "一点点染上脸颊",
+            "segments": [
+              {
+                "text": "少しずつ頬を染めてゆく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "しずつ"
+                  },
+                  {
+                    "text": "頬",
+                    "reading": "ほほ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "染",
+                    "reading": "そ"
+                  },
+                  {
+                    "text": "めてゆく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "もう、二人で奏でるリズム",
+            "zh-CN": "但愿、两个人奏响的节奏",
+            "segments": [
+              {
+                "text": "もう、二人で奏でるリズム",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もう、"
+                  },
+                  {
+                    "text": "二人",
+                    "reading": "ふたり"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でるリズム"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "途切れないように、ずっと。。。",
+            "zh-CN": "再也不会中断、一直......",
+            "segments": [
+              {
+                "text": "途切れないように、ずっと。。。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "途切",
+                    "reading": "とぎ"
+                  },
+                  {
+                    "text": "れないように、ずっと。。。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "キラリ光る 白い雪が",
+            "zh-CN": "闪闪发亮的白雪",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "キラリ光る 白い雪が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キラリ"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "る "
+                  },
+                  {
+                    "text": "白",
+                    "reading": "しろ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
             "japanese": "少しずつ空へ溶けてゆく",
-            "zh-CN": "正一点点消融在长空之中",
+            "zh-CN": "一点点融进天空",
             "segments": [
               {
                 "text": "少しずつ空へ溶けてゆく",
@@ -653,10 +1479,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000043",
+            "order": 42,
             "japanese": "ねぇ、二人で奏でたメロディー",
-            "zh-CN": "呐 两人共同奏响的旋律",
+            "zh-CN": "呐、两个人奏过的旋律",
             "segments": [
               {
                 "text": "ねぇ、二人で奏でたメロディー",
@@ -685,10 +1511,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000044",
+            "order": 43,
             "japanese": "忘れはしないよ",
-            "zh-CN": "我绝对不会遗忘的哦",
+            "zh-CN": "我绝不会忘记",
             "segments": [
               {
                 "text": "忘れはしないよ",
@@ -707,11 +1533,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "full-000045",
+            "order": 44,
             "japanese": "長い夢が覚める頃に",
-            "zh-CN": "待到漫长美梦苏醒之时",
-            "stanzaBreakBefore": true,
+            "zh-CN": "漫长的梦醒来的时候",
             "segments": [
               {
                 "text": "長い夢が覚める頃に",
@@ -751,10 +1576,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
-            "order": 21,
+            "id": "full-000046",
+            "order": 45,
             "japanese": "君はもう消えてしまうけど",
-            "zh-CN": "虽然你早已消失不见",
+            "zh-CN": "你就会消失不见",
             "segments": [
               {
                 "text": "君はもう消えてしまうけど",
@@ -780,10 +1605,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "full-000047",
+            "order": 46,
             "japanese": "きっと、また懐かしい歌声が",
-            "zh-CN": "但那令人怀念的歌声一定",
+            "zh-CN": "可一定、那怀念的歌声",
             "segments": [
               {
                 "text": "きっと、また懐かしい歌声が",
@@ -812,10 +1637,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
-            "order": 23,
+            "id": "full-000048",
+            "order": 47,
             "japanese": "新しい未来で 光り輝く雪になって",
-            "zh-CN": "会在崭新的未来 化作熠熠生辉的白雪",
+            "zh-CN": "会在新的未来 化作闪亮的雪",
             "segments": [
               {
                 "text": "新しい未来で 光り輝く雪になって",
@@ -862,10 +1687,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
+            "id": "full-000049",
+            "order": 48,
             "japanese": "この空に舞い降りる",
-            "zh-CN": "再次翩然降落在这片天空",
+            "zh-CN": "飘落到这片天空",
             "segments": [
               {
                 "text": "この空に舞い降りる",
@@ -901,10 +1726,945 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
+            "id": "full-000050",
+            "order": 49,
+            "japanese": "やがて目の前に舞い降りる",
+            "zh-CN": "不久就飘落到我眼前",
+            "segments": [
+              {
+                "text": "やがて目の前に舞い降りる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "やがて"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "舞",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "りる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "キラリ光る 白い雪が",
+            "zh-CN": "闪闪发亮的白雪",
+            "segments": [
+              {
+                "text": "キラリ光る 白い雪が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キラリ"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "る "
+                  },
+                  {
+                    "text": "白",
+                    "reading": "しろ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "少しずつ街を染めてゆく",
+            "zh-CN": "一点点染白街道",
+            "segments": [
+              {
+                "text": "少しずつ街を染めてゆく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "しずつ"
+                  },
+                  {
+                    "text": "街",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "染",
+                    "reading": "そ"
+                  },
+                  {
+                    "text": "めてゆく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "さぁ 二人で奏でるメロディー",
+            "zh-CN": "来吧 去寻找两个人",
+            "segments": [
+              {
+                "text": "さぁ 二人で奏でるメロディー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さぁ "
+                  },
+                  {
+                    "text": "二人",
+                    "reading": "ふたり"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でるメロディー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "探しに出かけよう",
+            "zh-CN": "一起奏响的旋律",
+            "segments": [
+              {
+                "text": "探しに出かけよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "しに"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "かけよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "この冬 最後の雪が",
+            "zh-CN": "这个冬天最后的雪",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この冬 最後の雪が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "冬",
+                    "reading": "ふゆ"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "最後",
+                    "reading": "さいご"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "僕らの街に舞い降りた",
+            "zh-CN": "飘落在我们的街上",
+            "segments": [
+              {
+                "text": "僕らの街に舞い降りた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らの"
+                  },
+                  {
+                    "text": "街",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "舞",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "りた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "二人が歩いた道の",
+            "zh-CN": "两个人走过的路上",
+            "segments": [
+              {
+                "text": "二人が歩いた道の",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "二人",
+                    "reading": "ふたり"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "歩",
+                    "reading": "ある"
+                  },
+                  {
+                    "text": "いた"
+                  },
+                  {
+                    "text": "道",
+                    "reading": "みち"
+                  },
+                  {
+                    "text": "の"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "足跡は消えてしまう",
+            "zh-CN": "脚印都要被雪盖掉了",
+            "segments": [
+              {
+                "text": "足跡は消えてしまう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "足跡",
+                    "reading": "あしあと"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えてしまう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "冷たい空気吸い込んで",
+            "zh-CN": "吸进一口冰冷的空气",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "冷たい空気吸い込んで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "冷",
+                    "reading": "つめ"
+                  },
+                  {
+                    "text": "たい"
+                  },
+                  {
+                    "text": "空気吸",
+                    "reading": "くうきす"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "んで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "泣き出しそうな空を見た",
+            "zh-CN": "望着快要哭出来的天空",
+            "segments": [
+              {
+                "text": "泣き出しそうな空を見た",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "しそうな"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "た"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "明日の朝には二人",
+            "zh-CN": "到了明天早上 两个人",
+            "segments": [
+              {
+                "text": "明日の朝には二人",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "明日",
+                    "reading": "あした"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "には"
+                  },
+                  {
+                    "text": "二人",
+                    "reading": "ふたり"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "別々の場所へ歩き出す",
+            "zh-CN": "就要走向不同的地方",
+            "segments": [
+              {
+                "text": "別々の場所へ歩き出す",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "別々",
+                    "reading": "べつべつ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "場所",
+                    "reading": "ばしょ"
+                  },
+                  {
+                    "text": "へ"
+                  },
+                  {
+                    "text": "歩",
+                    "reading": "ある"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "す"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "臆病すぎた僕は",
+            "zh-CN": "太过胆小的我",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "臆病すぎた僕は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "臆病",
+                    "reading": "おくびょう"
+                  },
+                  {
+                    "text": "すぎた"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "大事なことも言えず",
+            "zh-CN": "连重要的话也没说出口",
+            "segments": [
+              {
+                "text": "大事なことも言えず",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大事",
+                    "reading": "だいじ"
+                  },
+                  {
+                    "text": "なことも"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "えず"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "震える君のその手を",
+            "zh-CN": "你那双颤抖的手",
+            "segments": [
+              {
+                "text": "震える君のその手を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "震",
+                    "reading": "ふる"
+                  },
+                  {
+                    "text": "える"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "のその"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "握ることさえも。。。",
+            "zh-CN": "连握住都......",
+            "segments": [
+              {
+                "text": "握ることさえも。。。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "握",
+                    "reading": "にぎ"
+                  },
+                  {
+                    "text": "ることさえも。。。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "キラリ光る 白い雪が",
+            "zh-CN": "闪闪发亮的白雪",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "キラリ光る 白い雪が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キラリ"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "る "
+                  },
+                  {
+                    "text": "白",
+                    "reading": "しろ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "少しずつ空へ溶けてゆく",
+            "zh-CN": "一点点融进天空",
+            "segments": [
+              {
+                "text": "少しずつ空へ溶けてゆく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "しずつ"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "へ"
+                  },
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "けてゆく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "ねぇ、二人で奏でたメロディー",
+            "zh-CN": "呐、两个人奏过的旋律",
+            "segments": [
+              {
+                "text": "ねぇ、二人で奏でたメロディー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねぇ、"
+                  },
+                  {
+                    "text": "二人",
+                    "reading": "ふたり"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でたメロディー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "忘れはしないよ",
+            "zh-CN": "我绝不会忘记",
+            "segments": [
+              {
+                "text": "忘れはしないよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れはしないよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "長い夢が覚める頃に",
+            "zh-CN": "漫长的梦醒来的时候",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "長い夢が覚める頃に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "長",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "覚",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "める"
+                  },
+                  {
+                    "text": "頃",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "君はもう消えてしまうけど",
+            "zh-CN": "你就会消失不见",
+            "segments": [
+              {
+                "text": "君はもう消えてしまうけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "はもう"
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えてしまうけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "きっと、また懐かしい歌声が",
+            "zh-CN": "可一定、那怀念的歌声",
+            "segments": [
+              {
+                "text": "きっと、また懐かしい歌声が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きっと、また"
+                  },
+                  {
+                    "text": "懐",
+                    "reading": "なつ"
+                  },
+                  {
+                    "text": "かしい"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "新しい未来で 光り輝く雪になって",
+            "zh-CN": "会在新的未来 化作闪亮的雪",
+            "segments": [
+              {
+                "text": "新しい未来で 光り輝く雪になって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "新",
+                    "reading": "あたら"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "で "
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "になって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "この空に舞い降りる",
+            "zh-CN": "飘落到这片天空",
+            "segments": [
+              {
+                "text": "この空に舞い降りる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "舞",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "りる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
             "order": 25,
             "japanese": "やがて目の前に舞い降りる",
-            "zh-CN": "终将翩然降临在眼前",
+            "zh-CN": "不久就飘落到我眼前",
             "segments": [
               {
                 "text": "やがて目の前に舞い降りる",
@@ -953,12 +2713,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Snow Fairy Story",
+          "revisionId": 1480369,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Snow_Fairy_Story?oldid=1480369",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Snow Fairy Story",
+          "revisionId": 1480369,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Snow_Fairy_Story?oldid=1480369",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Snow Fairy Story",
           "revisionId": 278444,
@@ -967,7 +2745,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Snow Fairy Story",
           "revisionId": 278444,
@@ -986,12 +2764,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Snow Fairy Story",
-          "revisionId": 278444,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Snow_Fairy_Story?oldid=278444",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1480369,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Snow_Fairy_Story?oldid=1480369",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

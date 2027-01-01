@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 592,
-  "revision": 5,
-  "updatedAt": "2026-08-18T03:07:12.163536Z",
+  "revision": 9,
+  "updatedAt": "2026-12-30T14:17:34Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [
         {
@@ -25,9 +26,10 @@
         },
         "lines": [
           {
-            "id": "line-1",
+            "id": "full-000001",
             "order": 0,
             "japanese": "Welcome to the Wonderland",
+            "zh-CN": "欢迎来到仙境",
             "segments": [
               {
                 "text": "Welcome to the Wonderland",
@@ -41,13 +43,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "Welcome to the Wonderland"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-2",
+            "id": "full-000002",
             "order": 1,
             "japanese": "ここでは誰モが淫猥ら",
+            "zh-CN": "在这里 人人都放纵",
             "segments": [
               {
                 "text": "ここでは誰モが淫猥ら",
@@ -67,7 +69,7 @@
                   },
                   {
                     "text": "淫猥",
-                    "reading": "いんわい"
+                    "reading": "みだ"
                   },
                   {
                     "text": "ら"
@@ -75,13 +77,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "在这里无论何人都极尽淫靡"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-3",
+            "id": "full-000003",
             "order": 2,
             "japanese": "How are you doing, Miss?",
+            "zh-CN": "小姐 你好吗？",
             "segments": [
               {
                 "text": "How are you doing, Miss?",
@@ -95,14 +97,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "How are you doing, Miss?"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-4",
+            "id": "full-000004",
             "order": 3,
             "japanese": "But you're tempted by the moonlight",
-            "stanzaBreakBefore": true,
+            "zh-CN": "可你已被月光引诱",
             "segments": [
               {
                 "text": "But you're tempted by the moonlight",
@@ -116,13 +117,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "But you're tempted by the moonlight"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-5",
+            "id": "full-000005",
             "order": 4,
             "japanese": "どウせ足搔いても無駄",
+            "zh-CN": "反正怎么挣扎都没用",
             "segments": [
               {
                 "text": "どウせ足搔いても無駄",
@@ -147,13 +148,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "反正无论怎样挣扎也是徒劳"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-6",
+            "id": "full-000006",
             "order": 5,
             "japanese": "死ぬまで還れない",
+            "zh-CN": "到死都回不去",
             "segments": [
               {
                 "text": "死ぬまで還れない",
@@ -178,13 +179,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "直到死前都无法返回"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-7",
+            "id": "full-000007",
             "order": 6,
             "japanese": "不気味な猫が黒の中で嗤う",
+            "zh-CN": "诡异的猫在黑暗里嗤笑",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -231,13 +232,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "诡异莫测的猫咪在漆黑之中嗤笑"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-8",
+            "id": "full-000008",
             "order": 7,
             "japanese": "「こんなにも濡れてるじゃアないか」",
+            "zh-CN": "「这不是已经这么湿了吗」",
             "segments": [
               {
                 "text": "「こんなにも濡れてるじゃアないか」",
@@ -258,13 +259,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "「这不是早已湿透得不成样子了吗」"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-9",
+            "id": "full-000009",
             "order": 8,
             "japanese": "官能へ響く嬌声にそっと耳を欹て",
+            "zh-CN": "撩动官能的娇声 悄悄竖起耳朵",
             "segments": [
               {
                 "text": "官能へ響く嬌声にそっと耳を欹て",
@@ -288,7 +289,7 @@
                   },
                   {
                     "text": "嬌声",
-                    "reading": "きょうせい"
+                    "reading": "こえ"
                   },
                   {
                     "text": "にそっと"
@@ -302,7 +303,7 @@
                   },
                   {
                     "text": "欹",
-                    "reading": "そばだ"
+                    "reading": "た"
                   },
                   {
                     "text": "て"
@@ -310,13 +311,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "悄然侧耳倾听那响彻感官深处的娇喘"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-10",
+            "id": "full-000010",
             "order": 9,
             "japanese": "まるで処女のように――",
+            "zh-CN": "简直像个不谙世事的少女——",
             "segments": [
               {
                 "text": "まるで処女のように――",
@@ -329,7 +330,7 @@
                   },
                   {
                     "text": "処女",
-                    "reading": "しょじょ"
+                    "reading": "アリス"
                   },
                   {
                     "text": "のように――"
@@ -337,17 +338,17 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "简直如同纯洁处女一般——"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-11",
+            "id": "full-000011",
             "order": 10,
-            "japanese": "殺さぬように",
+            "japanese": "殺さぬように　絶頂さぬように",
+            "zh-CN": "小心不弄死你 小心不让你到顶",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "殺さぬように",
+                "text": "殺さぬように　絶頂さぬように",
                 "performerIds": [
                   "歌唱者-24"
                 ],
@@ -357,28 +358,11 @@
                     "reading": "ころ"
                   },
                   {
-                    "text": "さぬように"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": [],
-            "zh-CN": "为了不致你于死地"
-          },
-          {
-            "id": "line-12",
-            "order": 11,
-            "japanese": "絶頂さぬように",
-            "segments": [
-              {
-                "text": "絶頂さぬように",
-                "performerIds": [
-                  "歌唱者-24"
-                ],
-                "ruby": [
+                    "text": "さぬように　"
+                  },
                   {
                     "text": "絶頂",
-                    "reading": "ぜっちょう"
+                    "reading": "いか"
                   },
                   {
                     "text": "さぬように"
@@ -386,13 +370,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "为了不让你登上绝顶"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-13",
-            "order": 12,
+            "id": "full-000012",
+            "order": 11,
             "japanese": "壊れるまで愛撫してあげる",
+            "zh-CN": "疼爱你直到坏掉",
             "segments": [
               {
                 "text": "壊れるまで愛撫してあげる",
@@ -409,7 +393,7 @@
                   },
                   {
                     "text": "愛撫",
-                    "reading": "あいぶ"
+                    "reading": "あい"
                   },
                   {
                     "text": "してあげる"
@@ -417,14 +401,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "我会一直爱抚你直至彻底崩溃"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-14",
-            "order": 13,
+            "id": "full-000013",
+            "order": 12,
             "japanese": "快楽は媚薬なの",
-            "stanzaBreakBefore": true,
+            "zh-CN": "快乐就是媚药",
             "segments": [
               {
                 "text": "快楽は媚薬なの",
@@ -449,13 +432,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "快感正是最烈性的媚药"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-15",
-            "order": 14,
+            "id": "full-000014",
+            "order": 13,
             "japanese": "どんな兵もやがて狗のように跪くわ",
+            "zh-CN": "再强的兵 终究也会像狗一样跪下",
             "segments": [
               {
                 "text": "どんな兵もやがて狗のように跪くわ",
@@ -490,13 +473,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "无论怎样的士兵终将如恶犬般跪倒在地"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-16",
-            "order": 15,
+            "id": "full-000015",
+            "order": 14,
             "japanese": "This love is so insane",
+            "zh-CN": "这份爱太疯狂了",
             "segments": [
               {
                 "text": "This love is so insane",
@@ -510,13 +493,607 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "This love is so insane"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-17",
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "「そうこれは夢の中、",
+            "zh-CN": "「对 这是梦里、",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「そうこれは夢の中、",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "「そうこれは"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "、"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
             "order": 16,
+            "japanese": "童話の魔女が出てきた光景」",
+            "zh-CN": "童话里的魔女出现的光景」",
+            "segments": [
+              {
+                "text": "童話の魔女が出てきた光景」",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "童話",
+                    "reading": "どうわ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "魔女",
+                    "reading": "まじょ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "てきた"
+                  },
+                  {
+                    "text": "光景",
+                    "reading": "こうけい"
+                  },
+                  {
+                    "text": "」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "Birthday でもないのに御馳走",
+            "zh-CN": "明明不是生日 却摆着大餐",
+            "segments": [
+              {
+                "text": "Birthday でもないのに御馳走",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "Birthday でもないのに"
+                  },
+                  {
+                    "text": "御馳走",
+                    "reading": "ごちそう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "優しい仮面もスり落ちそうで",
+            "zh-CN": "温柔的假面也快滑落了",
+            "segments": [
+              {
+                "text": "優しい仮面もスり落ちそうで",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "優",
+                    "reading": "やさ"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "仮面",
+                    "reading": "かめん"
+                  },
+                  {
+                    "text": "もスり"
+                  },
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ちそうで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "「ねぇいつものママはどこ？」",
+            "zh-CN": "「呐 平常的妈妈在哪里？」",
+            "segments": [
+              {
+                "text": "「ねぇいつものママはどこ？」",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "「ねぇいつものママはどこ？」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "それも気づかずに",
+            "zh-CN": "连这都没察觉",
+            "segments": [
+              {
+                "text": "それも気づかずに",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "それも"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "づかずに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "If I am dreaming Somebody wake me up",
+            "zh-CN": "如果我在做梦 谁来叫醒我",
+            "segments": [
+              {
+                "text": "If I am dreaming Somebody wake me up",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "If I am dreaming Somebody wake me up"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "Off with their heads!",
+            "zh-CN": "砍掉他们的头！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Off with their heads!",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "Off with their heads!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "そしてメアリーアンは奔り",
+            "zh-CN": "然后玛丽·安跑了起来",
+            "segments": [
+              {
+                "text": "そしてメアリーアンは奔り",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "そしてメアリーアンは"
+                  },
+                  {
+                    "text": "奔",
+                    "reading": "はし"
+                  },
+                  {
+                    "text": "り"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "帽子屋ガまタ呵楽呵楽と詠う",
+            "zh-CN": "疯帽匠又哈哈大笑着吟唱",
+            "segments": [
+              {
+                "text": "帽子屋ガまタ呵楽呵楽と詠う",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "帽子",
+                    "reading": "ぼうし"
+                  },
+                  {
+                    "text": "屋",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "ガまタ"
+                  },
+                  {
+                    "text": "呵楽呵楽",
+                    "reading": "カラカラ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "詠",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "う"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "誰も皆　嘘で嘘を塗り潰す時",
+            "zh-CN": "当所有人用谎言涂掉谎言时",
+            "segments": [
+              {
+                "text": "誰も皆　嘘で嘘を塗り潰す時",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "皆",
+                    "reading": "みんな"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "嘘",
+                    "reading": "うそ"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "嘘",
+                    "reading": "うそ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "塗",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "潰",
+                    "reading": "つぶ"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "「仮面の裏」が見える",
+            "zh-CN": "就看得见「假面的背面」",
+            "segments": [
+              {
+                "text": "「仮面の裏」が見える",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "仮面",
+                    "reading": "かめん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "裏",
+                    "reading": "うら"
+                  },
+                  {
+                    "text": "」が"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "える"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "犯さぬように　穢さぬように",
+            "zh-CN": "小心不侵犯 小心不玷污",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "犯さぬように　穢さぬように",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "犯",
+                    "reading": "おか"
+                  },
+                  {
+                    "text": "さぬように　"
+                  },
+                  {
+                    "text": "穢",
+                    "reading": "けが"
+                  },
+                  {
+                    "text": "さぬように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "色欲を咲かす花園",
+            "zh-CN": "开满色欲的花园",
+            "segments": [
+              {
+                "text": "色欲を咲かす花園",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "色欲",
+                    "reading": "しきよく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "咲",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "かす"
+                  },
+                  {
+                    "text": "花園",
+                    "reading": "はなぞの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "この蜜が欲しいなら",
+            "zh-CN": "想要这蜜的话",
+            "segments": [
+              {
+                "text": "この蜜が欲しいなら",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "蜜",
+                    "reading": "みつ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "欲",
+                    "reading": "ほ"
+                  },
+                  {
+                    "text": "しいなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "膝をつき地を舐め誠意を述ベ",
+            "zh-CN": "就跪下 舔地 陈述你的诚意",
+            "segments": [
+              {
+                "text": "膝をつき地を舐め誠意を述ベ",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "膝",
+                    "reading": "ひざ"
+                  },
+                  {
+                    "text": "をつき"
+                  },
+                  {
+                    "text": "地",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "舐",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "め"
+                  },
+                  {
+                    "text": "誠意",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "述",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "ベ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "さぁ心臓を捧げて頂戴",
+            "zh-CN": "来 把心脏献给我吧",
+            "segments": [
+              {
+                "text": "さぁ心臓を捧げて頂戴",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "さぁ"
+                  },
+                  {
+                    "text": "心臓",
+                    "reading": "しんぞう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "捧",
+                    "reading": "ささ"
+                  },
+                  {
+                    "text": "げて"
+                  },
+                  {
+                    "text": "頂戴",
+                    "reading": "ちょうだい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
             "japanese": "――Yes, your majesty",
+            "zh-CN": "——遵命，陛下",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -531,13 +1108,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "――Yes, your majesty"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-18",
-            "order": 17,
+            "id": "full-000034",
+            "order": 33,
             "japanese": "――I cut out my heart for you",
+            "zh-CN": "——我为您剜出了我的心",
             "segments": [
               {
                 "text": "――I cut out my heart for you",
@@ -551,17 +1128,57 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "――I cut out my heart for you"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-19",
-            "order": 18,
-            "japanese": "殺さぬように",
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "――Yes, your majesty",
+            "zh-CN": "——遵命，陛下",
+            "segments": [
+              {
+                "text": "――Yes, your majesty",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "――Yes, your majesty"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "――I cut out my heart for you",
+            "zh-CN": "——我为您剜出了我的心",
+            "segments": [
+              {
+                "text": "――I cut out my heart for you",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "――I cut out my heart for you"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "殺さぬように　絶頂さぬように",
+            "zh-CN": "小心不弄死你 小心不让你到顶",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "殺さぬように",
+                "text": "殺さぬように　絶頂さぬように",
                 "performerIds": [
                   "歌唱者-24"
                 ],
@@ -571,28 +1188,11 @@
                     "reading": "ころ"
                   },
                   {
-                    "text": "さぬように"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": [],
-            "zh-CN": "为了不致你于死地"
-          },
-          {
-            "id": "line-20",
-            "order": 19,
-            "japanese": "絶頂さぬように",
-            "segments": [
-              {
-                "text": "絶頂さぬように",
-                "performerIds": [
-                  "歌唱者-24"
-                ],
-                "ruby": [
+                    "text": "さぬように　"
+                  },
                   {
                     "text": "絶頂",
-                    "reading": "ぜっちょう"
+                    "reading": "いか"
                   },
                   {
                     "text": "さぬように"
@@ -600,13 +1200,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "为了不让你登上绝顶"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-21",
-            "order": 20,
+            "id": "full-000038",
+            "order": 37,
             "japanese": "この狂気の晩餐さえ美味わうほど",
+            "zh-CN": "连这疯狂的晚餐都细细品尝",
             "segments": [
               {
                 "text": "この狂気の晩餐さえ美味わうほど",
@@ -626,17 +1226,13 @@
                   },
                   {
                     "text": "晩餐",
-                    "reading": "ばんさん"
+                    "reading": "ディナー"
                   },
                   {
                     "text": "さえ"
                   },
                   {
-                    "text": "美",
-                    "reading": "び"
-                  },
-                  {
-                    "text": "味",
+                    "text": "美味",
                     "reading": "あじ"
                   },
                   {
@@ -645,13 +1241,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "甚至尽情享用这场疯狂的饕餮盛宴"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-22",
-            "order": 21,
+            "id": "full-000039",
+            "order": 38,
             "japanese": "あタしは――The Queen of Hearts",
+            "zh-CN": "我就是——红心皇后",
             "segments": [
               {
                 "text": "あタしは――The Queen of Hearts",
@@ -665,8 +1261,655 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "我正是——The Queen of Hearts"
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "Welcome to the Wonderland",
+            "zh-CN": "欢迎来到仙境",
+            "segments": [
+              {
+                "text": "Welcome to the Wonderland",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "Welcome to the Wonderland"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "ここでは誰モが淫猥ら",
+            "zh-CN": "在这里 人人都放纵",
+            "segments": [
+              {
+                "text": "ここでは誰モが淫猥ら",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "ここでは"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "モが"
+                  },
+                  {
+                    "text": "淫猥",
+                    "reading": "みだ"
+                  },
+                  {
+                    "text": "ら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "How are you doing, Miss?",
+            "zh-CN": "小姐 你好吗？",
+            "segments": [
+              {
+                "text": "How are you doing, Miss?",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "How are you doing, Miss?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "But you're tempted by the moonlight",
+            "zh-CN": "可你已被月光引诱",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "But you're tempted by the moonlight",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "But you're tempted by the moonlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "どウせ足搔いても無駄",
+            "zh-CN": "反正怎么挣扎都没用",
+            "segments": [
+              {
+                "text": "どウせ足搔いても無駄",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "どウせ"
+                  },
+                  {
+                    "text": "足搔",
+                    "reading": "あが"
+                  },
+                  {
+                    "text": "いても"
+                  },
+                  {
+                    "text": "無駄",
+                    "reading": "むだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "死ぬまで還れない",
+            "zh-CN": "到死都回不去",
+            "segments": [
+              {
+                "text": "死ぬまで還れない",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "死",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ぬまで"
+                  },
+                  {
+                    "text": "還",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "れない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "不気味な猫が黒の中で嗤う",
+            "zh-CN": "诡异的猫在黑暗里嗤笑",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "不気味な猫が黒の中で嗤う",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "不気味",
+                    "reading": "ぶきみ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "猫",
+                    "reading": "ねこ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "黒",
+                    "reading": "くろ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "嗤",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "う"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "「こんなにも濡れてるじゃアないか」",
+            "zh-CN": "「这不是已经这么湿了吗」",
+            "segments": [
+              {
+                "text": "「こんなにも濡れてるじゃアないか」",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "「こんなにも"
+                  },
+                  {
+                    "text": "濡",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "れてるじゃアないか」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "官能へ響く嬌声にそっと耳を欹て",
+            "zh-CN": "撩动官能的娇声 悄悄竖起耳朵",
+            "segments": [
+              {
+                "text": "官能へ響く嬌声にそっと耳を欹て",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "官能",
+                    "reading": "かんのう"
+                  },
+                  {
+                    "text": "へ"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "嬌声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "にそっと"
+                  },
+                  {
+                    "text": "耳",
+                    "reading": "みみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "欹",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "て"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "まるで処女のように――",
+            "zh-CN": "简直像个不谙世事的少女——",
+            "segments": [
+              {
+                "text": "まるで処女のように――",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "まるで"
+                  },
+                  {
+                    "text": "処女",
+                    "reading": "アリス"
+                  },
+                  {
+                    "text": "のように――"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "殺さぬように",
+            "zh-CN": "小心不弄死你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "殺さぬように",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "殺",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "さぬように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "絶頂さぬように",
+            "zh-CN": "小心不让你到顶",
+            "segments": [
+              {
+                "text": "絶頂さぬように",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "絶頂",
+                    "reading": "いか"
+                  },
+                  {
+                    "text": "さぬように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "壊れるまで愛撫してあげる",
+            "zh-CN": "疼爱你直到坏掉",
+            "segments": [
+              {
+                "text": "壊れるまで愛撫してあげる",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "壊",
+                    "reading": "こわ"
+                  },
+                  {
+                    "text": "れるまで"
+                  },
+                  {
+                    "text": "愛撫",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "してあげる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "快楽は媚薬なの",
+            "zh-CN": "快乐就是媚药",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "快楽は媚薬なの",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "快楽",
+                    "reading": "かいらく"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "媚薬",
+                    "reading": "びやく"
+                  },
+                  {
+                    "text": "なの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "どんな兵もやがて狗のように跪くわ",
+            "zh-CN": "再强的兵 终究也会像狗一样跪下",
+            "segments": [
+              {
+                "text": "どんな兵もやがて狗のように跪くわ",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "どんな"
+                  },
+                  {
+                    "text": "兵",
+                    "reading": "へい"
+                  },
+                  {
+                    "text": "もやがて"
+                  },
+                  {
+                    "text": "狗",
+                    "reading": "いぬ"
+                  },
+                  {
+                    "text": "のように"
+                  },
+                  {
+                    "text": "跪",
+                    "reading": "ひざまず"
+                  },
+                  {
+                    "text": "くわ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "This love is so insane",
+            "zh-CN": "这份爱太疯狂了",
+            "segments": [
+              {
+                "text": "This love is so insane",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "This love is so insane"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "――Yes, your majesty",
+            "zh-CN": "——遵命，陛下",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "――Yes, your majesty",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "――Yes, your majesty"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "――I cut out my heart for you",
+            "zh-CN": "——我为您剜出了我的心",
+            "segments": [
+              {
+                "text": "――I cut out my heart for you",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "――I cut out my heart for you"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "殺さぬように",
+            "zh-CN": "小心不弄死你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "殺さぬように",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "殺",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "さぬように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "絶頂さぬように",
+            "zh-CN": "小心不让你到顶",
+            "segments": [
+              {
+                "text": "絶頂さぬように",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "絶頂",
+                    "reading": "いか"
+                  },
+                  {
+                    "text": "さぬように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "この狂気の晩餐さえ美味わうほど",
+            "zh-CN": "连这疯狂的晚餐都细细品尝",
+            "segments": [
+              {
+                "text": "この狂気の晩餐さえ美味わうほど",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "狂気",
+                    "reading": "きょうき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "晩餐",
+                    "reading": "ディナー"
+                  },
+                  {
+                    "text": "さえ"
+                  },
+                  {
+                    "text": "美味",
+                    "reading": "あじ"
+                  },
+                  {
+                    "text": "わうほど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "あタしは――The Queen of Hearts",
+            "zh-CN": "我就是——红心皇后",
+            "segments": [
+              {
+                "text": "あタしは――The Queen of Hearts",
+                "performerIds": [
+                  "歌唱者-24"
+                ],
+                "ruby": [
+                  {
+                    "text": "あタしは――The Queen of Hearts"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
           }
         ]
       },
@@ -675,12 +1918,39 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "クイーンオブハート (Queen of Hearts)",
+          "revisionId": 1492374,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%AA%E3%83%96%E3%83%8F%E3%83%BC%E3%83%88_%28Queen_of_Hearts%29?oldid=1492374",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "クイーンオブハート (Queen of Hearts)",
+          "revisionId": 1492374,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%AA%E3%83%96%E3%83%8F%E3%83%BC%E3%83%88_%28Queen_of_Hearts%29?oldid=1492374",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "クイーンオブハート (Queen of Hearts)",
+          "revisionId": 1492374,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%AA%E3%83%96%E3%83%8F%E3%83%BC%E3%83%88_%28Queen_of_Hearts%29?oldid=1492374",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Queen of Hearts (song)",
           "revisionId": 337779,
@@ -689,7 +1959,16 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "Queen of Hearts (song)",
+          "revisionId": 337779,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Queen_of_Hearts_%28song%29?oldid=337779",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Queen of Hearts (song)",
           "revisionId": 337779,
@@ -708,12 +1987,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Queen of Hearts (song)",
-          "revisionId": 337779,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Queen_of_Hearts_%28song%29?oldid=337779",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "クイーンオブハート (Queen of Hearts)",
+          "revisionId": 1492374,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%AF%E3%82%A4%E3%83%BC%E3%83%B3%E3%82%AA%E3%83%96%E3%83%8F%E3%83%BC%E3%83%88_%28Queen_of_Hearts%29?oldid=1492374",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 617,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:02:04Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T14:20:07Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "ねえ知ってる",
-            "zh-CN": "呐 你知道吗",
+            "zh-CN": "你知道吗",
             "segments": [
               {
                 "text": "ねえ知ってる",
@@ -48,7 +49,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "かまくらの中は暖かいんだよ",
-            "zh-CN": "雪屋的里面可是非常温暖暖和的哦",
+            "zh-CN": "雪屋里面可暖和了哦",
             "segments": [
               {
                 "text": "かまくらの中は暖かいんだよ",
@@ -80,7 +81,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "思わず眠れちゃうかもね",
-            "zh-CN": "不知不觉就舒服得睡着了也说不定呢",
+            "zh-CN": "说不定会不知不觉睡着呢",
             "segments": [
               {
                 "text": "思わず眠れちゃうかもね",
@@ -109,7 +110,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "ねえ知ってる",
-            "zh-CN": "呐 你知道吗",
+            "zh-CN": "你知道吗",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -135,7 +136,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "雪の夜は静かなんだよ",
-            "zh-CN": "下雪的夜晚可是非常宁静安谧的哦",
+            "zh-CN": "下雪的夜里很安静哦",
             "segments": [
               {
                 "text": "雪の夜は静かなんだよ",
@@ -171,7 +172,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "違う星にきたみたいだ",
-            "zh-CN": "仿佛来到了另一颗崭新的星球一般",
+            "zh-CN": "像来到了另一颗星球",
             "segments": [
               {
                 "text": "違う星にきたみたいだ",
@@ -200,7 +201,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "すぐに転んじゃうけど",
-            "zh-CN": "虽然总是动不动就跌倒摔跤",
+            "zh-CN": "虽然动不动就摔一跤",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -226,7 +227,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "ぽかぽかのココアでがんばろう",
-            "zh-CN": "喝杯暖洋洋的热可可继续加油吧",
+            "zh-CN": "喝杯暖洋洋的可可 再加把劲",
             "segments": [
               {
                 "text": "ぽかぽかのココアでがんばろう",
@@ -244,7 +245,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "今日はそれがいいよね",
-            "zh-CN": "今天就这样度过就很棒了呢",
+            "zh-CN": "今天就这样最好",
             "segments": [
               {
                 "text": "今日はそれがいいよね",
@@ -266,7 +267,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "故郷でも旅人でもあかりを灯す",
-            "zh-CN": "无论对故乡之人还是旅人皆点亮明灯",
+            "zh-CN": "不论是故乡人还是旅人 都点起灯",
             "segments": [
               {
                 "text": "故郷でも旅人でもあかりを灯す",
@@ -302,7 +303,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "美しいのさ笑うも泣くもその全てを",
-            "zh-CN": "无论是欢笑还是啼哭 这全部的一切都美丽动人",
+            "zh-CN": "真美啊 笑也好哭也好 把这一切",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -346,7 +347,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "振り返るのは今日くらいだから贈るよ",
-            "zh-CN": "唯有今天才能好好回首过往 所以献给你哦",
+            "zh-CN": "会回头看的 也就今天了 所以送给你",
             "segments": [
               {
                 "text": "振り返るのは今日くらいだから贈るよ",
@@ -389,7 +390,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "らららぼくらが歌えば",
-            "zh-CN": "啦啦啦只要我们放声高歌",
+            "zh-CN": "啦啦啦 只要我们唱起来",
             "segments": [
               {
                 "text": "らららぼくらが歌えば",
@@ -414,7 +415,7 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "きみに届くかい",
-            "zh-CN": "是否就能传达到你的身边呢",
+            "zh-CN": "能传到你那里吗",
             "segments": [
               {
                 "text": "きみに届くかい",
@@ -439,7 +440,7 @@
             "id": "full-000015",
             "order": 14,
             "japanese": "らららぼくらの軌跡を",
-            "zh-CN": "啦啦啦愿我们一路走来的轨迹",
+            "zh-CN": "啦啦啦 愿我们走过的轨迹",
             "segments": [
               {
                 "text": "らららぼくらの軌跡を",
@@ -464,7 +465,1177 @@
             "id": "full-000016",
             "order": 15,
             "japanese": "またいつか思い出せますように",
-            "zh-CN": "在未来的某一天能够再次回想起来",
+            "zh-CN": "有一天还能再想起",
+            "segments": [
+              {
+                "text": "またいつか思い出せますように",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "またいつか"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "せますように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "ねぇ聞いてる",
+            "zh-CN": "呐 你在听吗",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ねぇ聞いてる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねぇ"
+                  },
+                  {
+                    "text": "聞",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "いてる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "また退屈になっちゃうんだよ",
+            "zh-CN": "又要变得无聊了哦",
+            "segments": [
+              {
+                "text": "また退屈になっちゃうんだよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "また"
+                  },
+                  {
+                    "text": "退屈",
+                    "reading": "たいくつ"
+                  },
+                  {
+                    "text": "になっちゃうんだよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "氷が溶けてしまえば",
+            "zh-CN": "等冰雪化掉以后",
+            "segments": [
+              {
+                "text": "氷が溶けてしまえば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "氷",
+                    "reading": "こおり"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "けてしまえば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "すぐに転んじゃうけど",
+            "zh-CN": "虽然动不动就摔一跤",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "すぐに転んじゃうけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "すぐに"
+                  },
+                  {
+                    "text": "転",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "んじゃうけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "ふかふかのコートで平気だぞ",
+            "zh-CN": "裹上蓬松的大衣 就不怕啦",
+            "segments": [
+              {
+                "text": "ふかふかのコートで平気だぞ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ふかふかのコートで"
+                  },
+                  {
+                    "text": "平気",
+                    "reading": "へいき"
+                  },
+                  {
+                    "text": "だぞ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "みんなそれでいいのに",
+            "zh-CN": "大家这样明明就好",
+            "segments": [
+              {
+                "text": "みんなそれでいいのに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "みんなそれでいいのに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "何故かいつもひとりになると寂しくなる",
+            "zh-CN": "为什么一个人的时候 总会寂寞",
+            "segments": [
+              {
+                "text": "何故かいつもひとりになると寂しくなる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何故",
+                    "reading": "なぜ"
+                  },
+                  {
+                    "text": "かいつもひとりになると"
+                  },
+                  {
+                    "text": "寂",
+                    "reading": "さび"
+                  },
+                  {
+                    "text": "しくなる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "美しいとは笑うことだけじゃないんだろう",
+            "zh-CN": "美丽一定不只是笑吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "美しいとは笑うことだけじゃないんだろう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "美",
+                    "reading": "うつく"
+                  },
+                  {
+                    "text": "しいとは"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "うことだけじゃないんだろう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "覚えておこう道標となる時まで",
+            "zh-CN": "记住它吧 直到它成为路标",
+            "segments": [
+              {
+                "text": "覚えておこう道標となる時まで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "覚",
+                    "reading": "おぼ"
+                  },
+                  {
+                    "text": "えておこう"
+                  },
+                  {
+                    "text": "道標",
+                    "reading": "みちしるべ"
+                  },
+                  {
+                    "text": "となる"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "まで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "らららぼくらが描けば",
+            "zh-CN": "啦啦啦 只要我们画起来",
+            "segments": [
+              {
+                "text": "らららぼくらが描けば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "らららぼくらが"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "けば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "きみに届くかい",
+            "zh-CN": "能传到你那里吗",
+            "segments": [
+              {
+                "text": "きみに届くかい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きみに"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "くかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "らららぼくらの足跡",
+            "zh-CN": "啦啦啦 我们的脚印",
+            "segments": [
+              {
+                "text": "らららぼくらの足跡",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "らららぼくらの"
+                  },
+                  {
+                    "text": "足跡",
+                    "reading": "あしあと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "また明日消えてしまうけど",
+            "zh-CN": "明天又会消失",
+            "segments": [
+              {
+                "text": "また明日消えてしまうけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "また"
+                  },
+                  {
+                    "text": "明日",
+                    "reading": "あした"
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えてしまうけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "消えてしまうけれど",
+            "zh-CN": "虽然会消失",
+            "segments": [
+              {
+                "text": "消えてしまうけれど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えてしまうけれど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "不思議な話なんだよ",
+            "zh-CN": "说来很不可思议哦",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "不思議な話なんだよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "不思議",
+                    "reading": "ふしぎ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "話",
+                    "reading": "はなし"
+                  },
+                  {
+                    "text": "なんだよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "幾年経てば",
+            "zh-CN": "过上好些年",
+            "segments": [
+              {
+                "text": "幾年経てば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "幾年",
+                    "reading": "いくねん"
+                  },
+                  {
+                    "text": "経",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "てば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "また見えるようになるのさ",
+            "zh-CN": "又会看得见了",
+            "segments": [
+              {
+                "text": "また見えるようになるのさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "また"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "えるようになるのさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "風になる言葉と一緒に",
+            "zh-CN": "和化成风的话语一起",
+            "segments": [
+              {
+                "text": "風になる言葉と一緒に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "になる"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "一緒",
+                    "reading": "いっしょ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "そしたらまた思い出そうよ",
+            "zh-CN": "到那时 再一起想起吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そしたらまた思い出そうよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そしたらまた"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "そうよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "この寒い日を",
+            "zh-CN": "这个寒冷的日子",
+            "segments": [
+              {
+                "text": "この寒い日を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "寒",
+                    "reading": "さむ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "転んだ後に気付くものよ　ぽかぽかの星",
+            "zh-CN": "摔倒之后才发觉的 暖洋洋的星球",
+            "segments": [
+              {
+                "text": "転んだ後に気付くものよ　ぽかぽかの星",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "転",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "んだ"
+                  },
+                  {
+                    "text": "後",
+                    "reading": "あと"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "気付",
+                    "reading": "きづ"
+                  },
+                  {
+                    "text": "くものよ　ぽかぽかの"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "それで良いのさどこにも",
+            "zh-CN": "这样就好 无论哪里",
+            "segments": [
+              {
+                "text": "それで良いのさどこにも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それで"
+                  },
+                  {
+                    "text": "良",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "いのさどこにも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "完璧な人なんて居ないのだ",
+            "zh-CN": "都没有完美的人",
+            "segments": [
+              {
+                "text": "完璧な人なんて居ないのだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "完璧",
+                    "reading": "かんぺき"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "なんて"
+                  },
+                  {
+                    "text": "居",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "ないのだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "また歌おうこんな雪の夜に",
+            "zh-CN": "再唱吧 在这样的雪夜",
+            "segments": [
+              {
+                "text": "また歌おうこんな雪の夜に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "また"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "おうこんな"
+                  },
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "ねえ知ってる",
+            "zh-CN": "你知道吗",
+            "segments": [
+              {
+                "text": "ねえ知ってる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねえ"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ってる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "かまくらの中は暖かいんだよ",
+            "zh-CN": "雪屋里面可暖和了哦",
+            "segments": [
+              {
+                "text": "かまくらの中は暖かいんだよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "かまくらの"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "暖",
+                    "reading": "あった"
+                  },
+                  {
+                    "text": "かいんだよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "思わず眠れちゃうかもね",
+            "zh-CN": "说不定会不知不觉睡着呢",
+            "segments": [
+              {
+                "text": "思わず眠れちゃうかもね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "わず"
+                  },
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "れちゃうかもね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "ねえ知ってる",
+            "zh-CN": "你知道吗",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ねえ知ってる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ねえ"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ってる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "雪の夜は静かなんだよ",
+            "zh-CN": "下雪的夜里很安静哦",
+            "segments": [
+              {
+                "text": "雪の夜は静かなんだよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "静",
+                    "reading": "しず"
+                  },
+                  {
+                    "text": "かなんだよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "違う星にきたみたいだ",
+            "zh-CN": "像来到了另一颗星球",
+            "segments": [
+              {
+                "text": "違う星にきたみたいだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "違",
+                    "reading": "ちが"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "にきたみたいだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "すぐに転んじゃうけど",
+            "zh-CN": "虽然动不动就摔一跤",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "すぐに転んじゃうけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "すぐに"
+                  },
+                  {
+                    "text": "転",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "んじゃうけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "ぽかぽかのココアでがんばろう",
+            "zh-CN": "喝杯暖洋洋的可可 再加把劲",
+            "segments": [
+              {
+                "text": "ぽかぽかのココアでがんばろう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ぽかぽかのココアでがんばろう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "今日はそれがいいよね",
+            "zh-CN": "今天就这样最好",
+            "segments": [
+              {
+                "text": "今日はそれがいいよね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "はそれがいいよね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "故郷でも旅人でもあかりを灯す",
+            "zh-CN": "不论是故乡人还是旅人 都点起灯",
+            "segments": [
+              {
+                "text": "故郷でも旅人でもあかりを灯す",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "故郷",
+                    "reading": "ふるさと"
+                  },
+                  {
+                    "text": "でも"
+                  },
+                  {
+                    "text": "旅人",
+                    "reading": "たびびと"
+                  },
+                  {
+                    "text": "でもあかりを"
+                  },
+                  {
+                    "text": "灯",
+                    "reading": "とも"
+                  },
+                  {
+                    "text": "す"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "美しいのさ笑うも泣くもその全てを",
+            "zh-CN": "真美啊 笑也好哭也好 把这一切",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "美しいのさ笑うも泣くもその全てを",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "美",
+                    "reading": "うつく"
+                  },
+                  {
+                    "text": "しいのさ"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "うも"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "くもその"
+                  },
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "てを"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "振り返るのは今日くらいだから贈るよ",
+            "zh-CN": "会回头看的 也就今天了 所以送给你",
+            "segments": [
+              {
+                "text": "振り返るのは今日くらいだから贈るよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "振",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "るのは"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "くらいだから"
+                  },
+                  {
+                    "text": "贈",
+                    "reading": "おく"
+                  },
+                  {
+                    "text": "るよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "らららぼくらが歌えば",
+            "zh-CN": "啦啦啦 只要我们唱起来",
+            "segments": [
+              {
+                "text": "らららぼくらが歌えば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "らららぼくらが"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "えば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "きみに届くかい",
+            "zh-CN": "能传到你那里吗",
+            "segments": [
+              {
+                "text": "きみに届くかい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きみに"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "くかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "らららぼくらの軌跡を",
+            "zh-CN": "啦啦啦 愿我们走过的轨迹",
+            "segments": [
+              {
+                "text": "らららぼくらの軌跡を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "らららぼくらの"
+                  },
+                  {
+                    "text": "軌跡",
+                    "reading": "きせき"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "またいつか思い出せますように",
+            "zh-CN": "有一天还能再想起",
             "segments": [
               {
                 "text": "またいつか思い出せますように",
@@ -499,12 +1670,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "ぽかぽかの星 (Pokapoka no Hoshi)",
+          "revisionId": 1486596,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%BD%E3%81%8B%E3%81%BD%E3%81%8B%E3%81%AE%E6%98%9F_%28Pokapoka_no_Hoshi%29?oldid=1486596",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "ぽかぽかの星 (Pokapoka no Hoshi)",
+          "revisionId": 1486596,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%BD%E3%81%8B%E3%81%BD%E3%81%8B%E3%81%AE%E6%98%9F_%28Pokapoka_no_Hoshi%29?oldid=1486596",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Poka Poka no Hoshi",
           "revisionId": 279006,
@@ -513,7 +1702,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Poka Poka no Hoshi",
           "revisionId": 279006,
@@ -532,12 +1721,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Poka Poka no Hoshi",
-          "revisionId": 279006,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Poka_Poka_no_Hoshi?oldid=279006",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "ぽかぽかの星 (Pokapoka no Hoshi)",
+          "revisionId": 1486596,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%BD%E3%81%8B%E3%81%BD%E3%81%8B%E3%81%AE%E6%98%9F_%28Pokapoka_no_Hoshi%29?oldid=1486596",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

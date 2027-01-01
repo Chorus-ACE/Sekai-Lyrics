@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 44,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:00:37Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T13:15:15Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "目を閉じて　視えるその",
-            "zh-CN": "闭上双眸 映入眼帘的",
+            "zh-CN": "闭上眼 就能看见",
             "segments": [
               {
                 "text": "目を閉じて　視えるその",
@@ -59,7 +60,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "指先へ　めがけた",
-            "zh-CN": "瞄准着那指尖",
+            "zh-CN": "朝着那指尖",
             "segments": [
               {
                 "text": "指先へ　めがけた",
@@ -81,7 +82,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "口ずさむ　その歌を",
-            "zh-CN": "轻哼起的那首歌谣",
+            "zh-CN": "轻轻哼起的那首歌",
             "segments": [
               {
                 "text": "口ずさむ　その歌を",
@@ -110,7 +111,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "続けて",
-            "zh-CN": "请继续唱下去",
+            "zh-CN": "继续唱下去吧",
             "segments": [
               {
                 "text": "続けて",
@@ -151,7 +152,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "Hand in hand　君のその手は",
-            "zh-CN": "Hand in hand 你的这双手",
+            "zh-CN": "Hand in hand 你的那只手",
             "segments": [
               {
                 "text": "Hand in hand　君のその手は",
@@ -183,7 +184,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "知らない誰かの手も",
-            "zh-CN": "也在与素不相识的他人的手",
+            "zh-CN": "连不认识的谁的手",
             "segments": [
               {
                 "text": "知らない誰かの手も",
@@ -219,7 +220,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "Hand in hand　握ってるんだ",
-            "zh-CN": "Hand in hand 紧紧相牵",
+            "zh-CN": "Hand in hand 也正握着哦",
             "segments": [
               {
                 "text": "Hand in hand　握ってるんだ",
@@ -262,7 +263,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "ミライまで",
-            "zh-CN": "直至未来",
+            "zh-CN": "直到未来",
             "segments": [
               {
                 "text": "ミライまで",
@@ -280,7 +281,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "まだ　泣かないで",
-            "zh-CN": "先不要哭泣",
+            "zh-CN": "先别哭啊",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -306,7 +307,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "気付かないだけだよ",
-            "zh-CN": "只是暂时未能察觉罢了",
+            "zh-CN": "只是你还没发现",
             "segments": [
               {
                 "text": "気付かないだけだよ",
@@ -314,7 +315,7 @@
                 "ruby": [
                   {
                     "text": "気付",
-                    "reading": "きず"
+                    "reading": "きづ"
                   },
                   {
                     "text": "かないだけだよ"
@@ -328,7 +329,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "言葉や想い",
-            "zh-CN": "因为言语与心意",
+            "zh-CN": "话语和心意",
             "segments": [
               {
                 "text": "言葉や想い",
@@ -357,7 +358,7 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "見えづらいからね",
-            "zh-CN": "往往难以直观得见呢",
+            "zh-CN": "总是不容易看见嘛",
             "segments": [
               {
                 "text": "見えづらいからね",
@@ -379,7 +380,7 @@
             "id": "full-000015",
             "order": 14,
             "japanese": "好きな人　好きなこと",
-            "zh-CN": "喜欢的人 喜欢的事物",
+            "zh-CN": "朝着喜欢的人 喜欢的事",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -416,7 +417,7 @@
             "id": "full-000016",
             "order": 15,
             "japanese": "好きな場所　めがけた",
-            "zh-CN": "瞄准着心仪的场所",
+            "zh-CN": "喜欢的地方 奔去的",
             "segments": [
               {
                 "text": "好きな場所　めがけた",
@@ -445,7 +446,7 @@
             "id": "full-000017",
             "order": 16,
             "japanese": "優しさが　変えるんだ",
-            "zh-CN": "这份温柔终将改变",
+            "zh-CN": "那份温柔 会改变",
             "segments": [
               {
                 "text": "優しさが　変えるんだ",
@@ -474,7 +475,7 @@
             "id": "full-000018",
             "order": 17,
             "japanese": "明日を",
-            "zh-CN": "崭新的明天",
+            "zh-CN": "明天",
             "segments": [
               {
                 "text": "明日を",
@@ -515,7 +516,7 @@
             "id": "full-000020",
             "order": 19,
             "japanese": "Hand in hand　君が叫んだ",
-            "zh-CN": "Hand in hand 你声嘶力竭高歌的",
+            "zh-CN": "Hand in hand 你喊出来的",
             "segments": [
               {
                 "text": "Hand in hand　君が叫んだ",
@@ -547,7 +548,7 @@
             "id": "full-000021",
             "order": 20,
             "japanese": "歌は誰かの手も",
-            "zh-CN": "歌声也会将他人的双手",
+            "zh-CN": "那首歌 也会把谁的手",
             "segments": [
               {
                 "text": "歌は誰かの手も",
@@ -583,7 +584,7 @@
             "id": "full-000022",
             "order": 21,
             "japanese": "Hand in hand　包みこむから",
-            "zh-CN": "Hand in hand 温暖包裹",
+            "zh-CN": "Hand in hand 轻轻包住",
             "segments": [
               {
                 "text": "Hand in hand　包みこむから",
@@ -608,7 +609,7 @@
             "id": "full-000023",
             "order": 22,
             "japanese": "途切れないで",
-            "zh-CN": "请不要中断",
+            "zh-CN": "所以 别让它断掉",
             "segments": [
               {
                 "text": "途切れないで",
@@ -630,7 +631,7 @@
             "id": "full-000024",
             "order": 23,
             "japanese": "だからね",
-            "zh-CN": "所以啊",
+            "zh-CN": "所以呀",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -649,7 +650,7 @@
             "id": "full-000025",
             "order": 24,
             "japanese": "Hand in hand　強い気持ちは",
-            "zh-CN": "Hand in hand 坚定的信念",
+            "zh-CN": "Hand in hand 强烈的心意",
             "segments": [
               {
                 "text": "Hand in hand　強い気持ちは",
@@ -681,7 +682,7 @@
             "id": "full-000026",
             "order": 25,
             "japanese": "誰かの肩を抱く",
-            "zh-CN": "拥抱着他人的肩膀",
+            "zh-CN": "会揽住谁的肩膀",
             "segments": [
               {
                 "text": "誰かの肩を抱く",
@@ -717,7 +718,7 @@
             "id": "full-000027",
             "order": 26,
             "japanese": "Hand in hand　覚えていてね",
-            "zh-CN": "Hand in hand 请牢牢记在心底",
+            "zh-CN": "Hand in hand 要记得哦",
             "segments": [
               {
                 "text": "Hand in hand　覚えていてね",
@@ -760,7 +761,1808 @@
             "id": "full-000029",
             "order": 28,
             "japanese": "ミライまで",
-            "zh-CN": "直至未来",
+            "zh-CN": "直到未来",
+            "segments": [
+              {
+                "text": "ミライまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ミライまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "何気ない言葉",
+            "zh-CN": "不经意的一句话",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "何気ない言葉",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何気",
+                    "reading": "なにげ"
+                  },
+                  {
+                    "text": "ない"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "覚えてないメロディー",
+            "zh-CN": "记不起的旋律",
+            "segments": [
+              {
+                "text": "覚えてないメロディー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "覚",
+                    "reading": "おぼ"
+                  },
+                  {
+                    "text": "えてないメロディー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "知らないうちに",
+            "zh-CN": "在不知不觉间",
+            "segments": [
+              {
+                "text": "知らないうちに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "らないうちに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "笑顔を作ってる",
+            "zh-CN": "就给谁带来了笑容",
+            "segments": [
+              {
+                "text": "笑顔を作ってる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "笑顔",
+                    "reading": "えがお"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "ってる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "その声で　その指で",
+            "zh-CN": "用那声音 用那手指",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "その声で　その指で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "で　その"
+                  },
+                  {
+                    "text": "指",
+                    "reading": "ゆび"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "その胸で　描いた",
+            "zh-CN": "用那颗心 描画出的",
+            "segments": [
+              {
+                "text": "その胸で　描いた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "胸",
+                    "reading": "むね"
+                  },
+                  {
+                    "text": "で　"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "愛しさは　伝わるよ",
+            "zh-CN": "那份爱 会传过去的",
+            "segments": [
+              {
+                "text": "愛しさは　伝わるよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "愛",
+                    "reading": "いと"
+                  },
+                  {
+                    "text": "しさは　"
+                  },
+                  {
+                    "text": "伝",
+                    "reading": "つた"
+                  },
+                  {
+                    "text": "わるよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "明日へ",
+            "zh-CN": "传到明天",
+            "segments": [
+              {
+                "text": "明日へ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "明日",
+                    "reading": "あした"
+                  },
+                  {
+                    "text": "へ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "そう",
+            "zh-CN": "没错",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "Hand in hand　君が掴んだ",
+            "zh-CN": "Hand in hand 你所握住的",
+            "segments": [
+              {
+                "text": "Hand in hand　君が掴んだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "掴",
+                    "reading": "つか"
+                  },
+                  {
+                    "text": "んだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "その手は遠くまで",
+            "zh-CN": "那只手会伸向远方",
+            "segments": [
+              {
+                "text": "その手は遠くまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "くまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "Hand in hand　違う誰かの",
+            "zh-CN": "Hand in hand 替另一个谁",
+            "segments": [
+              {
+                "text": "Hand in hand　違う誰かの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "違",
+                    "reading": "ちが"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "涙拭う",
+            "zh-CN": "擦掉眼泪",
+            "segments": [
+              {
+                "text": "涙拭う",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "拭",
+                    "reading": "ぬぐ"
+                  },
+                  {
+                    "text": "う"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "だからね",
+            "zh-CN": "所以呀",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "だからね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だからね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "Hand in hand　強い気持ちは",
+            "zh-CN": "Hand in hand 强烈的心意",
+            "segments": [
+              {
+                "text": "Hand in hand　強い気持ちは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "強",
+                    "reading": "つよ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "気持",
+                    "reading": "きも"
+                  },
+                  {
+                    "text": "ちは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "誰かの肩を抱く",
+            "zh-CN": "会揽住谁的肩膀",
+            "segments": [
+              {
+                "text": "誰かの肩を抱く",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かの"
+                  },
+                  {
+                    "text": "肩",
+                    "reading": "かた"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "抱",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "く"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000046",
+            "order": 45,
+            "japanese": "Hand in hand　覚えていてね",
+            "zh-CN": "Hand in hand 要记得哦",
+            "segments": [
+              {
+                "text": "Hand in hand　覚えていてね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "覚",
+                    "reading": "おぼ"
+                  },
+                  {
+                    "text": "えていてね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000047",
+            "order": 46,
+            "japanese": "ずっと　ずっと",
+            "zh-CN": "一直 一直",
+            "segments": [
+              {
+                "text": "ずっと　ずっと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ずっと　ずっと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
+            "japanese": "ミライまで",
+            "zh-CN": "直到未来",
+            "segments": [
+              {
+                "text": "ミライまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ミライまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000049",
+            "order": 48,
+            "japanese": "目を閉じて　視えるその",
+            "zh-CN": "闭上眼 就能看见",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "目を閉じて　視えるその",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "閉",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "じて　"
+                  },
+                  {
+                    "text": "視",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "えるその"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000050",
+            "order": 49,
+            "japanese": "指先へ　めがけた",
+            "zh-CN": "朝着那指尖",
+            "segments": [
+              {
+                "text": "指先へ　めがけた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "指先",
+                    "reading": "ゆびさき"
+                  },
+                  {
+                    "text": "へ　めがけた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000051",
+            "order": 50,
+            "japanese": "口ずさむ　その歌を",
+            "zh-CN": "轻轻哼起的那首歌",
+            "segments": [
+              {
+                "text": "口ずさむ　その歌を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "口",
+                    "reading": "くち"
+                  },
+                  {
+                    "text": "ずさむ　その"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000052",
+            "order": 51,
+            "japanese": "続けて",
+            "zh-CN": "继续唱下去吧",
+            "segments": [
+              {
+                "text": "続けて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000053",
+            "order": 52,
+            "japanese": "そう",
+            "zh-CN": "没错",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000054",
+            "order": 53,
+            "japanese": "Hand in hand　君が掴んだ",
+            "zh-CN": "Hand in hand 你所握住的",
+            "segments": [
+              {
+                "text": "Hand in hand　君が掴んだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "掴",
+                    "reading": "つか"
+                  },
+                  {
+                    "text": "んだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000055",
+            "order": 54,
+            "japanese": "その手は遠くまで",
+            "zh-CN": "那只手会伸向远方",
+            "segments": [
+              {
+                "text": "その手は遠くまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "くまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000056",
+            "order": 55,
+            "japanese": "Hand in hand　違う誰かの",
+            "zh-CN": "Hand in hand 替另一个谁",
+            "segments": [
+              {
+                "text": "Hand in hand　違う誰かの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "違",
+                    "reading": "ちが"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000057",
+            "order": 56,
+            "japanese": "涙拭う",
+            "zh-CN": "擦掉眼泪",
+            "segments": [
+              {
+                "text": "涙拭う",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "拭",
+                    "reading": "ぬぐ"
+                  },
+                  {
+                    "text": "う"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000058",
+            "order": 57,
+            "japanese": "だからね",
+            "zh-CN": "所以呀",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "だからね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だからね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000059",
+            "order": 58,
+            "japanese": "Hand in hand　君が叫んだ",
+            "zh-CN": "Hand in hand 你喊出来的",
+            "segments": [
+              {
+                "text": "Hand in hand　君が叫んだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "んだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000060",
+            "order": 59,
+            "japanese": "歌は誰かの手も",
+            "zh-CN": "那首歌 也会把谁的手",
+            "segments": [
+              {
+                "text": "歌は誰かの手も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かの"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000061",
+            "order": 60,
+            "japanese": "Hand in hand　包みこむから",
+            "zh-CN": "Hand in hand 轻轻包住",
+            "segments": [
+              {
+                "text": "Hand in hand　包みこむから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "包",
+                    "reading": "つつ"
+                  },
+                  {
+                    "text": "みこむから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000062",
+            "order": 61,
+            "japanese": "途切れないで",
+            "zh-CN": "所以 别让它断掉",
+            "segments": [
+              {
+                "text": "途切れないで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "途切",
+                    "reading": "とぎ"
+                  },
+                  {
+                    "text": "れないで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000063",
+            "order": 62,
+            "japanese": "だからね",
+            "zh-CN": "所以呀",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "だからね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だからね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000064",
+            "order": 63,
+            "japanese": "Hand in hand　強い気持ちは",
+            "zh-CN": "Hand in hand 强烈的心意",
+            "segments": [
+              {
+                "text": "Hand in hand　強い気持ちは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "強",
+                    "reading": "つよ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "気持",
+                    "reading": "きも"
+                  },
+                  {
+                    "text": "ちは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000065",
+            "order": 64,
+            "japanese": "誰かの肩を抱く",
+            "zh-CN": "会揽住谁的肩膀",
+            "segments": [
+              {
+                "text": "誰かの肩を抱く",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かの"
+                  },
+                  {
+                    "text": "肩",
+                    "reading": "かた"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "抱",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "く"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000066",
+            "order": 65,
+            "japanese": "Hand in hand　覚えていてね",
+            "zh-CN": "Hand in hand 要记得哦",
+            "segments": [
+              {
+                "text": "Hand in hand　覚えていてね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "覚",
+                    "reading": "おぼ"
+                  },
+                  {
+                    "text": "えていてね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000067",
+            "order": 66,
+            "japanese": "ずっと　ずっと",
+            "zh-CN": "一直 一直",
+            "segments": [
+              {
+                "text": "ずっと　ずっと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ずっと　ずっと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000068",
+            "order": 67,
+            "japanese": "ミライまで",
+            "zh-CN": "直到未来",
+            "segments": [
+              {
+                "text": "ミライまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ミライまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "目を閉じて　視えるその",
+            "zh-CN": "闭上眼 就能看见",
+            "segments": [
+              {
+                "text": "目を閉じて　視えるその",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "閉",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "じて　"
+                  },
+                  {
+                    "text": "視",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "えるその"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "指先へ　めがけた",
+            "zh-CN": "朝着那指尖",
+            "segments": [
+              {
+                "text": "指先へ　めがけた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "指先",
+                    "reading": "ゆびさき"
+                  },
+                  {
+                    "text": "へ　めがけた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "口ずさむ　その歌を",
+            "zh-CN": "轻轻哼起的那首歌",
+            "segments": [
+              {
+                "text": "口ずさむ　その歌を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "口",
+                    "reading": "くち"
+                  },
+                  {
+                    "text": "ずさむ　その"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "続けて",
+            "zh-CN": "继续唱下去吧",
+            "segments": [
+              {
+                "text": "続けて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "そう",
+            "zh-CN": "没错",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "Hand in hand　君のその手は",
+            "zh-CN": "Hand in hand 你的那只手",
+            "segments": [
+              {
+                "text": "Hand in hand　君のその手は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "のその"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "知らない誰かの手も",
+            "zh-CN": "连不认识的谁的手",
+            "segments": [
+              {
+                "text": "知らない誰かの手も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "らない"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かの"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "Hand in hand　握ってるんだ",
+            "zh-CN": "Hand in hand 也正握着哦",
+            "segments": [
+              {
+                "text": "Hand in hand　握ってるんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "握",
+                    "reading": "にぎ"
+                  },
+                  {
+                    "text": "ってるんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "ずっと　ずっと",
+            "zh-CN": "一直 一直",
+            "segments": [
+              {
+                "text": "ずっと　ずっと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ずっと　ずっと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "ミライまで",
+            "zh-CN": "直到未来",
+            "segments": [
+              {
+                "text": "ミライまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ミライまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "まだ　泣かないで",
+            "zh-CN": "先别哭啊",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "まだ　泣かないで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "まだ　"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "かないで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "気付かないだけだよ",
+            "zh-CN": "只是你还没发现",
+            "segments": [
+              {
+                "text": "気付かないだけだよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "気付",
+                    "reading": "きづ"
+                  },
+                  {
+                    "text": "かないだけだよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "言葉や想い",
+            "zh-CN": "话语和心意",
+            "segments": [
+              {
+                "text": "言葉や想い",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "や"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "見えづらいからね",
+            "zh-CN": "总是不容易看见嘛",
+            "segments": [
+              {
+                "text": "見えづらいからね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "えづらいからね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "好きな人　好きなこと",
+            "zh-CN": "朝着喜欢的人 喜欢的事",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "好きな人　好きなこと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きな"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きなこと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "好きな場所　めがけた",
+            "zh-CN": "喜欢的地方 奔去的",
+            "segments": [
+              {
+                "text": "好きな場所　めがけた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きな"
+                  },
+                  {
+                    "text": "場所",
+                    "reading": "ばしょ"
+                  },
+                  {
+                    "text": "　めがけた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "優しさが　変えるんだ",
+            "zh-CN": "那份温柔 会改变",
+            "segments": [
+              {
+                "text": "優しさが　変えるんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "優",
+                    "reading": "やさ"
+                  },
+                  {
+                    "text": "しさが　"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "えるんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "明日を",
+            "zh-CN": "明天",
+            "segments": [
+              {
+                "text": "明日を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "明日",
+                    "reading": "あした"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "そう",
+            "zh-CN": "没错",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "Hand in hand　君が叫んだ",
+            "zh-CN": "Hand in hand 你喊出来的",
+            "segments": [
+              {
+                "text": "Hand in hand　君が叫んだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "んだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "歌は誰かの手も",
+            "zh-CN": "那首歌 也会把谁的手",
+            "segments": [
+              {
+                "text": "歌は誰かの手も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かの"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "Hand in hand　包みこむから",
+            "zh-CN": "Hand in hand 轻轻包住",
+            "segments": [
+              {
+                "text": "Hand in hand　包みこむから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "包",
+                    "reading": "つつ"
+                  },
+                  {
+                    "text": "みこむから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "途切れないで",
+            "zh-CN": "所以 别让它断掉",
+            "segments": [
+              {
+                "text": "途切れないで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "途切",
+                    "reading": "とぎ"
+                  },
+                  {
+                    "text": "れないで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "だからね",
+            "zh-CN": "所以呀",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "だからね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だからね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "Hand in hand　強い気持ちは",
+            "zh-CN": "Hand in hand 强烈的心意",
+            "segments": [
+              {
+                "text": "Hand in hand　強い気持ちは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "強",
+                    "reading": "つよ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "気持",
+                    "reading": "きも"
+                  },
+                  {
+                    "text": "ちは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "誰かの肩を抱く",
+            "zh-CN": "会揽住谁的肩膀",
+            "segments": [
+              {
+                "text": "誰かの肩を抱く",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かの"
+                  },
+                  {
+                    "text": "肩",
+                    "reading": "かた"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "抱",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "く"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "Hand in hand　覚えていてね",
+            "zh-CN": "Hand in hand 要记得哦",
+            "segments": [
+              {
+                "text": "Hand in hand　覚えていてね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Hand in hand　"
+                  },
+                  {
+                    "text": "覚",
+                    "reading": "おぼ"
+                  },
+                  {
+                    "text": "えていてね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
+            "order": 27,
+            "japanese": "ずっと　ずっと",
+            "zh-CN": "一直 一直",
+            "segments": [
+              {
+                "text": "ずっと　ずっと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ずっと　ずっと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000029",
+            "order": 28,
+            "japanese": "ミライまで",
+            "zh-CN": "直到未来",
             "segments": [
               {
                 "text": "ミライまで",
@@ -781,12 +2583,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Hand in Hand",
+          "revisionId": 1499372,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Hand_in_Hand?oldid=1499372",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Hand in Hand",
+          "revisionId": 1499372,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Hand_in_Hand?oldid=1499372",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Hand in Hand",
           "revisionId": 287533,
@@ -795,7 +2615,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Hand in Hand",
           "revisionId": 287533,
@@ -814,12 +2634,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Hand in Hand",
-          "revisionId": 287533,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Hand_in_Hand?oldid=287533",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1499372,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Hand_in_Hand?oldid=1499372",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

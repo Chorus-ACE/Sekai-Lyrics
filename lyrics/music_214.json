@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 214,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:07Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T13:25:53Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "アルミホイルの　パレットの中",
-            "zh-CN": "在锡纸铝箔制成的 调色盘之中",
+            "zh-CN": "铝箔做的 调色盘里",
             "segments": [
               {
                 "text": "アルミホイルの　パレットの中",
@@ -45,7 +46,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "僕は踊るよ　君と踊るよ",
-            "zh-CN": "我翩跹起舞哦 与你一同起舞",
+            "zh-CN": "我在跳舞 和你一起跳舞",
             "segments": [
               {
                 "text": "僕は踊るよ　君と踊るよ",
@@ -88,7 +89,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "夜の音、音　雨の音だよ",
-            "zh-CN": "黑夜的声音、声响 那是雨滴的声音啊",
+            "zh-CN": "夜的声音、声音 是雨的声音哦",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -139,7 +140,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "降り注ぐのは何色の音",
-            "zh-CN": "倾泻洒落而下的是什么颜色的声音呢",
+            "zh-CN": "洒落下来的 是什么颜色的声音",
             "segments": [
               {
                 "text": "降り注ぐのは何色の音",
@@ -179,7 +180,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "想像中の相対性に",
-            "zh-CN": "沉浸在想象之中的相对性里",
+            "zh-CN": "在想象中的相对性里",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -209,7 +210,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "方向性のあくる日々を",
-            "zh-CN": "度过拥有方向性的一个个日常",
+            "zh-CN": "有方向性的 往后的日子",
             "segments": [
               {
                 "text": "方向性のあくる日々を",
@@ -238,7 +239,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "高校生は毛に色塗って",
-            "zh-CN": "高中生给头发染上鲜艳色彩",
+            "zh-CN": "高中生给头发涂上颜色",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -275,7 +276,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "小学生は顔に泥塗って",
-            "zh-CN": "小学生把泥巴抹在稚嫩脸颊",
+            "zh-CN": "小学生往脸上抹泥巴",
             "segments": [
               {
                 "text": "小学生は顔に泥塗って",
@@ -329,7 +330,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "何色かも解らずに居るんだ",
-            "zh-CN": "连究竟是什么颜色都弄不明白",
+            "zh-CN": "谁都不知道自己是什么颜色",
             "segments": [
               {
                 "text": "何色かも解らずに居るんだ",
@@ -365,8 +366,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "中学生は腕に色塗って",
-            "zh-CN": "初中生在手臂上涂抹色彩",
-            "stanzaBreakBefore": true,
+            "zh-CN": "初中生给手臂涂上颜色",
             "segments": [
               {
                 "text": "中学生は腕に色塗って",
@@ -402,7 +402,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "大学生は肺に色塗って",
-            "zh-CN": "大学生把肺部染上颜色",
+            "zh-CN": "大学生给肺涂上颜色",
             "segments": [
               {
                 "text": "大学生は肺に色塗って",
@@ -437,15 +437,15 @@
           {
             "id": "full-000013",
             "order": 12,
-            "japanese": "だから　だから　だから　だから",
-            "zh-CN": "所以 所以 所以 所以",
+            "japanese": "だから　だから　だから　だから だから",
+            "zh-CN": "所以 所以 所以 所以 所以",
             "segments": [
               {
-                "text": "だから　だから　だから　だから",
+                "text": "だから　だから　だから　だから だから",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "だから　だから　だから　だから"
+                    "text": "だから　だから　だから　だから だから"
                   }
                 ]
               }
@@ -455,23 +455,20 @@
           {
             "id": "full-000014",
             "order": 13,
-            "japanese": "もうやがて皆気づくんだ！",
-            "zh-CN": "不久之后大家都会察觉到的！",
+            "japanese": "アルミホイルの　パレットの外",
+            "zh-CN": "铝箔做的 调色盘外",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "もうやがて皆気づくんだ！",
+                "text": "アルミホイルの　パレットの外",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "もうやがて"
+                    "text": "アルミホイルの　パレットの"
                   },
                   {
-                    "text": "皆気",
-                    "reading": "みなき"
-                  },
-                  {
-                    "text": "づくんだ！"
+                    "text": "外",
+                    "reading": "そと"
                   }
                 ]
               }
@@ -481,29 +478,23 @@
           {
             "id": "full-000015",
             "order": 14,
-            "japanese": "そして誰もがここに集うんだ！",
-            "zh-CN": "然后所有人都会在此相聚！",
+            "japanese": "塗りつけられたのはどんな色",
+            "zh-CN": "被涂上去的是什么颜色",
             "segments": [
               {
-                "text": "そして誰もがここに集うんだ！",
+                "text": "塗りつけられたのはどんな色",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "そして"
+                    "text": "塗",
+                    "reading": "ぬ"
                   },
                   {
-                    "text": "誰",
-                    "reading": "だれ"
+                    "text": "りつけられたのはどんな"
                   },
                   {
-                    "text": "もがここに"
-                  },
-                  {
-                    "text": "集",
-                    "reading": "つど"
-                  },
-                  {
-                    "text": "うんだ！"
+                    "text": "色",
+                    "reading": "いろ"
                   }
                 ]
               }
@@ -513,15 +504,37 @@
           {
             "id": "full-000016",
             "order": 15,
-            "japanese": "なんで　なんで　なんで　なんで",
-            "zh-CN": "为什么 为什么 为什么 为什么",
+            "japanese": "降り注ぐのは悲しみの音",
+            "zh-CN": "洒落下来的 是悲伤的声音",
             "segments": [
               {
-                "text": "なんで　なんで　なんで　なんで",
+                "text": "降り注ぐのは悲しみの音",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "なんで　なんで　なんで　なんで"
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "注",
+                    "reading": "そそ"
+                  },
+                  {
+                    "text": "ぐのは"
+                  },
+                  {
+                    "text": "悲",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "しみの"
+                  },
+                  {
+                    "text": "音",
+                    "reading": "おと"
                   }
                 ]
               }
@@ -531,22 +544,31 @@
           {
             "id": "full-000017",
             "order": 16,
-            "japanese": "だってなんでどうしても無いんだ",
-            "zh-CN": "毕竟无论怎样都是毫无办法的事啊",
+            "japanese": "創造中の怒りも",
+            "zh-CN": "连创造中的愤怒",
+            "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "だってなんでどうしても無いんだ",
+                "text": "創造中の怒りも",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "だってなんでどうしても"
+                    "text": "創造",
+                    "reading": "そうぞう"
                   },
                   {
-                    "text": "無",
-                    "reading": "な"
+                    "text": "中",
+                    "reading": "ちゅう"
                   },
                   {
-                    "text": "いんだ"
+                    "text": "の"
+                  },
+                  {
+                    "text": "怒",
+                    "reading": "いか"
+                  },
+                  {
+                    "text": "りも"
                   }
                 ]
               }
@@ -556,9 +578,160 @@
           {
             "id": "full-000018",
             "order": 17,
-            "japanese": "毒毒々しい色に混じって",
-            "zh-CN": "混杂在剧毒斑斓的色彩之中",
+            "japanese": "構想中の悲しみまで",
+            "zh-CN": "连构想中的悲伤也算上",
+            "segments": [
+              {
+                "text": "構想中の悲しみまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "構想",
+                    "reading": "こうそう"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "ちゅう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "悲",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "しみまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "そんな僕もどこか色づいて",
+            "zh-CN": "这样的我 也不知在哪里染上了颜色",
             "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そんな僕もどこか色づいて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そんな"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "もどこか"
+                  },
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "づいて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "だって君もどこか色づいて",
+            "zh-CN": "毕竟你 也不知在哪里染上了颜色",
+            "segments": [
+              {
+                "text": "だって君もどこか色づいて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だって"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "もどこか"
+                  },
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "づいて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "そして　そして　そして　そして",
+            "zh-CN": "然后 然后 然后 然后",
+            "segments": [
+              {
+                "text": "そして　そして　そして　そして",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そして　そして　そして　そして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "元の色も忘れてしまうんだ",
+            "zh-CN": "连原本的颜色都忘了",
+            "segments": [
+              {
+                "text": "元の色も忘れてしまうんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "元",
+                    "reading": "もと"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れてしまうんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "毒毒々しい色に混じって",
+            "zh-CN": "混进毒毒艳艳的颜色里",
             "segments": [
               {
                 "text": "毒毒々しい色に混じって",
@@ -591,10 +764,275 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "ゴキゲンなワルツでも踊ろうよ",
+            "zh-CN": "来跳一支快活的圆舞曲吧",
+            "segments": [
+              {
+                "text": "ゴキゲンなワルツでも踊ろうよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ゴキゲンなワルツでも"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "ろうよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "だから　だから　だから　今は",
+            "zh-CN": "所以 所以 所以 现在",
+            "segments": [
+              {
+                "text": "だから　だから　だから　今は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だから　だから　だから　"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "色があるように　君がいるように",
+            "zh-CN": "就像颜色在这里 就像你在这里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "色があるように　君がいるように",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "があるように　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "がいるように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "僕はどうする？　僕は",
+            "zh-CN": "我该怎么办？ 我",
+            "segments": [
+              {
+                "text": "僕はどうする？　僕は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "はどうする？　"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "こう。",
+            "zh-CN": "就这样。",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "こう。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "こう。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "もうやがて皆気づくんだ！",
+            "zh-CN": "大家很快就会发现的！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "もうやがて皆気づくんだ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もうやがて"
+                  },
+                  {
+                    "text": "皆気",
+                    "reading": "みなき"
+                  },
+                  {
+                    "text": "づくんだ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "そして誰もがここに集うんだ！",
+            "zh-CN": "然后谁都会聚到这里来！",
+            "segments": [
+              {
+                "text": "そして誰もがここに集うんだ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そして"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "もがここに"
+                  },
+                  {
+                    "text": "集",
+                    "reading": "つど"
+                  },
+                  {
+                    "text": "うんだ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "なんで　なんで　なんで　なんで",
+            "zh-CN": "为什么 为什么 为什么 为什么",
+            "segments": [
+              {
+                "text": "なんで　なんで　なんで　なんで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なんで　なんで　なんで　なんで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "だってなんでどうしても無いんだ",
+            "zh-CN": "因为为什么 就是怎么也没有嘛",
+            "segments": [
+              {
+                "text": "だってなんでどうしても無いんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だってなんでどうしても"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "毒毒々しい色に混じって",
+            "zh-CN": "混进毒毒艳艳的颜色里",
+            "segments": [
+              {
+                "text": "毒毒々しい色に混じって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "毒毒々",
+                    "reading": "どくどくどく"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "混",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "じって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
             "japanese": "口説きながらワルツを踊ろうよ",
-            "zh-CN": "一边倾诉爱意一边跳起华尔兹吧",
+            "zh-CN": "说着甜言蜜语 跳圆舞曲吧",
             "segments": [
               {
                 "text": "口説きながらワルツを踊ろうよ",
@@ -620,8 +1058,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000035",
+            "order": 34,
             "japanese": "だから　だから　だから",
             "zh-CN": "所以 所以 所以",
             "segments": [
@@ -638,10 +1076,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "full-000036",
+            "order": 35,
             "japanese": "だから　だから　だから　今は",
-            "zh-CN": "所以 所以 所以 唯独此刻",
+            "zh-CN": "所以 所以 所以 现在",
             "segments": [
               {
                 "text": "だから　だから　だから　今は",
@@ -663,10 +1101,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
-            "order": 21,
+            "id": "full-000037",
+            "order": 36,
             "japanese": "そして散り散りになった自分は",
-            "zh-CN": "随后四分五裂的自己",
+            "zh-CN": "于是四散零落的自己",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -703,10 +1141,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "full-000038",
+            "order": 37,
             "japanese": "もうもとになんて戻らないんだ",
-            "zh-CN": "再也无法恢复如初了啊",
+            "zh-CN": "已经再也回不到原样了",
             "segments": [
               {
                 "text": "もうもとになんて戻らないんだ",
@@ -728,8 +1166,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
-            "order": 23,
+            "id": "full-000039",
+            "order": 38,
             "japanese": "なんで　なんで　なんで　なんで",
             "zh-CN": "为什么 为什么 为什么 为什么",
             "segments": [
@@ -746,10 +1184,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
+            "id": "full-000040",
+            "order": 39,
             "japanese": "だってなんでどうしようも無いんだ",
-            "zh-CN": "毕竟无论怎样都是无可奈何的事啊",
+            "zh-CN": "因为为什么 就是怎么也没办法嘛",
             "segments": [
               {
                 "text": "だってなんでどうしようも無いんだ",
@@ -771,11 +1209,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
-            "order": 25,
+            "id": "full-000041",
+            "order": 40,
             "japanese": "華々しく散った　この僕と",
-            "zh-CN": "与绚烂凋零散落的 这个我",
-            "stanzaBreakBefore": true,
+            "zh-CN": "和绚烂飘散的我",
             "segments": [
               {
                 "text": "華々しく散った　この僕と",
@@ -790,7 +1227,7 @@
                   },
                   {
                     "text": "散",
-                    "reading": "しくち"
+                    "reading": "ち"
                   },
                   {
                     "text": "った　この"
@@ -808,10 +1245,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
-            "order": 26,
+            "id": "full-000042",
+            "order": 41,
             "japanese": "毒々しく散った　あの子とも",
-            "zh-CN": "还有带着剧毒凋零的 那个孩子一起",
+            "zh-CN": "和那个散得毒毒艳艳的人也",
             "segments": [
               {
                 "text": "毒々しく散った　あの子とも",
@@ -844,7 +1281,882 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "だから　だから　だから　だから",
+            "zh-CN": "所以 所以 所以 所以",
+            "segments": [
+              {
+                "text": "だから　だから　だから　だから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だから　だから　だから　だから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "だから　だから　だから　今は",
+            "zh-CN": "所以 所以 所以 现在",
+            "segments": [
+              {
+                "text": "だから　だから　だから　今は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だから　だから　だから　"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "アルミホイルの　パレットの中",
+            "zh-CN": "铝箔做的 调色盘里",
+            "segments": [
+              {
+                "text": "アルミホイルの　パレットの中",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "アルミホイルの　パレットの"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "僕は踊るよ　君と踊るよ",
+            "zh-CN": "我在跳舞 和你一起跳舞",
+            "segments": [
+              {
+                "text": "僕は踊るよ　君と踊るよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "るよ　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "るよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "夜の音、音　雨の音だよ",
+            "zh-CN": "夜的声音、声音 是雨的声音哦",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "夜の音、音　雨の音だよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "音",
+                    "reading": "おと"
+                  },
+                  {
+                    "text": "、"
+                  },
+                  {
+                    "text": "音",
+                    "reading": "おと"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "雨",
+                    "reading": "あめ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "音",
+                    "reading": "おと"
+                  },
+                  {
+                    "text": "だよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "降り注ぐのは何色の音",
+            "zh-CN": "洒落下来的 是什么颜色的声音",
+            "segments": [
+              {
+                "text": "降り注ぐのは何色の音",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "注",
+                    "reading": "そそ"
+                  },
+                  {
+                    "text": "ぐのは"
+                  },
+                  {
+                    "text": "何色",
+                    "reading": "なにいろ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "音",
+                    "reading": "おと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "想像中の相対性に",
+            "zh-CN": "在想象中的相对性里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "想像中の相対性に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "想像中",
+                    "reading": "そうぞうちゅう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "相対性",
+                    "reading": "そうたいせい"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "方向性のあくる日々を",
+            "zh-CN": "有方向性的 往后的日子",
+            "segments": [
+              {
+                "text": "方向性のあくる日々を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "方向性",
+                    "reading": "ほうこうせい"
+                  },
+                  {
+                    "text": "のあくる"
+                  },
+                  {
+                    "text": "日々",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "高校生は毛に色塗って",
+            "zh-CN": "高中生给头发涂上颜色",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "高校生は毛に色塗って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "高校生",
+                    "reading": "こうこうせい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "毛",
+                    "reading": "け"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "色塗",
+                    "reading": "いろぬ"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "小学生は顔に泥塗って",
+            "zh-CN": "小学生往脸上抹泥巴",
+            "segments": [
+              {
+                "text": "小学生は顔に泥塗って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "小学生",
+                    "reading": "しょうがくせい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "顔",
+                    "reading": "かお"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "泥塗",
+                    "reading": "どろぬ"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "そして　そして　そして　そして",
+            "zh-CN": "然后 然后 然后 然后",
+            "segments": [
+              {
+                "text": "そして　そして　そして　そして",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そして　そして　そして　そして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "何色かも解らずに居るんだ",
+            "zh-CN": "谁都不知道自己是什么颜色",
+            "segments": [
+              {
+                "text": "何色かも解らずに居るんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何色",
+                    "reading": "なにいろ"
+                  },
+                  {
+                    "text": "かも"
+                  },
+                  {
+                    "text": "解",
+                    "reading": "わか"
+                  },
+                  {
+                    "text": "らずに"
+                  },
+                  {
+                    "text": "居",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "るんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "中学生は腕に色塗って",
+            "zh-CN": "初中生给手臂涂上颜色",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "中学生は腕に色塗って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "中学生",
+                    "reading": "ちゅうがくせい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "腕",
+                    "reading": "うで"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "色塗",
+                    "reading": "いろぬ"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "大学生は肺に色塗って",
+            "zh-CN": "大学生给肺涂上颜色",
+            "segments": [
+              {
+                "text": "大学生は肺に色塗って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大学生",
+                    "reading": "だいがくせい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "肺",
+                    "reading": "はい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "色塗",
+                    "reading": "いろぬ"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "だから　だから　だから　だから",
+            "zh-CN": "所以 所以 所以 所以",
+            "segments": [
+              {
+                "text": "だから　だから　だから　だから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だから　だから　だから　だから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "もうやがて皆気づくんだ！",
+            "zh-CN": "大家很快就会发现的！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "もうやがて皆気づくんだ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もうやがて"
+                  },
+                  {
+                    "text": "皆気",
+                    "reading": "みなき"
+                  },
+                  {
+                    "text": "づくんだ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "そして誰もがここに集うんだ！",
+            "zh-CN": "然后谁都会聚到这里来！",
+            "segments": [
+              {
+                "text": "そして誰もがここに集うんだ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そして"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "もがここに"
+                  },
+                  {
+                    "text": "集",
+                    "reading": "つど"
+                  },
+                  {
+                    "text": "うんだ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "なんで　なんで　なんで　なんで",
+            "zh-CN": "为什么 为什么 为什么 为什么",
+            "segments": [
+              {
+                "text": "なんで　なんで　なんで　なんで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なんで　なんで　なんで　なんで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "だってなんでどうしても無いんだ",
+            "zh-CN": "因为为什么 就是怎么也没有嘛",
+            "segments": [
+              {
+                "text": "だってなんでどうしても無いんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だってなんでどうしても"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "毒毒々しい色に混じって",
+            "zh-CN": "混进毒毒艳艳的颜色里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "毒毒々しい色に混じって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "毒毒々",
+                    "reading": "どくどくどく"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "混",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "じって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "口説きながらワルツを踊ろうよ",
+            "zh-CN": "说着甜言蜜语 跳圆舞曲吧",
+            "segments": [
+              {
+                "text": "口説きながらワルツを踊ろうよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "口説",
+                    "reading": "くど"
+                  },
+                  {
+                    "text": "きながらワルツを"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "ろうよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "だから　だから　だから",
+            "zh-CN": "所以 所以 所以",
+            "segments": [
+              {
+                "text": "だから　だから　だから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だから　だから　だから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "だから　だから　だから　今は",
+            "zh-CN": "所以 所以 所以 现在",
+            "segments": [
+              {
+                "text": "だから　だから　だから　今は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だから　だから　だから　"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "そして散り散りになった自分は",
+            "zh-CN": "于是四散零落的自己",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そして散り散りになった自分は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そして"
+                  },
+                  {
+                    "text": "散",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "散",
+                    "reading": "じ"
+                  },
+                  {
+                    "text": "りになった"
+                  },
+                  {
+                    "text": "自分",
+                    "reading": "じぶん"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "もうもとになんて戻らないんだ",
+            "zh-CN": "已经再也回不到原样了",
+            "segments": [
+              {
+                "text": "もうもとになんて戻らないんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もうもとになんて"
+                  },
+                  {
+                    "text": "戻",
+                    "reading": "もど"
+                  },
+                  {
+                    "text": "らないんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "なんで　なんで　なんで　なんで",
+            "zh-CN": "为什么 为什么 为什么 为什么",
+            "segments": [
+              {
+                "text": "なんで　なんで　なんで　なんで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なんで　なんで　なんで　なんで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "だってなんでどうしようも無いんだ",
+            "zh-CN": "因为为什么 就是怎么也没办法嘛",
+            "segments": [
+              {
+                "text": "だってなんでどうしようも無いんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だってなんでどうしようも"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "華々しく散った　この僕と",
+            "zh-CN": "和绚烂飘散的我",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "華々しく散った　この僕と",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "華々",
+                    "reading": "はなばな"
+                  },
+                  {
+                    "text": "しく"
+                  },
+                  {
+                    "text": "散",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "った　この"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "と"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "毒々しく散った　あの子とも",
+            "zh-CN": "和那个散得毒毒艳艳的人也",
+            "segments": [
+              {
+                "text": "毒々しく散った　あの子とも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "毒々",
+                    "reading": "どくどく"
+                  },
+                  {
+                    "text": "しく"
+                  },
+                  {
+                    "text": "散",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "った　あの"
+                  },
+                  {
+                    "text": "子",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "とも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
             "order": 27,
             "japanese": "だから　だから　だから　だから",
             "zh-CN": "所以 所以 所以 所以",
@@ -862,10 +2174,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
+            "id": "game-000029",
             "order": 28,
             "japanese": "だから　だから　だから　今は",
-            "zh-CN": "所以 所以 所以 唯独此刻",
+            "zh-CN": "所以 所以 所以 现在",
             "segments": [
               {
                 "text": "だから　だから　だから　今は",
@@ -893,12 +2205,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "パレットには君がいっぱい (Palette ni wa Kimi ga Ippai)",
+          "revisionId": 1460014,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%91%E3%83%AC%E3%83%83%E3%83%88%E3%81%AB%E3%81%AF%E5%90%9B%E3%81%8C%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84_%28Palette_ni_wa_Kimi_ga_Ippai%29?oldid=1460014",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "パレットには君がいっぱい (Palette ni wa Kimi ga Ippai)",
+          "revisionId": 1460014,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%91%E3%83%AC%E3%83%83%E3%83%88%E3%81%AB%E3%81%AF%E5%90%9B%E3%81%8C%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84_%28Palette_ni_wa_Kimi_ga_Ippai%29?oldid=1460014",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Palette ni wa Kimi ga Ippai",
           "revisionId": 334313,
@@ -907,7 +2237,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Palette ni wa Kimi ga Ippai",
           "revisionId": 334313,
@@ -926,12 +2256,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Palette ni wa Kimi ga Ippai",
-          "revisionId": 334313,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Palette_ni_wa_Kimi_ga_Ippai?oldid=334313",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "パレットには君がいっぱい (Palette ni wa Kimi ga Ippai)",
+          "revisionId": 1460014,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%91%E3%83%AC%E3%83%83%E3%83%88%E3%81%AB%E3%81%AF%E5%90%9B%E3%81%8C%E3%81%84%E3%81%A3%E3%81%B1%E3%81%84_%28Palette_ni_wa_Kimi_ga_Ippai%29?oldid=1460014",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

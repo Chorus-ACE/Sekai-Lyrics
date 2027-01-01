@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 118,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:00:50Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:19:39Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "シェルターのおと　ひとりめがさめた",
-            "zh-CN": "避难所的声音 独自一人睁开了双眼",
+            "zh-CN": "避难所的声响 我独自醒来",
             "segments": [
               {
                 "text": "シェルターのおと　ひとりめがさめた",
@@ -41,7 +42,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "ピピピピ　とくにいじょうないようだ",
-            "zh-CN": "哔哔哔哔 似乎并无异常",
+            "zh-CN": "哔哔哔哔 好像没有异常",
             "segments": [
               {
                 "text": "ピピピピ　とくにいじょうないようだ",
@@ -59,7 +60,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "ポストのなかは　きっとカラッポだ",
-            "zh-CN": "邮箱里面 一定空空如也",
+            "zh-CN": "信箱里面一定空空的",
             "segments": [
               {
                 "text": "ポストのなかは　きっとカラッポだ",
@@ -77,7 +78,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "うえきばちのめ　きょうもでてこないや",
-            "zh-CN": "花盆里的幼芽 今天也依然没有长出来呀",
+            "zh-CN": "花盆的嫩芽 今天也没出来呀",
             "segments": [
               {
                 "text": "うえきばちのめ　きょうもでてこないや",
@@ -95,7 +96,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "やさしい　あおぞら　おっこちて",
-            "zh-CN": "温柔的 碧蓝天空 坠落而下",
+            "zh-CN": "温柔的 蓝天 掉下来",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -114,7 +115,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "しずか　しずかな　ほしになる",
-            "zh-CN": "变成了 寂静 寂静的星球",
+            "zh-CN": "变成了静悄悄 静悄悄的星球",
             "segments": [
               {
                 "text": "しずか　しずかな　ほしになる",
@@ -132,7 +133,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "つなぐつながる　ユメとメトロジカ",
-            "zh-CN": "相连紧密相接 梦境与地下都市",
+            "zh-CN": "连着 连起 梦与METROLOGICA",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -150,8 +151,44 @@
           {
             "id": "full-000008",
             "order": 7,
+            "japanese": "まわるまわるよ　ミチのエントロピカ",
+            "zh-CN": "转啊 转啊 未知的ENTROPICA",
+            "segments": [
+              {
+                "text": "まわるまわるよ　ミチのエントロピカ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "まわるまわるよ　ミチのエントロピカ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "イエスか　ノーか　フシギのコトバニカ",
+            "zh-CN": "YES 还是 NO 神奇的KOTOBANICA",
+            "segments": [
+              {
+                "text": "イエスか　ノーか　フシギのコトバニカ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "イエスか　ノーか　フシギのコトバニカ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
             "japanese": "マエか　ウシロか　すすめテクノポリカ",
-            "zh-CN": "前方 还是后方 前进吧科技之都",
+            "zh-CN": "前面 还是 后面 前进吧TECHNOPOLICA",
             "segments": [
               {
                 "text": "マエか　ウシロか　すすめテクノポリカ",
@@ -166,10 +203,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000011",
+            "order": 10,
             "japanese": "\"まるばつ　さかだち　おつきさま\"",
-            "zh-CN": "“对对错错 倒立而视 月亮大人”",
+            "zh-CN": "\"圈圈叉叉 倒立 月亮婆婆\"",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -185,10 +222,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000012",
+            "order": 11,
             "japanese": "キミをキミを 探しにいきたいの",
-            "zh-CN": "好想启程 去寻找你 寻找你啊",
+            "zh-CN": "想去寻找你 寻找你",
             "segments": [
               {
                 "text": "キミをキミを 探しにいきたいの",
@@ -210,10 +247,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000013",
+            "order": 12,
             "japanese": "たのしいはなし　もっとしたいの　したいの",
-            "zh-CN": "还有好多快乐的事情 想和你说 想和你说",
+            "zh-CN": "好想好想 再多说些开心的事",
             "segments": [
               {
                 "text": "たのしいはなし　もっとしたいの　したいの",
@@ -228,10 +265,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000014",
+            "order": 13,
             "japanese": "ヒトリボッチのベッドに　オハヨーハヨー",
-            "zh-CN": "对着孤单单的床铺 早上好好好",
+            "zh-CN": "向孤零零的床 早安早安",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -247,10 +284,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000015",
+            "order": 14,
             "japanese": "シーラカンスのしっぽに オハヨーハヨー",
-            "zh-CN": "对着腔棘鱼的尾巴 早上好好好",
+            "zh-CN": "向腔棘鱼的尾巴 早安早安",
             "segments": [
               {
                 "text": "シーラカンスのしっぽに オハヨーハヨー",
@@ -265,10 +302,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "スフィンクスのなぞなぞに オハヨーハヨー",
-            "zh-CN": "对着斯芬克斯的谜语 早上好好好",
+            "zh-CN": "向斯芬克斯的谜语 早安早安",
             "segments": [
               {
                 "text": "スフィンクスのなぞなぞに オハヨーハヨー",
@@ -283,10 +320,743 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "メモリのなかのキミに　オハヨーハヨー",
+            "zh-CN": "向记忆里的你 早安早安",
+            "segments": [
+              {
+                "text": "メモリのなかのキミに　オハヨーハヨー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "メモリのなかのキミに　オハヨーハヨー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "たいせつなもの    たくさんあるけれど",
+            "zh-CN": "重要的东西 虽然有很多",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "たいせつなもの    たくさんあるけれど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "たいせつなもの    たくさんあるけれど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "いまはこれだけ　もっていればいい",
+            "zh-CN": "现在只要带着这个就好",
+            "segments": [
+              {
+                "text": "いまはこれだけ　もっていればいい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いまはこれだけ　もっていればいい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "キミが最後に     教えてくれたもの",
+            "zh-CN": "那是你最后 教会我的东西",
+            "segments": [
+              {
+                "text": "キミが最後に     教えてくれたもの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キミが"
+                  },
+                  {
+                    "text": "最後",
+                    "reading": "さいご"
+                  },
+                  {
+                    "text": "に     "
+                  },
+                  {
+                    "text": "教",
+                    "reading": "おし"
+                  },
+                  {
+                    "text": "えてくれたもの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "うえきばちのめ　きょうもでてこないや",
+            "zh-CN": "花盆的嫩芽 今天也没出来呀",
+            "segments": [
+              {
+                "text": "うえきばちのめ　きょうもでてこないや",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "うえきばちのめ　きょうもでてこないや"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "\"ガレキの あめだま 降ってきた\"",
+            "zh-CN": "\"瓦砾的糖球 落下来了\"",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "\"ガレキの あめだま 降ってきた\"",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "\"ガレキの あめだま "
+                  },
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "ってきた\""
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "プラスチックでできた     傘 さそうよ",
+            "zh-CN": "撑起塑料做的伞吧",
+            "segments": [
+              {
+                "text": "プラスチックでできた     傘 さそうよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "プラスチックでできた     "
+                  },
+                  {
+                    "text": "傘",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": " さそうよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "ココロ　サビついて　しまわぬように",
+            "zh-CN": "别让这颗心 生了锈",
+            "segments": [
+              {
+                "text": "ココロ　サビついて　しまわぬように",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ココロ　サビついて　しまわぬように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "ひなたぼっこの天使に オハヨーハヨー",
+            "zh-CN": "向晒太阳的天使 早安早安",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ひなたぼっこの天使に オハヨーハヨー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ひなたぼっこの"
+                  },
+                  {
+                    "text": "天使",
+                    "reading": "てんし"
+                  },
+                  {
+                    "text": "に オハヨーハヨー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "ミズタマダンスの空に オハヨーハヨー",
+            "zh-CN": "向水珠起舞的天空 早安早安",
+            "segments": [
+              {
+                "text": "ミズタマダンスの空に オハヨーハヨー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ミズタマダンスの"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に オハヨーハヨー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "マーマレードの大地に オハヨーハヨー",
+            "zh-CN": "向橘子酱的大地 早安早安",
+            "segments": [
+              {
+                "text": "マーマレードの大地に オハヨーハヨー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "マーマレードの"
+                  },
+                  {
+                    "text": "大地",
+                    "reading": "だいち"
+                  },
+                  {
+                    "text": "に オハヨーハヨー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "メモリのなかのキミは　オハヨーハヨー",
+            "zh-CN": "记忆里的你 早安早安",
+            "segments": [
+              {
+                "text": "メモリのなかのキミは　オハヨーハヨー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "メモリのなかのキミは　オハヨーハヨー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "しずかに　ねむる　きみをみた",
+            "zh-CN": "看见了静静 沉睡的你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "しずかに　ねむる　きみをみた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "しずかに　ねむる　きみをみた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "ポタリ　ポタリ　オトをたててシズク",
+            "zh-CN": "滴答 滴答 水珠作响",
+            "segments": [
+              {
+                "text": "ポタリ　ポタリ　オトをたててシズク",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ポタリ　ポタリ　オトをたててシズク"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "どうして 悲しいよ",
+            "zh-CN": "为什么 好悲伤啊",
+            "segments": [
+              {
+                "text": "どうして 悲しいよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どうして "
+                  },
+                  {
+                    "text": "悲",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "しいよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "こんなに　コンナニ　　　コ　ン ナ　　ニ　．．．．",
+            "zh-CN": "这么 这 么 这 么 地......",
+            "segments": [
+              {
+                "text": "こんなに　コンナニ　　　コ　ン ナ　　ニ　．．．．",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "こんなに　コンナニ　　　コ　ン ナ　　ニ　．．．．"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "チキュウぼっこのラブに　オハヨーハヨー",
+            "zh-CN": "向沐浴地球的爱 早安早安",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "チキュウぼっこのラブに　オハヨーハヨー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "チキュウぼっこのラブに　オハヨーハヨー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "あさとひるとよるに　オハヨーハヨー",
+            "zh-CN": "向清晨正午和夜晚 早安早安",
+            "segments": [
+              {
+                "text": "あさとひるとよるに　オハヨーハヨー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あさとひるとよるに　オハヨーハヨー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "ウチュウギンガのリズムに　オハヨーハヨー",
+            "zh-CN": "向宇宙银河的节奏 早安早安",
+            "segments": [
+              {
+                "text": "ウチュウギンガのリズムに　オハヨーハヨー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ウチュウギンガのリズムに　オハヨーハヨー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "アダムとイブのあいだに　オハヨーハヨー",
+            "zh-CN": "向亚当与夏娃之间 早安早安",
+            "segments": [
+              {
+                "text": "アダムとイブのあいだに　オハヨーハヨー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "アダムとイブのあいだに　オハヨーハヨー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "会いたかったの\"キミ\"に オハヨーハヨー",
+            "zh-CN": "向一直想见的\"你\" 早安早安",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "会いたかったの\"キミ\"に オハヨーハヨー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "いたかったの\"キミ\"に オハヨーハヨー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "うまれたばかりの\"キミ\"に　オハヨーハヨー…",
+            "zh-CN": "向刚刚诞生的\"你\" 早安早安......",
+            "segments": [
+              {
+                "text": "うまれたばかりの\"キミ\"に　オハヨーハヨー…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "うまれたばかりの\"キミ\"に　オハヨーハヨー…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "シェルターのおと　ひとりめがさめた",
+            "zh-CN": "避难所的声响 我独自醒来",
+            "segments": [
+              {
+                "text": "シェルターのおと　ひとりめがさめた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "シェルターのおと　ひとりめがさめた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "ピピピピ　とくにいじょうないようだ",
+            "zh-CN": "哔哔哔哔 好像没有异常",
+            "segments": [
+              {
+                "text": "ピピピピ　とくにいじょうないようだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ピピピピ　とくにいじょうないようだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "ポストのなかは　きっとカラッポだ",
+            "zh-CN": "信箱里面一定空空的",
+            "segments": [
+              {
+                "text": "ポストのなかは　きっとカラッポだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ポストのなかは　きっとカラッポだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "うえきばちのめ　きょうもでてこないや",
+            "zh-CN": "花盆的嫩芽 今天也没出来呀",
+            "segments": [
+              {
+                "text": "うえきばちのめ　きょうもでてこないや",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "うえきばちのめ　きょうもでてこないや"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "やさしい　あおぞら　おっこちて",
+            "zh-CN": "温柔的 蓝天 掉下来",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "やさしい　あおぞら　おっこちて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "やさしい　あおぞら　おっこちて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "しずか　しずかな　ほしになる",
+            "zh-CN": "变成了静悄悄 静悄悄的星球",
+            "segments": [
+              {
+                "text": "しずか　しずかな　ほしになる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "しずか　しずかな　ほしになる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "つなぐつながる　ユメとメトロジカ",
+            "zh-CN": "连着 连起 梦与METROLOGICA",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "つなぐつながる　ユメとメトロジカ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "つなぐつながる　ユメとメトロジカ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "マエか　ウシロか　すすめテクノポリカ",
+            "zh-CN": "前面 还是 后面 前进吧TECHNOPOLICA",
+            "segments": [
+              {
+                "text": "マエか　ウシロか　すすめテクノポリカ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "マエか　ウシロか　すすめテクノポリカ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "\"まるばつ　さかだち　おつきさま\"",
+            "zh-CN": "\"圈圈叉叉 倒立 月亮婆婆\"",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "\"まるばつ　さかだち　おつきさま\"",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "\"まるばつ　さかだち　おつきさま\""
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "キミをキミを 探しにいきたいの",
+            "zh-CN": "想去寻找你 寻找你",
+            "segments": [
+              {
+                "text": "キミをキミを 探しにいきたいの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キミをキミを "
+                  },
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "しにいきたいの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "たのしいはなし　もっとしたいの　したいの",
+            "zh-CN": "好想好想 再多说些开心的事",
+            "segments": [
+              {
+                "text": "たのしいはなし　もっとしたいの　したいの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "たのしいはなし　もっとしたいの　したいの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "ヒトリボッチのベッドに　オハヨーハヨー",
+            "zh-CN": "向孤零零的床 早安早安",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ヒトリボッチのベッドに　オハヨーハヨー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ヒトリボッチのベッドに　オハヨーハヨー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "シーラカンスのしっぽに オハヨーハヨー",
+            "zh-CN": "向腔棘鱼的尾巴 早安早安",
+            "segments": [
+              {
+                "text": "シーラカンスのしっぽに オハヨーハヨー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "シーラカンスのしっぽに オハヨーハヨー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "スフィンクスのなぞなぞに オハヨーハヨー",
+            "zh-CN": "向斯芬克斯的谜语 早安早安",
+            "segments": [
+              {
+                "text": "スフィンクスのなぞなぞに オハヨーハヨー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "スフィンクスのなぞなぞに オハヨーハヨー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
             "order": 14,
             "japanese": "メモリのなかのキミに　オハヨーハヨー",
-            "zh-CN": "对着记忆之中的你 早上好好好",
+            "zh-CN": "向记忆里的你 早安早安",
             "segments": [
               {
                 "text": "メモリのなかのキミに　オハヨーハヨー",
@@ -307,25 +1077,43 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "＊ハロー、プラネット。 (*Hello, Planet.)",
+          "revisionId": 1474027,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%EF%BC%8A%E3%83%8F%E3%83%AD%E3%83%BC%E3%80%81%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%88%E3%80%82_%28%2AHello%2C_Planet.%29?oldid=1474027",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "＊ハロー、プラネット。 (*Hello, Planet.)",
+          "revisionId": 1474027,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%EF%BC%8A%E3%83%8F%E3%83%AD%E3%83%BC%E3%80%81%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%88%E3%80%82_%28%2AHello%2C_Planet.%29?oldid=1474027",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "*Hello, Planet.",
           "revisionId": 288894,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/%2AHello,_Planet.?oldid=288894",
+          "revisionUrl": "https://www.sekaipedia.org/wiki/%2AHello%2C_Planet.?oldid=288894",
           "licenseName": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "*Hello, Planet.",
           "revisionId": 288894,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/%2AHello,_Planet.?oldid=288894",
+          "revisionUrl": "https://www.sekaipedia.org/wiki/%2AHello%2C_Planet.?oldid=288894",
           "licenseName": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
@@ -334,18 +1122,18 @@
           "provider": "sekaipedia",
           "title": "*Hello, Planet.",
           "revisionId": 288894,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/%2AHello,_Planet.?oldid=288894",
+          "revisionUrl": "https://www.sekaipedia.org/wiki/%2AHello%2C_Planet.?oldid=288894",
           "licenseName": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "*Hello, Planet.",
-          "revisionId": 288894,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/%2AHello,_Planet.?oldid=288894",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "＊ハロー、プラネット。 (*Hello, Planet.)",
+          "revisionId": 1474027,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%EF%BC%8A%E3%83%8F%E3%83%AD%E3%83%BC%E3%80%81%E3%83%97%E3%83%A9%E3%83%8D%E3%83%83%E3%83%88%E3%80%82_%28%2AHello%2C_Planet.%29?oldid=1474027",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 151,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:00:57Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:22:02Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "街灯見渡す　心は零れて",
-            "zh-CN": "放眼望向街灯　心绪渐渐溢出",
+            "zh-CN": "环望满街灯火 心满溢而出",
             "segments": [
               {
                 "text": "街灯見渡す　心は零れて",
@@ -59,7 +60,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "誰一人立ち止まらない螺旋jam",
-            "zh-CN": "谁也不曾停下脚步的螺旋阻塞",
+            "zh-CN": "无人驻足的螺旋人潮",
             "segments": [
               {
                 "text": "誰一人立ち止まらない螺旋jam",
@@ -95,8 +96,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "何千回もcast the dice　さあ、廻れspeedy cat",
-            "zh-CN": "掷下千万次骰子　来吧，奔跑吧敏捷的猫咪",
-            "stanzaBreakBefore": true,
+            "zh-CN": "几千次掷下骰子 来，转吧飞驰的猫",
             "segments": [
               {
                 "text": "何千回もcast the dice　さあ、廻れspeedy cat",
@@ -125,7 +125,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "風を読むように旋律奏で",
-            "zh-CN": "宛如解读风向般奏响旋律",
+            "zh-CN": "如读懂风向般奏响旋律",
             "segments": [
               {
                 "text": "風を読むように旋律奏で",
@@ -160,8 +160,713 @@
           {
             "id": "full-000005",
             "order": 4,
+            "japanese": "Disaster!赤い扉　開いたその先へ",
+            "zh-CN": "大难临头！ 赤红之门 打开后的前方",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Disaster!赤い扉　開いたその先へ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Disaster!"
+                  },
+                  {
+                    "text": "赤",
+                    "reading": "あか"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "扉",
+                    "reading": "とびら"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "開",
+                    "reading": "ひら"
+                  },
+                  {
+                    "text": "いたその"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": "へ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "賭けてみたい？　この惑星のstarlight",
+            "zh-CN": "想赌一把吗？ 这颗星球的星光",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "賭けてみたい？　この惑星のstarlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "賭",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "けてみたい？　この"
+                  },
+                  {
+                    "text": "惑星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "のstarlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000007",
+            "order": 6,
+            "japanese": "愛さえも霞むくらい咲かせて",
+            "zh-CN": "让它绽放到连爱都黯淡",
+            "segments": [
+              {
+                "text": "愛さえも霞むくらい咲かせて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "さえも"
+                  },
+                  {
+                    "text": "霞",
+                    "reading": "かす"
+                  },
+                  {
+                    "text": "むくらい"
+                  },
+                  {
+                    "text": "咲",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "かせて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "さあ、give me a true life　抱きしめてmidnight",
+            "zh-CN": "来，给我真正的人生 拥抱午夜",
+            "segments": [
+              {
+                "text": "さあ、give me a true life　抱きしめてmidnight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さあ、give me a true life　"
+                  },
+                  {
+                    "text": "抱",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "きしめてmidnight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "今宵、勝ち取ってゆく　泡沫未来",
+            "zh-CN": "今宵，将其赢取 泡沫未来",
+            "segments": [
+              {
+                "text": "今宵、勝ち取ってゆく　泡沫未来",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今宵",
+                    "reading": "こよい"
+                  },
+                  {
+                    "text": "、"
+                  },
+                  {
+                    "text": "勝",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "ち"
+                  },
+                  {
+                    "text": "取",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ってゆく　"
+                  },
+                  {
+                    "text": "泡沫未来",
+                    "reading": "うたかたみらい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "盤石なstory　そんなものはごめんさ",
+            "zh-CN": "稳若磐石的故事 那种东西免了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "盤石なstory　そんなものはごめんさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "盤石",
+                    "reading": "ばんじゃく"
+                  },
+                  {
+                    "text": "なstory　そんなものはごめんさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "金貨一つで塗り替わるような世界を！",
+            "zh-CN": "给我一枚金币便能改写的世界！",
+            "segments": [
+              {
+                "text": "金貨一つで塗り替わるような世界を！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "金貨",
+                    "reading": "きんか"
+                  },
+                  {
+                    "text": "一",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "つで"
+                  },
+                  {
+                    "text": "塗",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "替",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わるような"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "を！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "「描いた未来のその先の先へ」",
+            "zh-CN": "「向描绘的未来 前方的前方」",
+            "segments": [
+              {
+                "text": "「描いた未来のその先の先へ」",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いた"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "のその"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": "へ」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "戯けて転んで　ああ、傷だらけ！",
+            "zh-CN": "嬉闹着跌倒 啊啊，满身伤痕！",
+            "segments": [
+              {
+                "text": "戯けて転んで　ああ、傷だらけ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "戯",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "けて"
+                  },
+                  {
+                    "text": "転",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "んで　ああ、"
+                  },
+                  {
+                    "text": "傷",
+                    "reading": "きず"
+                  },
+                  {
+                    "text": "だらけ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "擬態したその唇　乾杯は当分お預けね",
+            "zh-CN": "那伪装的唇 干杯暂且留待以后",
+            "segments": [
+              {
+                "text": "擬態したその唇　乾杯は当分お預けね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "擬態",
+                    "reading": "ぎたい"
+                  },
+                  {
+                    "text": "したその"
+                  },
+                  {
+                    "text": "唇",
+                    "reading": "くちびる"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "乾杯",
+                    "reading": "かんぱい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "当分",
+                    "reading": "とうぶん"
+                  },
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "預",
+                    "reading": "あず"
+                  },
+                  {
+                    "text": "けね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "瞳へ",
+            "zh-CN": "向着眼眸",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "瞳へ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "瞳",
+                    "reading": "ひとみ"
+                  },
+                  {
+                    "text": "へ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "攫ってしまいたい　そう、未完成のsunshine",
+            "zh-CN": "好想将它掳走 对，未完成的阳光",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "攫ってしまいたい　そう、未完成のsunshine",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "攫",
+                    "reading": "さら"
+                  },
+                  {
+                    "text": "ってしまいたい　そう、"
+                  },
+                  {
+                    "text": "未",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "完成",
+                    "reading": "かんせい"
+                  },
+                  {
+                    "text": "のsunshine"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "全て抱いて　さあ、踊ろう！",
+            "zh-CN": "拥抱一切 来，起舞吧！",
+            "segments": [
+              {
+                "text": "全て抱いて　さあ、踊ろう！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "て"
+                  },
+                  {
+                    "text": "抱",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "いて　さあ、"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "ろう！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "「ねえ、君は一体どこまで行くんだい？」",
+            "zh-CN": "「呐，你究竟要去到哪里？」",
+            "segments": [
+              {
+                "text": "「ねえ、君は一体どこまで行くんだい？」",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「ねえ、"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "一体",
+                    "reading": "いったい"
+                  },
+                  {
+                    "text": "どこまで"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "くんだい？」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "笑い飛ばして　駆け抜けてく未来",
+            "zh-CN": "一笑置之 飞驰而过的未来",
+            "segments": [
+              {
+                "text": "笑い飛ばして　駆け抜けてく未来",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ばして　"
+                  },
+                  {
+                    "text": "駆",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "抜",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "けてく"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "街灯見渡す　心は零れて",
+            "zh-CN": "环望满街灯火 心满溢而出",
+            "segments": [
+              {
+                "text": "街灯見渡す　心は零れて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "街灯見渡",
+                    "reading": "がいとうみわた"
+                  },
+                  {
+                    "text": "す　"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "零",
+                    "reading": "こぼ"
+                  },
+                  {
+                    "text": "れて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "誰一人立ち止まらない螺旋jam",
+            "zh-CN": "无人驻足的螺旋人潮",
+            "segments": [
+              {
+                "text": "誰一人立ち止まらない螺旋jam",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰一人立",
+                    "reading": "だれひとりた"
+                  },
+                  {
+                    "text": "ち"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "ど"
+                  },
+                  {
+                    "text": "まらない"
+                  },
+                  {
+                    "text": "螺旋",
+                    "reading": "らせん"
+                  },
+                  {
+                    "text": "jam"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "何千回もcast the dice　さあ、廻れspeedy cat",
+            "zh-CN": "几千次掷下骰子 来，转吧飞驰的猫",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "何千回もcast the dice　さあ、廻れspeedy cat",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何千回",
+                    "reading": "なんぜんかい"
+                  },
+                  {
+                    "text": "もcast the dice　さあ、"
+                  },
+                  {
+                    "text": "廻",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "れspeedy cat"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "風を読むように旋律奏で",
+            "zh-CN": "如读懂风向般奏响旋律",
+            "segments": [
+              {
+                "text": "風を読むように旋律奏で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "読",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "むように"
+                  },
+                  {
+                    "text": "旋律奏",
+                    "reading": "せんりつかな"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
             "japanese": "Disaster! 赤い扉　開いたその先へ",
-            "zh-CN": "Disaster! 朝着推开红色大门的彼方",
+            "zh-CN": "大难临头！ 赤红之门 打开后的前方",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -205,10 +910,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
+            "id": "game-000006",
             "order": 5,
             "japanese": "賭けてみない？　この惑星のstarlight",
-            "zh-CN": "要不要赌上一把？　这颗行星的星光",
+            "zh-CN": "要不要赌一把？ 这颗星球的星光",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -235,10 +940,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
+            "id": "game-000007",
             "order": 6,
             "japanese": "愛さえも霞むくらい咲かせて",
-            "zh-CN": "盛开绽放到连爱意都为之黯然失色",
+            "zh-CN": "让它绽放到连爱都黯淡",
             "segments": [
               {
                 "text": "愛さえも霞むくらい咲かせて",
@@ -271,10 +976,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
+            "id": "game-000008",
             "order": 7,
             "japanese": "さあ、give me a true life　抱きしめてmidnight",
-            "zh-CN": "来吧，赋予我真正的生命　拥抱这午夜",
+            "zh-CN": "来，给我真正的人生 拥抱午夜",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -297,10 +1002,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
+            "id": "game-000009",
             "order": 8,
             "japanese": "今宵、勝ち取ってゆく　泡沫未来",
-            "zh-CN": "今宵，定要赢下这如沫未来",
+            "zh-CN": "今宵，将其赢取 泡沫未来",
             "segments": [
               {
                 "text": "今宵、勝ち取ってゆく　泡沫未来",
@@ -337,7 +1042,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
+            "id": "game-000010",
             "order": 9,
             "japanese": "(aah, aah)",
             "zh-CN": "(aah, aah)",
@@ -362,12 +1067,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "泡沫未来 (Utakata Mirai)",
+          "revisionId": 1492069,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E6%B3%A1%E6%B2%AB%E6%9C%AA%E6%9D%A5_%28Utakata_Mirai%29?oldid=1492069",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "泡沫未来 (Utakata Mirai)",
+          "revisionId": 1492069,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E6%B3%A1%E6%B2%AB%E6%9C%AA%E6%9D%A5_%28Utakata_Mirai%29?oldid=1492069",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Utakata Mirai",
           "revisionId": 336776,
@@ -376,7 +1099,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Utakata Mirai",
           "revisionId": 336776,
@@ -395,12 +1118,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Utakata Mirai",
-          "revisionId": 336776,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Utakata_Mirai?oldid=336776",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "泡沫未来 (Utakata Mirai)",
+          "revisionId": 1492069,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E6%B3%A1%E6%B2%AB%E6%9C%AA%E6%9D%A5_%28Utakata_Mirai%29?oldid=1492069",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

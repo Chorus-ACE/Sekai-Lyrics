@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 332,
-  "revision": 4,
-  "updatedAt": "2026-10-14T16:15:21Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T13:44:46Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "ひとりにはちょっと広過ぎて 眠れぬ夜のストーリー",
-            "zh-CN": "独自一人显得有些过于宽敞 无法成眠之夜的故事",
+            "zh-CN": "一个人的话 这里有点太空旷 失眠之夜的故事",
             "segments": [
               {
                 "text": "ひとりにはちょっと広過ぎて 眠れぬ夜のストーリー",
@@ -66,7 +67,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "静けさがいつか見た夢を連れさらってく",
-            "zh-CN": "寂静将不知何时见过的梦境席卷而去",
+            "zh-CN": "寂静 渐渐把曾经的梦掳走",
             "segments": [
               {
                 "text": "静けさがいつか見た夢を連れさらってく",
@@ -109,7 +110,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "あの日、君と見た映画だとしたら 報われてただろうに",
-            "zh-CN": "若是如那天同你一起看过的电影那般 该有多么圆满",
+            "zh-CN": "若这是那天和你看的那部电影 想必早有了好报",
             "segments": [
               {
                 "text": "あの日、君と見た映画だとしたら 報われてただろうに",
@@ -162,7 +163,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "冷えた手が今もまだ君を思い出してるの",
-            "zh-CN": "冰冷的手至今依然在回忆着你",
+            "zh-CN": "冰凉的手 至今还在想你",
             "segments": [
               {
                 "text": "冷えた手が今もまだ君を思い出してるの",
@@ -219,7 +220,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "何かが違っていたんだ",
-            "zh-CN": "究竟是哪里出了差错",
+            "zh-CN": "是哪里出了岔子",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -248,11 +249,11 @@
           {
             "id": "full-000006",
             "order": 5,
-            "japanese": "心までひとつになれていたなら",
-            "zh-CN": "若是连心灵也能紧紧相依",
+            "japanese": "心までひとつになれていたなら ふたりの未来は違うの？",
+            "zh-CN": "若连心也能合而为一 我们的未来会不一样吗？",
             "segments": [
               {
-                "text": "心までひとつになれていたなら",
+                "text": "心までひとつになれていたなら ふたりの未来は違うの？",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -260,25 +261,7 @@
                     "reading": "こころ"
                   },
                   {
-                    "text": "までひとつになれていたなら"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000007",
-            "order": 6,
-            "japanese": "ふたりの未来は違うの?",
-            "zh-CN": "两个人的未来是否会有所不同？",
-            "segments": [
-              {
-                "text": "ふたりの未来は違うの?",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "ふたりの"
+                    "text": "までひとつになれていたなら ふたりの"
                   },
                   {
                     "text": "未来",
@@ -292,7 +275,7 @@
                     "reading": "ちが"
                   },
                   {
-                    "text": "うの?"
+                    "text": "うの？"
                   }
                 ]
               }
@@ -300,10 +283,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "君を思って泣いても戻れはしない夜に",
-            "zh-CN": "在因想念你而落泪也无法挽回的夜里",
+            "zh-CN": "在这想你想到哭 也回不去的夜里",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -351,10 +334,989 @@
             "trailingPerformerIds": []
           },
           {
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "寄りかかる肩も無いから Lonely…",
+            "zh-CN": "没有可以靠的肩膀 好寂寞......",
+            "segments": [
+              {
+                "text": "寄りかかる肩も無いから Lonely…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "寄",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "りかかる"
+                  },
+                  {
+                    "text": "肩",
+                    "reading": "かた"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いから Lonely…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
             "id": "full-000009",
             "order": 8,
+            "japanese": "いつかのハッピーエンドも他人のものだった",
+            "zh-CN": "曾经的圆满结局 也是别人的",
+            "segments": [
+              {
+                "text": "いつかのハッピーエンドも他人のものだった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつかのハッピーエンドも"
+                  },
+                  {
+                    "text": "他人",
+                    "reading": "だれか"
+                  },
+                  {
+                    "text": "のものだった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "ひとりきりのエピローグで Lonely…",
+            "zh-CN": "独自一人的尾声 好寂寞......",
+            "segments": [
+              {
+                "text": "ひとりきりのエピローグで Lonely…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ひとりきりのエピローグで Lonely…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "君がふにゃっと笑うたび この胸ぐしゃっと締め付けて",
+            "zh-CN": "每当你软软地一笑 我的胸口就被揉成一团",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "君がふにゃっと笑うたび この胸ぐしゃっと締め付けて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "がふにゃっと"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "うたび この"
+                  },
+                  {
+                    "text": "胸",
+                    "reading": "むね"
+                  },
+                  {
+                    "text": "ぐしゃっと"
+                  },
+                  {
+                    "text": "締",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "め"
+                  },
+                  {
+                    "text": "付",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "けて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "揺れた感情の波",
+            "zh-CN": "摇晃的感情波澜",
+            "segments": [
+              {
+                "text": "揺れた感情の波",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "揺",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "れた"
+                  },
+                  {
+                    "text": "感情",
+                    "reading": "かんじょう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "波",
+                    "reading": "なみ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "取り繕えなかったセリフすら 君の心に届かなくてさ",
+            "zh-CN": "连没能掩饰的台词 也没传到你心里",
+            "segments": [
+              {
+                "text": "取り繕えなかったセリフすら 君の心に届かなくてさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "取",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "繕",
+                    "reading": "つくろ"
+                  },
+                  {
+                    "text": "えなかったセリフすら "
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "かなくてさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "「あの映画だ！」ってはしゃぐから 触れたら最後だと気付けないまま",
+            "zh-CN": "「是那部电影！」 你那么雀跃 我没察觉一碰就完了",
+            "segments": [
+              {
+                "text": "「あの映画だ！」ってはしゃぐから 触れたら最後だと気付けないまま",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「あの"
+                  },
+                  {
+                    "text": "映画",
+                    "reading": "えいが"
+                  },
+                  {
+                    "text": "だ！」ってはしゃぐから "
+                  },
+                  {
+                    "text": "触",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "れたら"
+                  },
+                  {
+                    "text": "最後",
+                    "reading": "さいご"
+                  },
+                  {
+                    "text": "だと"
+                  },
+                  {
+                    "text": "気付",
+                    "reading": "きづ"
+                  },
+                  {
+                    "text": "けないまま"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "君を抱きしめた 間違っていたんだ",
+            "zh-CN": "就这样抱住了你 是我错了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "君を抱きしめた 間違っていたんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "抱",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "きしめた "
+                  },
+                  {
+                    "text": "間違",
+                    "reading": "まちが"
+                  },
+                  {
+                    "text": "っていたんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "流れた涙の意味 結末はLonely…",
+            "zh-CN": "流下的眼泪的意义 结局是好寂寞......",
+            "segments": [
+              {
+                "text": "流れた涙の意味 結末はLonely…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "流",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "れた"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "結末",
+                    "reading": "けつまつ"
+                  },
+                  {
+                    "text": "はLonely…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "「キミは違っていたんだね」ってやけに長い夜に",
+            "zh-CN": "「原来你和我想的不一样啊」 在这长得出奇的夜里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「キミは違っていたんだね」ってやけに長い夜に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「キミは"
+                  },
+                  {
+                    "text": "違",
+                    "reading": "ちが"
+                  },
+                  {
+                    "text": "っていたんだね」ってやけに"
+                  },
+                  {
+                    "text": "長",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "くちびるからこぼれたのは Lonely…",
+            "zh-CN": "从唇边漏出来的 是寂寞......",
+            "segments": [
+              {
+                "text": "くちびるからこぼれたのは Lonely…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "くちびるからこぼれたのは Lonely…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "まるでフライデーナイトショーの最後みたいだった。",
+            "zh-CN": "简直像周五深夜场的散场。",
+            "segments": [
+              {
+                "text": "まるでフライデーナイトショーの最後みたいだった。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "まるでフライデーナイトショーの"
+                  },
+                  {
+                    "text": "最後",
+                    "reading": "さいご"
+                  },
+                  {
+                    "text": "みたいだった。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "ひとりきりのエピローグだなんてLonely…",
+            "zh-CN": "竟是独自一人的尾声 好寂寞......",
+            "segments": [
+              {
+                "text": "ひとりきりのエピローグだなんてLonely…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ひとりきりのエピローグだなんてLonely…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "君を思って泣いても戻れはしない夜に",
+            "zh-CN": "在这想你想到哭 也回不去的夜里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "君を思って泣いても戻れはしない夜に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いても"
+                  },
+                  {
+                    "text": "戻",
+                    "reading": "もど"
+                  },
+                  {
+                    "text": "れはしない"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "寄りかかる肩も無いから Lonely…",
+            "zh-CN": "没有可以靠的肩膀 好寂寞......",
+            "segments": [
+              {
+                "text": "寄りかかる肩も無いから Lonely…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "寄",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "りかかる"
+                  },
+                  {
+                    "text": "肩",
+                    "reading": "かた"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いから Lonely…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "いつかのハッピーエンドも他人のものだった",
+            "zh-CN": "曾经的圆满结局 也是别人的",
+            "segments": [
+              {
+                "text": "いつかのハッピーエンドも他人のものだった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつかのハッピーエンドも"
+                  },
+                  {
+                    "text": "他人",
+                    "reading": "だれか"
+                  },
+                  {
+                    "text": "のものだった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "ひとりきりのエピローグで Lonely…",
+            "zh-CN": "独自一人的尾声 好寂寞......",
+            "segments": [
+              {
+                "text": "ひとりきりのエピローグで Lonely…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ひとりきりのエピローグで Lonely…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "まだ今もずっと",
+            "zh-CN": "直到现在 一直",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "まだ今もずっと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "まだ"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "もずっと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "席をずっと",
+            "zh-CN": "一直在座位上",
+            "segments": [
+              {
+                "text": "席をずっと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "席",
+                    "reading": "せき"
+                  },
+                  {
+                    "text": "をずっと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "立てなかった",
+            "zh-CN": "起不来",
+            "segments": [
+              {
+                "text": "立てなかった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "立",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "てなかった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "ひとりにはちょっと広過ぎて 眠れぬ夜のストーリー",
+            "zh-CN": "一个人的话 这里有点太空旷 失眠之夜的故事",
+            "segments": [
+              {
+                "text": "ひとりにはちょっと広過ぎて 眠れぬ夜のストーリー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ひとりにはちょっと"
+                  },
+                  {
+                    "text": "広",
+                    "reading": "ひろ"
+                  },
+                  {
+                    "text": "過",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ぎて "
+                  },
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "れぬ"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "のストーリー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "静けさがいつか見た夢を連れさらってく",
+            "zh-CN": "寂静 渐渐把曾经的梦掳走",
+            "segments": [
+              {
+                "text": "静けさがいつか見た夢を連れさらってく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "静",
+                    "reading": "しず"
+                  },
+                  {
+                    "text": "けさがいつか"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "た"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "連",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "れさらってく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "あの日、君と見た映画だとしたら 報われてただろうに",
+            "zh-CN": "若这是那天和你看的那部电影 想必早有了好报",
+            "segments": [
+              {
+                "text": "あの日、君と見た映画だとしたら 報われてただろうに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あの"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "、"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "た"
+                  },
+                  {
+                    "text": "映画",
+                    "reading": "えいが"
+                  },
+                  {
+                    "text": "だとしたら "
+                  },
+                  {
+                    "text": "報",
+                    "reading": "むく"
+                  },
+                  {
+                    "text": "われてただろうに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "冷えた手が今もまだ君を思い出してるの",
+            "zh-CN": "冰凉的手 至今还在想你",
+            "segments": [
+              {
+                "text": "冷えた手が今もまだ君を思い出してるの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "冷",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "えた"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "もまだ"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "してるの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "何かが違っていたんだ",
+            "zh-CN": "是哪里出了岔子",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "何かが違っていたんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "かが"
+                  },
+                  {
+                    "text": "違",
+                    "reading": "ちが"
+                  },
+                  {
+                    "text": "っていたんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "心までひとつになれていたなら",
+            "zh-CN": "若连心也能合而为一",
+            "segments": [
+              {
+                "text": "心までひとつになれていたなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "までひとつになれていたなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "ふたりの未来は違うの?",
+            "zh-CN": "我们的未来会不一样吗？",
+            "segments": [
+              {
+                "text": "ふたりの未来は違うの?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ふたりの"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "違",
+                    "reading": "ちが"
+                  },
+                  {
+                    "text": "うの?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "君を思って泣いても戻れはしない夜に",
+            "zh-CN": "在这想你想到哭 也回不去的夜里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "君を思って泣いても戻れはしない夜に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いても"
+                  },
+                  {
+                    "text": "戻",
+                    "reading": "もど"
+                  },
+                  {
+                    "text": "れはしない"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
             "japanese": "寄りかかる肩も無いから Lonely...",
-            "zh-CN": "连可以倚靠的肩膀都不复存在 Lonely...",
+            "zh-CN": "没有可以靠的肩膀 好寂寞......",
             "segments": [
               {
                 "text": "寄りかかる肩も無いから Lonely...",
@@ -387,10 +1349,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
+            "id": "game-000010",
             "order": 9,
             "japanese": "いつかのハッピーエンドも他人のものだった",
-            "zh-CN": "曾几何时向往的圆满结局不过属于旁人",
+            "zh-CN": "曾经的圆满结局 也是别人的",
             "segments": [
               {
                 "text": "いつかのハッピーエンドも他人のものだった",
@@ -412,10 +1374,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
+            "id": "game-000011",
             "order": 10,
             "japanese": "ひとりきりのエピローグで Lonely...",
-            "zh-CN": "独自一人的尾声里 Lonely...",
+            "zh-CN": "独自一人的尾声 好寂寞......",
             "segments": [
               {
                 "text": "ひとりきりのエピローグで Lonely...",
@@ -430,10 +1392,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
+            "id": "game-000012",
             "order": 11,
             "japanese": "まだ今もずっと",
-            "zh-CN": "至今依然一直",
+            "zh-CN": "直到现在 一直",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -456,10 +1418,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
+            "id": "game-000013",
             "order": 12,
             "japanese": "席をずっと",
-            "zh-CN": "依然无法",
+            "zh-CN": "一直在座位上",
             "segments": [
               {
                 "text": "席をずっと",
@@ -478,10 +1440,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
+            "id": "game-000014",
             "order": 13,
             "japanese": "立てなかった",
-            "zh-CN": "从座位上站起身来",
+            "zh-CN": "起不来",
             "segments": [
               {
                 "text": "立てなかった",
@@ -512,6 +1474,24 @@
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "エピローグに君はいない (Epilogue ni Kimi wa Inai)",
+          "revisionId": 1429953,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%A8%E3%83%94%E3%83%AD%E3%83%BC%E3%82%B0%E3%81%AB%E5%90%9B%E3%81%AF%E3%81%84%E3%81%AA%E3%81%84_%28Epilogue_ni_Kimi_wa_Inai%29?oldid=1429953",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "エピローグに君はいない (Epilogue ni Kimi wa Inai)",
+          "revisionId": 1429953,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%A8%E3%83%94%E3%83%AD%E3%83%BC%E3%82%B0%E3%81%AB%E5%90%9B%E3%81%AF%E3%81%84%E3%81%AA%E3%81%84_%28Epilogue_ni_Kimi_wa_Inai%29?oldid=1429953",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Epilogue ni Kimi wa Inai",
           "revisionId": 288980,
@@ -520,7 +1500,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Epilogue ni Kimi wa Inai",
           "revisionId": 288980,
@@ -539,12 +1519,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Epilogue ni Kimi wa Inai",
-          "revisionId": 288980,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Epilogue_ni_Kimi_wa_Inai?oldid=288980",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "エピローグに君はいない (Epilogue ni Kimi wa Inai)",
+          "revisionId": 1429953,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%A8%E3%83%94%E3%83%AD%E3%83%BC%E3%82%B0%E3%81%AB%E5%90%9B%E3%81%AF%E3%81%84%E3%81%AA%E3%81%84_%28Epilogue_ni_Kimi_wa_Inai%29?oldid=1429953",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

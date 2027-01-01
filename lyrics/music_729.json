@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 729,
-  "revision": 6,
-  "updatedAt": "2026-10-11T03:34:01Z",
+  "revision": 8,
+  "updatedAt": "2026-12-22T12:50:56Z",
   "state": "complete",
   "renditions": [
     {
@@ -901,7 +901,7 @@
                   },
                   {
                     "text": "一口",
-                    "reading": "ひとぐち"
+                    "reading": "ひとくち"
                   }
                 ]
               }
@@ -1883,7 +1883,7 @@
                   },
                   {
                     "text": "一口",
-                    "reading": "ひとぐち"
+                    "reading": "ひとくち"
                   }
                 ]
               }
@@ -2035,13 +2035,7 @@
             "segments": [
               {
                 "text": "トゥットゥ ドゥラルラ",
-                "performerIds": [
-                  "歌唱者-05",
-                  "歌唱者-06",
-                  "歌唱者-07",
-                  "歌唱者-08",
-                  "歌唱者-21"
-                ],
+                "performerIds": [],
                 "ruby": [
                   {
                     "text": "トゥットゥ ドゥラルラ"
@@ -3012,7 +3006,7 @@
                   },
                   {
                     "text": "一口",
-                    "reading": "ひとぐち"
+                    "reading": "ひとくち"
                   }
                 ]
               }
@@ -3588,7 +3582,7 @@
                   },
                   {
                     "text": "一口",
-                    "reading": "ひとぐち"
+                    "reading": "ひとくち"
                   }
                 ]
               }
@@ -3679,31 +3673,6 @@
           {
             "id": "game-000057",
             "order": 56,
-            "japanese": "トゥットゥ ドゥラルラ",
-            "zh-CN": "嘟嘟 嘟啦噜啦",
-            "stanzaBreakBefore": true,
-            "segments": [
-              {
-                "text": "トゥットゥ ドゥラルラ",
-                "performerIds": [
-                  "歌唱者-05",
-                  "歌唱者-06",
-                  "歌唱者-07",
-                  "歌唱者-08",
-                  "歌唱者-21"
-                ],
-                "ruby": [
-                  {
-                    "text": "トゥットゥ ドゥラルラ"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "game-000058",
-            "order": 57,
             "japanese": "トゥルル ディ ラ",
             "zh-CN": "嘟噜噜 嘀 啦",
             "segments": [
@@ -3726,8 +3695,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000059",
-            "order": 58,
+            "id": "game-000058",
+            "order": 57,
             "japanese": "ラッ ティラリ ドゥラ",
             "zh-CN": "啦 嘀啦哩 嘟啦",
             "segments": [
@@ -3750,8 +3719,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000060",
-            "order": 59,
+            "id": "game-000059",
+            "order": 58,
             "japanese": "(レモンメロンクッキークッキー)",
             "zh-CN": "柠檬蜜瓜曲奇曲奇",
             "stanzaBreakBefore": true,
@@ -3771,8 +3740,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "game-000061",
-            "order": 60,
+            "id": "game-000060",
+            "order": 59,
             "japanese": "レモンメロンクッキー",
             "zh-CN": "柠檬蜜瓜曲奇",
             "stanzaBreakBefore": true,
@@ -3856,7 +3825,6 @@
           "full-000075",
           "full-000076",
           "full-000077",
-          "full-000081",
           "full-000082",
           "full-000083",
           "full-000084",

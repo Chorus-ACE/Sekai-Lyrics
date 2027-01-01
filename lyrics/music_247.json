@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 247,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:12Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:33:38Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -22,15 +23,15 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "Say \"Hello, Who are you?\"",
-            "zh-CN": "道一声「你好 你是谁？」",
+            "japanese": "Say, \"Hello,",
+            "zh-CN": "说一声「你好、",
             "segments": [
               {
-                "text": "Say \"Hello, Who are you?\"",
+                "text": "Say, \"Hello,",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Say \"Hello, Who are you?\""
+                    "text": "Say, \"Hello,"
                   }
                 ]
               }
@@ -40,15 +41,15 @@
           {
             "id": "full-000002",
             "order": 1,
-            "japanese": "And we'll start from scratch again",
-            "zh-CN": "我们便又会从零重新开始",
+            "japanese": "Who are you?\"",
+            "zh-CN": "你是谁？」",
             "segments": [
               {
-                "text": "And we'll start from scratch again",
+                "text": "Who are you?\"",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "And we'll start from scratch again"
+                    "text": "Who are you?\""
                   }
                 ]
               }
@@ -58,15 +59,15 @@
           {
             "id": "full-000003",
             "order": 2,
-            "japanese": "\"Gotta go, Talk to you soon!\"",
-            "zh-CN": "「我得走了 回头再聊！」",
+            "japanese": "And we'll start",
+            "zh-CN": "然后我们又会",
             "segments": [
               {
-                "text": "\"Gotta go, Talk to you soon!\"",
+                "text": "And we'll start",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "\"Gotta go, Talk to you soon!\""
+                    "text": "And we'll start"
                   }
                 ]
               }
@@ -76,8 +77,62 @@
           {
             "id": "full-000004",
             "order": 3,
+            "japanese": "from scratch again",
+            "zh-CN": "从头开始",
+            "segments": [
+              {
+                "text": "from scratch again",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "from scratch again"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000005",
+            "order": 4,
+            "japanese": "\"Gotta go,",
+            "zh-CN": "「我得走了、",
+            "segments": [
+              {
+                "text": "\"Gotta go,",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "\"Gotta go,"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "Talk to you soon!\"",
+            "zh-CN": "回头再聊！」",
+            "segments": [
+              {
+                "text": "Talk to you soon!\"",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Talk to you soon!\""
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000007",
+            "order": 6,
             "japanese": "Day by day, I'm fading away",
-            "zh-CN": "一天又一天 我的自我正逐渐消逝",
+            "zh-CN": "日复一日 我一点点淡去",
             "segments": [
               {
                 "text": "Day by day, I'm fading away",
@@ -92,10 +147,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000005",
-            "order": 4,
+            "id": "full-000008",
+            "order": 7,
             "japanese": "We get along just fine",
-            "zh-CN": "我们相处得无比融洽",
+            "zh-CN": "我们相处得挺好",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -111,10 +166,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000009",
+            "order": 8,
             "japanese": "I say everything you like to hear",
-            "zh-CN": "我说的每一句话 都是你最爱听的迎合",
+            "zh-CN": "你爱听的话 我全都说给你听",
             "segments": [
               {
                 "text": "I say everything you like to hear",
@@ -129,17 +184,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
-            "japanese": "\"It's funny how much I feel like I'm looking in a mirror.\"",
-            "zh-CN": "「真是滑稽 我感觉自己就像是在照镜子一样」",
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "\"It's funny how much I",
+            "zh-CN": "「说来好笑 我竟这么",
             "segments": [
               {
-                "text": "\"It's funny how much I feel like I'm looking in a mirror.\"",
+                "text": "\"It's funny how much I",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "\"It's funny how much I feel like I'm looking in a mirror.\""
+                    "text": "\"It's funny how much I"
                   }
                 ]
               }
@@ -147,10 +202,28 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "Feel like I'm looking in a mirror\"",
+            "zh-CN": "觉得自己像在照镜子」",
+            "segments": [
+              {
+                "text": "Feel like I'm looking in a mirror\"",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Feel like I'm looking in a mirror\""
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
             "japanese": "I can't remember...",
-            "zh-CN": "我已经记不清……",
+            "zh-CN": "我想不起来了......",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -166,17 +239,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
-            "japanese": "Who I am",
-            "zh-CN": "我究竟是谁",
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "Who I am...",
+            "zh-CN": "我是谁......",
             "segments": [
               {
-                "text": "Who I am",
+                "text": "Who I am...",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Who I am"
+                    "text": "Who I am..."
                   }
                 ]
               }
@@ -184,10 +257,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000014",
+            "order": 13,
             "japanese": "Everything's a blur...",
-            "zh-CN": "眼前的一切都变得模糊不清……",
+            "zh-CN": "一切都模糊成一团......",
             "segments": [
               {
                 "text": "Everything's a blur...",
@@ -202,10 +275,465 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "Take me over...",
+            "zh-CN": "占据我吧......",
+            "segments": [
+              {
+                "text": "Take me over...",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Take me over..."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "I'LL BECOME WHAT YOU LIKE",
+            "zh-CN": "我会变成你喜欢的样子",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "I'LL BECOME WHAT YOU LIKE",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'LL BECOME WHAT YOU LIKE"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "THIS IS WHAT YOU'VE WANTED,",
+            "zh-CN": "这就是你一直想要的",
+            "segments": [
+              {
+                "text": "THIS IS WHAT YOU'VE WANTED,",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "THIS IS WHAT YOU'VE WANTED,"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "RIGHT!?",
+            "zh-CN": "对吧!?",
+            "segments": [
+              {
+                "text": "RIGHT!?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "RIGHT!?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "SACRIFICE ALL I KNOW",
+            "zh-CN": "我会献出所知的一切",
+            "segments": [
+              {
+                "text": "SACRIFICE ALL I KNOW",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "SACRIFICE ALL I KNOW"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "I WILL TEACH MYSELF TO LET GO",
+            "zh-CN": "我会教会自己放手",
+            "segments": [
+              {
+                "text": "I WILL TEACH MYSELF TO LET GO",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I WILL TEACH MYSELF TO LET GO"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "Woah, woah",
+            "zh-CN": "Woah, woah",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Woah, woah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Woah, woah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "COPY THAT, COPYCAT",
+            "zh-CN": "照着抄吧 学人精",
+            "segments": [
+              {
+                "text": "COPY THAT, COPYCAT",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "COPY THAT, COPYCAT"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "Woah, woah",
+            "zh-CN": "Woah, woah",
+            "segments": [
+              {
+                "text": "Woah, woah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Woah, woah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "COPY THAT, COPYCAT",
+            "zh-CN": "照着抄吧 学人精",
+            "segments": [
+              {
+                "text": "COPY THAT, COPYCAT",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "COPY THAT, COPYCAT"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "Say \"Hello,",
+            "zh-CN": "说一声「你好、",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Say \"Hello,",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Say \"Hello,"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "what's up with you?\"",
+            "zh-CN": "你怎么了？」",
+            "segments": [
+              {
+                "text": "what's up with you?\"",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "what's up with you?\""
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "I'm starting to",
+            "zh-CN": "我开始",
+            "segments": [
+              {
+                "text": "I'm starting to",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'm starting to"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "Talk like you do",
+            "zh-CN": "说话像你了",
+            "segments": [
+              {
+                "text": "Talk like you do",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Talk like you do"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "Here we go",
+            "zh-CN": "又来了",
+            "segments": [
+              {
+                "text": "Here we go",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Here we go"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "I'll be gone soon",
+            "zh-CN": "我很快就会不见",
+            "segments": [
+              {
+                "text": "I'll be gone soon",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'll be gone soon"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "Day by day,",
+            "zh-CN": "日复一日、",
+            "segments": [
+              {
+                "text": "Day by day,",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Day by day,"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "Everything has changed",
+            "zh-CN": "一切都变了",
+            "segments": [
+              {
+                "text": "Everything has changed",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Everything has changed"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "We've grown apart this time",
+            "zh-CN": "这一回 我们渐渐疏远了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "We've grown apart this time",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We've grown apart this time"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "I can't figure out the reason why",
+            "zh-CN": "怎么也想不通为什么",
+            "segments": [
+              {
+                "text": "I can't figure out the reason why",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I can't figure out the reason why"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "\"It's funny how much I'd",
+            "zh-CN": "「说来好笑 我竟然",
+            "segments": [
+              {
+                "text": "\"It's funny how much I'd",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "\"It's funny how much I'd"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "Kinda like to see you cry.\"",
+            "zh-CN": "有点想看你哭呢。」",
+            "segments": [
+              {
+                "text": "Kinda like to see you cry.\"",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Kinda like to see you cry.\""
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "I can't remember...",
+            "zh-CN": "我想不起来了......",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "I can't remember...",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I can't remember..."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "Who I am...",
+            "zh-CN": "我是谁......",
+            "segments": [
+              {
+                "text": "Who I am...",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Who I am..."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "Everything's a blur...",
+            "zh-CN": "一切都模糊成一团......",
+            "segments": [
+              {
+                "text": "Everything's a blur...",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Everything's a blur..."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
             "japanese": "Take me over",
-            "zh-CN": "彻底将我占据吧",
+            "zh-CN": "占据我吧",
             "segments": [
               {
                 "text": "Take me over",
@@ -220,10 +748,319 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "I'VE BECOME WHAT YOU LIKE",
+            "zh-CN": "我已经变成了你喜欢的样子",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "I'VE BECOME WHAT YOU LIKE",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'VE BECOME WHAT YOU LIKE"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "I AM WHAT YOU'VE WANTED,",
+            "zh-CN": "我就是你一直想要的",
+            "segments": [
+              {
+                "text": "I AM WHAT YOU'VE WANTED,",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I AM WHAT YOU'VE WANTED,"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "RIGHT?!",
+            "zh-CN": "对吧?!",
+            "segments": [
+              {
+                "text": "RIGHT?!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "RIGHT?!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "SACRIFICED ALL I'VE KNOWN",
+            "zh-CN": "献出了曾知道的一切",
+            "segments": [
+              {
+                "text": "SACRIFICED ALL I'VE KNOWN",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "SACRIFICED ALL I'VE KNOWN"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "I HAVE TAUGHT MYSELF TO LET GO",
+            "zh-CN": "我已经教会自己放手",
+            "segments": [
+              {
+                "text": "I HAVE TAUGHT MYSELF TO LET GO",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I HAVE TAUGHT MYSELF TO LET GO"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000046",
+            "order": 45,
+            "japanese": "Woah, woah",
+            "zh-CN": "Woah, woah",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Woah, woah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Woah, woah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000047",
+            "order": 46,
+            "japanese": "COPY THAT, COPYCAT",
+            "zh-CN": "照着抄吧 学人精",
+            "segments": [
+              {
+                "text": "COPY THAT, COPYCAT",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "COPY THAT, COPYCAT"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
+            "japanese": "Woah, woah",
+            "zh-CN": "Woah, woah",
+            "segments": [
+              {
+                "text": "Woah, woah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Woah, woah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000049",
+            "order": 48,
+            "japanese": "COPY THAT, COPYCAT",
+            "zh-CN": "照着抄吧 学人精",
+            "segments": [
+              {
+                "text": "COPY THAT, COPYCAT",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "COPY THAT, COPYCAT"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000050",
+            "order": 49,
+            "japanese": "Woah, woah",
+            "zh-CN": "Woah, woah",
+            "segments": [
+              {
+                "text": "Woah, woah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Woah, woah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000051",
+            "order": 50,
+            "japanese": "COPY THAT, COPYCAT",
+            "zh-CN": "照着抄吧 学人精",
+            "segments": [
+              {
+                "text": "COPY THAT, COPYCAT",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "COPY THAT, COPYCAT"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000052",
+            "order": 51,
+            "japanese": "Woah, woah",
+            "zh-CN": "Woah, woah",
+            "segments": [
+              {
+                "text": "Woah, woah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Woah, woah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000053",
+            "order": 52,
+            "japanese": "COPY THAT, COPYCAT",
+            "zh-CN": "照着抄吧 学人精",
+            "segments": [
+              {
+                "text": "COPY THAT, COPYCAT",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "COPY THAT, COPYCAT"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000054",
+            "order": 53,
+            "japanese": "I can't remember",
+            "zh-CN": "我想不起来了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "I can't remember",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I can't remember"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000055",
+            "order": 54,
+            "japanese": "who I am",
+            "zh-CN": "我是谁",
+            "segments": [
+              {
+                "text": "who I am",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "who I am"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000056",
+            "order": 55,
+            "japanese": "everything's a blur",
+            "zh-CN": "一切都模糊成一团",
+            "segments": [
+              {
+                "text": "everything's a blur",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "everything's a blur"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000057",
+            "order": 56,
+            "japanese": "take me over",
+            "zh-CN": "占据我吧",
+            "segments": [
+              {
+                "text": "take me over",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "take me over"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000058",
+            "order": 57,
             "japanese": "I'll become what you like",
-            "zh-CN": "我会变成你所期盼的模样",
+            "zh-CN": "我会变成你喜欢的样子",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -239,17 +1076,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
-            "japanese": "This is what you've wanted,right?",
-            "zh-CN": "这正是你一直以来想要的 对吧？",
+            "id": "full-000059",
+            "order": 58,
+            "japanese": "this is what you've wanted...right?",
+            "zh-CN": "这就是你一直想要的......对吧?",
             "segments": [
               {
-                "text": "This is what you've wanted,right?",
+                "text": "this is what you've wanted...right?",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "This is what you've wanted,right?"
+                    "text": "this is what you've wanted...right?"
                   }
                 ]
               }
@@ -257,17 +1094,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
-            "japanese": "Sacrifice all I know",
-            "zh-CN": "牺牲我所知悉的一切",
+            "id": "full-000060",
+            "order": 59,
+            "japanese": "sacrifice all I know",
+            "zh-CN": "献出所知的一切",
             "segments": [
               {
-                "text": "Sacrifice all I know",
+                "text": "sacrifice all I know",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Sacrifice all I know"
+                    "text": "sacrifice all I know"
                   }
                 ]
               }
@@ -275,10 +1112,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000061",
+            "order": 60,
             "japanese": "I will teach myself to let go",
-            "zh-CN": "我会学会让自己彻底放手",
+            "zh-CN": "我会教会自己放手",
             "segments": [
               {
                 "text": "I will teach myself to let go",
@@ -293,10 +1130,508 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
+            "id": "full-000062",
+            "order": 61,
+            "japanese": "(WHOA, WHOA...)",
+            "zh-CN": "(WHOA, WHOA......)",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "(WHOA, WHOA...)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(WHOA, WHOA...)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000063",
+            "order": 62,
+            "japanese": "COPY THAT, COPYCAT",
+            "zh-CN": "照着抄吧 学人精",
+            "segments": [
+              {
+                "text": "COPY THAT, COPYCAT",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "COPY THAT, COPYCAT"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000064",
+            "order": 63,
+            "japanese": "(WHOA, WHOA...)",
+            "zh-CN": "(WHOA, WHOA......)",
+            "segments": [
+              {
+                "text": "(WHOA, WHOA...)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(WHOA, WHOA...)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000065",
+            "order": 64,
+            "japanese": "COPY THAT, COPYCAT",
+            "zh-CN": "照着抄吧 学人精",
+            "segments": [
+              {
+                "text": "COPY THAT, COPYCAT",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "COPY THAT, COPYCAT"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000066",
+            "order": 65,
+            "japanese": "(WHOA, WHOA...)",
+            "zh-CN": "(WHOA, WHOA......)",
+            "segments": [
+              {
+                "text": "(WHOA, WHOA...)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(WHOA, WHOA...)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000067",
+            "order": 66,
+            "japanese": "COPY THAT, COPYCAT",
+            "zh-CN": "照着抄吧 学人精",
+            "segments": [
+              {
+                "text": "COPY THAT, COPYCAT",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "COPY THAT, COPYCAT"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000068",
+            "order": 67,
+            "japanese": "(WHOA, WHOA...)",
+            "zh-CN": "(WHOA, WHOA......)",
+            "segments": [
+              {
+                "text": "(WHOA, WHOA...)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(WHOA, WHOA...)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000069",
+            "order": 68,
+            "japanese": "COPY THAT, COPYCAT",
+            "zh-CN": "照着抄吧 学人精",
+            "segments": [
+              {
+                "text": "COPY THAT, COPYCAT",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "COPY THAT, COPYCAT"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000070",
+            "order": 69,
+            "japanese": "(WHOA, WHOA...)",
+            "zh-CN": "(WHOA, WHOA......)",
+            "segments": [
+              {
+                "text": "(WHOA, WHOA...)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(WHOA, WHOA...)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000071",
+            "order": 70,
+            "japanese": "COPY THAT, COPYCAT",
+            "zh-CN": "照着抄吧 学人精",
+            "segments": [
+              {
+                "text": "COPY THAT, COPYCAT",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "COPY THAT, COPYCAT"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000072",
+            "order": 71,
+            "japanese": "(WHOA, WHOA...)",
+            "zh-CN": "(WHOA, WHOA......)",
+            "segments": [
+              {
+                "text": "(WHOA, WHOA...)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(WHOA, WHOA...)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000073",
+            "order": 72,
+            "japanese": "COPY THAT, COPYCAT",
+            "zh-CN": "照着抄吧 学人精",
+            "segments": [
+              {
+                "text": "COPY THAT, COPYCAT",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "COPY THAT, COPYCAT"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "Say \"Hello, Who are you?\"",
+            "zh-CN": "说一声「你好、你是谁？」",
+            "segments": [
+              {
+                "text": "Say \"Hello, Who are you?\"",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Say \"Hello, Who are you?\""
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "And we'll start from scratch again",
+            "zh-CN": "然后我们又会从头开始",
+            "segments": [
+              {
+                "text": "And we'll start from scratch again",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "And we'll start from scratch again"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "\"Gotta go, Talk to you soon!\"",
+            "zh-CN": "「我得走了、回头再聊！」",
+            "segments": [
+              {
+                "text": "\"Gotta go, Talk to you soon!\"",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "\"Gotta go, Talk to you soon!\""
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "Day by day, I'm fading away",
+            "zh-CN": "日复一日 我一点点淡去",
+            "segments": [
+              {
+                "text": "Day by day, I'm fading away",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Day by day, I'm fading away"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "We get along just fine",
+            "zh-CN": "我们相处得挺好",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "We get along just fine",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We get along just fine"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "I say everything you like to hear",
+            "zh-CN": "你爱听的话 我全都说给你听",
+            "segments": [
+              {
+                "text": "I say everything you like to hear",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I say everything you like to hear"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "\"It's funny how much I feel like I'm looking in a mirror.\"",
+            "zh-CN": "「说来好笑 我竟这么觉得自己像在照镜子。」",
+            "segments": [
+              {
+                "text": "\"It's funny how much I feel like I'm looking in a mirror.\"",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "\"It's funny how much I feel like I'm looking in a mirror.\""
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "I can't remember...",
+            "zh-CN": "我想不起来了......",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "I can't remember...",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I can't remember..."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "Who I am",
+            "zh-CN": "我是谁",
+            "segments": [
+              {
+                "text": "Who I am",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Who I am"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "Everything's a blur...",
+            "zh-CN": "一切都模糊成一团......",
+            "segments": [
+              {
+                "text": "Everything's a blur...",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Everything's a blur..."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "Take me over",
+            "zh-CN": "占据我吧",
+            "segments": [
+              {
+                "text": "Take me over",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Take me over"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "I'll become what you like",
+            "zh-CN": "我会变成你喜欢的样子",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "I'll become what you like",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'll become what you like"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "This is what you've wanted,right?",
+            "zh-CN": "这就是你一直想要的、对吧？",
+            "segments": [
+              {
+                "text": "This is what you've wanted,right?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "This is what you've wanted,right?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "Sacrifice all I know",
+            "zh-CN": "献出所知的一切",
+            "segments": [
+              {
+                "text": "Sacrifice all I know",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Sacrifice all I know"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "I will teach myself to let go",
+            "zh-CN": "我会教会自己放手",
+            "segments": [
+              {
+                "text": "I will teach myself to let go",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I will teach myself to let go"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
             "order": 15,
             "japanese": "(Whoa...)",
-            "zh-CN": "(Whoa...)",
+            "zh-CN": "(Whoa......)",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -312,10 +1647,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
+            "id": "game-000017",
             "order": 16,
             "japanese": "Copy that, copycat",
-            "zh-CN": "收到 盲目模仿的学人精",
+            "zh-CN": "照着抄吧 学人精",
             "segments": [
               {
                 "text": "Copy that, copycat",
@@ -336,12 +1671,21 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Copycat",
+          "revisionId": 1498129,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Copycat?oldid=1498129",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Copycat",
           "revisionId": 335763,
@@ -360,12 +1704,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Copycat",
-          "revisionId": 335763,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Copycat?oldid=335763",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1498129,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Copycat?oldid=1498129",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

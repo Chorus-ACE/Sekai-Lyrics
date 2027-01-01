@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 309,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:21Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:41:29Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "逃げ道去って突き刺す音は",
-            "zh-CN": "逃路尽断直刺而来的声响",
+            "zh-CN": "退路已断 那刺来的声音",
             "segments": [
               {
                 "text": "逃げ道去って突き刺す音は",
@@ -73,7 +74,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "夢に溶かして遠ざけてしまった",
-            "zh-CN": "溶入梦境中远远推开",
+            "zh-CN": "被我融进梦里 推得远远的",
             "segments": [
               {
                 "text": "夢に溶かして遠ざけてしまった",
@@ -109,7 +110,8 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "溜息の朝と偽の愛と",
-            "zh-CN": "叹息的清晨与虚假的爱",
+            "zh-CN": "叹息的清晨 虚假的爱",
+            "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "溜息の朝と偽の愛と",
@@ -152,7 +154,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "笑い飛ばした鏡の自分と",
-            "zh-CN": "以及一笑置之的镜中自己",
+            "zh-CN": "和被我一笑置之的镜中自己",
             "segments": [
               {
                 "text": "笑い飛ばした鏡の自分と",
@@ -194,12 +196,228 @@
           {
             "id": "full-000005",
             "order": 4,
-            "japanese": "いつも泣いてばかりの　凍りついた毎日にさよなら",
-            "zh-CN": "向总是哭泣不止的 冰冻日常说声再见",
+            "japanese": "この手に残されたのは",
+            "zh-CN": "留在这双手里的",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "いつも泣いてばかりの　凍りついた毎日にさよなら",
+                "text": "この手に残されたのは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "残",
+                    "reading": "のこ"
+                  },
+                  {
+                    "text": "されたのは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "全て未完成のものばかりなんだ",
+            "zh-CN": "全都是些没完成的东西",
+            "segments": [
+              {
+                "text": "全て未完成のものばかりなんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "て"
+                  },
+                  {
+                    "text": "未",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "完成",
+                    "reading": "かんせい"
+                  },
+                  {
+                    "text": "のものばかりなんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000007",
+            "order": 6,
+            "japanese": "流した涙と血の臭いと",
+            "zh-CN": "流过的泪 血的腥气",
+            "segments": [
+              {
+                "text": "流した涙と血の臭いと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "流",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "した"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "血",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "臭",
+                    "reading": "にお"
+                  },
+                  {
+                    "text": "いと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "赤く光る鼠の死骸と",
+            "zh-CN": "还有泛着红光的老鼠尸骸",
+            "segments": [
+              {
+                "text": "赤く光る鼠の死骸と",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "赤",
+                    "reading": "あか"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "鼠",
+                    "reading": "ねずみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "死骸",
+                    "reading": "しがい"
+                  },
+                  {
+                    "text": "と"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "いつも夢見ばかりで",
+            "zh-CN": "总是只顾着做梦",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "いつも夢見ばかりで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつも"
+                  },
+                  {
+                    "text": "夢見",
+                    "reading": "ゆめみ"
+                  },
+                  {
+                    "text": "ばかりで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "ひどく儚い無限の誓いさ",
+            "zh-CN": "无限的誓言 却脆弱得可怜啊",
+            "segments": [
+              {
+                "text": "ひどく儚い無限の誓いさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ひどく"
+                  },
+                  {
+                    "text": "儚",
+                    "reading": "はかな"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "無限",
+                    "reading": "むげん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "誓",
+                    "reading": "ちか"
+                  },
+                  {
+                    "text": "いさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "いつも泣いてばかりの",
+            "zh-CN": "总是只会哭的",
+            "segments": [
+              {
+                "text": "いつも泣いてばかりの",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -210,8 +428,23 @@
                     "reading": "な"
                   },
                   {
-                    "text": "いてばかりの　"
-                  },
+                    "text": "いてばかりの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "凍りついた毎日にさよなら",
+            "zh-CN": "冻住了的每一天 再见了",
+            "segments": [
+              {
+                "text": "凍りついた毎日にさよなら",
+                "performerIds": [],
+                "ruby": [
                   {
                     "text": "凍",
                     "reading": "こお"
@@ -232,11 +465,76 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
-            "japanese": "哀しげに見えた空はいま",
-            "zh-CN": "曾显得悲伤的天空此刻",
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "言葉にするまでも無く",
+            "zh-CN": "有时不必说出口",
             "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "言葉にするまでも無く",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "にするまでも"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "く"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "この身焦がして済むこともあるんだ",
+            "zh-CN": "只要燃烧这副身躯 便能了结",
+            "segments": [
+              {
+                "text": "この身焦がして済むこともあるんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "身",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "焦",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "がして"
+                  },
+                  {
+                    "text": "済",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "むこともあるんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "哀しげに見えた空はいま",
+            "zh-CN": "曾显得哀伤的天空 此刻",
             "segments": [
               {
                 "text": "哀しげに見えた空はいま",
@@ -269,10 +567,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "朝焼けへと星屑を脱いで",
-            "zh-CN": "褪去碎星化作朝霞",
+            "zh-CN": "脱下星屑 换上朝霞",
             "segments": [
               {
                 "text": "朝焼けへと星屑を脱いで",
@@ -305,10 +603,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000017",
+            "order": 16,
             "japanese": "そっと目を閉じて見つめた未来は",
-            "zh-CN": "轻轻闭上双眼凝视的未来",
+            "zh-CN": "轻轻闭上眼 望见的未来",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -352,10 +650,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000018",
+            "order": 17,
             "japanese": "まだ少し遠く霞むみたいだ",
-            "zh-CN": "似乎依旧有些遥远模糊",
+            "zh-CN": "似乎还有些远 还有些朦胧",
             "segments": [
               {
                 "text": "まだ少し遠く霞むみたいだ",
@@ -391,10 +689,11 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000019",
+            "order": 18,
             "japanese": "躓きながら探していた未来を",
-            "zh-CN": "跌跌撞撞找寻着未来",
+            "zh-CN": "跌跌撞撞找寻的未来",
+            "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "躓きながら探していた未来を",
@@ -427,10 +726,468 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "生きてゆく日々が続けば良いな",
+            "zh-CN": "但愿活在其中的日子 能一直延续下去",
+            "segments": [
+              {
+                "text": "生きてゆく日々が続けば良いな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きてゆく"
+                  },
+                  {
+                    "text": "日々",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けば"
+                  },
+                  {
+                    "text": "良",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "いな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "逃げ道去って突き刺す音は",
+            "zh-CN": "退路已断 那刺来的声音",
+            "segments": [
+              {
+                "text": "逃げ道去って突き刺す音は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "逃",
+                    "reading": "に"
+                  },
+                  {
+                    "text": "げ"
+                  },
+                  {
+                    "text": "道去",
+                    "reading": "みちさ"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "突",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "刺",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "音",
+                    "reading": "おと"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "夢に溶かして遠ざけてしまった",
+            "zh-CN": "被我融进梦里 推得远远的",
+            "segments": [
+              {
+                "text": "夢に溶かして遠ざけてしまった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "かして"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "ざけてしまった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "溜息の朝と偽の愛と",
+            "zh-CN": "叹息的清晨 虚假的爱",
+            "segments": [
+              {
+                "text": "溜息の朝と偽の愛と",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "溜息",
+                    "reading": "ためいき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "偽",
+                    "reading": "にせ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "と"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "笑い飛ばした鏡の自分と",
+            "zh-CN": "和被我一笑置之的镜中自己",
+            "segments": [
+              {
+                "text": "笑い飛ばした鏡の自分と",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ばした"
+                  },
+                  {
+                    "text": "鏡",
+                    "reading": "かがみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "自分",
+                    "reading": "じぶん"
+                  },
+                  {
+                    "text": "と"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "いつも泣いてばかりの　凍りついた毎日にさよなら",
+            "zh-CN": "总是只会哭的 冻住了的每一天 再见了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "いつも泣いてばかりの　凍りついた毎日にさよなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつも"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いてばかりの　"
+                  },
+                  {
+                    "text": "凍",
+                    "reading": "こお"
+                  },
+                  {
+                    "text": "りついた"
+                  },
+                  {
+                    "text": "毎日",
+                    "reading": "まいにち"
+                  },
+                  {
+                    "text": "にさよなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "哀しげに見えた空はいま",
+            "zh-CN": "曾显得哀伤的天空 此刻",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "哀しげに見えた空はいま",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "哀",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "しげに"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "えた"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "はいま"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "朝焼けへと星屑を脱いで",
+            "zh-CN": "脱下星屑 换上朝霞",
+            "segments": [
+              {
+                "text": "朝焼けへと星屑を脱いで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "朝焼",
+                    "reading": "あさや"
+                  },
+                  {
+                    "text": "けへと"
+                  },
+                  {
+                    "text": "星屑",
+                    "reading": "ほしくず"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "脱",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "いで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "そっと目を閉じて見つめた未来は",
+            "zh-CN": "轻轻闭上眼 望见的未来",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そっと目を閉じて見つめた未来は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そっと"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "閉",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "じて"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "つめた"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "まだ少し遠く霞むみたいだ",
+            "zh-CN": "似乎还有些远 还有些朦胧",
+            "segments": [
+              {
+                "text": "まだ少し遠く霞むみたいだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "まだ"
+                  },
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "霞",
+                    "reading": "かす"
+                  },
+                  {
+                    "text": "むみたいだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "躓きながら探していた未来を",
+            "zh-CN": "跌跌撞撞找寻的未来",
+            "segments": [
+              {
+                "text": "躓きながら探していた未来を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "躓",
+                    "reading": "つまず"
+                  },
+                  {
+                    "text": "きながら"
+                  },
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "していた"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
             "order": 10,
             "japanese": "生きてゆく日々が続けば良いな",
-            "zh-CN": "奋力活下去的日子若能一直延续就好",
+            "zh-CN": "但愿活在其中的日子 能一直延续下去",
             "segments": [
               {
                 "text": "生きてゆく日々が続けば良いな",
@@ -476,12 +1233,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Afterglow",
+          "revisionId": 1486202,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Afterglow?oldid=1486202",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Afterglow",
+          "revisionId": 1486202,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Afterglow?oldid=1486202",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Afterglow",
           "revisionId": 288964,
@@ -490,7 +1265,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Afterglow",
           "revisionId": 288964,
@@ -509,12 +1284,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Afterglow",
-          "revisionId": 288964,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Afterglow?oldid=288964",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1486202,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Afterglow?oldid=1486202",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

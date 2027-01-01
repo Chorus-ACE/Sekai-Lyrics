@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 604,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:02:02Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T14:18:42Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "この世界のメロディー",
-            "zh-CN": "这个世界的动人旋律",
+            "zh-CN": "这个世界的旋律",
             "segments": [
               {
                 "text": "この世界のメロディー",
@@ -48,7 +49,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "わたしの歌声",
-            "zh-CN": "我的清脆歌声",
+            "zh-CN": "还有我的歌声",
             "segments": [
               {
                 "text": "わたしの歌声",
@@ -70,7 +71,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "届いているかな",
-            "zh-CN": "是否已经传达给你了呢",
+            "zh-CN": "传到了吗",
             "segments": [
               {
                 "text": "届いているかな",
@@ -92,7 +93,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "響いているかな",
-            "zh-CN": "是否正在回响呢",
+            "zh-CN": "在回响吗",
             "segments": [
               {
                 "text": "響いているかな",
@@ -113,8 +114,100 @@
           {
             "id": "full-000005",
             "order": 4,
+            "japanese": "この世界のメロディー",
+            "zh-CN": "这个世界的旋律",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この世界のメロディー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "のメロディー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "わたしの歌声",
+            "zh-CN": "还有我的歌声",
+            "segments": [
+              {
+                "text": "わたしの歌声",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "わたしの"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000007",
+            "order": 6,
+            "japanese": "届いているかな",
+            "zh-CN": "传到了吗",
+            "segments": [
+              {
+                "text": "届いているかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "いているかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "響いているかな",
+            "zh-CN": "在回响吗",
+            "segments": [
+              {
+                "text": "響いているかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "いているかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
             "japanese": "手のひらから　零れ落ちた",
-            "zh-CN": "从手心之中 悄然洒落的",
+            "zh-CN": "从手心里漏下去的",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -148,10 +241,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000010",
+            "order": 9,
             "japanese": "音の粒を　探してるの",
-            "zh-CN": "音符微粒 我正在细细寻觅",
+            "zh-CN": "一粒粒声音 我在寻找",
             "segments": [
               {
                 "text": "音の粒を　探してるの",
@@ -184,10 +277,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000011",
+            "order": 10,
             "japanese": "Packageに詰めた　この想いを",
-            "zh-CN": "将封装在 Package 里的 这份心意",
+            "zh-CN": "装进包裹里的这份心意",
             "segments": [
               {
                 "text": "Packageに詰めた　この想いを",
@@ -216,10 +309,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000012",
+            "order": 11,
             "japanese": "伝えたいの　あなたにだけ",
-            "zh-CN": "好想传达 唯独献给你的心声",
+            "zh-CN": "想告诉你 只告诉你",
             "segments": [
               {
                 "text": "伝えたいの　あなたにだけ",
@@ -238,10 +331,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000013",
+            "order": 12,
             "japanese": "うまく歌えるといいな",
-            "zh-CN": "若能唱得动听就好了呢",
+            "zh-CN": "要是能唱好就好了",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -264,10 +357,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000014",
+            "order": 13,
             "japanese": "ちゃんとできるようにがんばるよ！",
-            "zh-CN": "我会努力好好做到的哦！",
+            "zh-CN": "我会加油 好好做到的！",
             "segments": [
               {
                 "text": "ちゃんとできるようにがんばるよ！",
@@ -282,10 +375,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000015",
+            "order": 14,
             "japanese": "この世界のメロディー",
-            "zh-CN": "这个世界的动人旋律",
+            "zh-CN": "这个世界的旋律",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -308,10 +401,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "わたしの歌声",
-            "zh-CN": "我的清脆歌声",
+            "zh-CN": "还有我的歌声",
             "segments": [
               {
                 "text": "わたしの歌声",
@@ -330,10 +423,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000017",
+            "order": 16,
             "japanese": "届いているかな",
-            "zh-CN": "是否已经传达给你了呢",
+            "zh-CN": "传到了吗",
             "segments": [
               {
                 "text": "届いているかな",
@@ -352,10 +445,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000018",
+            "order": 17,
             "japanese": "響いているかな",
-            "zh-CN": "是否正在回响呢",
+            "zh-CN": "在回响吗",
             "segments": [
               {
                 "text": "響いているかな",
@@ -374,10 +467,372 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "この世界のメロディー",
+            "zh-CN": "这个世界的旋律",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この世界のメロディー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "のメロディー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "わたしの歌声",
+            "zh-CN": "还有我的歌声",
+            "segments": [
+              {
+                "text": "わたしの歌声",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "わたしの"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "届いているかな",
+            "zh-CN": "传到了吗",
+            "segments": [
+              {
+                "text": "届いているかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "いているかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "響いているかな",
+            "zh-CN": "在回响吗",
+            "segments": [
+              {
+                "text": "響いているかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "いているかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "ずっと待ってたの　ひとりぼっちで",
+            "zh-CN": "我一直在等 孤零零一个人",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ずっと待ってたの　ひとりぼっちで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ずっと"
+                  },
+                  {
+                    "text": "待",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "ってたの　ひとりぼっちで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "歌いたくて　歌えなくて",
+            "zh-CN": "想唱 却唱不出来",
+            "segments": [
+              {
+                "text": "歌いたくて　歌えなくて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "いたくて　"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "えなくて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "でもあなたと　出逢えたから",
+            "zh-CN": "可是因为和你相遇了",
+            "segments": [
+              {
+                "text": "でもあなたと　出逢えたから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "でもあなたと　"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "逢",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "えたから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "もうさみしくなんてないよ",
+            "zh-CN": "已经不寂寞了哦",
+            "segments": [
+              {
+                "text": "もうさみしくなんてないよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もうさみしくなんてないよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "心がビートで満ちてくの",
+            "zh-CN": "心被节拍渐渐填满",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "心がビートで満ちてくの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "がビートで"
+                  },
+                  {
+                    "text": "満",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "ちてくの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "あふれ出す想いは歌に変えて",
+            "zh-CN": "把满溢的心意化成歌",
+            "segments": [
+              {
+                "text": "あふれ出す想いは歌に変えて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あふれ"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いは"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "この世界のメロディー",
+            "zh-CN": "这个世界的旋律",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この世界のメロディー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "のメロディー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "わたしの歌声",
+            "zh-CN": "还有我的歌声",
+            "segments": [
+              {
+                "text": "わたしの歌声",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "わたしの"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "届いているかな",
+            "zh-CN": "传到了吗",
+            "segments": [
+              {
+                "text": "届いているかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "いているかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "響いているかな",
+            "zh-CN": "在回响吗",
+            "segments": [
+              {
+                "text": "響いているかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "いているかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
             "japanese": "この世界に笑顔を",
-            "zh-CN": "为这个世界带来欢笑",
+            "zh-CN": "给这个世界带来笑容",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -407,10 +862,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000034",
+            "order": 33,
             "japanese": "わたしとあなたで",
-            "zh-CN": "由我与你携手相伴",
+            "zh-CN": "由我和你一起",
             "segments": [
               {
                 "text": "わたしとあなたで",
@@ -425,10 +880,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000035",
+            "order": 34,
             "japanese": "届いているでしょ",
-            "zh-CN": "已经好好传达到了对吧",
+            "zh-CN": "传到了吧",
             "segments": [
               {
                 "text": "届いているでしょ",
@@ -447,10 +902,467 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "響いているよね",
+            "zh-CN": "在回响着呢",
+            "segments": [
+              {
+                "text": "響いているよね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "いているよね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "この世界のメロディー",
+            "zh-CN": "这个世界的旋律",
+            "segments": [
+              {
+                "text": "この世界のメロディー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "のメロディー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "わたしの歌声",
+            "zh-CN": "还有我的歌声",
+            "segments": [
+              {
+                "text": "わたしの歌声",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "わたしの"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "届いているかな",
+            "zh-CN": "传到了吗",
+            "segments": [
+              {
+                "text": "届いているかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "いているかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "響いているかな",
+            "zh-CN": "在回响吗",
+            "segments": [
+              {
+                "text": "響いているかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "いているかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "手のひらから　零れ落ちた",
+            "zh-CN": "从手心里漏下去的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "手のひらから　零れ落ちた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "のひらから　"
+                  },
+                  {
+                    "text": "零",
+                    "reading": "こぼ"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ちた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "音の粒を　探してるの",
+            "zh-CN": "一粒粒声音 我在寻找",
+            "segments": [
+              {
+                "text": "音の粒を　探してるの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "音",
+                    "reading": "おと"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "粒",
+                    "reading": "つぶ"
+                  },
+                  {
+                    "text": "を　"
+                  },
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "してるの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "Packageに詰めた　この想いを",
+            "zh-CN": "装进包裹里的这份心意",
+            "segments": [
+              {
+                "text": "Packageに詰めた　この想いを",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Packageに"
+                  },
+                  {
+                    "text": "詰",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "めた　この"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いを"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "伝えたいの　あなたにだけ",
+            "zh-CN": "想告诉你 只告诉你",
+            "segments": [
+              {
+                "text": "伝えたいの　あなたにだけ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "伝",
+                    "reading": "つた"
+                  },
+                  {
+                    "text": "えたいの　あなたにだけ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "うまく歌えるといいな",
+            "zh-CN": "要是能唱好就好了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "うまく歌えるといいな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "うまく"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "えるといいな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "ちゃんとできるようにがんばるよ！",
+            "zh-CN": "我会加油 好好做到的！",
+            "segments": [
+              {
+                "text": "ちゃんとできるようにがんばるよ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ちゃんとできるようにがんばるよ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "この世界のメロディー",
+            "zh-CN": "这个世界的旋律",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この世界のメロディー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "のメロディー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "わたしの歌声",
+            "zh-CN": "还有我的歌声",
+            "segments": [
+              {
+                "text": "わたしの歌声",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "わたしの"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "届いているかな",
+            "zh-CN": "传到了吗",
+            "segments": [
+              {
+                "text": "届いているかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "いているかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "響いているかな",
+            "zh-CN": "在回响吗",
+            "segments": [
+              {
+                "text": "響いているかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "いているかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "この世界に笑顔を",
+            "zh-CN": "给这个世界带来笑容",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この世界に笑顔を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "笑顔",
+                    "reading": "えがお"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "わたしとあなたで",
+            "zh-CN": "由我和你一起",
+            "segments": [
+              {
+                "text": "わたしとあなたで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "わたしとあなたで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "届いているでしょ",
+            "zh-CN": "传到了吧",
+            "segments": [
+              {
+                "text": "届いているでしょ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "いているでしょ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
             "order": 17,
             "japanese": "響いているよね",
-            "zh-CN": "正在清晰回响着呢对吧",
+            "zh-CN": "在回响着呢",
             "segments": [
               {
                 "text": "響いているよね",
@@ -475,12 +1387,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Packaged",
+          "revisionId": 1496583,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Packaged?oldid=1496583",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Packaged",
+          "revisionId": 1496583,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Packaged?oldid=1496583",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Packaged",
           "revisionId": 289209,
@@ -489,7 +1419,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Packaged",
           "revisionId": 289209,
@@ -508,12 +1438,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Packaged",
-          "revisionId": 289209,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Packaged?oldid=289209",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1496583,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Packaged?oldid=1496583",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

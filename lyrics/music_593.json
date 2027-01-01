@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 593,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:02:00Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T14:17:36Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -22,8 +23,120 @@
           {
             "id": "full-000001",
             "order": 0,
+            "japanese": "雪の結晶が 奏でるメロディー",
+            "zh-CN": "雪的结晶奏响的旋律",
+            "segments": [
+              {
+                "text": "雪の結晶が 奏でるメロディー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "結晶",
+                    "reading": "けっしょう"
+                  },
+                  {
+                    "text": "が "
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でるメロディー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000002",
+            "order": 1,
+            "japanese": "クリスタルスノウの魔法がかかる夜",
+            "zh-CN": "水晶之雪施下魔法的夜",
+            "segments": [
+              {
+                "text": "クリスタルスノウの魔法がかかる夜",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "クリスタルスノウの"
+                  },
+                  {
+                    "text": "魔法",
+                    "reading": "まほう"
+                  },
+                  {
+                    "text": "がかかる"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000003",
+            "order": 2,
+            "japanese": "きみと見るこの景色 大切に凍らせて",
+            "zh-CN": "和你一起看的这片景色 好好冻起来珍藏",
+            "segments": [
+              {
+                "text": "きみと見るこの景色 大切に凍らせて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きみと"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "るこの"
+                  },
+                  {
+                    "text": "景色",
+                    "reading": "けしき"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "大切",
+                    "reading": "たいせつ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "凍",
+                    "reading": "こお"
+                  },
+                  {
+                    "text": "らせて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000004",
+            "order": 3,
             "japanese": "煌めいた星が照らす氷の粒",
-            "zh-CN": "闪耀繁星照亮的粒粒冰晶",
+            "zh-CN": "闪烁的星光照着冰粒",
+            "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "煌めいた星が照らす氷の粒",
@@ -67,10 +180,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000002",
-            "order": 1,
+            "id": "full-000005",
+            "order": 4,
             "japanese": "宝石みたいだね お出かけの時間だ",
-            "zh-CN": "宛如宝石一般呢 到了出发的时间啦",
+            "zh-CN": "像宝石一样呢 出门的时间到了",
             "segments": [
               {
                 "text": "宝石みたいだね お出かけの時間だ",
@@ -103,10 +216,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000003",
-            "order": 2,
+            "id": "full-000006",
+            "order": 5,
             "japanese": "通り過ぎてたトキメキの合図が",
-            "zh-CN": "曾悄然掠过的心动信号",
+            "zh-CN": "一直错过的心动信号",
             "segments": [
               {
                 "text": "通り過ぎてたトキメキの合図が",
@@ -139,10 +252,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000004",
-            "order": 3,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "きみといると色を付けた",
-            "zh-CN": "只要与你在一起便染上了绚丽色彩",
+            "zh-CN": "和你在一起 就有了颜色",
             "segments": [
               {
                 "text": "きみといると色を付けた",
@@ -171,10 +284,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000005",
-            "order": 4,
+            "id": "full-000008",
+            "order": 7,
             "japanese": "どんどん季節が過ぎて",
-            "zh-CN": "季节飞速流转更替",
+            "zh-CN": "季节一天天飞快地过去",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -204,10 +317,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000009",
+            "order": 8,
             "japanese": "置いてけぼりになる僕 Uh-Uh",
-            "zh-CN": "唯留我被抛在原地 Uh-Uh",
+            "zh-CN": "被落下的我 Uh-Uh",
             "segments": [
               {
                 "text": "置いてけぼりになる僕 Uh-Uh",
@@ -233,10 +346,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000010",
+            "order": 9,
             "japanese": "ノックノック",
-            "zh-CN": "咚咚敲门",
+            "zh-CN": "咚咚",
             "segments": [
               {
                 "text": "ノックノック",
@@ -251,10 +364,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000011",
+            "order": 10,
             "japanese": "きみは笑顔で訪ねてきたね",
-            "zh-CN": "你带着满脸笑容前来拜访了我呢",
+            "zh-CN": "你笑着来找我了呢",
             "segments": [
               {
                 "text": "きみは笑顔で訪ねてきたね",
@@ -283,10 +396,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000012",
+            "order": 11,
             "japanese": "輝いた雪が 舞い降りる度",
-            "zh-CN": "璀璨白雪 每次翩然飘落",
+            "zh-CN": "每当闪亮的雪飘落",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -331,10 +444,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000013",
+            "order": 12,
             "japanese": "キラキラ光る瞳に僕が映るの",
-            "zh-CN": "闪闪发光的眼眸中都会倒映出我的身影",
+            "zh-CN": "你亮晶晶的眼里就映出我",
             "segments": [
               {
                 "text": "キラキラ光る瞳に僕が映るの",
@@ -377,10 +490,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000014",
+            "order": 13,
             "japanese": "雪の結晶が 奏でるメロディー",
-            "zh-CN": "雪之结晶 奏响的动人旋律",
+            "zh-CN": "雪的结晶奏响的旋律",
             "segments": [
               {
                 "text": "雪の結晶が 奏でるメロディー",
@@ -395,7 +508,7 @@
                   },
                   {
                     "text": "結晶",
-                    "reading": "けしょう"
+                    "reading": "けっしょう"
                   },
                   {
                     "text": "が "
@@ -413,10 +526,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000015",
+            "order": 14,
             "japanese": "クリスタルスノウの魔法が溶けるまで",
-            "zh-CN": "直到水晶之雪的奇妙魔法消融褪去为止",
+            "zh-CN": "直到水晶之雪的魔法融化",
             "segments": [
               {
                 "text": "クリスタルスノウの魔法が溶けるまで",
@@ -445,10 +558,1049 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "星が降るこの宙の彼方へ響かせて",
+            "zh-CN": "让它响彻星星落下的天空彼方",
+            "segments": [
+              {
+                "text": "星が降るこの宙の彼方へ響かせて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "るこの"
+                  },
+                  {
+                    "text": "宙",
+                    "reading": "ちゅう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "彼方",
+                    "reading": "かなた"
+                  },
+                  {
+                    "text": "へ"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "かせて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "真っ白な海で今宵は踊ろうよ",
+            "zh-CN": "今晚就在纯白的海上跳舞吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "真っ白な海で今宵は踊ろうよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "真",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っ"
+                  },
+                  {
+                    "text": "白",
+                    "reading": "しろ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "海",
+                    "reading": "うみ"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "今宵",
+                    "reading": "こよい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "ろうよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "時間が止まるまで思い出作り大忙しさ",
+            "zh-CN": "直到时间停下 忙着攒回忆呢",
+            "segments": [
+              {
+                "text": "時間が止まるまで思い出作り大忙しさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "時間",
+                    "reading": "じかん"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "まるまで"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "大忙",
+                    "reading": "おおいそが"
+                  },
+                  {
+                    "text": "しさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "希望を歌う事って恥ずかしくないんだって",
+            "zh-CN": "歌唱希望 一点也不丢人哦",
+            "segments": [
+              {
+                "text": "希望を歌う事って恥ずかしくないんだって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "希望",
+                    "reading": "きぼう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "恥",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "ずかしくないんだって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "世界中を驚かせてやろう",
+            "zh-CN": "让全世界都吓一跳吧",
+            "segments": [
+              {
+                "text": "世界中を驚かせてやろう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "世界中",
+                    "reading": "せかいじゅう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "驚",
+                    "reading": "おどろ"
+                  },
+                  {
+                    "text": "かせてやろう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "だんだん降り積もる雪",
+            "zh-CN": "雪渐渐积起来",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "だんだん降り積もる雪",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だんだん"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "積",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "もる"
+                  },
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "僕たちの足跡消えても",
+            "zh-CN": "就算盖住了我们的脚印",
+            "segments": [
+              {
+                "text": "僕たちの足跡消えても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "たちの"
+                  },
+                  {
+                    "text": "足跡",
+                    "reading": "あしあと"
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "グッドラック",
+            "zh-CN": "祝你好运",
+            "segments": [
+              {
+                "text": "グッドラック",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "グッドラック"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "またこの場所で！約束しよう",
+            "zh-CN": "还在这里见！ 说好了",
+            "segments": [
+              {
+                "text": "またこの場所で！約束しよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "またこの"
+                  },
+                  {
+                    "text": "場所",
+                    "reading": "ばしょ"
+                  },
+                  {
+                    "text": "で！"
+                  },
+                  {
+                    "text": "約束",
+                    "reading": "やくそく"
+                  },
+                  {
+                    "text": "しよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "キラキラ光る瞳に僕が映るの",
+            "zh-CN": "你亮晶晶的眼里就映出我",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "キラキラ光る瞳に僕が映るの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キラキラ"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "瞳",
+                    "reading": "ひとみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "映",
+                    "reading": "うつ"
+                  },
+                  {
+                    "text": "るの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "輝いた雪が 舞い降りる夜",
+            "zh-CN": "闪亮的雪飘落的夜",
+            "segments": [
+              {
+                "text": "輝いた雪が 舞い降りる夜",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "いた"
+                  },
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "が "
+                  },
+                  {
+                    "text": "舞",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "りる"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "クリスタルスノウを見たね",
+            "zh-CN": "我们看见了水晶之雪",
+            "segments": [
+              {
+                "text": "クリスタルスノウを見たね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "クリスタルスノウを"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "たね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "秘密だよ？",
+            "zh-CN": "是秘密哦？",
+            "segments": [
+              {
+                "text": "秘密だよ？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "秘密",
+                    "reading": "ひみつ"
+                  },
+                  {
+                    "text": "だよ？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "雪の化粧が 奏でるメロディー",
+            "zh-CN": "雪的妆容奏响的旋律",
+            "segments": [
+              {
+                "text": "雪の化粧が 奏でるメロディー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "化粧",
+                    "reading": "けしょう"
+                  },
+                  {
+                    "text": "が "
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でるメロディー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "クリスタルスノウの魔法が溶けるまで",
+            "zh-CN": "直到水晶之雪的魔法融化",
+            "segments": [
+              {
+                "text": "クリスタルスノウの魔法が溶けるまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "クリスタルスノウの"
+                  },
+                  {
+                    "text": "魔法",
+                    "reading": "まほう"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "けるまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "星が降るこの宙の彼方へ響かせて",
+            "zh-CN": "让它响彻星星落下的天空彼方",
+            "segments": [
+              {
+                "text": "星が降るこの宙の彼方へ響かせて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "るこの"
+                  },
+                  {
+                    "text": "宙",
+                    "reading": "ちゅう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "彼方",
+                    "reading": "かなた"
+                  },
+                  {
+                    "text": "へ"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "かせて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "煌めいた星が照らす氷の粒",
+            "zh-CN": "闪烁的星光照着冰粒",
+            "segments": [
+              {
+                "text": "煌めいた星が照らす氷の粒",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "煌",
+                    "reading": "きら"
+                  },
+                  {
+                    "text": "めいた"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "照",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "らす"
+                  },
+                  {
+                    "text": "氷",
+                    "reading": "こおり"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "粒",
+                    "reading": "つぶ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "宝石みたいだね お出かけの時間だ",
+            "zh-CN": "像宝石一样呢 出门的时间到了",
+            "segments": [
+              {
+                "text": "宝石みたいだね お出かけの時間だ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "宝石",
+                    "reading": "ほうせき"
+                  },
+                  {
+                    "text": "みたいだね お"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "かけの"
+                  },
+                  {
+                    "text": "時間",
+                    "reading": "じかん"
+                  },
+                  {
+                    "text": "だ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "通り過ぎてたトキメキの合図が",
+            "zh-CN": "一直错过的心动信号",
+            "segments": [
+              {
+                "text": "通り過ぎてたトキメキの合図が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "通",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "過",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ぎてたトキメキの"
+                  },
+                  {
+                    "text": "合図",
+                    "reading": "あいず"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "きみといると色を付けた",
+            "zh-CN": "和你在一起 就有了颜色",
+            "segments": [
+              {
+                "text": "きみといると色を付けた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きみといると"
+                  },
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "付",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "けた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "どんどん季節が過ぎて",
+            "zh-CN": "季节一天天飞快地过去",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どんどん季節が過ぎて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どんどん"
+                  },
+                  {
+                    "text": "季節",
+                    "reading": "きせつ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "過",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ぎて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "置いてけぼりになる僕 Uh-Uh",
+            "zh-CN": "被落下的我 Uh-Uh",
+            "segments": [
+              {
+                "text": "置いてけぼりになる僕 Uh-Uh",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "置",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "いてけぼりになる"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": " Uh-Uh"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "ノックノック",
+            "zh-CN": "咚咚",
+            "segments": [
+              {
+                "text": "ノックノック",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ノックノック"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "きみは笑顔で訪ねてきたね",
+            "zh-CN": "你笑着来找我了呢",
+            "segments": [
+              {
+                "text": "きみは笑顔で訪ねてきたね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きみは"
+                  },
+                  {
+                    "text": "笑顔",
+                    "reading": "えがお"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "訪",
+                    "reading": "たず"
+                  },
+                  {
+                    "text": "ねてきたね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "輝いた雪が 舞い降りる度",
+            "zh-CN": "每当闪亮的雪飘落",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "輝いた雪が 舞い降りる度",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "いた"
+                  },
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "が "
+                  },
+                  {
+                    "text": "舞",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "りる"
+                  },
+                  {
+                    "text": "度",
+                    "reading": "たび"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "キラキラ光る瞳に僕が映るの",
+            "zh-CN": "你亮晶晶的眼里就映出我",
+            "segments": [
+              {
+                "text": "キラキラ光る瞳に僕が映るの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キラキラ"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "瞳",
+                    "reading": "ひとみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "映",
+                    "reading": "うつ"
+                  },
+                  {
+                    "text": "るの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "雪の結晶が 奏でるメロディー",
+            "zh-CN": "雪的结晶奏响的旋律",
+            "segments": [
+              {
+                "text": "雪の結晶が 奏でるメロディー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "結晶",
+                    "reading": "けっしょう"
+                  },
+                  {
+                    "text": "が "
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でるメロディー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "クリスタルスノウの魔法が溶けるまで",
+            "zh-CN": "直到水晶之雪的魔法融化",
+            "segments": [
+              {
+                "text": "クリスタルスノウの魔法が溶けるまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "クリスタルスノウの"
+                  },
+                  {
+                    "text": "魔法",
+                    "reading": "まほう"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "けるまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
             "order": 12,
             "japanese": "星が降るこの宙の彼方へ響かせて",
-            "zh-CN": "让它响彻繁星洒落的浩瀚星空彼方吧",
+            "zh-CN": "让它响彻星星落下的天空彼方",
             "segments": [
               {
                 "text": "星が降るこの宙の彼方へ響かせて",
@@ -501,12 +1653,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "クリスタルスノウ (Crystal Snow)",
+          "revisionId": 1482315,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%AF%E3%83%AA%E3%82%B9%E3%82%BF%E3%83%AB%E3%82%B9%E3%83%8E%E3%82%A6_%28Crystal_Snow%29?oldid=1482315",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "クリスタルスノウ (Crystal Snow)",
+          "revisionId": 1482315,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%AF%E3%83%AA%E3%82%B9%E3%82%BF%E3%83%AB%E3%82%B9%E3%83%8E%E3%82%A6_%28Crystal_Snow%29?oldid=1482315",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Crystal Snow",
           "revisionId": 301584,
@@ -515,7 +1685,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Crystal Snow",
           "revisionId": 301584,
@@ -534,12 +1704,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Crystal Snow",
-          "revisionId": 301584,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Crystal_Snow?oldid=301584",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "クリスタルスノウ (Crystal Snow)",
+          "revisionId": 1482315,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%AF%E3%83%AA%E3%82%B9%E3%82%BF%E3%83%AB%E3%82%B9%E3%83%8E%E3%82%A6_%28Crystal_Snow%29?oldid=1482315",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

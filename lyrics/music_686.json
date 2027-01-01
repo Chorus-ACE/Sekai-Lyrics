@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 686,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:02:13Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T14:28:26Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -22,6 +23,49 @@
           {
             "id": "full-000001",
             "order": 0,
+            "japanese": "いつか見た不思議な日の話",
+            "zh-CN": "讲讲从前见过的 不可思议的一天",
+            "segments": [
+              {
+                "text": "いつか見た不思議な日の話",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつか"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "た"
+                  },
+                  {
+                    "text": "不思議",
+                    "reading": "ふしぎ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "話",
+                    "reading": "はなし"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000002",
+            "order": 1,
             "japanese": "1, 2, 3, 4",
             "zh-CN": "1, 2, 3, 4",
             "segments": [
@@ -38,47 +82,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000002",
-            "order": 1,
-            "japanese": "Oh yeah!",
-            "zh-CN": "Oh yeah!",
-            "stanzaBreakBefore": true,
-            "segments": [
-              {
-                "text": "Oh yeah!",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Oh yeah!"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
             "id": "full-000003",
             "order": 2,
-            "japanese": "All right",
-            "zh-CN": "All right",
-            "segments": [
-              {
-                "text": "All right",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "All right"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000004",
-            "order": 3,
             "japanese": "ぴかぴか木の実ひろって",
-            "zh-CN": "拾起闪闪发光的树木果实",
+            "zh-CN": "捡起亮闪闪的果子",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -108,10 +115,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000005",
-            "order": 4,
+            "id": "full-000004",
+            "order": 3,
             "japanese": "砂まみれのポケットにしまって",
-            "zh-CN": "塞进沾满沙子的小口袋里",
+            "zh-CN": "装进满是沙子的口袋",
             "segments": [
               {
                 "text": "砂まみれのポケットにしまって",
@@ -130,10 +137,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000005",
+            "order": 4,
             "japanese": "きれいなお花が咲いたらさ",
-            "zh-CN": "若是盛开出美丽动人的花朵",
+            "zh-CN": "等漂亮的花开了",
             "segments": [
               {
                 "text": "きれいなお花が咲いたらさ",
@@ -162,10 +169,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000006",
+            "order": 5,
             "japanese": "世界中のみんな笑ってくれるかな？",
-            "zh-CN": "全世界的所有人都会展露笑颜吧？",
+            "zh-CN": "全世界的人会笑一笑吗？",
             "segments": [
               {
                 "text": "世界中のみんな笑ってくれるかな？",
@@ -191,10 +198,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "心がわくわくするから！",
-            "zh-CN": "因为内心欢欣雀跃心潮澎湃！",
+            "zh-CN": "因为心里怦怦跳！",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -214,10 +221,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000008",
+            "order": 7,
             "japanese": "体がうずうずするから！",
-            "zh-CN": "因为身躯跃跃欲试按捺不住！",
+            "zh-CN": "因为身子痒痒的！",
             "segments": [
               {
                 "text": "体がうずうずするから！",
@@ -236,10 +243,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000009",
+            "order": 8,
             "japanese": "そこのちっちゃな妖精さん",
-            "zh-CN": "那边小小的小妖精小姐",
+            "zh-CN": "那边的小精灵",
             "segments": [
               {
                 "text": "そこのちっちゃな妖精さん",
@@ -261,10 +268,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000010",
+            "order": 9,
             "japanese": "ついてきて I need you",
-            "zh-CN": "快跟我来吧 I need you",
+            "zh-CN": "跟我来吧 我需要你",
             "segments": [
               {
                 "text": "ついてきて I need you",
@@ -279,10 +286,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000011",
+            "order": 10,
             "japanese": "ひとりだけではつまんない！",
-            "zh-CN": "仅仅一人未免太无趣啦！",
+            "zh-CN": "一个人多没意思！",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -298,10 +305,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000012",
+            "order": 11,
             "japanese": "みんなといればこわくない！",
-            "zh-CN": "只要与大家在一起就毫不恐惧！",
+            "zh-CN": "和大家在一起就不怕！",
             "segments": [
               {
                 "text": "みんなといればこわくない！",
@@ -316,10 +323,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000013",
+            "order": 12,
             "japanese": "(Don't stop!! Yeah!!)",
-            "zh-CN": "(Don't stop!! Yeah!!)",
+            "zh-CN": "（别停!! Yeah!!）",
             "segments": [
               {
                 "text": "(Don't stop!! Yeah!!)",
@@ -334,10 +341,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000014",
+            "order": 13,
             "japanese": "走りだしたらとまんない！",
-            "zh-CN": "一旦奔跑起来就根本停不下来！",
+            "zh-CN": "跑起来就停不下！",
             "segments": [
               {
                 "text": "走りだしたらとまんない！",
@@ -356,10 +363,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000015",
+            "order": 14,
             "japanese": "みんな一緒に！",
-            "zh-CN": "各位全员一起！",
+            "zh-CN": "大家一起！",
             "segments": [
               {
                 "text": "みんな一緒に！",
@@ -381,10 +388,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "ここででっかい愛をうたいませんか？",
-            "zh-CN": "要不要在此处高唱宏大的爱意呢？",
+            "zh-CN": "要不要在这里唱一份大大的爱？",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -407,10 +414,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000017",
+            "order": 16,
             "japanese": "お天道様もニコッとしちゃうようなもんをさ！",
-            "zh-CN": "唱响连太阳公公都会喜笑颜开的动人歌谣！",
+            "zh-CN": "唱得连太阳公公都咧嘴笑的那种！",
             "segments": [
               {
                 "text": "お天道様もニコッとしちゃうようなもんをさ！",
@@ -432,10 +439,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000018",
+            "order": 17,
             "japanese": "そこにいっぱい種をまきませんか？",
-            "zh-CN": "要不要在那里播撒满满当当的种子呢？",
+            "zh-CN": "要不要在那里撒好多种子？",
             "segments": [
               {
                 "text": "そこにいっぱい種をまきませんか？",
@@ -457,10 +464,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000019",
+            "order": 18,
             "japanese": "そしたらさ きっとHAPPYじゃん？",
-            "zh-CN": "如此一来 绝对超级 HAPPY 不是吗？",
+            "zh-CN": "这样的话 一定会开心吧？",
             "segments": [
               {
                 "text": "そしたらさ きっとHAPPYじゃん？",
@@ -475,10 +482,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "full-000020",
+            "order": 19,
             "japanese": "そしたらさ みんなHAPPYじゃん！",
-            "zh-CN": "如此一来 大家全都 HAPPY 啦！",
+            "zh-CN": "这样的话 大家都开心啦！",
             "segments": [
               {
                 "text": "そしたらさ みんなHAPPYじゃん！",
@@ -493,18 +500,36 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
-            "order": 21,
-            "japanese": "Follow me!",
-            "zh-CN": "Follow me!",
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "(Follow me!)",
+            "zh-CN": "（跟我来!）",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "Follow me!",
+                "text": "(Follow me!)",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Follow me!"
+                    "text": "(Follow me!)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "(Oh yeah!)",
+            "zh-CN": "(Oh yeah!)",
+            "segments": [
+              {
+                "text": "(Oh yeah!)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Oh yeah!)"
                   }
                 ]
               }
@@ -514,26 +539,8 @@
           {
             "id": "full-000023",
             "order": 22,
-            "japanese": "Oh yeah!",
-            "zh-CN": "Oh yeah!",
-            "segments": [
-              {
-                "text": "Oh yeah!",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Oh yeah!"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000024",
-            "order": 23,
             "japanese": "どうやって生きますか？",
-            "zh-CN": "你究竟打算怎样生活下去？",
+            "zh-CN": "你打算怎么活？",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -556,10 +563,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
+            "id": "full-000024",
+            "order": 23,
             "japanese": "すきなものがちゃんとありますか？",
-            "zh-CN": "心中是否有好好珍视的心爱之物呢？",
+            "zh-CN": "有没有好好喜欢着什么？",
             "segments": [
               {
                 "text": "すきなものがちゃんとありますか？",
@@ -574,17 +581,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
-            "order": 25,
-            "japanese": "すきなものに「×バツ」をかいてばっかで",
-            "zh-CN": "总是对自己喜欢的事物大画红叉",
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "すきなものに「×」をかいてばっかで",
+            "zh-CN": "是不是总给喜欢的东西打「×」",
             "segments": [
               {
-                "text": "すきなものに「×バツ」をかいてばっかで",
+                "text": "すきなものに「×」をかいてばっかで",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "すきなものに「×バツ」をかいてばっかで"
+                    "text": "すきなものに「×」をかいてばっかで"
                   }
                 ]
               }
@@ -592,10 +599,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
-            "order": 26,
+            "id": "full-000026",
+            "order": 25,
             "japanese": "当たり前だと思ってませんか？",
-            "zh-CN": "难道把那当做理所当然了吗？",
+            "zh-CN": "还觉得理所当然？",
             "segments": [
               {
                 "text": "当たり前だと思ってませんか？",
@@ -628,10 +635,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
-            "order": 27,
+            "id": "full-000027",
+            "order": 26,
             "japanese": "どうやって生きますか？",
-            "zh-CN": "你究竟打算怎样生活下去？",
+            "zh-CN": "你打算怎么活？",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -654,10 +661,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
-            "order": 28,
+            "id": "full-000028",
+            "order": 27,
             "japanese": "志はちゃんとありますか？",
-            "zh-CN": "心中是否有坚定不移的崇高志向呢？",
+            "zh-CN": "有没有好好怀着志向？",
             "segments": [
               {
                 "text": "志はちゃんとありますか？",
@@ -676,10 +683,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
-            "order": 29,
+            "id": "full-000029",
+            "order": 28,
             "japanese": "その気持ちをちゃんとSAVE SAVEし",
-            "zh-CN": "将那份心意好好 SAVE SAVE 存档珍藏",
+            "zh-CN": "把那份心情好好存档 存档",
             "segments": [
               {
                 "text": "その気持ちをちゃんとSAVE SAVEし",
@@ -701,10 +708,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000031",
-            "order": 30,
+            "id": "full-000030",
+            "order": 29,
             "japanese": "頑なにRock on!!",
-            "zh-CN": "坚定顽强地 Rock on!!",
+            "zh-CN": "死守着 摇滚到底!!",
             "segments": [
               {
                 "text": "頑なにRock on!!",
@@ -723,10 +730,72 @@
             "trailingPerformerIds": []
           },
           {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "どんな大人になれるのでしょう？",
+            "zh-CN": "能成为怎样的大人呢？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どんな大人になれるのでしょう？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どんな"
+                  },
+                  {
+                    "text": "大人",
+                    "reading": "おとな"
+                  },
+                  {
+                    "text": "になれるのでしょう？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
             "id": "full-000032",
             "order": 31,
+            "japanese": "十人十色の花を咲かそう",
+            "zh-CN": "开出十人十色的花吧",
+            "segments": [
+              {
+                "text": "十人十色の花を咲かそう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "十人十色",
+                    "reading": "じゅうにんといろ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "花",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "咲",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "かそう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
             "japanese": "ここにでっかい愛がありませんか？",
-            "zh-CN": "此处难道不正是满溢着宏大的爱意吗？",
+            "zh-CN": "这里不就有一份大大的爱吗？",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -749,10 +818,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000033",
-            "order": 32,
+            "id": "full-000034",
+            "order": 33,
             "japanese": "お天道様もニコッとしちゃうようなもんがさ！",
-            "zh-CN": "连太阳公公都会喜笑颜开的动人事物啊！",
+            "zh-CN": "让太阳公公都咧嘴笑的那种！",
             "segments": [
               {
                 "text": "お天道様もニコッとしちゃうようなもんがさ！",
@@ -774,10 +843,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000034",
-            "order": 33,
+            "id": "full-000035",
+            "order": 34,
             "japanese": "そこにいっぱいお水をあげませんか？",
-            "zh-CN": "要不要在那里浇灌满满当当的甘霖呢？",
+            "zh-CN": "要不要在那里浇好多水？",
             "segments": [
               {
                 "text": "そこにいっぱいお水をあげませんか？",
@@ -799,10 +868,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000035",
-            "order": 34,
+            "id": "full-000036",
+            "order": 35,
             "japanese": "そしたらさ きっとHAPPYじゃん！",
-            "zh-CN": "如此一来 绝对超级 HAPPY 啦！",
+            "zh-CN": "这样的话 一定会开心！",
             "segments": [
               {
                 "text": "そしたらさ きっとHAPPYじゃん！",
@@ -817,10 +886,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000036",
-            "order": 35,
+            "id": "full-000037",
+            "order": 36,
             "japanese": "ここででっかい愛をうたいませんか？",
-            "zh-CN": "要不要在此处高唱宏大的爱意呢？",
+            "zh-CN": "要不要在这里唱一份大大的爱？",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -843,10 +912,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000037",
-            "order": 36,
+            "id": "full-000038",
+            "order": 37,
             "japanese": "ここにいっぱい愛が溢れたら",
-            "zh-CN": "若此处被无尽的爱意彻底填满",
+            "zh-CN": "要是这里满是爱",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -876,10 +945,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000038",
-            "order": 37,
+            "id": "full-000039",
+            "order": 38,
             "japanese": "そしたらさ きっと綺麗じゃん！",
-            "zh-CN": "如此一来 绝对超级美丽动人不是吗！",
+            "zh-CN": "这样的话 一定很美！",
             "segments": [
               {
                 "text": "そしたらさ きっと綺麗じゃん！",
@@ -901,10 +970,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000039",
-            "order": 38,
+            "id": "full-000040",
+            "order": 39,
             "japanese": "そしたらさ みんなHAPPYじゃん！",
-            "zh-CN": "如此一来 大家全都 HAPPY 啦！",
+            "zh-CN": "这样的话 大家都开心啦！",
             "segments": [
               {
                 "text": "そしたらさ みんなHAPPYじゃん！",
@@ -919,10 +988,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000040",
-            "order": 39,
+            "id": "full-000041",
+            "order": 40,
             "japanese": "キミと La La La",
-            "zh-CN": "与你一同 La La La",
+            "zh-CN": "和你一起 La La La",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -938,10 +1007,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000041",
-            "order": 40,
+            "id": "full-000042",
+            "order": 41,
             "japanese": "気持ち High High High",
-            "zh-CN": "心情嗨到 High High High",
+            "zh-CN": "心情 飞起来 飞起来 飞起来",
             "segments": [
               {
                 "text": "気持ち High High High",
@@ -960,10 +1029,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000042",
-            "order": 41,
+            "id": "full-000043",
+            "order": 42,
             "japanese": "踊れ Dance Dance Dance",
-            "zh-CN": "翩跹起舞 Dance Dance Dance",
+            "zh-CN": "跳吧 跳舞 跳舞 跳舞",
             "segments": [
               {
                 "text": "踊れ Dance Dance Dance",
@@ -982,10 +1051,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000043",
-            "order": 42,
+            "id": "full-000044",
+            "order": 43,
             "japanese": "ここで笑ってたいだけ",
-            "zh-CN": "唯独只想在此刻欢笑下去",
+            "zh-CN": "只想在这里笑着",
             "segments": [
               {
                 "text": "ここで笑ってたいだけ",
@@ -1007,10 +1076,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000044",
-            "order": 43,
+            "id": "full-000045",
+            "order": 44,
             "japanese": "キミと La La La",
-            "zh-CN": "与你一同 La La La",
+            "zh-CN": "和你一起 La La La",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1026,10 +1095,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000045",
-            "order": 44,
+            "id": "full-000046",
+            "order": 45,
             "japanese": "気持ち High High High",
-            "zh-CN": "心情嗨到 High High High",
+            "zh-CN": "心情 飞起来 飞起来 飞起来",
             "segments": [
               {
                 "text": "気持ち High High High",
@@ -1048,10 +1117,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000046",
-            "order": 45,
+            "id": "full-000047",
+            "order": 46,
             "japanese": "踊れ Dance Dance Dance",
-            "zh-CN": "翩跹起舞 Dance Dance Dance",
+            "zh-CN": "跳吧 跳舞 跳舞 跳舞",
             "segments": [
               {
                 "text": "踊れ Dance Dance Dance",
@@ -1070,10 +1139,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000047",
-            "order": 46,
+            "id": "full-000048",
+            "order": 47,
             "japanese": "今を笑ってたいだけ",
-            "zh-CN": "唯独只想在此刻开怀欢笑",
+            "zh-CN": "只想为此刻笑着",
             "segments": [
               {
                 "text": "今を笑ってたいだけ",
@@ -1099,10 +1168,1127 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000048",
+            "id": "full-000049",
+            "order": 48,
+            "japanese": "世界中のみんなと笑ってたいだけ！",
+            "zh-CN": "只想和全世界的大家一起笑！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "世界中のみんなと笑ってたいだけ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "世界中",
+                    "reading": "せかいじゅう"
+                  },
+                  {
+                    "text": "のみんなと"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "ってたいだけ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "1, 2, 3, 4",
+            "zh-CN": "1, 2, 3, 4",
+            "segments": [
+              {
+                "text": "1, 2, 3, 4",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "1, 2, 3, 4"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "Oh yeah!",
+            "zh-CN": "Oh yeah!",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Oh yeah!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Oh yeah!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "All right",
+            "zh-CN": "没问题",
+            "segments": [
+              {
+                "text": "All right",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "All right"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "ぴかぴか木の実ひろって",
+            "zh-CN": "捡起亮闪闪的果子",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ぴかぴか木の実ひろって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ぴかぴか"
+                  },
+                  {
+                    "text": "木",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "実",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "ひろって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "砂まみれのポケットにしまって",
+            "zh-CN": "装进满是沙子的口袋",
+            "segments": [
+              {
+                "text": "砂まみれのポケットにしまって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "砂",
+                    "reading": "すな"
+                  },
+                  {
+                    "text": "まみれのポケットにしまって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "きれいなお花が咲いたらさ",
+            "zh-CN": "等漂亮的花开了",
+            "segments": [
+              {
+                "text": "きれいなお花が咲いたらさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きれいなお"
+                  },
+                  {
+                    "text": "花",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "咲",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "いたらさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "世界中のみんな笑ってくれるかな？",
+            "zh-CN": "全世界的人会笑一笑吗？",
+            "segments": [
+              {
+                "text": "世界中のみんな笑ってくれるかな？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "世界中",
+                    "reading": "せかいじゅう"
+                  },
+                  {
+                    "text": "のみんな"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "ってくれるかな？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "心がわくわくするから！",
+            "zh-CN": "因为心里怦怦跳！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "心がわくわくするから！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "がわくわくするから！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "体がうずうずするから！",
+            "zh-CN": "因为身子痒痒的！",
+            "segments": [
+              {
+                "text": "体がうずうずするから！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "体",
+                    "reading": "からだ"
+                  },
+                  {
+                    "text": "がうずうずするから！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "そこのちっちゃな妖精さん",
+            "zh-CN": "那边的小精灵",
+            "segments": [
+              {
+                "text": "そこのちっちゃな妖精さん",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そこのちっちゃな"
+                  },
+                  {
+                    "text": "妖精",
+                    "reading": "ようせい"
+                  },
+                  {
+                    "text": "さん"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "ついてきて I need you",
+            "zh-CN": "跟我来吧 我需要你",
+            "segments": [
+              {
+                "text": "ついてきて I need you",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ついてきて I need you"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "ひとりだけではつまんない！",
+            "zh-CN": "一个人多没意思！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ひとりだけではつまんない！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ひとりだけではつまんない！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "みんなといればこわくない！",
+            "zh-CN": "和大家在一起就不怕！",
+            "segments": [
+              {
+                "text": "みんなといればこわくない！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "みんなといればこわくない！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "(Don't stop!! Yeah!!)",
+            "zh-CN": "（别停!! Yeah!!）",
+            "segments": [
+              {
+                "text": "(Don't stop!! Yeah!!)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Don't stop!! Yeah!!)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "走りだしたらとまんない！",
+            "zh-CN": "跑起来就停不下！",
+            "segments": [
+              {
+                "text": "走りだしたらとまんない！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "走",
+                    "reading": "はし"
+                  },
+                  {
+                    "text": "りだしたらとまんない！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "みんな一緒に！",
+            "zh-CN": "大家一起！",
+            "segments": [
+              {
+                "text": "みんな一緒に！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "みんな"
+                  },
+                  {
+                    "text": "一緒",
+                    "reading": "いっしょ"
+                  },
+                  {
+                    "text": "に！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "ここででっかい愛をうたいませんか？",
+            "zh-CN": "要不要在这里唱一份大大的爱？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ここででっかい愛をうたいませんか？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ここででっかい"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "をうたいませんか？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "お天道様もニコッとしちゃうようなもんをさ！",
+            "zh-CN": "唱得连太阳公公都咧嘴笑的那种！",
+            "segments": [
+              {
+                "text": "お天道様もニコッとしちゃうようなもんをさ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "天道様",
+                    "reading": "てんとうさま"
+                  },
+                  {
+                    "text": "もニコッとしちゃうようなもんをさ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "そこにいっぱい種をまきませんか？",
+            "zh-CN": "要不要在那里撒好多种子？",
+            "segments": [
+              {
+                "text": "そこにいっぱい種をまきませんか？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そこにいっぱい"
+                  },
+                  {
+                    "text": "種",
+                    "reading": "たね"
+                  },
+                  {
+                    "text": "をまきませんか？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "そしたらさ きっとHAPPYじゃん？",
+            "zh-CN": "这样的话 一定会开心吧？",
+            "segments": [
+              {
+                "text": "そしたらさ きっとHAPPYじゃん？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そしたらさ きっとHAPPYじゃん？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "そしたらさ みんなHAPPYじゃん！",
+            "zh-CN": "这样的话 大家都开心啦！",
+            "segments": [
+              {
+                "text": "そしたらさ みんなHAPPYじゃん！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そしたらさ みんなHAPPYじゃん！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "Follow me!",
+            "zh-CN": "跟我来!",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Follow me!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Follow me!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "Oh yeah!",
+            "zh-CN": "Oh yeah!",
+            "segments": [
+              {
+                "text": "Oh yeah!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Oh yeah!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "どうやって生きますか？",
+            "zh-CN": "你打算怎么活？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どうやって生きますか？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どうやって"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きますか？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "すきなものがちゃんとありますか？",
+            "zh-CN": "有没有好好喜欢着什么？",
+            "segments": [
+              {
+                "text": "すきなものがちゃんとありますか？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "すきなものがちゃんとありますか？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "すきなものに「×バツ」をかいてばっかで",
+            "zh-CN": "是不是总给喜欢的东西打「×」",
+            "segments": [
+              {
+                "text": "すきなものに「×バツ」をかいてばっかで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "すきなものに「×バツ」をかいてばっかで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "当たり前だと思ってませんか？",
+            "zh-CN": "还觉得理所当然？",
+            "segments": [
+              {
+                "text": "当たり前だと思ってませんか？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "当",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "たり"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "だと"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "ってませんか？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
+            "order": 27,
+            "japanese": "どうやって生きますか？",
+            "zh-CN": "你打算怎么活？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どうやって生きますか？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どうやって"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きますか？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000029",
+            "order": 28,
+            "japanese": "志はちゃんとありますか？",
+            "zh-CN": "有没有好好怀着志向？",
+            "segments": [
+              {
+                "text": "志はちゃんとありますか？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "志",
+                    "reading": "こころざし"
+                  },
+                  {
+                    "text": "はちゃんとありますか？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000030",
+            "order": 29,
+            "japanese": "その気持ちをちゃんとSAVE SAVEし",
+            "zh-CN": "把那份心情好好存档 存档",
+            "segments": [
+              {
+                "text": "その気持ちをちゃんとSAVE SAVEし",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "気持",
+                    "reading": "きも"
+                  },
+                  {
+                    "text": "ちをちゃんとSAVE SAVEし"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000031",
+            "order": 30,
+            "japanese": "頑なにRock on!!",
+            "zh-CN": "死守着 摇滚到底!!",
+            "segments": [
+              {
+                "text": "頑なにRock on!!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "頑",
+                    "reading": "かたく"
+                  },
+                  {
+                    "text": "なにRock on!!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000032",
+            "order": 31,
+            "japanese": "ここにでっかい愛がありませんか？",
+            "zh-CN": "这里不就有一份大大的爱吗？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ここにでっかい愛がありませんか？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ここにでっかい"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "がありませんか？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000033",
+            "order": 32,
+            "japanese": "お天道様もニコッとしちゃうようなもんがさ！",
+            "zh-CN": "让太阳公公都咧嘴笑的那种！",
+            "segments": [
+              {
+                "text": "お天道様もニコッとしちゃうようなもんがさ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "天道様",
+                    "reading": "てんとうさま"
+                  },
+                  {
+                    "text": "もニコッとしちゃうようなもんがさ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000034",
+            "order": 33,
+            "japanese": "そこにいっぱいお水をあげませんか？",
+            "zh-CN": "要不要在那里浇好多水？",
+            "segments": [
+              {
+                "text": "そこにいっぱいお水をあげませんか？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そこにいっぱいお"
+                  },
+                  {
+                    "text": "水",
+                    "reading": "みず"
+                  },
+                  {
+                    "text": "をあげませんか？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000035",
+            "order": 34,
+            "japanese": "そしたらさ きっとHAPPYじゃん！",
+            "zh-CN": "这样的话 一定会开心！",
+            "segments": [
+              {
+                "text": "そしたらさ きっとHAPPYじゃん！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そしたらさ きっとHAPPYじゃん！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000036",
+            "order": 35,
+            "japanese": "ここででっかい愛をうたいませんか？",
+            "zh-CN": "要不要在这里唱一份大大的爱？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ここででっかい愛をうたいませんか？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ここででっかい"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "をうたいませんか？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000037",
+            "order": 36,
+            "japanese": "ここにいっぱい愛が溢れたら",
+            "zh-CN": "要是这里满是爱",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ここにいっぱい愛が溢れたら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ここにいっぱい"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "溢",
+                    "reading": "あふ"
+                  },
+                  {
+                    "text": "れたら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000038",
+            "order": 37,
+            "japanese": "そしたらさ きっと綺麗じゃん！",
+            "zh-CN": "这样的话 一定很美！",
+            "segments": [
+              {
+                "text": "そしたらさ きっと綺麗じゃん！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そしたらさ きっと"
+                  },
+                  {
+                    "text": "綺麗",
+                    "reading": "きれい"
+                  },
+                  {
+                    "text": "じゃん！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000039",
+            "order": 38,
+            "japanese": "そしたらさ みんなHAPPYじゃん！",
+            "zh-CN": "这样的话 大家都开心啦！",
+            "segments": [
+              {
+                "text": "そしたらさ みんなHAPPYじゃん！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そしたらさ みんなHAPPYじゃん！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000040",
+            "order": 39,
+            "japanese": "キミと La La La",
+            "zh-CN": "和你一起 La La La",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "キミと La La La",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キミと La La La"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000041",
+            "order": 40,
+            "japanese": "気持ち High High High",
+            "zh-CN": "心情 飞起来 飞起来 飞起来",
+            "segments": [
+              {
+                "text": "気持ち High High High",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "気持",
+                    "reading": "きも"
+                  },
+                  {
+                    "text": "ち High High High"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000042",
+            "order": 41,
+            "japanese": "踊れ Dance Dance Dance",
+            "zh-CN": "跳吧 跳舞 跳舞 跳舞",
+            "segments": [
+              {
+                "text": "踊れ Dance Dance Dance",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "れ Dance Dance Dance"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000043",
+            "order": 42,
+            "japanese": "ここで笑ってたいだけ",
+            "zh-CN": "只想在这里笑着",
+            "segments": [
+              {
+                "text": "ここで笑ってたいだけ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ここで"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "ってたいだけ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000044",
+            "order": 43,
+            "japanese": "キミと La La La",
+            "zh-CN": "和你一起 La La La",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "キミと La La La",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キミと La La La"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000045",
+            "order": 44,
+            "japanese": "気持ち High High High",
+            "zh-CN": "心情 飞起来 飞起来 飞起来",
+            "segments": [
+              {
+                "text": "気持ち High High High",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "気持",
+                    "reading": "きも"
+                  },
+                  {
+                    "text": "ち High High High"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000046",
+            "order": 45,
+            "japanese": "踊れ Dance Dance Dance",
+            "zh-CN": "跳吧 跳舞 跳舞 跳舞",
+            "segments": [
+              {
+                "text": "踊れ Dance Dance Dance",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "れ Dance Dance Dance"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000047",
+            "order": 46,
+            "japanese": "今を笑ってたいだけ",
+            "zh-CN": "只想为此刻笑着",
+            "segments": [
+              {
+                "text": "今を笑ってたいだけ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "ってたいだけ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000048",
             "order": 47,
             "japanese": "世界中のみんなと笑ってたいだけ！",
-            "zh-CN": "唯独只想与全世界的所有人一同欢笑！",
+            "zh-CN": "只想和全世界的大家一起笑！",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1135,12 +2321,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "トレジャーガーデン (Treasure Garden)",
+          "revisionId": 1491533,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%88%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3_%28Treasure_Garden%29?oldid=1491533",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "トレジャーガーデン (Treasure Garden)",
+          "revisionId": 1491533,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%88%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3_%28Treasure_Garden%29?oldid=1491533",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "TREASURE GARDEN",
           "revisionId": 289237,
@@ -1149,7 +2353,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "TREASURE GARDEN",
           "revisionId": 289237,
@@ -1168,12 +2372,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "TREASURE GARDEN",
-          "revisionId": 289237,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/TREASURE_GARDEN?oldid=289237",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "トレジャーガーデン (Treasure Garden)",
+          "revisionId": 1491533,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%88%E3%83%AC%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3_%28Treasure_Garden%29?oldid=1491533",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

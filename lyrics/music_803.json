@@ -1,232 +1,1903 @@
 {
-  "version": 1,
+  "version": 3,
   "musicId": 803,
-  "revision": 4,
-  "updatedAt": "2026-09-02T12:06:53Z",
-  "attribution": "雪莹ちゃん",
-  "attributions": [
+  "revision": 6,
+  "updatedAt": "2026-12-23T23:10:36Z",
+  "state": "complete",
+  "renditions": [
     {
-      "provider": "sekaipedia",
-      "title": "Sora ni Menjite",
-      "revisionId": 344812,
-      "revisionUrl": "https://www.sekaipedia.org/wiki/Sora_ni_Menjite?oldid=344812",
-      "licenseName": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    }
-  ],
-  "lines": [
-    {
-      "id": "line-1",
-      "order": 0,
-      "japanese": "「頑張れ」　でも　「大丈夫」　でもない",
-      "zh-CN": "既不是「加油」　也不是「没事的」",
-      "en-US": "",
-      "segments": [
+      "key": "vocaloid",
+      "kind": "vocaloid",
+      "label": "VIRTUAL SINGER Version",
+      "availableVersions": [
+        "full",
+        "game"
+      ],
+      "performers": [
         {
-          "text": "「頑張れ」　でも　「大丈夫」　でもない",
-          "performerIds": [
-            21
-          ]
+          "performerId": "歌唱者-21",
+          "name": "初音ミク"
         }
-      ]
-    },
-    {
-      "id": "line-2",
-      "order": 1,
-      "japanese": "「君ならできる」　でもない",
-      "zh-CN": "更不是「你一定可以的」",
-      "en-US": "",
-      "segments": [
+      ],
+      "full": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "full-000001",
+            "order": 0,
+            "japanese": "「頑張れ」　でも　「大丈夫」　でもない",
+            "zh-CN": "既不是「加油」　也不是「没事的」",
+            "segments": [
+              {
+                "text": "「頑張れ」　でも　「大丈夫」　でもない",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "頑張",
+                    "reading": "がんば"
+                  },
+                  {
+                    "text": "れ」　でも　「"
+                  },
+                  {
+                    "text": "大丈夫",
+                    "reading": "だいじょうぶ"
+                  },
+                  {
+                    "text": "」　でもない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000002",
+            "order": 1,
+            "japanese": "「君ならできる」　でもない",
+            "zh-CN": "更不是「你一定可以的」",
+            "segments": [
+              {
+                "text": "「君ならできる」　でもない",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "ならできる」　でもない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000003",
+            "order": 2,
+            "japanese": "あの日僕が言われたかった",
+            "zh-CN": "那一天我真正渴望听到的",
+            "segments": [
+              {
+                "text": "あの日僕が言われたかった",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "あの"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "われたかった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000004",
+            "order": 3,
+            "japanese": "言葉をずっと探してる",
+            "zh-CN": "那句话 我一直苦苦找寻至今",
+            "segments": [
+              {
+                "text": "言葉をずっと探してる",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "をずっと"
+                  },
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "してる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000005",
+            "order": 4,
+            "japanese": "雨にも負けて　風にも負けて",
+            "zh-CN": "既输给了骤雨　也败给了狂风",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "雨にも負けて　風にも負けて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "雨",
+                    "reading": "あめ"
+                  },
+                  {
+                    "text": "にも"
+                  },
+                  {
+                    "text": "負",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "けて　"
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "にも"
+                  },
+                  {
+                    "text": "負",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "けて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "丈夫な心も無いが",
+            "zh-CN": "更没有一颗坚韧强壮的心",
+            "segments": [
+              {
+                "text": "丈夫な心も無いが",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "丈夫",
+                    "reading": "じょうぶ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いが"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000007",
+            "order": 6,
+            "japanese": "ふと見上げた曇り空が",
+            "zh-CN": "但偶然间仰望的那片阴云天空",
+            "segments": [
+              {
+                "text": "ふと見上げた曇り空が",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "ふと"
+                  },
+                  {
+                    "text": "見上",
+                    "reading": "みあ"
+                  },
+                  {
+                    "text": "げた"
+                  },
+                  {
+                    "text": "曇",
+                    "reading": "くも"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "ぞら"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "優しく笑って見えた",
+            "zh-CN": "看起来仿佛正温柔地对我微笑",
+            "segments": [
+              {
+                "text": "優しく笑って見えた",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "優",
+                    "reading": "やさ"
+                  },
+                  {
+                    "text": "しく"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "えた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "生きる意味なんて　理由なんて",
+            "zh-CN": "所谓活着的意义　所谓存在的理由",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "生きる意味なんて　理由なんて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きる"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": "なんて　"
+                  },
+                  {
+                    "text": "理由",
+                    "reading": "りゆう"
+                  },
+                  {
+                    "text": "なんて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "わからなくて当たり前だよ",
+            "zh-CN": "弄不明白本就是理所当然的啊",
+            "segments": [
+              {
+                "text": "わからなくて当たり前だよ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "わからなくて"
+                  },
+                  {
+                    "text": "当",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "たり"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "だよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "空に免じて今日は生きよう",
+            "zh-CN": "就看在天空的面子上 今天且活着吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "空に免じて今日は生きよう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "免",
+                    "reading": "めん"
+                  },
+                  {
+                    "text": "じて"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "空に免じて今日は帰ろう",
+            "zh-CN": "就看在天空的面子上 今天且回家吧",
+            "segments": [
+              {
+                "text": "空に免じて今日は帰ろう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "免",
+                    "reading": "めん"
+                  },
+                  {
+                    "text": "じて"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "帰",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "ろう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "ひび割れた心　繋ぎ止める",
+            "zh-CN": "将支离破碎的心　重新缝合连缀",
+            "segments": [
+              {
+                "text": "ひび割れた心　繋ぎ止める",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "ひび"
+                  },
+                  {
+                    "text": "割",
+                    "reading": "わ"
+                  },
+                  {
+                    "text": "れた"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "める"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "空に免じて僕を許そう",
+            "zh-CN": "就看在天空的面子上 宽恕这样的我吧",
+            "segments": [
+              {
+                "text": "空に免じて僕を許そう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "免",
+                    "reading": "めん"
+                  },
+                  {
+                    "text": "じて"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "許",
+                    "reading": "ゆる"
+                  },
+                  {
+                    "text": "そう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "信じるから裏切られる",
+            "zh-CN": "因为相信　才会遭到背叛",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "信じるから裏切られる",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "信",
+                    "reading": "しん"
+                  },
+                  {
+                    "text": "じるから"
+                  },
+                  {
+                    "text": "裏切",
+                    "reading": "うらぎ"
+                  },
+                  {
+                    "text": "られる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "期待するから傷つく",
+            "zh-CN": "因为期待　才会受到伤害",
+            "segments": [
+              {
+                "text": "期待するから傷つく",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "期待",
+                    "reading": "きたい"
+                  },
+                  {
+                    "text": "するから"
+                  },
+                  {
+                    "text": "傷",
+                    "reading": "きず"
+                  },
+                  {
+                    "text": "つく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "わかってても　やめられない",
+            "zh-CN": "就算心里明白　却还是停不下来",
+            "segments": [
+              {
+                "text": "わかってても　やめられない",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "わかってても　やめられない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "どっかで愛してるから",
+            "zh-CN": "因为在心底某处 依然深爱着",
+            "segments": [
+              {
+                "text": "どっかで愛してるから",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "どっかで"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "してるから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "痛みを知る者でないと",
+            "zh-CN": "若不是懂得痛楚的人",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "痛みを知る者でないと",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "痛",
+                    "reading": "いた"
+                  },
+                  {
+                    "text": "みを"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "者",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "でないと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "泣き声の周波数は拾えない",
+            "zh-CN": "便接收不到哭声的频率",
+            "segments": [
+              {
+                "text": "泣き声の周波数は拾えない",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "ごえ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "周波数",
+                    "reading": "しゅうはすう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "拾",
+                    "reading": "ひろ"
+                  },
+                  {
+                    "text": "えない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "空に免じて今日は生きよう",
+            "zh-CN": "就看在天空的面子上 今天且活着吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "空に免じて今日は生きよう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "免",
+                    "reading": "めん"
+                  },
+                  {
+                    "text": "じて"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "空に免じて今日はしゃがもう",
+            "zh-CN": "就看在天空的面子上 今天且蹲下来吧",
+            "segments": [
+              {
+                "text": "空に免じて今日はしゃがもう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "免",
+                    "reading": "めん"
+                  },
+                  {
+                    "text": "じて"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "はしゃがもう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "震えてる心　そばにいて",
+            "zh-CN": "颤抖着的这颗心　请陪在它身旁",
+            "segments": [
+              {
+                "text": "震えてる心　そばにいて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "震",
+                    "reading": "ふる"
+                  },
+                  {
+                    "text": "えてる"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "　そばにいて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "空に免じて僕を許そう",
+            "zh-CN": "就看在天空的面子上 宽恕这样的我吧",
+            "segments": [
+              {
+                "text": "空に免じて僕を許そう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "免",
+                    "reading": "めん"
+                  },
+                  {
+                    "text": "じて"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "許",
+                    "reading": "ゆる"
+                  },
+                  {
+                    "text": "そう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "光降りそそぐ人生じゃないよ",
+            "zh-CN": "这并不是洒满阳光的人生啊",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "光降りそそぐ人生じゃないよ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "光",
+                    "reading": "ひかり"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "りそそぐ"
+                  },
+                  {
+                    "text": "人生",
+                    "reading": "じんせい"
+                  },
+                  {
+                    "text": "じゃないよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "涙にまみれた過去もあるよ",
+            "zh-CN": "也曾有过沾满泪水的过去",
+            "segments": [
+              {
+                "text": "涙にまみれた過去もあるよ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "にまみれた"
+                  },
+                  {
+                    "text": "過去",
+                    "reading": "かこ"
+                  },
+                  {
+                    "text": "もあるよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "生きる意味なんて　理由なんて",
+            "zh-CN": "所谓活着的意义　所谓存在的理由",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "生きる意味なんて　理由なんて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きる"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": "なんて　"
+                  },
+                  {
+                    "text": "理由",
+                    "reading": "りゆう"
+                  },
+                  {
+                    "text": "なんて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "わからなくて当たり前だよ",
+            "zh-CN": "弄不明白本就是理所当然的啊",
+            "segments": [
+              {
+                "text": "わからなくて当たり前だよ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "わからなくて"
+                  },
+                  {
+                    "text": "当",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "たり"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "だよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "空に免じて今日は生きよう",
+            "zh-CN": "就看在天空的面子上 今天且活着吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "空に免じて今日は生きよう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "免",
+                    "reading": "めん"
+                  },
+                  {
+                    "text": "じて"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "空に免じて今日は帰ろう",
+            "zh-CN": "就看在天空的面子上 今天且回家吧",
+            "segments": [
+              {
+                "text": "空に免じて今日は帰ろう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "免",
+                    "reading": "めん"
+                  },
+                  {
+                    "text": "じて"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "帰",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "ろう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "ひび割れた心　繋ぎ止める",
+            "zh-CN": "将支离破碎的心　重新缝合连缀",
+            "segments": [
+              {
+                "text": "ひび割れた心　繋ぎ止める",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "ひび"
+                  },
+                  {
+                    "text": "割",
+                    "reading": "わ"
+                  },
+                  {
+                    "text": "れた"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "める"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "空に免じて僕を許そう",
+            "zh-CN": "就看在天空的面子上 宽恕这样的我吧",
+            "segments": [
+              {
+                "text": "空に免じて僕を許そう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "免",
+                    "reading": "めん"
+                  },
+                  {
+                    "text": "じて"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "許",
+                    "reading": "ゆる"
+                  },
+                  {
+                    "text": "そう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "「頑張れ」　でも　「大丈夫」　でもない",
+            "zh-CN": "既不是「加油」　也不是「没事的」",
+            "segments": [
+              {
+                "text": "「頑張れ」　でも　「大丈夫」　でもない",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "頑張",
+                    "reading": "がんば"
+                  },
+                  {
+                    "text": "れ」　でも　「"
+                  },
+                  {
+                    "text": "大丈夫",
+                    "reading": "だいじょうぶ"
+                  },
+                  {
+                    "text": "」　でもない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "「君ならできる」　でもない",
+            "zh-CN": "更不是「你一定可以的」",
+            "segments": [
+              {
+                "text": "「君ならできる」　でもない",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "ならできる」　でもない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "あの日僕が言われたかった",
+            "zh-CN": "那一天我真正渴望听到的",
+            "segments": [
+              {
+                "text": "あの日僕が言われたかった",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "あの"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "われたかった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "言葉をずっと探してる",
+            "zh-CN": "那句话 我一直苦苦找寻至今",
+            "segments": [
+              {
+                "text": "言葉をずっと探してる",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "をずっと"
+                  },
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "してる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "雨にも負けて　風にも負けて",
+            "zh-CN": "既输给了骤雨　也败给了狂风",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "雨にも負けて　風にも負けて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "雨",
+                    "reading": "あめ"
+                  },
+                  {
+                    "text": "にも"
+                  },
+                  {
+                    "text": "負",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "けて　"
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "にも"
+                  },
+                  {
+                    "text": "負",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "けて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "丈夫な心も無いが",
+            "zh-CN": "更没有一颗坚韧强壮的心",
+            "segments": [
+              {
+                "text": "丈夫な心も無いが",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "丈夫",
+                    "reading": "じょうぶ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いが"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "ふと見上げた曇り空が",
+            "zh-CN": "但偶然间仰望的那片阴云天空",
+            "segments": [
+              {
+                "text": "ふと見上げた曇り空が",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "ふと"
+                  },
+                  {
+                    "text": "見上",
+                    "reading": "みあ"
+                  },
+                  {
+                    "text": "げた"
+                  },
+                  {
+                    "text": "曇",
+                    "reading": "くも"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "ぞら"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "優しく笑って見えた",
+            "zh-CN": "看起来仿佛正温柔地对我微笑",
+            "segments": [
+              {
+                "text": "優しく笑って見えた",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "優",
+                    "reading": "やさ"
+                  },
+                  {
+                    "text": "しく"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "えた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "生きる意味なんて　理由なんて",
+            "zh-CN": "所谓活着的意义　所谓存在的理由",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "生きる意味なんて　理由なんて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きる"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": "なんて　"
+                  },
+                  {
+                    "text": "理由",
+                    "reading": "りゆう"
+                  },
+                  {
+                    "text": "なんて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "わからなくて当たり前だよ",
+            "zh-CN": "弄不明白本就是理所当然的啊",
+            "segments": [
+              {
+                "text": "わからなくて当たり前だよ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "わからなくて"
+                  },
+                  {
+                    "text": "当",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "たり"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "だよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "空に免じて今日は生きよう",
+            "zh-CN": "就看在天空的面子上 今天且活着吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "空に免じて今日は生きよう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "免",
+                    "reading": "めん"
+                  },
+                  {
+                    "text": "じて"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "空に免じて今日は帰ろう",
+            "zh-CN": "就看在天空的面子上 今天且回家吧",
+            "segments": [
+              {
+                "text": "空に免じて今日は帰ろう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "免",
+                    "reading": "めん"
+                  },
+                  {
+                    "text": "じて"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "帰",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "ろう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "ひび割れた心　繋ぎ止める",
+            "zh-CN": "将支离破碎的心　重新缝合连缀",
+            "segments": [
+              {
+                "text": "ひび割れた心　繋ぎ止める",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "ひび"
+                  },
+                  {
+                    "text": "割",
+                    "reading": "わ"
+                  },
+                  {
+                    "text": "れた"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "める"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "空に免じて僕を許そう",
+            "zh-CN": "就看在天空的面子上 宽恕这样的我吧",
+            "segments": [
+              {
+                "text": "空に免じて僕を許そう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "免",
+                    "reading": "めん"
+                  },
+                  {
+                    "text": "じて"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "許",
+                    "reading": "ゆる"
+                  },
+                  {
+                    "text": "そう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "relation": {
+        "kind": "none"
+      },
+      "sourceTabPaths": [
+        [
+          "VIRTUAL SINGER Version"
+        ]
+      ],
+      "provenance": [
         {
-          "text": "「君ならできる」　でもない",
-          "performerIds": [
-            21
-          ]
-        }
-      ]
-    },
-    {
-      "id": "line-3",
-      "order": 2,
-      "japanese": "あの日僕が言われたかった",
-      "zh-CN": "那一天我真正渴望听到的",
-      "en-US": "",
-      "segments": [
+          "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "空に免じて (Sora ni Menjite)",
+          "revisionId": 1493589,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E7%A9%BA%E3%81%AB%E5%85%8D%E3%81%98%E3%81%A6_%28Sora_ni_Menjite%29?oldid=1493589",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
         {
-          "text": "あの日僕が言われたかった",
-          "performerIds": [
-            21
-          ]
-        }
-      ]
-    },
-    {
-      "id": "line-4",
-      "order": 3,
-      "japanese": "言葉をずっと探してる",
-      "zh-CN": "那句话 我一直苦苦找寻至今",
-      "en-US": "",
-      "segments": [
+          "component": "renditions/vocaloid/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "空に免じて (Sora ni Menjite)",
+          "revisionId": 1493589,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E7%A9%BA%E3%81%AB%E5%85%8D%E3%81%98%E3%81%A6_%28Sora_ni_Menjite%29?oldid=1493589",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
         {
-          "text": "言葉をずっと探してる",
-          "performerIds": [
-            21
-          ]
-        }
-      ]
-    },
-    {
-      "id": "line-5",
-      "order": 4,
-      "japanese": "雨にも負けて　風にも負けて",
-      "zh-CN": "既输给了骤雨　也败给了狂风",
-      "en-US": "",
-      "stanzaBreakBefore": true,
-      "segments": [
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "空に免じて (Sora ni Menjite)",
+          "revisionId": 1493589,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E7%A9%BA%E3%81%AB%E5%85%8D%E3%81%98%E3%81%A6_%28Sora_ni_Menjite%29?oldid=1493589",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
         {
-          "text": "雨にも負けて　風にも負けて",
-          "performerIds": [
-            21
-          ]
-        }
-      ]
-    },
-    {
-      "id": "line-6",
-      "order": 5,
-      "japanese": "丈夫な心も無いが",
-      "zh-CN": "更没有一颗坚韧强壮的心",
-      "en-US": "",
-      "segments": [
+          "component": "renditions/vocaloid/game_text",
+          "provider": "sekaipedia",
+          "title": "Sora ni Menjite",
+          "revisionId": 344812,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Sora_ni_Menjite?oldid=344812",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
         {
-          "text": "丈夫な心も無いが",
-          "performerIds": [
-            21
-          ]
-        }
-      ]
-    },
-    {
-      "id": "line-7",
-      "order": 6,
-      "japanese": "ふと見上げた曇り空が",
-      "zh-CN": "但偶然间仰望的那片阴云天空",
-      "en-US": "",
-      "segments": [
+          "component": "renditions/vocaloid/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "Sora ni Menjite",
+          "revisionId": 344812,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Sora_ni_Menjite?oldid=344812",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
         {
-          "text": "ふと見上げた曇り空が",
-          "performerIds": [
-            21
-          ]
-        }
-      ]
-    },
-    {
-      "id": "line-8",
-      "order": 7,
-      "japanese": "優しく笑って見えた",
-      "zh-CN": "看起来仿佛正温柔地对我微笑",
-      "en-US": "",
-      "segments": [
+          "component": "renditions/vocaloid/game_ruby",
+          "provider": "sekaipedia",
+          "title": "Sora ni Menjite",
+          "revisionId": 344812,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Sora_ni_Menjite?oldid=344812",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
         {
-          "text": "優しく笑って見えた",
-          "performerIds": [
-            21
-          ]
-        }
-      ]
-    },
-    {
-      "id": "line-9",
-      "order": 8,
-      "japanese": "生きる意味なんて　理由なんて",
-      "zh-CN": "所谓活着的意义　所谓存在的理由",
-      "en-US": "",
-      "stanzaBreakBefore": true,
-      "segments": [
+          "component": "renditions/vocaloid/relation",
+          "provider": "sekaipedia",
+          "title": "Sora ni Menjite",
+          "revisionId": 344812,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Sora_ni_Menjite?oldid=344812",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
         {
-          "text": "生きる意味なんて　理由なんて",
-          "performerIds": [
-            21
-          ]
+          "component": "renditions/vocaloid/version",
+          "provider": "vocaloid_fandom",
+          "title": "空に免じて (Sora ni Menjite)",
+          "revisionId": 1493589,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E7%A9%BA%E3%81%AB%E5%85%8D%E3%81%98%E3%81%A6_%28Sora_ni_Menjite%29?oldid=1493589",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
-      ]
-    },
-    {
-      "id": "line-10",
-      "order": 9,
-      "japanese": "わからなくて当たり前だよ",
-      "zh-CN": "弄不明白本就是理所当然的啊",
-      "en-US": "",
-      "segments": [
-        {
-          "text": "わからなくて当たり前だよ",
-          "performerIds": [
-            21
-          ]
-        }
-      ]
-    },
-    {
-      "id": "line-11",
-      "order": 10,
-      "japanese": "空に免じて今日は生きよう",
-      "zh-CN": "就看在天空的面子上 今天且活着吧",
-      "en-US": "",
-      "stanzaBreakBefore": true,
-      "segments": [
-        {
-          "text": "空に免じて今日は生きよう",
-          "performerIds": [
-            21
-          ]
-        }
-      ]
-    },
-    {
-      "id": "line-12",
-      "order": 11,
-      "japanese": "空に免じて今日は帰ろう",
-      "zh-CN": "就看在天空的面子上 今天且回家吧",
-      "en-US": "",
-      "segments": [
-        {
-          "text": "空に免じて今日は帰ろう",
-          "performerIds": [
-            21
-          ]
-        }
-      ]
-    },
-    {
-      "id": "line-13",
-      "order": 12,
-      "japanese": "ひび割れた心　繋ぎ止める",
-      "zh-CN": "将支离破碎的心　重新缝合连缀",
-      "en-US": "",
-      "segments": [
-        {
-          "text": "ひび割れた心　繋ぎ止める",
-          "performerIds": [
-            21
-          ]
-        }
-      ]
-    },
-    {
-      "id": "line-14",
-      "order": 13,
-      "japanese": "空に免じて僕を許そう",
-      "zh-CN": "就看在天空的面子上 宽恕这样的我吧",
-      "en-US": "",
-      "segments": [
-        {
-          "text": "空に免じて僕を許そう",
-          "performerIds": [
-            21
-          ]
-        }
-      ]
+      ],
+      "translationCredits": {
+        "translation": "雪莹ちゃん"
+      }
     }
   ]
 }

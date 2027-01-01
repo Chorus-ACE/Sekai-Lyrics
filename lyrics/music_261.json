@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 261,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:14Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:35:10Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "今日も夜空に浮かべた非現実の中",
-            "zh-CN": "今天也在夜空中浮现的非现实之中",
+            "zh-CN": "今夜也栖身在 我浮于夜空的幻境里",
             "segments": [
               {
                 "text": "今日も夜空に浮かべた非現実の中",
@@ -70,7 +71,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "真っ黒なキャンバスに星を描く",
-            "zh-CN": "在漆黑的画布上描摹繁星",
+            "zh-CN": "在漆黑的画布上 画下星星",
             "segments": [
               {
                 "text": "真っ黒なキャンバスに星を描く",
@@ -113,7 +114,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "静寂、巡る本能と縋るべき何か",
-            "zh-CN": "静寂、循环流转的本能与理应依附之物",
+            "zh-CN": "寂静、回旋的本能 与该去攀附的某物",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -164,7 +165,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "また響き渡る天使の叫び",
-            "zh-CN": "再次响彻回荡天使的尖叫呐喊",
+            "zh-CN": "天使的叫喊 又一次响彻",
             "segments": [
               {
                 "text": "また響き渡る天使の叫び",
@@ -210,7 +211,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "奏でる悲鳴は背徳の調べ",
-            "zh-CN": "奏响的悲鸣乃是背德的曲调",
+            "zh-CN": "奏响的悲鸣 是背德的曲调",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -253,11 +254,11 @@
           {
             "id": "full-000006",
             "order": 5,
-            "japanese": "（儚く散りゆく世界で）",
-            "zh-CN": "（在虚幻凋零散落的世界里）",
+            "japanese": "（儚く　散りゆく　世界で）",
+            "zh-CN": "（在虚幻地 渐渐散落的 世界里）",
             "segments": [
               {
-                "text": "（儚く散りゆく世界で）",
+                "text": "（儚く　散りゆく　世界で）",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -268,14 +269,14 @@
                     "reading": "はかな"
                   },
                   {
-                    "text": "く"
+                    "text": "く　"
                   },
                   {
                     "text": "散",
                     "reading": "ち"
                   },
                   {
-                    "text": "りゆく"
+                    "text": "りゆく　"
                   },
                   {
                     "text": "世界",
@@ -293,7 +294,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "綺麗な星空を切り裂いて降らせた涙",
-            "zh-CN": "撕裂美丽星空倾泻降下的泪水",
+            "zh-CN": "撕开美丽星空 洒落下来的泪",
             "segments": [
               {
                 "text": "綺麗な星空を切り裂いて降らせた涙",
@@ -347,7 +348,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "舞い踊る星屑眺めた夜は　まだ笑ってた",
-            "zh-CN": "眺望翩翩起舞星屑的夜晚　曾经还在欢笑",
+            "zh-CN": "望着星屑飞舞的那一夜 我还笑着",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -397,11 +398,11 @@
           {
             "id": "full-000009",
             "order": 8,
-            "japanese": "泣いていた　生きている",
-            "zh-CN": "曾经哭泣　依然活着",
+            "japanese": "泣いていた　息をしていた",
+            "zh-CN": "哭着 呼吸着",
             "segments": [
               {
-                "text": "泣いていた　生きている",
+                "text": "泣いていた　息をしていた",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -410,6 +411,665 @@
                   },
                   {
                     "text": "いていた　"
+                  },
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "をしていた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "静寂、流れる時間と守るべき何か",
+            "zh-CN": "寂静、流逝的时间 与该去守护的某物",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "静寂、流れる時間と守るべき何か",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "静寂",
+                    "reading": "せいじゃく"
+                  },
+                  {
+                    "text": "、"
+                  },
+                  {
+                    "text": "流",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "時間",
+                    "reading": "じかん"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "守",
+                    "reading": "まも"
+                  },
+                  {
+                    "text": "るべき"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "か"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "映り込んだ不安と歪な月",
+            "zh-CN": "闯进画里的不安 与歪斜的月亮",
+            "segments": [
+              {
+                "text": "映り込んだ不安と歪な月",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "映",
+                    "reading": "うつ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "んだ"
+                  },
+                  {
+                    "text": "不安",
+                    "reading": "ふあん"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "歪",
+                    "reading": "いびつ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "月",
+                    "reading": "つき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "描いた希望は無彩色の花",
+            "zh-CN": "我画下的希望 是一朵没有颜色的花",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "描いた希望は無彩色の花",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いた"
+                  },
+                  {
+                    "text": "希望",
+                    "reading": "きぼう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "む"
+                  },
+                  {
+                    "text": "彩色",
+                    "reading": "さいしょく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "花",
+                    "reading": "はな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "（儚く　散りゆく　世界で）",
+            "zh-CN": "（在虚幻地 渐渐散落的 世界里）",
+            "segments": [
+              {
+                "text": "（儚く　散りゆく　世界で）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "（"
+                  },
+                  {
+                    "text": "儚",
+                    "reading": "はかな"
+                  },
+                  {
+                    "text": "く　"
+                  },
+                  {
+                    "text": "散",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "りゆく　"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "で）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "届かぬ星空見上げて",
+            "zh-CN": "仰望着够不到的星空",
+            "segments": [
+              {
+                "text": "届かぬ星空見上げて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "かぬ"
+                  },
+                  {
+                    "text": "星空",
+                    "reading": "ほしぞら"
+                  },
+                  {
+                    "text": "見上",
+                    "reading": "みあ"
+                  },
+                  {
+                    "text": "げて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "零れてしまいそうな星屑",
+            "zh-CN": "那些快要洒落的星屑",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "零れてしまいそうな星屑",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "零",
+                    "reading": "こぼ"
+                  },
+                  {
+                    "text": "れてしまいそうな"
+                  },
+                  {
+                    "text": "星屑",
+                    "reading": "ほしくず"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "消えてしまわぬように守ってた",
+            "zh-CN": "我一直守着 不让它们消失",
+            "segments": [
+              {
+                "text": "消えてしまわぬように守ってた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えてしまわぬように"
+                  },
+                  {
+                    "text": "守",
+                    "reading": "まも"
+                  },
+                  {
+                    "text": "ってた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "願ってた　幸せだった",
+            "zh-CN": "我祈愿过 我幸福过",
+            "segments": [
+              {
+                "text": "願ってた　幸せだった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "ってた　"
+                  },
+                  {
+                    "text": "幸",
+                    "reading": "しあわ"
+                  },
+                  {
+                    "text": "せだった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "もしも空が剥がれ落ちても",
+            "zh-CN": "就算有一天 天空片片剥落",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "もしも空が剥がれ落ちても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もしも"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "剥",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "がれ"
+                  },
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ちても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "何度でも塗り潰せるから",
+            "zh-CN": "我也能一次次把它重新涂满",
+            "segments": [
+              {
+                "text": "何度でも塗り潰せるから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "度",
+                    "reading": "ど"
+                  },
+                  {
+                    "text": "でも"
+                  },
+                  {
+                    "text": "塗",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "潰",
+                    "reading": "つぶ"
+                  },
+                  {
+                    "text": "せるから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "この螺旋の中",
+            "zh-CN": "在这道螺旋之中",
+            "segments": [
+              {
+                "text": "この螺旋の中",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "螺旋",
+                    "reading": "らせん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "奏でる悲鳴は背徳の調べ",
+            "zh-CN": "奏响的悲鸣 是背德的曲调",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "奏でる悲鳴は背徳の調べ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でる"
+                  },
+                  {
+                    "text": "悲鳴",
+                    "reading": "ひめい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "背徳",
+                    "reading": "はいとく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "調",
+                    "reading": "しら"
+                  },
+                  {
+                    "text": "べ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "（儚く　散りゆく　世界で）",
+            "zh-CN": "（在虚幻地 渐渐散落的 世界里）",
+            "segments": [
+              {
+                "text": "（儚く　散りゆく　世界で）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "（"
+                  },
+                  {
+                    "text": "儚",
+                    "reading": "はかな"
+                  },
+                  {
+                    "text": "く　"
+                  },
+                  {
+                    "text": "散",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "りゆく　"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "で）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "綺麗な星空を切り裂いて降らせた涙",
+            "zh-CN": "撕开美丽星空 洒落下来的泪",
+            "segments": [
+              {
+                "text": "綺麗な星空を切り裂いて降らせた涙",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "綺麗",
+                    "reading": "きれい"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "星空",
+                    "reading": "ほしぞら"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "切",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "裂",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "いて"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "らせた"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "輝いた想い",
+            "zh-CN": "曾经闪耀的心意",
+            "segments": [
+              {
+                "text": "輝いた想い",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "いた"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "舞い踊る星屑描いたこの理想郷で",
+            "zh-CN": "在我画满飞舞星屑的这座理想乡里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "舞い踊る星屑描いたこの理想郷で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "舞",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "星屑",
+                    "reading": "ほしくず"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いたこの"
+                  },
+                  {
+                    "text": "理想郷",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "笑ってる　泣いている　生きている",
+            "zh-CN": "笑着 哭着 活着",
+            "segments": [
+              {
+                "text": "笑ってる　泣いている　生きている",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "ってる　"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いている　"
                   },
                   {
                     "text": "生",
@@ -424,10 +1084,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000027",
+            "order": 26,
             "japanese": "今日もまた夜空に描いた非現実",
-            "zh-CN": "今天也再次在夜空中描摹非现实",
+            "zh-CN": "今夜也一样 画在夜空里的幻境",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -465,10 +1125,496 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "何もかも逃れようのない現実",
+            "zh-CN": "一切都是无从逃脱的现实",
+            "segments": [
+              {
+                "text": "何もかも逃れようのない現実",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "もかも"
+                  },
+                  {
+                    "text": "逃",
+                    "reading": "のが"
+                  },
+                  {
+                    "text": "れようのない"
+                  },
+                  {
+                    "text": "現実",
+                    "reading": "げんじつ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "今日も夜空に浮かべた非現実の中",
+            "zh-CN": "今夜也栖身在 我浮于夜空的幻境里",
+            "segments": [
+              {
+                "text": "今日も夜空に浮かべた非現実の中",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "夜空",
+                    "reading": "よぞら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "浮",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "かべた"
+                  },
+                  {
+                    "text": "非現実",
+                    "reading": "ひげんじつ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "真っ黒なキャンバスに星を描く",
+            "zh-CN": "在漆黑的画布上 画下星星",
+            "segments": [
+              {
+                "text": "真っ黒なキャンバスに星を描く",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "真",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っ"
+                  },
+                  {
+                    "text": "黒",
+                    "reading": "くろ"
+                  },
+                  {
+                    "text": "なキャンバスに"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "く"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "静寂、巡る本能と縋るべき何か",
+            "zh-CN": "寂静、回旋的本能 与该去攀附的某物",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "静寂、巡る本能と縋るべき何か",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "静寂",
+                    "reading": "せいじゃく"
+                  },
+                  {
+                    "text": "、"
+                  },
+                  {
+                    "text": "巡",
+                    "reading": "めぐ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "本能",
+                    "reading": "ほんのう"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "縋",
+                    "reading": "すが"
+                  },
+                  {
+                    "text": "るべき"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "か"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "また響き渡る天使の叫び",
+            "zh-CN": "天使的叫喊 又一次响彻",
+            "segments": [
+              {
+                "text": "また響き渡る天使の叫び",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "また"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "渡",
+                    "reading": "わた"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "天使",
+                    "reading": "てんし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "び"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "奏でる悲鳴は背徳の調べ",
+            "zh-CN": "奏响的悲鸣 是背德的曲调",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "奏でる悲鳴は背徳の調べ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でる"
+                  },
+                  {
+                    "text": "悲鳴",
+                    "reading": "ひめい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "背徳",
+                    "reading": "はいとく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "調",
+                    "reading": "しら"
+                  },
+                  {
+                    "text": "べ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "（儚く散りゆく世界で）",
+            "zh-CN": "（在虚幻地 渐渐散落的 世界里）",
+            "segments": [
+              {
+                "text": "（儚く散りゆく世界で）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "（"
+                  },
+                  {
+                    "text": "儚",
+                    "reading": "はかな"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "散",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "りゆく"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "で）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "綺麗な星空を切り裂いて降らせた涙",
+            "zh-CN": "撕开美丽星空 洒落下来的泪",
+            "segments": [
+              {
+                "text": "綺麗な星空を切り裂いて降らせた涙",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "綺麗",
+                    "reading": "きれい"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "星空",
+                    "reading": "ほしぞら"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "切",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "裂",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "いて"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "らせた"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "舞い踊る星屑眺めた夜は　まだ笑ってた",
+            "zh-CN": "望着星屑飞舞的那一夜 我还笑着",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "舞い踊る星屑眺めた夜は　まだ笑ってた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "舞",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "星屑眺",
+                    "reading": "ほしくずなが"
+                  },
+                  {
+                    "text": "めた"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "は　まだ"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "ってた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "泣いていた　生きている",
+            "zh-CN": "哭着 活着",
+            "segments": [
+              {
+                "text": "泣いていた　生きている",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いていた　"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "今日もまた夜空に描いた非現実",
+            "zh-CN": "今夜也一样 画在夜空里的幻境",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今日もまた夜空に描いた非現実",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "もまた"
+                  },
+                  {
+                    "text": "夜空",
+                    "reading": "よぞら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いた"
+                  },
+                  {
+                    "text": "非現実",
+                    "reading": "ひげんじつ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
             "order": 10,
             "japanese": "何もかも逃れようのない現実",
-            "zh-CN": "一切皆无从逃避的残酷现实",
+            "zh-CN": "一切都是无从逃脱的现实",
             "segments": [
               {
                 "text": "何もかも逃れようのない現実",
@@ -504,12 +1650,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "星屑ユートピア (Hoshikuzu Utopia)",
+          "revisionId": 1469307,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E6%98%9F%E5%B1%91%E3%83%A6%E3%83%BC%E3%83%88%E3%83%94%E3%82%A2_%28Hoshikuzu_Utopia%29?oldid=1469307",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "星屑ユートピア (Hoshikuzu Utopia)",
+          "revisionId": 1469307,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E6%98%9F%E5%B1%91%E3%83%A6%E3%83%BC%E3%83%88%E3%83%94%E3%82%A2_%28Hoshikuzu_Utopia%29?oldid=1469307",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Hoshikuzu Utopia",
           "revisionId": 288945,
@@ -518,7 +1682,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Hoshikuzu Utopia",
           "revisionId": 288945,
@@ -537,12 +1701,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Hoshikuzu Utopia",
-          "revisionId": 288945,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Hoshikuzu_Utopia?oldid=288945",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "星屑ユートピア (Hoshikuzu Utopia)",
+          "revisionId": 1469307,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E6%98%9F%E5%B1%91%E3%83%A6%E3%83%BC%E3%83%88%E3%83%94%E3%82%A2_%28Hoshikuzu_Utopia%29?oldid=1469307",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

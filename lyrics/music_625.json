@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 625,
-  "revision": 4,
-  "updatedAt": "2026-10-15T13:58:22Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T14:21:14Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "sekai",
       "label": "SEKAI Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [
         {
@@ -44,7 +45,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "このふざけた素晴らしき世界",
-            "zh-CN": "这个荒诞滑稽的美妙世界",
+            "zh-CN": "这可笑又美妙的世界",
             "segments": [
               {
                 "text": "このふざけた素晴らしき世界",
@@ -75,7 +76,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "君に会う為に生きる",
-            "zh-CN": "正是为了与你相遇而活",
+            "zh-CN": "为了见你而活",
             "segments": [
               {
                 "text": "君に会う為に生きる",
@@ -120,7 +121,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "今宵は夜が明けるまで咲かそう",
-            "zh-CN": "今宵让我们尽情盛放直至黎明破晓",
+            "zh-CN": "今晚就闹个尽兴 直到天亮",
             "segments": [
               {
                 "text": "今宵は夜が明けるまで咲かそう",
@@ -165,7 +166,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "ぐるぐる目を回して",
-            "zh-CN": "晕头转向眼花缭乱",
+            "zh-CN": "转呀转 转到眼花",
             "segments": [
               {
                 "text": "ぐるぐる目を回して",
@@ -199,7 +200,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "このくそったれで美しい世界",
-            "zh-CN": "这个该死的却又美丽的世界",
+            "zh-CN": "这该死又美丽的世界",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -243,7 +244,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "真っ直ぐ見て突き進め",
-            "zh-CN": "笔直凝视奋勇向前吧",
+            "zh-CN": "看着前方一路往前冲",
             "segments": [
               {
                 "text": "真っ直ぐ見て突き進め",
@@ -295,7 +296,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "踊れや踊れアホになりましょう",
-            "zh-CN": "翩跹起舞尽情起舞一起化作大傻瓜吧",
+            "zh-CN": "跳吧跳吧 一起当傻瓜吧",
             "segments": [
               {
                 "text": "踊れや踊れアホになりましょう",
@@ -327,7 +328,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "みんな叫べヤンヤイ",
-            "zh-CN": "大家一起放声呐喊 呀咿呀咿",
+            "zh-CN": "大家一起喊 呀嗯呀咿",
             "segments": [
               {
                 "text": "みんな叫べヤンヤイ",
@@ -353,18 +354,15 @@
           {
             "id": "full-000009",
             "order": 8,
-            "japanese": "もう、ダメになりそ",
-            "zh-CN": "感觉快要彻底撑不下去了",
+            "japanese": "もう、ダメになりそ　はいｯ",
+            "zh-CN": "已经、快不行了 嗨",
             "segments": [
               {
-                "text": "もう、ダメになりそ",
-                "performerIds": [
-                  "歌唱者-15",
-                  "歌唱者-16"
-                ],
+                "text": "もう、ダメになりそ　はいｯ",
+                "performerIds": [],
                 "ruby": [
                   {
-                    "text": "もう、ダメになりそ"
+                    "text": "もう、ダメになりそ　はいｯ"
                   }
                 ]
               }
@@ -374,11 +372,12 @@
           {
             "id": "full-000010",
             "order": 9,
-            "japanese": "はいｯ",
-            "zh-CN": "好嘞",
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "はいｯ",
+                "text": "ヤンヤヤンヤヤイヤ",
                 "performerIds": [
                   "歌唱者-13",
                   "歌唱者-14",
@@ -388,7 +387,7 @@
                 ],
                 "ruby": [
                   {
-                    "text": "はいｯ"
+                    "text": "ヤンヤヤンヤヤイヤ"
                   }
                 ]
               }
@@ -399,8 +398,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "ヤンヤヤンヤヤイヤ",
-            "zh-CN": "呀呀呀呀呀咿呀",
-            "stanzaBreakBefore": true,
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
             "segments": [
               {
                 "text": "ヤンヤヤンヤヤイヤ",
@@ -424,7 +422,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "ヤンヤヤンヤヤイヤ",
-            "zh-CN": "呀呀呀呀呀咿呀",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
             "segments": [
               {
                 "text": "ヤンヤヤンヤヤイヤ",
@@ -447,32 +445,8 @@
           {
             "id": "full-000013",
             "order": 12,
-            "japanese": "ヤンヤヤンヤヤイヤ",
-            "zh-CN": "呀呀呀呀呀咿呀",
-            "segments": [
-              {
-                "text": "ヤンヤヤンヤヤイヤ",
-                "performerIds": [
-                  "歌唱者-13",
-                  "歌唱者-14",
-                  "歌唱者-15",
-                  "歌唱者-16",
-                  "歌唱者-25"
-                ],
-                "ruby": [
-                  {
-                    "text": "ヤンヤヤンヤヤイヤ"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000014",
-            "order": 13,
             "japanese": "嘘つき男の虚言癖",
-            "zh-CN": "说谎男人的习惯性谎言",
+            "zh-CN": "骗子男人的说谎癖",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -505,10 +479,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000014",
+            "order": 13,
             "japanese": "世の中ではそれも正義？",
-            "zh-CN": "在世俗眼中难道也算作正义？",
+            "zh-CN": "在这世上那也算正义？",
             "segments": [
               {
                 "text": "世の中ではそれも正義？",
@@ -543,10 +517,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000015",
+            "order": 14,
             "japanese": "あれよあれよと今日も終わる",
-            "zh-CN": "晃晃悠悠间今天又要结束了",
+            "zh-CN": "一转眼 今天又要过完了",
             "segments": [
               {
                 "text": "あれよあれよと今日も終わる",
@@ -577,10 +551,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "昼はなに食べたっけ･･･",
-            "zh-CN": "中午到底吃了什么来着……",
+            "zh-CN": "中午吃了什么来着......",
             "segments": [
               {
                 "text": "昼はなに食べたっけ･･･",
@@ -608,10 +582,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000017",
+            "order": 16,
             "japanese": "犬も猫も木に登る",
-            "zh-CN": "狗和猫都爬上了树",
+            "zh-CN": "猫和狗都爬上了树",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -654,10 +628,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000018",
+            "order": 17,
             "japanese": "あくせくしたって何も",
-            "zh-CN": "就算焦头烂额四处奔忙",
+            "zh-CN": "再怎么忙忙碌碌",
             "segments": [
               {
                 "text": "あくせくしたって何も",
@@ -681,10 +655,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000019",
+            "order": 18,
             "japanese": "始まりはしやせんぜ",
-            "zh-CN": "也绝不会有任何转机开启的啊",
+            "zh-CN": "也什么都开始不了啊",
             "segments": [
               {
                 "text": "始まりはしやせんぜ",
@@ -705,10 +679,2176 @@
             "trailingPerformerIds": []
           },
           {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "このふざけた素晴らしき世界",
+            "zh-CN": "这可笑又美妙的世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "このふざけた素晴らしき世界",
+                "performerIds": [
+                  "歌唱者-16"
+                ],
+                "ruby": [
+                  {
+                    "text": "このふざけた"
+                  },
+                  {
+                    "text": "素晴",
+                    "reading": "すば"
+                  },
+                  {
+                    "text": "らしき"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
             "id": "full-000021",
             "order": 20,
+            "japanese": "僕は家に引き篭もる",
+            "zh-CN": "我窝在家里",
+            "segments": [
+              {
+                "text": "僕は家に引き篭もる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "家",
+                    "reading": "いえ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "引",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "篭",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "もる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "ガンガン飛ばすデジタル地球",
+            "zh-CN": "一路狂飙的数字地球",
+            "segments": [
+              {
+                "text": "ガンガン飛ばすデジタル地球",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ガンガン"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ばすデジタル"
+                  },
+                  {
+                    "text": "地球",
+                    "reading": "ちきゅう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "わくわく未来はそこ",
+            "zh-CN": "叫人兴奋的未来就在那里",
+            "segments": [
+              {
+                "text": "わくわく未来はそこ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "わくわく"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "はそこ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "このくそったれで美しい世界",
+            "zh-CN": "这该死又美丽的世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "この"
+                  }
+                ]
+              },
+              {
+                "text": "くそったれで美しい世界",
+                "performerIds": [
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "くそったれで"
+                  },
+                  {
+                    "text": "美",
+                    "reading": "うつく"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "愉快にはしゃぐだけです",
+            "zh-CN": "我只是开开心心地胡闹",
+            "segments": [
+              {
+                "text": "愉快にはしゃぐだけです",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-15",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "愉快",
+                    "reading": "ゆかい"
+                  },
+                  {
+                    "text": "にはしゃぐだけです"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "二人が出会う事が運命？",
+            "zh-CN": "两人相遇是命运？",
+            "segments": [
+              {
+                "text": "二人が出会う事が運命？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "二人",
+                    "reading": "ふたり"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "出会",
+                    "reading": "であ"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "運命",
+                    "reading": "うんめい"
+                  },
+                  {
+                    "text": "？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "それなら悪くないね",
+            "zh-CN": "那倒也不坏呢",
+            "segments": [
+              {
+                "text": "それなら悪くないね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それなら"
+                  },
+                  {
+                    "text": "悪",
+                    "reading": "わる"
+                  },
+                  {
+                    "text": "くないね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ヤンヤヤンヤヤイヤ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ヤンヤヤンヤヤイヤ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "segments": [
+              {
+                "text": "ヤンヤヤンヤヤイヤ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ヤンヤヤンヤヤイヤ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "segments": [
+              {
+                "text": "ヤンヤヤンヤヤイヤ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ヤンヤヤンヤヤイヤ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "ハイ⇈",
+            "zh-CN": "嗨⇈",
+            "segments": [
+              {
+                "text": "ハイ⇈",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ハイ⇈"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "病み女の妄想癖",
+            "zh-CN": "有病女人的妄想癖",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "病み女の妄想癖",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "病",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "女",
+                    "reading": "おんな"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "妄想",
+                    "reading": "もうそう"
+                  },
+                  {
+                    "text": "癖",
+                    "reading": "へき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "世の中ではまだイケるかも？",
+            "zh-CN": "在这世上说不定还行得通？",
+            "segments": [
+              {
+                "text": "世の中ではまだイケるかも？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "世",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "ではまだイケるかも？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "そんなことばかり考えて",
+            "zh-CN": "净想着这些事",
+            "segments": [
+              {
+                "text": "そんなことばかり考えて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そんなことばかり"
+                  },
+                  {
+                    "text": "考",
+                    "reading": "かんが"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "あぁ、遅刻しそう",
+            "zh-CN": "啊啊、快迟到了",
+            "segments": [
+              {
+                "text": "あぁ、遅刻しそう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あぁ、"
+                  },
+                  {
+                    "text": "遅刻",
+                    "reading": "ちこく"
+                  },
+                  {
+                    "text": "しそう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "じじばばも熱を上げる",
+            "zh-CN": "连老爷爷老奶奶也着了迷",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "じじばばも熱を上げる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "じじばばも"
+                  },
+                  {
+                    "text": "熱",
+                    "reading": "ねつ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "上",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "げる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "働けど働けど",
+            "zh-CN": "干哪干哪",
+            "segments": [
+              {
+                "text": "働けど働けど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "働",
+                    "reading": "はたら"
+                  },
+                  {
+                    "text": "けど"
+                  },
+                  {
+                    "text": "働",
+                    "reading": "はたら"
+                  },
+                  {
+                    "text": "けど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "ホントにこれで良いの？",
+            "zh-CN": "真的这样就好吗？",
+            "segments": [
+              {
+                "text": "ホントにこれで良いの？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ホントにこれで"
+                  },
+                  {
+                    "text": "良",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "いの？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
             "japanese": "このふざけた素晴らしき世界",
-            "zh-CN": "这个荒诞滑稽的美妙世界",
+            "zh-CN": "这可笑又美妙的世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "このふざけた素晴らしき世界",
+                "performerIds": [
+                  "歌唱者-16"
+                ],
+                "ruby": [
+                  {
+                    "text": "このふざけた"
+                  },
+                  {
+                    "text": "素晴",
+                    "reading": "すば"
+                  },
+                  {
+                    "text": "らしき"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "腐ったりんごにもなる",
+            "zh-CN": "我也会烂成一只坏苹果",
+            "segments": [
+              {
+                "text": "腐ったりんごにもなる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "腐",
+                    "reading": "くさ"
+                  },
+                  {
+                    "text": "ったりんごにもなる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "そんなに悲観することもないか",
+            "zh-CN": "也没必要那么悲观吧",
+            "segments": [
+              {
+                "text": "そんなに悲観することもないか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そんなに"
+                  },
+                  {
+                    "text": "悲観",
+                    "reading": "ひかん"
+                  },
+                  {
+                    "text": "することもないか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "そこそこに生きてるし",
+            "zh-CN": "反正还算活得过去",
+            "segments": [
+              {
+                "text": "そこそこに生きてるし",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そこそこに"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きてるし"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "このくそったれで美しい世界",
+            "zh-CN": "这该死又美丽的世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "この"
+                  }
+                ]
+              },
+              {
+                "text": "くそったれで美しい世界",
+                "performerIds": [
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "くそったれで"
+                  },
+                  {
+                    "text": "美",
+                    "reading": "うつく"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "友達ってどう作るの？",
+            "zh-CN": "朋友要怎么交啊？",
+            "segments": [
+              {
+                "text": "友達ってどう作るの？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "友達",
+                    "reading": "ともだち"
+                  },
+                  {
+                    "text": "ってどう"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "るの？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "君がいれば問題ないか",
+            "zh-CN": "有你在就没问题了吧",
+            "segments": [
+              {
+                "text": "君がいれば問題ないか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "がいれば"
+                  },
+                  {
+                    "text": "問題",
+                    "reading": "もんだい"
+                  },
+                  {
+                    "text": "ないか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000046",
+            "order": 45,
+            "japanese": "･･･君って何処にいるの？",
+            "zh-CN": "......你在哪里啊？",
+            "segments": [
+              {
+                "text": "･･･君って何処にいるの？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "･･･"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "何処",
+                    "reading": "どこ"
+                  },
+                  {
+                    "text": "にいるの？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000047",
+            "order": 46,
+            "japanese": "もうひっちゃかめっちゃか人混 みにまみれて",
+            "zh-CN": "早就乱成一锅粥 陷在人潮里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "もうひっちゃかめっちゃか人混 みにまみれて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もうひっちゃかめっちゃか"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "混",
+                    "reading": "ご"
+                  },
+                  {
+                    "text": " みにまみれて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
+            "japanese": "流されてるだけに気づかないままで",
+            "zh-CN": "只是被推着走 自己却没察觉",
+            "segments": [
+              {
+                "text": "流されてるだけに気づかないままで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "流",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "されてるだけに"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "づかないままで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000049",
+            "order": 48,
+            "japanese": "不完全で完全な　人間ってそうでしょうよ",
+            "zh-CN": "不完美又完美 人就是这样吧",
+            "segments": [
+              {
+                "text": "不完全で完全な　人間ってそうでしょうよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "不完全",
+                    "reading": "ふかんぜん"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "完全",
+                    "reading": "かんぜん"
+                  },
+                  {
+                    "text": "な　"
+                  },
+                  {
+                    "text": "人間",
+                    "reading": "ヒト"
+                  },
+                  {
+                    "text": "ってそうでしょうよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000050",
+            "order": 49,
+            "japanese": "ほらこんなにこんなに息を切らしてるよ",
+            "zh-CN": "你看 我都喘成这样了",
+            "segments": [
+              {
+                "text": "ほらこんなにこんなに息を切らしてるよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ほらこんなにこんなに"
+                  },
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "切",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "らしてるよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000051",
+            "order": 50,
+            "japanese": "でもセーブもロードも全く見当たらず",
+            "zh-CN": "可存档读档 哪里都找不到",
+            "segments": [
+              {
+                "text": "でもセーブもロードも全く見当たらず",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "でもセーブもロードも"
+                  },
+                  {
+                    "text": "全",
+                    "reading": "まった"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "見当",
+                    "reading": "みあ"
+                  },
+                  {
+                    "text": "たらず"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000052",
+            "order": 51,
+            "japanese": "これが僕の油断で魅惑な人生さ",
+            "zh-CN": "这就是我破绽百出又迷人的人生啊",
+            "segments": [
+              {
+                "text": "これが僕の油断で魅惑な人生さ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "これが"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "油断",
+                    "reading": "ゆだん"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "魅惑",
+                    "reading": "みわく"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "人生",
+                    "reading": "じんせい"
+                  },
+                  {
+                    "text": "さ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000053",
+            "order": 52,
+            "japanese": "このふざけた素晴らしき世界",
+            "zh-CN": "这可笑又美妙的世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "このふざけた素晴らしき世界",
+                "performerIds": [
+                  "歌唱者-16"
+                ],
+                "ruby": [
+                  {
+                    "text": "このふざけた"
+                  },
+                  {
+                    "text": "素晴",
+                    "reading": "すば"
+                  },
+                  {
+                    "text": "らしき"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000054",
+            "order": 53,
+            "japanese": "君に会うために生きる",
+            "zh-CN": "为了见你而活",
+            "segments": [
+              {
+                "text": "君に会うために生きる",
+                "performerIds": [
+                  "歌唱者-14",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "うために"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000055",
+            "order": 54,
+            "japanese": "今宵は夜が明けるまで咲かそう",
+            "zh-CN": "今晚就闹个尽兴 直到天亮",
+            "segments": [
+              {
+                "text": "今宵は夜が明けるまで咲かそう",
+                "performerIds": [
+                  "歌唱者-13"
+                ],
+                "ruby": [
+                  {
+                    "text": "今宵",
+                    "reading": "こよい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "明",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "けるまで"
+                  },
+                  {
+                    "text": "咲",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "かそう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000056",
+            "order": 55,
+            "japanese": "ぐるぐる目を回して",
+            "zh-CN": "转呀转 转到眼花",
+            "segments": [
+              {
+                "text": "ぐるぐる目を回して",
+                "performerIds": [
+                  "歌唱者-14"
+                ],
+                "ruby": [
+                  {
+                    "text": "ぐるぐる"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "して"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000057",
+            "order": 56,
+            "japanese": "このくそったれで美しい世界",
+            "zh-CN": "这该死又美丽的世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "この"
+                  }
+                ]
+              },
+              {
+                "text": "くそったれで美しい世界",
+                "performerIds": [
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "くそったれで"
+                  },
+                  {
+                    "text": "美",
+                    "reading": "うつく"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000058",
+            "order": 57,
+            "japanese": "愉快にはしゃぐだけです",
+            "zh-CN": "我只是开开心心地胡闹",
+            "segments": [
+              {
+                "text": "愉快にはしゃぐだけです",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-15",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "愉快",
+                    "reading": "ゆかい"
+                  },
+                  {
+                    "text": "にはしゃぐだけです"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000059",
+            "order": 58,
+            "japanese": "他人に言うべきことじゃないが",
+            "zh-CN": "这话本不该对别人讲",
+            "segments": [
+              {
+                "text": "他人に言うべきことじゃないが",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-15",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "他人",
+                    "reading": "たにん"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "うべきことじゃないが"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000060",
+            "order": 59,
+            "japanese": "お前ら愛してるぜ",
+            "zh-CN": "可我爱死你们了啊",
+            "segments": [
+              {
+                "text": "お前ら愛してるぜ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-15",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "ら"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "してるぜ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000061",
+            "order": 60,
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ヤンヤヤンヤヤイヤ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ヤンヤヤンヤヤイヤ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000062",
+            "order": 61,
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "segments": [
+              {
+                "text": "ヤンヤヤンヤヤイヤ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ヤンヤヤンヤヤイヤ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000063",
+            "order": 62,
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "segments": [
+              {
+                "text": "ヤンヤヤンヤヤイヤ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ヤンヤヤンヤヤイヤ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000064",
+            "order": 63,
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "segments": [
+              {
+                "text": "ヤンヤヤンヤヤイヤ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ヤンヤヤンヤヤイヤ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000065",
+            "order": 64,
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "segments": [
+              {
+                "text": "ヤンヤヤンヤヤイヤ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ヤンヤヤンヤヤイヤ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000066",
+            "order": 65,
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "segments": [
+              {
+                "text": "ヤンヤヤンヤヤイヤ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ヤンヤヤンヤヤイヤ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000067",
+            "order": 66,
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "segments": [
+              {
+                "text": "ヤンヤヤンヤヤイヤ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ヤンヤヤンヤヤイヤ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000068",
+            "order": 67,
+            "japanese": "HIGH!",
+            "zh-CN": "嗨起来!",
+            "segments": [
+              {
+                "text": "HIGH!",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "HIGH!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "sekai",
+          "label": "SEKAI Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "このふざけた素晴らしき世界",
+            "zh-CN": "这可笑又美妙的世界",
+            "segments": [
+              {
+                "text": "このふざけた素晴らしき世界",
+                "performerIds": [
+                  "歌唱者-16"
+                ],
+                "ruby": [
+                  {
+                    "text": "このふざけた"
+                  },
+                  {
+                    "text": "素晴",
+                    "reading": "すば"
+                  },
+                  {
+                    "text": "らしき"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "君に会う為に生きる",
+            "zh-CN": "为了见你而活",
+            "segments": [
+              {
+                "text": "君に会う為に生きる",
+                "performerIds": [
+                  "歌唱者-15"
+                ],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "為",
+                    "reading": "ため"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "今宵は夜が明けるまで咲かそう",
+            "zh-CN": "今晚就闹个尽兴 直到天亮",
+            "segments": [
+              {
+                "text": "今宵は夜が明けるまで咲かそう",
+                "performerIds": [
+                  "歌唱者-13"
+                ],
+                "ruby": [
+                  {
+                    "text": "今宵",
+                    "reading": "こよい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "明",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "けるまで"
+                  },
+                  {
+                    "text": "咲",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "かそう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "ぐるぐる目を回して",
+            "zh-CN": "转呀转 转到眼花",
+            "segments": [
+              {
+                "text": "ぐるぐる目を回して",
+                "performerIds": [
+                  "歌唱者-14"
+                ],
+                "ruby": [
+                  {
+                    "text": "ぐるぐる"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "して"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "このくそったれで美しい世界",
+            "zh-CN": "这该死又美丽的世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "この"
+                  }
+                ]
+              },
+              {
+                "text": "くそったれで美しい世界",
+                "performerIds": [
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "くそったれで"
+                  },
+                  {
+                    "text": "美",
+                    "reading": "うつく"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "真っ直ぐ見て突き進め",
+            "zh-CN": "看着前方一路往前冲",
+            "segments": [
+              {
+                "text": "真っ直ぐ見て突き進め",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "真",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っ"
+                  },
+                  {
+                    "text": "直",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ぐ"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "て"
+                  },
+                  {
+                    "text": "突",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "進",
+                    "reading": "すす"
+                  },
+                  {
+                    "text": "め"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "踊れや踊れアホになりましょう",
+            "zh-CN": "跳吧跳吧 一起当傻瓜吧",
+            "segments": [
+              {
+                "text": "踊れや踊れアホになりましょう",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14"
+                ],
+                "ruby": [
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "れや"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "れアホになりましょう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "みんな叫べヤンヤイ",
+            "zh-CN": "大家一起喊 呀嗯呀咿",
+            "segments": [
+              {
+                "text": "みんな叫べヤンヤイ",
+                "performerIds": [
+                  "歌唱者-14"
+                ],
+                "ruby": [
+                  {
+                    "text": "みんな"
+                  },
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "べヤンヤイ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "もう、ダメになりそ",
+            "zh-CN": "已经、快不行了",
+            "segments": [
+              {
+                "text": "もう、ダメになりそ",
+                "performerIds": [
+                  "歌唱者-15",
+                  "歌唱者-16"
+                ],
+                "ruby": [
+                  {
+                    "text": "もう、ダメになりそ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "はいｯ",
+            "zh-CN": "嗨",
+            "segments": [
+              {
+                "text": "はいｯ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "はいｯ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ヤンヤヤンヤヤイヤ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ヤンヤヤンヤヤイヤ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "segments": [
+              {
+                "text": "ヤンヤヤンヤヤイヤ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ヤンヤヤンヤヤイヤ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "ヤンヤヤンヤヤイヤ",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
+            "segments": [
+              {
+                "text": "ヤンヤヤンヤヤイヤ",
+                "performerIds": [
+                  "歌唱者-13",
+                  "歌唱者-14",
+                  "歌唱者-15",
+                  "歌唱者-16",
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ヤンヤヤンヤヤイヤ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "嘘つき男の虚言癖",
+            "zh-CN": "骗子男人的说谎癖",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "嘘つき男の虚言癖",
+                "performerIds": [
+                  "歌唱者-16"
+                ],
+                "ruby": [
+                  {
+                    "text": "嘘",
+                    "reading": "うそ"
+                  },
+                  {
+                    "text": "つき"
+                  },
+                  {
+                    "text": "男",
+                    "reading": "おとこ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "虚言癖",
+                    "reading": "きょげんへき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "世の中ではそれも正義？",
+            "zh-CN": "在这世上那也算正义？",
+            "segments": [
+              {
+                "text": "世の中ではそれも正義？",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "世",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "ではそれも"
+                  },
+                  {
+                    "text": "正義",
+                    "reading": "せいぎ"
+                  },
+                  {
+                    "text": "？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "あれよあれよと今日も終わる",
+            "zh-CN": "一转眼 今天又要过完了",
+            "segments": [
+              {
+                "text": "あれよあれよと今日も終わる",
+                "performerIds": [
+                  "歌唱者-13"
+                ],
+                "ruby": [
+                  {
+                    "text": "あれよあれよと"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "昼はなに食べたっけ･･･",
+            "zh-CN": "中午吃了什么来着......",
+            "segments": [
+              {
+                "text": "昼はなに食べたっけ･･･",
+                "performerIds": [
+                  "歌唱者-14"
+                ],
+                "ruby": [
+                  {
+                    "text": "昼",
+                    "reading": "ひる"
+                  },
+                  {
+                    "text": "はなに"
+                  },
+                  {
+                    "text": "食",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "べたっけ･･･"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "犬も猫も木に登る",
+            "zh-CN": "猫和狗都爬上了树",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "犬も猫も木に登る",
+                "performerIds": [
+                  "歌唱者-15"
+                ],
+                "ruby": [
+                  {
+                    "text": "犬",
+                    "reading": "いぬ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "猫",
+                    "reading": "ねこ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "木",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "登",
+                    "reading": "のぼ"
+                  },
+                  {
+                    "text": "る"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "あくせくしたって何も",
+            "zh-CN": "再怎么忙忙碌碌",
+            "segments": [
+              {
+                "text": "あくせくしたって何も",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "あくせくしたって"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "始まりはしやせんぜ",
+            "zh-CN": "也什么都开始不了啊",
+            "segments": [
+              {
+                "text": "始まりはしやせんぜ",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "まりはしやせんぜ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "このふざけた素晴らしき世界",
+            "zh-CN": "这可笑又美妙的世界",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -750,10 +2890,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
+            "id": "game-000022",
             "order": 21,
             "japanese": "君に会うために生きる",
-            "zh-CN": "正是为了与你相见而活",
+            "zh-CN": "为了见你而活",
             "segments": [
               {
                 "text": "君に会うために生きる",
@@ -790,10 +2930,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
+            "id": "game-000023",
             "order": 22,
             "japanese": "今宵は夜が明けるまで咲かそう",
-            "zh-CN": "今宵让我们尽情盛放直至黎明破晓",
+            "zh-CN": "今晚就闹个尽兴 直到天亮",
             "segments": [
               {
                 "text": "今宵は夜が明けるまで咲かそう",
@@ -837,10 +2977,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
+            "id": "game-000024",
             "order": 23,
             "japanese": "ぐるぐる目を回して",
-            "zh-CN": "晕头转向眼花缭乱",
+            "zh-CN": "转呀转 转到眼花",
             "segments": [
               {
                 "text": "ぐるぐる目を回して",
@@ -873,10 +3013,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
+            "id": "game-000025",
             "order": 24,
             "japanese": "このくそったれで美しい世界",
-            "zh-CN": "这个该死的却又美丽的世界",
+            "zh-CN": "这该死又美丽的世界",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -907,10 +3047,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
+            "id": "game-000026",
             "order": 25,
             "japanese": "愉快にはしゃぐだけです",
-            "zh-CN": "唯有痛快地尽情喧闹欢腾罢了",
+            "zh-CN": "我只是开开心心地胡闹",
             "segments": [
               {
                 "text": "愉快にはしゃぐだけです",
@@ -933,10 +3073,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
+            "id": "game-000027",
             "order": 26,
             "japanese": "他人に言うべきことじゃないが",
-            "zh-CN": "虽然不是什么该对旁人说的话",
+            "zh-CN": "这话本不该对别人讲",
             "segments": [
               {
                 "text": "他人に言うべきことじゃないが",
@@ -966,10 +3106,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
+            "id": "game-000028",
             "order": 27,
             "japanese": "お前ら愛してるぜ",
-            "zh-CN": "但我真是爱死你们这群家伙了啊",
+            "zh-CN": "可我爱死你们了啊",
             "segments": [
               {
                 "text": "お前ら愛してるぜ",
@@ -1002,10 +3142,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
+            "id": "game-000029",
             "order": 28,
             "japanese": "ヤンヤヤンヤヤイヤ",
-            "zh-CN": "呀呀呀呀呀咿呀",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1027,10 +3167,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
+            "id": "game-000030",
             "order": 29,
             "japanese": "ヤンヤヤンヤヤイヤ",
-            "zh-CN": "呀呀呀呀呀咿呀",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
             "segments": [
               {
                 "text": "ヤンヤヤンヤヤイヤ",
@@ -1051,10 +3191,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000031",
+            "id": "game-000031",
             "order": 30,
             "japanese": "ヤンヤヤンヤヤイヤ",
-            "zh-CN": "呀呀呀呀呀咿呀",
+            "zh-CN": "呀嗯呀呀嗯呀呀咿呀",
             "segments": [
               {
                 "text": "ヤンヤヤンヤヤイヤ",
@@ -1075,10 +3215,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000032",
+            "id": "game-000032",
             "order": 31,
             "japanese": "ハイ⇈",
-            "zh-CN": "嗨起来⇈",
+            "zh-CN": "嗨⇈",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1100,10 +3240,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000033",
+            "id": "game-000033",
             "order": 32,
             "japanese": "HIGH!",
-            "zh-CN": "HIGH!",
+            "zh-CN": "嗨起来!",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1137,15 +3277,33 @@
       "provenance": [
         {
           "component": "renditions/sekai/full_text",
-          "provider": "sekaipedia",
-          "title": "Kono Fuzaketa Subarashiki Sekai wa, Boku no Tame ni Aru",
-          "revisionId": 327998,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Kono_Fuzaketa_Subarashiki_Sekai_wa%2C_Boku_no_Tame_ni_Aru?oldid=327998",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "このふざけた素晴らしき世界は、僕の為にある (Kono Fuzaketa Subarashiki Sekai wa, Boku no Tame ni Aru)",
+          "revisionId": 1473673,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%93%E3%81%AE%E3%81%B5%E3%81%96%E3%81%91%E3%81%9F%E7%B4%A0%E6%99%B4%E3%82%89%E3%81%97%E3%81%8D%E4%B8%96%E7%95%8C%E3%81%AF%E3%80%81%E5%83%95%E3%81%AE%E7%82%BA%E3%81%AB%E3%81%82%E3%82%8B_%28Kono_Fuzaketa_Subarashiki_Sekai_wa%2C_Boku_no_Tame_ni_Aru%29?oldid=1473673",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/sekai/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "このふざけた素晴らしき世界は、僕の為にある (Kono Fuzaketa Subarashiki Sekai wa, Boku no Tame ni Aru)",
+          "revisionId": 1473673,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%93%E3%81%AE%E3%81%B5%E3%81%96%E3%81%91%E3%81%9F%E7%B4%A0%E6%99%B4%E3%82%89%E3%81%97%E3%81%8D%E4%B8%96%E7%95%8C%E3%81%AF%E3%80%81%E5%83%95%E3%81%AE%E7%82%BA%E3%81%AB%E3%81%82%E3%82%8B_%28Kono_Fuzaketa_Subarashiki_Sekai_wa%2C_Boku_no_Tame_ni_Aru%29?oldid=1473673",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/sekai/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "このふざけた素晴らしき世界は、僕の為にある (Kono Fuzaketa Subarashiki Sekai wa, Boku no Tame ni Aru)",
+          "revisionId": 1473673,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%93%E3%81%AE%E3%81%B5%E3%81%96%E3%81%91%E3%81%9F%E7%B4%A0%E6%99%B4%E3%82%89%E3%81%97%E3%81%8D%E4%B8%96%E7%95%8C%E3%81%AF%E3%80%81%E5%83%95%E3%81%AE%E7%82%BA%E3%81%AB%E3%81%82%E3%82%8B_%28Kono_Fuzaketa_Subarashiki_Sekai_wa%2C_Boku_no_Tame_ni_Aru%29?oldid=1473673",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/sekai/game_text",
           "provider": "sekaipedia",
           "title": "Kono Fuzaketa Subarashiki Sekai wa, Boku no Tame ni Aru",
           "revisionId": 327998,
@@ -1154,7 +3312,16 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/sekai/full_ruby",
+          "component": "renditions/sekai/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "Kono Fuzaketa Subarashiki Sekai wa, Boku no Tame ni Aru",
+          "revisionId": 327998,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Kono_Fuzaketa_Subarashiki_Sekai_wa%2C_Boku_no_Tame_ni_Aru?oldid=327998",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/sekai/game_ruby",
           "provider": "sekaipedia",
           "title": "Kono Fuzaketa Subarashiki Sekai wa, Boku no Tame ni Aru",
           "revisionId": 327998,
@@ -1173,12 +3340,12 @@
         },
         {
           "component": "renditions/sekai/version",
-          "provider": "sekaipedia",
-          "title": "Kono Fuzaketa Subarashiki Sekai wa, Boku no Tame ni Aru",
-          "revisionId": 327998,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Kono_Fuzaketa_Subarashiki_Sekai_wa%2C_Boku_no_Tame_ni_Aru?oldid=327998",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "このふざけた素晴らしき世界は、僕の為にある (Kono Fuzaketa Subarashiki Sekai wa, Boku no Tame ni Aru)",
+          "revisionId": 1473673,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%93%E3%81%AE%E3%81%B5%E3%81%96%E3%81%91%E3%81%9F%E7%B4%A0%E6%99%B4%E3%82%89%E3%81%97%E3%81%8D%E4%B8%96%E7%95%8C%E3%81%AF%E3%80%81%E5%83%95%E3%81%AE%E7%82%BA%E3%81%AB%E3%81%82%E3%82%8B_%28Kono_Fuzaketa_Subarashiki_Sekai_wa%2C_Boku_no_Tame_ni_Aru%29?oldid=1473673",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 517,
-  "revision": 4,
-  "updatedAt": "2026-10-14T16:32:04Z",
+  "revision": 7,
+  "updatedAt": "2026-12-30T14:08:06Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [
         {
@@ -32,7 +33,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "Sweet & Sweet　ただ誘われる",
-            "zh-CN": "Sweet & Sweet 只是沉沦于诱惑",
+            "zh-CN": "甜了又甜 只管被引诱",
             "segments": [
               {
                 "text": "Sweet & Sweet　ただ誘われる",
@@ -59,7 +60,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "Moonscape　君も纏って",
-            "zh-CN": "Moonscape 你也身披月色",
+            "zh-CN": "月下风景 你也披上",
             "segments": [
               {
                 "text": "Moonscape　君も纏って",
@@ -93,7 +94,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "環状交差点 bebop 今宵も",
-            "zh-CN": "环状路口 bebop 今宵也依旧",
+            "zh-CN": "环岛的比波普 今夜也",
             "segments": [
               {
                 "text": "環状交差点 bebop 今宵も",
@@ -124,7 +125,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "Like a merry-go-round",
-            "zh-CN": "Like a merry-go-round",
+            "zh-CN": "像一座旋转木马",
             "segments": [
               {
                 "text": "Like a merry-go-round",
@@ -145,7 +146,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "見つめて when I cry",
-            "zh-CN": "凝视着我吧 when I cry",
+            "zh-CN": "看着我 在我哭的时候",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -170,7 +171,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "You may know　歓声のクライマックス",
-            "zh-CN": "You may know 欢呼声的高潮",
+            "zh-CN": "你也许知道 欢呼的最高潮",
             "segments": [
               {
                 "text": "You may know　歓声のクライマックス",
@@ -197,7 +198,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "そこら中　無我夢中",
-            "zh-CN": "四周四处 全都神魂颠倒",
+            "zh-CN": "到处都忘我沉醉",
             "segments": [
               {
                 "text": "そこら中　無我夢中",
@@ -228,7 +229,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "息巻いても手のひらの上じゃない？",
-            "zh-CN": "就算气势汹汹不也还在手掌心之上？",
+            "zh-CN": "再怎么气势汹汹 不也在掌心里吗？",
             "segments": [
               {
                 "text": "息巻いても手のひらの上じゃない？",
@@ -265,11 +266,11 @@
           {
             "id": "full-000009",
             "order": 8,
-            "japanese": "わかった気にならないで",
-            "zh-CN": "别一副自以为了解的模样",
+            "japanese": "わかった気にならないで　かざす手前さえ不完全",
+            "zh-CN": "别自以为懂了 连举到眼前都不完整",
             "segments": [
               {
-                "text": "わかった気にならないで",
+                "text": "わかった気にならないで　かざす手前さえ不完全",
                 "performerIds": [
                   "歌唱者-21"
                 ],
@@ -282,27 +283,7 @@
                     "reading": "き"
                   },
                   {
-                    "text": "にならないで"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000010",
-            "order": 9,
-            "japanese": "かざす手前さえ不完全",
-            "zh-CN": "连抬手遮掩的前一刻都残缺不全",
-            "segments": [
-              {
-                "text": "かざす手前さえ不完全",
-                "performerIds": [
-                  "歌唱者-21"
-                ],
-                "ruby": [
-                  {
-                    "text": "かざす"
+                    "text": "にならないで　かざす"
                   },
                   {
                     "text": "手前",
@@ -321,13 +302,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000010",
+            "order": 9,
             "japanese": "かすかに香る code name　見透かして",
-            "zh-CN": "隐约飘香的 code name 将其看穿",
+            "zh-CN": "看穿那隐约飘香的代号",
             "segments": [
               {
-                "text": "かすかに香る code name　",
+                "text": "かすかに香る code name",
                 "performerIds": [
                   "歌唱者-21"
                 ],
@@ -340,17 +321,20 @@
                     "reading": "かお"
                   },
                   {
-                    "text": "る code name　"
+                    "text": "る code name"
                   }
                 ]
               },
               {
-                "text": "見透かして",
+                "text": "　見透かして",
                 "performerIds": [
                   "歌唱者-21",
                   "歌唱者-26"
                 ],
                 "ruby": [
+                  {
+                    "text": "　"
+                  },
                   {
                     "text": "見透",
                     "reading": "みす"
@@ -364,10 +348,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000011",
+            "order": 10,
             "japanese": "満たす甘美な flavor",
-            "zh-CN": "充盈着甘美的 flavor",
+            "zh-CN": "满溢的甜美滋味",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -396,19 +380,31 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000012",
+            "order": 11,
             "japanese": "Don’t mess with your desire",
-            "zh-CN": "Don’t mess with your desire",
+            "zh-CN": "别糊弄你的欲望",
             "segments": [
               {
-                "text": "Don’t mess with your desire",
+                "text": "Don’t mess with your",
                 "performerIds": [
                   "歌唱者-21"
                 ],
                 "ruby": [
                   {
-                    "text": "Don’t mess with your desire"
+                    "text": "Don’t mess with your"
+                  }
+                ]
+              },
+              {
+                "text": " desire",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": " desire"
                   }
                 ]
               }
@@ -416,10 +412,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000013",
+            "order": 12,
             "japanese": "Lies、合図　裏返った moonlight",
-            "zh-CN": "Lies、暗号 反转的 moonlight",
+            "zh-CN": "谎言、暗号 翻面的月光",
             "segments": [
               {
                 "text": "Lies、合図　裏返った moonlight",
@@ -451,10 +447,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000014",
+            "order": 13,
             "japanese": "衝き動かすのは恋の証明",
-            "zh-CN": "驱使行动的是爱恋的证明",
+            "zh-CN": "驱动着的是恋的证明",
             "segments": [
               {
                 "text": "衝き動かすのは恋の証明",
@@ -493,10 +489,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000015",
+            "order": 14,
             "japanese": "そう、めくるめく make you　咲かせる",
-            "zh-CN": "是啊 绚烂夺目的 make you 盛开绽放",
+            "zh-CN": "没错、目眩神迷 让你绽放",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -522,10 +518,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "この436の零時　惑う lazy",
-            "zh-CN": "在这436的零点 迷惑彷徨 lazy",
+            "zh-CN": "这436的零点 迷惘慵懒",
             "segments": [
               {
                 "text": "この436の零時　惑う lazy",
@@ -561,10 +557,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000017",
+            "order": 16,
             "japanese": "宵闇に溶けていく you and I",
-            "zh-CN": "融入薄暮夜色之中的 you and I",
+            "zh-CN": "融进夜色的 你和我",
             "segments": [
               {
                 "text": "宵闇に溶けていく you and I",
@@ -592,10 +588,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000018",
+            "order": 17,
             "japanese": "目の前も霞むアイ shadow",
-            "zh-CN": "眼前也变得朦胧的眼影",
+            "zh-CN": "连眼前都朦胧的 爱的阴影",
             "segments": [
               {
                 "text": "目の前も霞むアイ shadow",
@@ -630,10 +626,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000019",
+            "order": 18,
             "japanese": "なびく暇なんてないかも",
-            "zh-CN": "或许连随风飘动的闲暇都没有",
+            "zh-CN": "也许没空为你倾倒",
             "segments": [
               {
                 "text": "なびく暇なんてないかも",
@@ -657,10 +653,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "full-000020",
+            "order": 19,
             "japanese": "儚いその瞳を震わせて midnight",
-            "zh-CN": "颤动着那双虚幻的眼眸 midnight",
+            "zh-CN": "让那双易碎的眼眸 在午夜颤动",
             "segments": [
               {
                 "text": "儚いその瞳を震わせて midnight",
@@ -695,10 +691,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
-            "order": 21,
+            "id": "full-000021",
+            "order": 20,
             "japanese": "ああ、眠れる迷宮　揺らめく",
-            "zh-CN": "啊 沉睡的迷宫 摇曳晃动",
+            "zh-CN": "啊啊、沉睡的迷宫 摇曳",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -738,10 +734,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "full-000022",
+            "order": 21,
             "japanese": "ただ先天性の hazy　I’m just crazy",
-            "zh-CN": "仅是与生俱来的 hazy I’m just crazy",
+            "zh-CN": "只是天生的迷蒙 我已疯了",
             "segments": [
               {
                 "text": "ただ先天性の hazy　I’m just crazy",
@@ -766,10 +762,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
-            "order": 23,
+            "id": "full-000023",
+            "order": 22,
             "japanese": "退屈を吹き飛ばすように bluff, bluff",
-            "zh-CN": "仿若吹散无聊一般 bluff, bluff",
+            "zh-CN": "像要吹散无聊 虚张声势 虚张声势",
             "segments": [
               {
                 "text": "退屈を吹き飛ばすように bluff, bluff",
@@ -804,13 +800,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
-            "japanese": "果てなんてないアイだと、",
-            "zh-CN": "若是无边无际的爱意、",
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "果てなんてないアイだと、孤独と踊る間も",
+            "zh-CN": "嘴上说爱没有尽头、就连与孤独共舞时",
             "segments": [
               {
-                "text": "果てなんてないアイだと、",
+                "text": "果てなんてないアイだと、孤独と踊る間も",
                 "performerIds": [
                   "歌唱者-26"
                 ],
@@ -821,24 +817,7 @@
                   },
                   {
                     "text": "てなんてないアイだと、"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000026",
-            "order": 25,
-            "japanese": "孤独と踊る間も",
-            "zh-CN": "哪怕在与孤独共舞之际",
-            "segments": [
-              {
-                "text": "孤独と踊る間も",
-                "performerIds": [
-                  "歌唱者-26"
-                ],
-                "ruby": [
+                  },
                   {
                     "text": "孤独",
                     "reading": "こどく"
@@ -866,10 +845,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
-            "order": 26,
+            "id": "full-000025",
+            "order": 24,
             "japanese": "暁の傀儡じゃ物足りないよね",
-            "zh-CN": "沦为拂晓的傀儡可还远远不够呢",
+            "zh-CN": "只做黎明的傀儡也不够吧",
             "segments": [
               {
                 "text": "暁の傀儡じゃ物足りないよね",
@@ -904,10 +883,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
-            "order": 27,
+            "id": "full-000026",
+            "order": 25,
             "japanese": "Like a merry-go-round",
-            "zh-CN": "Like a merry-go-round",
+            "zh-CN": "像一座旋转木马",
             "segments": [
               {
                 "text": "Like a merry-go-round",
@@ -924,14 +903,14 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
-            "order": 28,
-            "japanese": "まだまだ続く 　曖昧未来のスパイラル",
-            "zh-CN": "还在持续延展 暧昧未来的螺旋",
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "まだまだ続く　曖昧未来のスパイラル",
+            "zh-CN": "还在继续 暧昧未来的螺旋",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "まだまだ続く 　曖昧未来のスパイラル",
+                "text": "まだまだ続く　曖昧未来のスパイラル",
                 "performerIds": [
                   "歌唱者-21"
                 ],
@@ -941,10 +920,10 @@
                   },
                   {
                     "text": "続",
-                    "reading": "つず"
+                    "reading": "つづ"
                   },
                   {
-                    "text": "く 　"
+                    "text": "く　"
                   },
                   {
                     "text": "曖昧未来",
@@ -959,10 +938,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
-            "order": 29,
+            "id": "full-000028",
+            "order": 27,
             "japanese": "ひとり、ネオンライトのパズルさ",
-            "zh-CN": "独自一人 拼凑着霓虹灯火的拼图",
+            "zh-CN": "孤单一人、是霓虹的拼图",
             "segments": [
               {
                 "text": "ひとり、ネオンライトのパズルさ",
@@ -979,10 +958,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000031",
-            "order": 30,
+            "id": "full-000029",
+            "order": 28,
             "japanese": "Like a merry-go-round",
-            "zh-CN": "Like a merry-go-round",
+            "zh-CN": "像一座旋转木马",
             "segments": [
               {
                 "text": "Like a merry-go-round",
@@ -1000,10 +979,805 @@
             "trailingPerformerIds": []
           },
           {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "目が眩む light　雷鳴超えて",
+            "zh-CN": "晃眼的光 越过雷鸣",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "目が眩む light　雷鳴超えて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "眩",
+                    "reading": "くら"
+                  },
+                  {
+                    "text": "む light　"
+                  },
+                  {
+                    "text": "雷鳴",
+                    "reading": "らいめい"
+                  },
+                  {
+                    "text": "超",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "アンティークのような show",
+            "zh-CN": "古董般的演出",
+            "segments": [
+              {
+                "text": "アンティークのような show",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "アンティークのような show"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
             "id": "full-000032",
             "order": 31,
+            "japanese": "Why don’t we dance all night？",
+            "zh-CN": "何不彻夜跳舞？",
+            "segments": [
+              {
+                "text": "Why don’t we dance all night？",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "Why don’t we dance all night？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "欺くアン・ドゥ・トロワ",
+            "zh-CN": "骗人的 一 二 三",
+            "segments": [
+              {
+                "text": "欺くアン・ドゥ・トロワ",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "欺",
+                    "reading": "あざむ"
+                  },
+                  {
+                    "text": "くアン・ドゥ・トロワ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "作為の糸だってない　ふたり透明になって",
+            "zh-CN": "也没有操纵的丝线 两人变得透明",
+            "segments": [
+              {
+                "text": "作為の糸だってない　ふたり透明になって",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "作為",
+                    "reading": "さくい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "糸",
+                    "reading": "いと"
+                  },
+                  {
+                    "text": "だってない　ふたり"
+                  },
+                  {
+                    "text": "透明",
+                    "reading": "とうめい"
+                  },
+                  {
+                    "text": "になって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "それで幸せだね、本当に",
+            "zh-CN": "这样就幸福了呢、真的",
+            "segments": [
+              {
+                "text": "それで幸せだね、",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "それで"
+                  },
+                  {
+                    "text": "幸",
+                    "reading": "しあわ"
+                  },
+                  {
+                    "text": "せだね、"
+                  }
+                ]
+              },
+              {
+                "text": "本当に",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "本当",
+                    "reading": "ほんとう"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "ああもう、束縛の liar",
+            "zh-CN": "啊啊真是、束缚人的骗子",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ああもう、束縛の liar",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "ああもう、"
+                  },
+                  {
+                    "text": "束縛",
+                    "reading": "そくばく"
+                  },
+                  {
+                    "text": "の liar"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "Don’t mess with your desire",
+            "zh-CN": "别糊弄你的欲望",
+            "segments": [
+              {
+                "text": "Don’t mess with your",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "Don’t mess with your"
+                  }
+                ]
+              },
+              {
+                "text": " desire",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": " desire"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "虚飾の舞台上　研ぎ澄ます",
+            "zh-CN": "在虚饰的舞台上 磨亮",
+            "segments": [
+              {
+                "text": "虚飾の舞台上　研ぎ澄ます",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "虚飾",
+                    "reading": "きょしょく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "舞台",
+                    "reading": "ぶたい"
+                  },
+                  {
+                    "text": "上",
+                    "reading": "じょう"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "研",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "澄",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ます"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "焦がれた未開と恋の正体",
+            "zh-CN": "渴慕的未知 与恋的真面目",
+            "segments": [
+              {
+                "text": "焦がれた未開と恋の正体",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "焦",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "がれた"
+                  },
+                  {
+                    "text": "未開",
+                    "reading": "みかい"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "恋",
+                    "reading": "こい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "正体",
+                    "reading": "しょうたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "そう、めくるめく make you　重ねる",
+            "zh-CN": "没错、目眩神迷 与你交叠",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そう、めくるめく make you　重ねる",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "そう、めくるめく make you　"
+                  },
+                  {
+                    "text": "重",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": "ねる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "この436の定理　照らす lady",
+            "zh-CN": "这436的定理 照亮淑女",
+            "segments": [
+              {
+                "text": "この436の定理　照らす lady",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "この436の"
+                  },
+                  {
+                    "text": "定理",
+                    "reading": "ていり"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "照",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "らす lady"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "相対す今宵　もう止められない phase",
+            "zh-CN": "今夜面对面 已经停不下的阶段",
+            "segments": [
+              {
+                "text": "相対す今宵　もう止められない phase",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "相対",
+                    "reading": "あいたい"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "今宵",
+                    "reading": "こよい"
+                  },
+                  {
+                    "text": "　もう"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "められない phase"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "錆びついた言葉と chain",
+            "zh-CN": "生锈的话语和锁链",
+            "segments": [
+              {
+                "text": "錆びついた言葉と chain",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "錆",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "びついた"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "と chain"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "渦巻く secret　飾る可憐",
+            "zh-CN": "翻涌的秘密 装点出楚楚动人",
+            "segments": [
+              {
+                "text": "渦巻く secret　飾る可憐",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "渦巻",
+                    "reading": "うずま"
+                  },
+                  {
+                    "text": "く secret　"
+                  },
+                  {
+                    "text": "飾",
+                    "reading": "かざ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "可憐",
+                    "reading": "かれん"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "暁に染まる終焉　まるで fairytale you know",
+            "zh-CN": "染上晨光的终局 就像童话 你知道的",
+            "segments": [
+              {
+                "text": "暁に染まる終焉　まるで fairytale you know",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "暁",
+                    "reading": "あかつき"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "染",
+                    "reading": "そ"
+                  },
+                  {
+                    "text": "まる"
+                  },
+                  {
+                    "text": "終焉",
+                    "reading": "しゅうえん"
+                  },
+                  {
+                    "text": "　まるで fairytale you know"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000046",
+            "order": 45,
+            "japanese": "ああ、眠れる迷宮　委ねる",
+            "zh-CN": "啊啊、沉睡的迷宫 交付自己",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ああ、眠れる迷宮　委ねる",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "ああ、"
+                  },
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "迷宮",
+                    "reading": "めいきゅう"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "委",
+                    "reading": "ゆだ"
+                  },
+                  {
+                    "text": "ねる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000047",
+            "order": 46,
+            "japanese": "巡り廻る世界に迷う前に",
+            "zh-CN": "趁着还没在旋转的世界里迷路",
+            "segments": [
+              {
+                "text": "巡り廻る世界に迷う前に",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "巡",
+                    "reading": "めぐ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "廻",
+                    "reading": "めぐ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "迷",
+                    "reading": "まよ"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
+            "japanese": "諧謔をかいくぐる夜に bluff, bluff",
+            "zh-CN": "在穿过戏谑的夜里 虚张声势 虚张声势",
+            "segments": [
+              {
+                "text": "諧謔をかいくぐる夜に bluff, bluff",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "諧謔",
+                    "reading": "かいぎゃく"
+                  },
+                  {
+                    "text": "をかいくぐる"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "に bluff, bluff"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000049",
+            "order": 48,
+            "japanese": "目の前も霞むアイさえ　抗って光の方まで",
+            "zh-CN": "连眼前模糊的爱也抵抗着 直到有光的地方",
+            "segments": [
+              {
+                "text": "目の前も霞むアイさえ　抗って光の方まで",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "霞",
+                    "reading": "かす"
+                  },
+                  {
+                    "text": "むアイさえ　"
+                  },
+                  {
+                    "text": "抗",
+                    "reading": "あらが"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひかり"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "方",
+                    "reading": "ほう"
+                  },
+                  {
+                    "text": "まで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000050",
+            "order": 49,
+            "japanese": "ドレスコード　仮面の裏側を見せて",
+            "zh-CN": "着装规定 让我看面具的背面",
+            "segments": [
+              {
+                "text": "ドレスコード　仮面の裏側を見せて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "ドレスコード　"
+                  },
+                  {
+                    "text": "仮面",
+                    "reading": "かめん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "裏側",
+                    "reading": "うらがわ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "せて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000051",
+            "order": 50,
+            "japanese": "Like a merry-go-round",
+            "zh-CN": "像一座旋转木马",
+            "segments": [
+              {
+                "text": "Like a merry-go-round",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "Like a merry-go-round"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000052",
+            "order": 51,
             "japanese": "So angel eyes　答えて",
-            "zh-CN": "So angel eyes 回答我吧",
+            "zh-CN": "所以 天使般的眼睛 回答我",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1028,10 +1802,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000033",
-            "order": 32,
+            "id": "full-000053",
+            "order": 52,
             "japanese": "(揺れる心のナイフ mirror)",
-            "zh-CN": "（动摇心灵的利刃 mirror）",
+            "zh-CN": "（摇晃的心 是刀 也是镜子）",
             "segments": [
               {
                 "text": "(揺れる心のナイフ mirror)",
@@ -1063,10 +1837,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000034",
-            "order": 33,
+            "id": "full-000054",
+            "order": 53,
             "japanese": "幾千と繰り返す恋だとしても…",
-            "zh-CN": "纵使是千百次不断重蹈覆辙的恋情……",
+            "zh-CN": "哪怕是重复几千次的恋......",
             "segments": [
               {
                 "text": "幾千と繰り返す恋だとしても…",
@@ -1109,10 +1883,11 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000035",
-            "order": 34,
+            "id": "full-000055",
+            "order": 54,
             "japanese": "You just lie",
-            "zh-CN": "You just lie",
+            "zh-CN": "你也只是在说谎",
+            "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "You just lie",
@@ -1130,10 +1905,1533 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000036",
+            "id": "full-000056",
+            "order": 55,
+            "japanese": "そう、めくるめく make you　咲かせる",
+            "zh-CN": "没错、目眩神迷 让你绽放",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そう、めくるめく make you　咲かせる",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "そう、めくるめく make you　"
+                  },
+                  {
+                    "text": "咲",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "かせる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000057",
+            "order": 56,
+            "japanese": "この436の零時　惑う lazy",
+            "zh-CN": "这436的零点 迷惘慵懒",
+            "segments": [
+              {
+                "text": "この436の零時　惑う lazy",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "この436の"
+                  },
+                  {
+                    "text": "零",
+                    "reading": "れい"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "じ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "惑",
+                    "reading": "まど"
+                  },
+                  {
+                    "text": "う lazy"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000058",
+            "order": 57,
+            "japanese": "宵闇に溶けていく you and I",
+            "zh-CN": "融进夜色的 你和我",
+            "segments": [
+              {
+                "text": "宵闇に溶けていく you and I",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "宵闇",
+                    "reading": "よいやみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "けていく you and I"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000059",
+            "order": 58,
+            "japanese": "目の前も霞むアイ shadow",
+            "zh-CN": "连眼前都朦胧的 爱的阴影",
+            "segments": [
+              {
+                "text": "目の前も霞むアイ shadow",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "霞",
+                    "reading": "かす"
+                  },
+                  {
+                    "text": "むアイ shadow"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000060",
+            "order": 59,
+            "japanese": "なびく暇なんてないかも",
+            "zh-CN": "也许没空为你倾倒",
+            "segments": [
+              {
+                "text": "なびく暇なんてないかも",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "なびく"
+                  },
+                  {
+                    "text": "暇",
+                    "reading": "ひま"
+                  },
+                  {
+                    "text": "なんてないかも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000061",
+            "order": 60,
+            "japanese": "儚いその瞳を震わせて midnight",
+            "zh-CN": "让那双易碎的眼眸 在午夜颤动",
+            "segments": [
+              {
+                "text": "儚いその瞳を震わせて midnight",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "儚",
+                    "reading": "はかな"
+                  },
+                  {
+                    "text": "いその"
+                  },
+                  {
+                    "text": "瞳",
+                    "reading": "ひとみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "震",
+                    "reading": "ふる"
+                  },
+                  {
+                    "text": "わせて midnight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000062",
+            "order": 61,
+            "japanese": "ああ、眠れる迷宮　揺らめく",
+            "zh-CN": "啊啊、沉睡的迷宫 摇曳",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ああ、眠れる迷宮　揺らめく",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "ああ、"
+                  },
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "迷宮",
+                    "reading": "めいきゅう"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "揺",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "らめく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000063",
+            "order": 62,
+            "japanese": "ただ先天性の hazy　I’m just crazy",
+            "zh-CN": "只是天生的迷蒙 我已疯了",
+            "segments": [
+              {
+                "text": "ただ先天性の hazy　I’m just crazy",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "ただ"
+                  },
+                  {
+                    "text": "先天性",
+                    "reading": "せんてんせい"
+                  },
+                  {
+                    "text": "の hazy　I’m just crazy"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000064",
+            "order": 63,
+            "japanese": "退屈を吹き飛ばすように bluff, bluff",
+            "zh-CN": "像要吹散无聊 虚张声势 虚张声势",
+            "segments": [
+              {
+                "text": "退屈を吹き飛ばすように bluff, bluff",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "退屈",
+                    "reading": "たいくつ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "吹",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ばすように bluff, bluff"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000065",
+            "order": 64,
+            "japanese": "果てなんてないアイだと、孤独と踊る間も",
+            "zh-CN": "嘴上说爱没有尽头、就连与孤独共舞时",
+            "segments": [
+              {
+                "text": "果てなんてないアイだと、孤独と踊る間も",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "果",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "てなんてないアイだと、"
+                  },
+                  {
+                    "text": "孤独",
+                    "reading": "こどく"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "間",
+                    "reading": "あいだ"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000066",
+            "order": 65,
+            "japanese": "暁の傀儡じゃ物足りないよね",
+            "zh-CN": "只做黎明的傀儡也不够吧",
+            "segments": [
+              {
+                "text": "暁の傀儡じゃ物足りないよね",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "暁",
+                    "reading": "あかつき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "傀儡",
+                    "reading": "くぐつ"
+                  },
+                  {
+                    "text": "じゃ"
+                  },
+                  {
+                    "text": "物足",
+                    "reading": "ものた"
+                  },
+                  {
+                    "text": "りないよね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000067",
+            "order": 66,
+            "japanese": "Like a merry-go-round",
+            "zh-CN": "像一座旋转木马",
+            "segments": [
+              {
+                "text": "Like a merry-go-round",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "Like a merry-go-round"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "Sweet & Sweet　ただ誘われる",
+            "zh-CN": "甜了又甜 只管被引诱",
+            "segments": [
+              {
+                "text": "Sweet & Sweet　ただ誘われる",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "Sweet & Sweet　ただ"
+                  },
+                  {
+                    "text": "誘",
+                    "reading": "いざな"
+                  },
+                  {
+                    "text": "われる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "Moonscape　君も纏って",
+            "zh-CN": "月下风景 你也披上",
+            "segments": [
+              {
+                "text": "Moonscape　君も纏って",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "Moonscape　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "纏",
+                    "reading": "まと"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "環状交差点 bebop 今宵も",
+            "zh-CN": "环岛的比波普 今夜也",
+            "segments": [
+              {
+                "text": "環状交差点 bebop 今宵も",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "環状交差点",
+                    "reading": "かんじょうこうさてん"
+                  },
+                  {
+                    "text": " bebop "
+                  },
+                  {
+                    "text": "今宵",
+                    "reading": "こよい"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "Like a merry-go-round",
+            "zh-CN": "像一座旋转木马",
+            "segments": [
+              {
+                "text": "Like a merry-go-round",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "Like a merry-go-round"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "見つめて when I cry",
+            "zh-CN": "看着我 在我哭的时候",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "見つめて when I cry",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "つめて when I cry"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "You may know　歓声のクライマックス",
+            "zh-CN": "你也许知道 欢呼的最高潮",
+            "segments": [
+              {
+                "text": "You may know　歓声のクライマックス",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "You may know　"
+                  },
+                  {
+                    "text": "歓声",
+                    "reading": "かんせい"
+                  },
+                  {
+                    "text": "のクライマックス"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "そこら中　無我夢中",
+            "zh-CN": "到处都忘我沉醉",
+            "segments": [
+              {
+                "text": "そこら中　無我夢中",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "そこら"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "じゅう"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "無我夢中",
+                    "reading": "むがむちゅう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "息巻いても手のひらの上じゃない？",
+            "zh-CN": "再怎么气势汹汹 不也在掌心里吗？",
+            "segments": [
+              {
+                "text": "息巻いても手のひらの上じゃない？",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "息巻",
+                    "reading": "いきま"
+                  },
+                  {
+                    "text": "いても"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "のひらの"
+                  },
+                  {
+                    "text": "上",
+                    "reading": "うえ"
+                  },
+                  {
+                    "text": "じゃない？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "わかった気にならないで",
+            "zh-CN": "别自以为懂了",
+            "segments": [
+              {
+                "text": "わかった気にならないで",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "わかった"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "にならないで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "かざす手前さえ不完全",
+            "zh-CN": "连举到眼前都不完整",
+            "segments": [
+              {
+                "text": "かざす手前さえ不完全",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "かざす"
+                  },
+                  {
+                    "text": "手前",
+                    "reading": "てまえ"
+                  },
+                  {
+                    "text": "さえ"
+                  },
+                  {
+                    "text": "不完全",
+                    "reading": "ふかんぜん"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "かすかに香る code name　見透かして",
+            "zh-CN": "看穿那隐约飘香的代号",
+            "segments": [
+              {
+                "text": "かすかに香る code name　",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "かすかに"
+                  },
+                  {
+                    "text": "香",
+                    "reading": "かお"
+                  },
+                  {
+                    "text": "る code name　"
+                  }
+                ]
+              },
+              {
+                "text": "見透かして",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "見透",
+                    "reading": "みす"
+                  },
+                  {
+                    "text": "かして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "満たす甘美な flavor",
+            "zh-CN": "满溢的甜美滋味",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "満たす甘美な flavor",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "満",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "たす"
+                  },
+                  {
+                    "text": "甘美",
+                    "reading": "かんび"
+                  },
+                  {
+                    "text": "な flavor"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "Don’t mess with your desire",
+            "zh-CN": "别糊弄你的欲望",
+            "segments": [
+              {
+                "text": "Don’t mess with your desire",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "Don’t mess with your desire"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "Lies、合図　裏返った moonlight",
+            "zh-CN": "谎言、暗号 翻面的月光",
+            "segments": [
+              {
+                "text": "Lies、合図　裏返った moonlight",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "Lies、"
+                  },
+                  {
+                    "text": "合図",
+                    "reading": "あいず"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "裏返",
+                    "reading": "うらがえ"
+                  },
+                  {
+                    "text": "った moonlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "衝き動かすのは恋の証明",
+            "zh-CN": "驱动着的是恋的证明",
+            "segments": [
+              {
+                "text": "衝き動かすのは恋の証明",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "衝",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "動",
+                    "reading": "うご"
+                  },
+                  {
+                    "text": "かすのは"
+                  },
+                  {
+                    "text": "恋",
+                    "reading": "こい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "証明",
+                    "reading": "しょうめい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "そう、めくるめく make you　咲かせる",
+            "zh-CN": "没错、目眩神迷 让你绽放",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そう、めくるめく make you　咲かせる",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "そう、めくるめく make you　"
+                  },
+                  {
+                    "text": "咲",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "かせる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "この436の零時　惑う lazy",
+            "zh-CN": "这436的零点 迷惘慵懒",
+            "segments": [
+              {
+                "text": "この436の零時　惑う lazy",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "この436の"
+                  },
+                  {
+                    "text": "零",
+                    "reading": "れい"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "じ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "惑",
+                    "reading": "まど"
+                  },
+                  {
+                    "text": "う lazy"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "宵闇に溶けていく you and I",
+            "zh-CN": "融进夜色的 你和我",
+            "segments": [
+              {
+                "text": "宵闇に溶けていく you and I",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "宵闇",
+                    "reading": "よいやみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "けていく you and I"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "目の前も霞むアイ shadow",
+            "zh-CN": "连眼前都朦胧的 爱的阴影",
+            "segments": [
+              {
+                "text": "目の前も霞むアイ shadow",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "霞",
+                    "reading": "かす"
+                  },
+                  {
+                    "text": "むアイ shadow"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "なびく暇なんてないかも",
+            "zh-CN": "也许没空为你倾倒",
+            "segments": [
+              {
+                "text": "なびく暇なんてないかも",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "なびく"
+                  },
+                  {
+                    "text": "暇",
+                    "reading": "ひま"
+                  },
+                  {
+                    "text": "なんてないかも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "儚いその瞳を震わせて midnight",
+            "zh-CN": "让那双易碎的眼眸 在午夜颤动",
+            "segments": [
+              {
+                "text": "儚いその瞳を震わせて midnight",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "儚",
+                    "reading": "はかな"
+                  },
+                  {
+                    "text": "いその"
+                  },
+                  {
+                    "text": "瞳",
+                    "reading": "ひとみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "震",
+                    "reading": "ふる"
+                  },
+                  {
+                    "text": "わせて midnight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "ああ、眠れる迷宮　揺らめく",
+            "zh-CN": "啊啊、沉睡的迷宫 摇曳",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ああ、眠れる迷宮　揺らめく",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "ああ、"
+                  },
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "迷宮",
+                    "reading": "めいきゅう"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "揺",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "らめく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "ただ先天性の hazy　I’m just crazy",
+            "zh-CN": "只是天生的迷蒙 我已疯了",
+            "segments": [
+              {
+                "text": "ただ先天性の hazy　I’m just crazy",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "ただ"
+                  },
+                  {
+                    "text": "先天性",
+                    "reading": "せんてんせい"
+                  },
+                  {
+                    "text": "の hazy　I’m just crazy"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "退屈を吹き飛ばすように bluff, bluff",
+            "zh-CN": "像要吹散无聊 虚张声势 虚张声势",
+            "segments": [
+              {
+                "text": "退屈を吹き飛ばすように bluff, bluff",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "退屈",
+                    "reading": "たいくつ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "吹",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ばすように bluff, bluff"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "果てなんてないアイだと、",
+            "zh-CN": "嘴上说爱没有尽头、",
+            "segments": [
+              {
+                "text": "果てなんてないアイだと、",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "果",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "てなんてないアイだと、"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "孤独と踊る間も",
+            "zh-CN": "就连与孤独共舞时",
+            "segments": [
+              {
+                "text": "孤独と踊る間も",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "孤独",
+                    "reading": "こどく"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "間",
+                    "reading": "あいだ"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "暁の傀儡じゃ物足りないよね",
+            "zh-CN": "只做黎明的傀儡也不够吧",
+            "segments": [
+              {
+                "text": "暁の傀儡じゃ物足りないよね",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "暁",
+                    "reading": "あかつき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "傀儡",
+                    "reading": "くぐつ"
+                  },
+                  {
+                    "text": "じゃ"
+                  },
+                  {
+                    "text": "物足",
+                    "reading": "ものた"
+                  },
+                  {
+                    "text": "りないよね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
+            "order": 27,
+            "japanese": "Like a merry-go-round",
+            "zh-CN": "像一座旋转木马",
+            "segments": [
+              {
+                "text": "Like a merry-go-round",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "Like a merry-go-round"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000029",
+            "order": 28,
+            "japanese": "まだまだ続く 　曖昧未来のスパイラル",
+            "zh-CN": "还在继续 暧昧未来的螺旋",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "まだまだ続く 　曖昧未来のスパイラル",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "まだまだ"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "く 　"
+                  },
+                  {
+                    "text": "曖昧未来",
+                    "reading": "あいまいみらい"
+                  },
+                  {
+                    "text": "のスパイラル"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000030",
+            "order": 29,
+            "japanese": "ひとり、ネオンライトのパズルさ",
+            "zh-CN": "孤单一人、是霓虹的拼图",
+            "segments": [
+              {
+                "text": "ひとり、ネオンライトのパズルさ",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "ひとり、ネオンライトのパズルさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000031",
+            "order": 30,
+            "japanese": "Like a merry-go-round",
+            "zh-CN": "像一座旋转木马",
+            "segments": [
+              {
+                "text": "Like a merry-go-round",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "Like a merry-go-round"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000032",
+            "order": 31,
+            "japanese": "So angel eyes　答えて",
+            "zh-CN": "所以 天使般的眼睛 回答我",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "So angel eyes　答えて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "So angel eyes　"
+                  },
+                  {
+                    "text": "答",
+                    "reading": "こた"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000033",
+            "order": 32,
+            "japanese": "(揺れる心のナイフ mirror)",
+            "zh-CN": "（摇晃的心 是刀 也是镜子）",
+            "segments": [
+              {
+                "text": "(揺れる心のナイフ mirror)",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "("
+                  },
+                  {
+                    "text": "揺",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "のナイフ mirror)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000034",
+            "order": 33,
+            "japanese": "幾千と繰り返す恋だとしても…",
+            "zh-CN": "哪怕是重复几千次的恋......",
+            "segments": [
+              {
+                "text": "幾千と繰り返す恋だとしても…",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "幾千",
+                    "reading": "いくせん"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "繰",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "恋",
+                    "reading": "こい"
+                  },
+                  {
+                    "text": "だとしても…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000035",
+            "order": 34,
+            "japanese": "You just lie",
+            "zh-CN": "你也只是在说谎",
+            "segments": [
+              {
+                "text": "You just lie",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "You just lie"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000036",
             "order": 35,
             "japanese": "そう、めくるめく make you (aa)　咲かせる",
-            "zh-CN": "是啊 绚烂夺目的 make you (aa) 盛开绽放",
+            "zh-CN": "没错、目眩神迷 (aa) 让你绽放",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1179,10 +3477,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000037",
+            "id": "game-000037",
             "order": 36,
             "japanese": "この436の零時 (aa)　惑う lazy (aa)",
-            "zh-CN": "在这436的零点 (aa) 迷惑彷徨 lazy (aa)",
+            "zh-CN": "这436的零点 (aa) 迷惘慵懒 (aa)",
             "segments": [
               {
                 "text": "この436の零時 ",
@@ -1245,10 +3543,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000038",
+            "id": "game-000038",
             "order": 37,
             "japanese": "宵闇に溶けていく you and I",
-            "zh-CN": "融入薄暮夜色之中的 you and I",
+            "zh-CN": "融进夜色的 你和我",
             "segments": [
               {
                 "text": "宵闇に溶けていく you and I",
@@ -1276,10 +3574,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000039",
+            "id": "game-000039",
             "order": 38,
             "japanese": "目の前も霞むアイ shadow",
-            "zh-CN": "眼前也变得朦胧的眼影",
+            "zh-CN": "连眼前都朦胧的 爱的阴影",
             "segments": [
               {
                 "text": "目の前も霞むアイ shadow",
@@ -1314,10 +3612,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000040",
+            "id": "game-000040",
             "order": 39,
             "japanese": "なびく暇なんてないかも",
-            "zh-CN": "或许连随风飘动的闲暇都没有",
+            "zh-CN": "也许没空为你倾倒",
             "segments": [
               {
                 "text": "なびく暇なんてないかも",
@@ -1341,10 +3639,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000041",
+            "id": "game-000041",
             "order": 40,
             "japanese": "儚いその瞳を震わせて midnight",
-            "zh-CN": "颤动着那双虚幻的眼眸 midnight",
+            "zh-CN": "让那双易碎的眼眸 在午夜颤动",
             "segments": [
               {
                 "text": "儚いその瞳を震わせて midnight",
@@ -1379,10 +3677,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000042",
+            "id": "game-000042",
             "order": 41,
             "japanese": "ああ、眠れる迷宮 (yeah yeah)　揺らめく",
-            "zh-CN": "啊 沉睡的迷宫 (yeah yeah) 摇曳晃动",
+            "zh-CN": "啊啊、沉睡的迷宫 (yeah yeah) 摇曳",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1422,10 +3720,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000043",
+            "id": "game-000043",
             "order": 42,
             "japanese": "ただ先天性の hazy　I’m just crazy",
-            "zh-CN": "仅是与生俱来的 hazy I’m just crazy",
+            "zh-CN": "只是天生的迷蒙 我已疯了",
             "segments": [
               {
                 "text": "ただ先天性の hazy　I’m just crazy",
@@ -1450,10 +3748,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000044",
+            "id": "game-000044",
             "order": 43,
             "japanese": "退屈を吹き飛ばすように bluff, bluff",
-            "zh-CN": "仿若吹散无聊一般 bluff, bluff",
+            "zh-CN": "像要吹散无聊 虚张声势 虚张声势",
             "segments": [
               {
                 "text": "退屈を吹き飛ばすように bluff, bluff",
@@ -1488,10 +3786,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000045",
+            "id": "game-000045",
             "order": 44,
             "japanese": "果てなんてないアイだと、孤独と踊る間も",
-            "zh-CN": "若是无边无际的爱意、哪怕在与孤独共舞之际",
+            "zh-CN": "嘴上说爱没有尽头、就连与孤独共舞时",
             "segments": [
               {
                 "text": "果てなんてないアイだと、孤独と踊る間も",
@@ -1533,10 +3831,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000046",
+            "id": "game-000046",
             "order": 45,
             "japanese": "暁の傀儡じゃ物足りないよね",
-            "zh-CN": "沦为拂晓的傀儡可还远远不够呢",
+            "zh-CN": "只做黎明的傀儡也不够吧",
             "segments": [
               {
                 "text": "暁の傀儡じゃ物足りないよね",
@@ -1571,10 +3869,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000047",
+            "id": "game-000047",
             "order": 46,
             "japanese": "Like a merry-go-round",
-            "zh-CN": "Like a merry-go-round",
+            "zh-CN": "像一座旋转木马",
             "segments": [
               {
                 "text": "Like a merry-go-round",
@@ -1603,15 +3901,33 @@
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
-          "provider": "sekaipedia",
-          "title": "Merry-go-round",
-          "revisionId": 334058,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Merry-go-round?oldid=334058",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "メリーゴーラウンド (merry-go-round)",
+          "revisionId": 1492066,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%B4%E3%83%BC%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89_%28merry-go-round%29?oldid=1492066",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "メリーゴーラウンド (merry-go-round)",
+          "revisionId": 1492066,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%B4%E3%83%BC%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89_%28merry-go-round%29?oldid=1492066",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "メリーゴーラウンド (merry-go-round)",
+          "revisionId": 1492066,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%B4%E3%83%BC%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89_%28merry-go-round%29?oldid=1492066",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Merry-go-round",
           "revisionId": 334058,
@@ -1620,7 +3936,16 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "Merry-go-round",
+          "revisionId": 334058,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Merry-go-round?oldid=334058",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Merry-go-round",
           "revisionId": 334058,
@@ -1639,12 +3964,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Merry-go-round",
-          "revisionId": 334058,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Merry-go-round?oldid=334058",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "メリーゴーラウンド (merry-go-round)",
+          "revisionId": 1492066,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%A1%E3%83%AA%E3%83%BC%E3%82%B4%E3%83%BC%E3%83%A9%E3%82%A6%E3%83%B3%E3%83%89_%28merry-go-round%29?oldid=1492066",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 663,
-  "revision": 4,
-  "updatedAt": "2026-10-14T16:45:43Z",
+  "revision": 7,
+  "updatedAt": "2026-12-30T14:26:03Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "泡に乗って海を越え",
-            "zh-CN": "乘着浪花泡沫跨越大海",
+            "zh-CN": "乘着泡沫越过大海",
             "segments": [
               {
                 "text": "泡に乗って海を越え",
@@ -66,7 +67,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "季節をまた連れてくる",
-            "zh-CN": "再次将全新的季节带到身旁",
+            "zh-CN": "又带来了季节",
             "segments": [
               {
                 "text": "季節をまた連れてくる",
@@ -95,7 +96,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "貝殻に耳澄ます",
-            "zh-CN": "侧耳倾听贝壳深处的声音",
+            "zh-CN": "侧耳贴近贝壳",
             "segments": [
               {
                 "text": "貝殻に耳澄ます",
@@ -124,7 +125,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "静寂にも声を探す",
-            "zh-CN": "在万籁死寂中寻觅那道声音",
+            "zh-CN": "连寂静里也在找声音",
             "segments": [
               {
                 "text": "静寂にも声を探す",
@@ -160,7 +161,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "教えておくれ",
-            "zh-CN": "请告诉我吧",
+            "zh-CN": "告诉我吧",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -183,7 +184,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "この風はどこから吹いているの",
-            "zh-CN": "这阵风究竟是从何处吹拂而来的呢",
+            "zh-CN": "这风是从哪里吹来的",
             "segments": [
               {
                 "text": "この風はどこから吹いているの",
@@ -215,7 +216,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "そこにいるの",
-            "zh-CN": "你正身在彼方吗",
+            "zh-CN": "你在那里吗",
             "segments": [
               {
                 "text": "そこにいるの",
@@ -232,11 +233,11 @@
           {
             "id": "full-000008",
             "order": 7,
-            "japanese": "時間よ　どうか待って",
-            "zh-CN": "时光啊 请稍稍驻足等待",
+            "japanese": "時間よ どうか待って",
+            "zh-CN": "时间啊 请等一等",
             "segments": [
               {
-                "text": "時間よ　どうか待って",
+                "text": "時間よ どうか待って",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -244,7 +245,7 @@
                     "reading": "じかん"
                   },
                   {
-                    "text": "よ　どうか"
+                    "text": "よ どうか"
                   },
                   {
                     "text": "待",
@@ -262,7 +263,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "僕だけが祈っている",
-            "zh-CN": "唯有我一人在默默祈祷",
+            "zh-CN": "只有我在祈祷",
             "segments": [
               {
                 "text": "僕だけが祈っている",
@@ -291,7 +292,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "産まれる前に　出会っていたよう",
-            "zh-CN": "宛如在降生于世之前 就已与你相逢",
+            "zh-CN": "像是出生之前就已相遇",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -328,7 +329,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "寄せては返す　足跡も消して",
-            "zh-CN": "潮起潮落 也将留在沙滩上的足迹抹去",
+            "zh-CN": "涌来又退去 连足迹也抹掉",
             "segments": [
               {
                 "text": "寄せては返す　足跡も消して",
@@ -371,7 +372,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "近づくほどに　遠ざかるあなた",
-            "zh-CN": "越是想要靠近 越发渐行渐远的你",
+            "zh-CN": "越靠近 越远去的你",
             "segments": [
               {
                 "text": "近づくほどに　遠ざかるあなた",
@@ -400,7 +401,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "ヴィーナス　風にしたためた詩",
-            "zh-CN": "维纳斯 寄托在清风中的诗篇",
+            "zh-CN": "维纳斯 写在风里的诗",
             "segments": [
               {
                 "text": "ヴィーナス　風にしたためた詩",
@@ -428,8 +429,458 @@
           {
             "id": "full-000014",
             "order": 13,
+            "japanese": "摘まれる花になりたい　物言わぬ貝でありたい",
+            "zh-CN": "想做被摘下的花 想做不说话的贝",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "摘まれる花になりたい　物言わぬ貝でありたい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "摘",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "まれる"
+                  },
+                  {
+                    "text": "花",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "になりたい　"
+                  },
+                  {
+                    "text": "物言",
+                    "reading": "ものい"
+                  },
+                  {
+                    "text": "わぬ"
+                  },
+                  {
+                    "text": "貝",
+                    "reading": "かい"
+                  },
+                  {
+                    "text": "でありたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "待っている　わかっている",
+            "zh-CN": "等待着 明白着",
+            "segments": [
+              {
+                "text": "待っている　わかっている",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "待",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っている　わかっている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "絶やさぬ人になりたい　底知れぬ愛を知りたい",
+            "zh-CN": "想做笑容不断的人 想知道深不见底的爱",
+            "segments": [
+              {
+                "text": "絶やさぬ人になりたい　底知れぬ愛を知りたい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "絶",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "やさぬ"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "になりたい　"
+                  },
+                  {
+                    "text": "底",
+                    "reading": "そこ"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "れぬ"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "りたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "待っている　縋っている",
+            "zh-CN": "等待着 依恋着",
+            "segments": [
+              {
+                "text": "待っている　縋っている",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "待",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っている　"
+                  },
+                  {
+                    "text": "縋",
+                    "reading": "すが"
+                  },
+                  {
+                    "text": "っている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "雨なく花は咲かない　泣かずに憂いは枯れない",
+            "zh-CN": "没有雨 花不会开 不哭 忧愁不会枯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "雨なく花は咲かない　泣かずに憂いは枯れない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "雨",
+                    "reading": "あめ"
+                  },
+                  {
+                    "text": "なく"
+                  },
+                  {
+                    "text": "花",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "咲",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "かない　"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "かずに"
+                  },
+                  {
+                    "text": "憂",
+                    "reading": "うれ"
+                  },
+                  {
+                    "text": "いは"
+                  },
+                  {
+                    "text": "枯",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "れない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "去っていく　辿っていく",
+            "zh-CN": "你离去 我追寻",
+            "segments": [
+              {
+                "text": "去っていく　辿っていく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "去",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "っていく　"
+                  },
+                  {
+                    "text": "辿",
+                    "reading": "たど"
+                  },
+                  {
+                    "text": "っていく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "あなたが誰か知らないのに探さずにいられない",
+            "zh-CN": "明明不知道你是谁 却忍不住去找",
+            "segments": [
+              {
+                "text": "あなたが誰か知らないのに探さずにいられない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あなたが"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "か"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "らないのに"
+                  },
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "さずにいられない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "去っていく　拾っていく欠片",
+            "zh-CN": "你离去 我拾起碎片",
+            "segments": [
+              {
+                "text": "去っていく　拾っていく欠片",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "去",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "っていく　"
+                  },
+                  {
+                    "text": "拾",
+                    "reading": "ひろ"
+                  },
+                  {
+                    "text": "っていく"
+                  },
+                  {
+                    "text": "欠片",
+                    "reading": "かけら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "夢に明け暮れ",
+            "zh-CN": "日日夜夜沉在梦里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "夢に明け暮れ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "明",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "暮",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "れ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "寝息も秤にかけたまま",
+            "zh-CN": "连睡息也悬在秤上",
+            "segments": [
+              {
+                "text": "寝息も秤にかけたまま",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "寝息",
+                    "reading": "ねいき"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "秤",
+                    "reading": "はかり"
+                  },
+                  {
+                    "text": "にかけたまま"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "おいてゆくの",
+            "zh-CN": "要丢下我吗",
+            "segments": [
+              {
+                "text": "おいてゆくの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "おいてゆくの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "忘れるよう願って",
+            "zh-CN": "祈祷能把你忘掉",
+            "segments": [
+              {
+                "text": "忘れるよう願って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れるよう"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "幸せを祈っている",
+            "zh-CN": "祈祷你幸福",
+            "segments": [
+              {
+                "text": "幸せを祈っている",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "幸",
+                    "reading": "しあわ"
+                  },
+                  {
+                    "text": "せを"
+                  },
+                  {
+                    "text": "祈",
+                    "reading": "いの"
+                  },
+                  {
+                    "text": "っている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
             "japanese": "眠れるように　握っては目覚め",
-            "zh-CN": "为了能够安然入眠 紧紧握住复又苏醒",
+            "zh-CN": "为了睡着 攥住又醒来",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -438,21 +889,21 @@
                 "ruby": [
                   {
                     "text": "眠",
-                    "reading": "うま"
+                    "reading": "ねむ"
                   },
                   {
                     "text": "れるように　"
                   },
                   {
                     "text": "握",
-                    "reading": "であ"
+                    "reading": "にぎ"
                   },
                   {
                     "text": "っては"
                   },
                   {
                     "text": "目覚",
-                    "reading": "いたよ"
+                    "reading": "めざ"
                   },
                   {
                     "text": "め"
@@ -463,10 +914,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000028",
+            "order": 27,
             "japanese": "大人になれば　ざわめきも消えて",
-            "zh-CN": "若成为大人 喧嚣杂音也会消散无踪",
+            "zh-CN": "长大以后 喧嚣也会消失",
             "segments": [
               {
                 "text": "大人になれば　ざわめきも消えて",
@@ -492,10 +943,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000029",
+            "order": 28,
             "japanese": "息づくほどに　遠のいてゆくもの",
-            "zh-CN": "越是生机勃勃 越发悄然远去的事物",
+            "zh-CN": "越是活着 越远去的东西",
             "segments": [
               {
                 "text": "息づくほどに　遠のいてゆくもの",
@@ -503,14 +954,14 @@
                 "ruby": [
                   {
                     "text": "息",
-                    "reading": "ちか"
+                    "reading": "いき"
                   },
                   {
                     "text": "づくほどに　"
                   },
                   {
                     "text": "遠",
-                    "reading": "と"
+                    "reading": "とお"
                   },
                   {
                     "text": "のいてゆくもの"
@@ -521,10 +972,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000030",
+            "order": 29,
             "japanese": "ヴィーナス　いつか思い出す",
-            "zh-CN": "维纳斯 总有一天会重新忆起",
+            "zh-CN": "维纳斯 总有一天会想起",
             "segments": [
               {
                 "text": "ヴィーナス　いつか思い出す",
@@ -553,10 +1004,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000031",
+            "order": 30,
             "japanese": "産まれる前に　出会っていたよう",
-            "zh-CN": "宛如在降生于世之前 就已与你相逢",
+            "zh-CN": "像是出生之前就已相遇",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -590,10 +1041,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000032",
+            "order": 31,
             "japanese": "寄せては返す　足跡も消して",
-            "zh-CN": "潮起潮落 也将留在沙滩上的足迹抹去",
+            "zh-CN": "涌来又退去 连足迹也抹掉",
             "segments": [
               {
                 "text": "寄せては返す　足跡も消して",
@@ -601,27 +1052,172 @@
                 "ruby": [
                   {
                     "text": "寄",
-                    "reading": "す"
+                    "reading": "よ"
                   },
                   {
                     "text": "せては"
                   },
                   {
                     "text": "返",
-                    "reading": "な"
+                    "reading": "かえ"
                   },
                   {
                     "text": "す　"
                   },
                   {
                     "text": "足跡",
-                    "reading": "にうめたなみだ"
+                    "reading": "あしあと"
                   },
                   {
                     "text": "も"
                   },
                   {
                     "text": "消",
+                    "reading": "け"
+                  },
+                  {
+                    "text": "して"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "近づくほどに　遠ざかるあなた",
+            "zh-CN": "越靠近 越远去的你",
+            "segments": [
+              {
+                "text": "近づくほどに　遠ざかるあなた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "近",
+                    "reading": "ちか"
+                  },
+                  {
+                    "text": "づくほどに　"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "ざかるあなた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "ヴィーナス　風にしたためた詩",
+            "zh-CN": "维纳斯 写在风里的诗",
+            "segments": [
+              {
+                "text": "ヴィーナス　風にしたためた詩",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ヴィーナス　"
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "にしたためた"
+                  },
+                  {
+                    "text": "詩",
+                    "reading": "うた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "背が伸びた頃　ねえ　きっと会いましょう",
+            "zh-CN": "等我长高了 呐 一定要见面哦",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "背が伸びた頃　ねえ　きっと会いましょう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "背",
+                    "reading": "せ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "伸",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "びた"
+                  },
+                  {
+                    "text": "頃",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "　ねえ　きっと"
+                  },
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "いましょう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "砂に埋めた　涙も還して",
+            "zh-CN": "把埋进沙里的泪也还回去",
+            "segments": [
+              {
+                "text": "砂に埋めた　涙も還して",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "砂",
+                    "reading": "すな"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "埋",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "めた　"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "還",
                     "reading": "かえ"
                   },
                   {
@@ -633,155 +1229,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
-            "japanese": "近づくほどに　遠ざかるあなた",
-            "zh-CN": "越是想要靠近 越发渐行渐远的你",
-            "segments": [
-              {
-                "text": "近づくほどに　遠ざかるあなた",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "近",
-                    "reading": "うまれ"
-                  },
-                  {
-                    "text": "づくほどに　"
-                  },
-                  {
-                    "text": "遠",
-                    "reading": "もう"
-                  },
-                  {
-                    "text": "ざかるあなた"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000021",
-            "order": 20,
-            "japanese": "ヴィーナス　風にしたためた詩",
-            "zh-CN": "维纳斯 寄托在清风中的诗篇",
-            "segments": [
-              {
-                "text": "ヴィーナス　風にしたためた詩",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "ヴィーナス　"
-                  },
-                  {
-                    "text": "風",
-                    "reading": "ほほえみ"
-                  },
-                  {
-                    "text": "にしたためた"
-                  },
-                  {
-                    "text": "詩",
-                    "reading": "い"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000022",
-            "order": 21,
-            "japanese": "背が伸びた頃　ねえ　きっと会いましょう",
-            "zh-CN": "待到身量拔高的那一天 呐 我们必定会再次相聚吧",
-            "stanzaBreakBefore": true,
-            "segments": [
-              {
-                "text": "背が伸びた頃　ねえ　きっと会いましょう",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "背",
-                    "reading": "ね"
-                  },
-                  {
-                    "text": "が"
-                  },
-                  {
-                    "text": "伸",
-                    "reading": "む"
-                  },
-                  {
-                    "text": "びた"
-                  },
-                  {
-                    "text": "頃",
-                    "reading": "れるよう"
-                  },
-                  {
-                    "text": "　ねえ　きっと"
-                  },
-                  {
-                    "text": "会",
-                    "reading": "て"
-                  },
-                  {
-                    "text": "いましょう"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000023",
-            "order": 22,
-            "japanese": "砂に埋めた　涙も還して",
-            "zh-CN": "埋入沙中的 滴滴泪水也一同归还",
-            "segments": [
-              {
-                "text": "砂に埋めた　涙も還して",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "砂",
-                    "reading": "おとな"
-                  },
-                  {
-                    "text": "に"
-                  },
-                  {
-                    "text": "埋",
-                    "reading": "なればざわ"
-                  },
-                  {
-                    "text": "めた　"
-                  },
-                  {
-                    "text": "涙",
-                    "reading": "き"
-                  },
-                  {
-                    "text": "も"
-                  },
-                  {
-                    "text": "還",
-                    "reading": "き"
-                  },
-                  {
-                    "text": "して"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000024",
-            "order": 23,
+            "id": "full-000037",
+            "order": 36,
             "japanese": "生まれ変われど　もう一度あなたの",
-            "zh-CN": "纵经转世轮回 也想再次与你的",
+            "zh-CN": "就算转世 也想再一次",
             "segments": [
               {
                 "text": "生まれ変われど　もう一度あなたの",
@@ -789,21 +1240,21 @@
                 "ruby": [
                   {
                     "text": "生",
-                    "reading": "い"
+                    "reading": "う"
                   },
                   {
                     "text": "まれ"
                   },
                   {
                     "text": "変",
-                    "reading": "きず"
+                    "reading": "か"
                   },
                   {
                     "text": "われど　もう"
                   },
                   {
                     "text": "一度",
-                    "reading": "にとおのいて"
+                    "reading": "いちど"
                   },
                   {
                     "text": "あなたの"
@@ -814,10 +1265,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
+            "id": "full-000038",
+            "order": 37,
             "japanese": "ヴィーナス　微笑みと生きていたい",
-            "zh-CN": "维纳斯 微笑一同生活下去",
+            "zh-CN": "维纳斯 和你的微笑一起活着",
             "segments": [
               {
                 "text": "ヴィーナス　微笑みと生きていたい",
@@ -846,10 +1297,874 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "ヴィーナス　巡る　あたたかな音",
+            "zh-CN": "维纳斯 流转的温暖的声音",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ヴィーナス　巡る　あたたかな音",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ヴィーナス　"
+                  },
+                  {
+                    "text": "巡",
+                    "reading": "めぐ"
+                  },
+                  {
+                    "text": "る　あたたかな"
+                  },
+                  {
+                    "text": "音",
+                    "reading": "おと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "泡に乗って海を越え",
+            "zh-CN": "乘着泡沫越过大海",
+            "segments": [
+              {
+                "text": "泡に乗って海を越え",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "泡",
+                    "reading": "あわ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "海",
+                    "reading": "うみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "越",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "え"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "季節をまた連れてくる",
+            "zh-CN": "又带来了季节",
+            "segments": [
+              {
+                "text": "季節をまた連れてくる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "季節",
+                    "reading": "きせつ"
+                  },
+                  {
+                    "text": "をまた"
+                  },
+                  {
+                    "text": "連",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "れてくる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "貝殻に耳澄ます",
+            "zh-CN": "侧耳贴近贝壳",
+            "segments": [
+              {
+                "text": "貝殻に耳澄ます",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "貝殻",
+                    "reading": "かいがら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "耳澄",
+                    "reading": "みみす"
+                  },
+                  {
+                    "text": "ます"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "静寂にも声を探す",
+            "zh-CN": "连寂静里也在找声音",
+            "segments": [
+              {
+                "text": "静寂にも声を探す",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "静寂",
+                    "reading": "しじま"
+                  },
+                  {
+                    "text": "にも"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "す"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "教えておくれ",
+            "zh-CN": "告诉我吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "教えておくれ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "教",
+                    "reading": "おし"
+                  },
+                  {
+                    "text": "えておくれ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "この風はどこから吹いているの",
+            "zh-CN": "这风是从哪里吹来的",
+            "segments": [
+              {
+                "text": "この風はどこから吹いているの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "はどこから"
+                  },
+                  {
+                    "text": "吹",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "いているの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "そこにいるの",
+            "zh-CN": "你在那里吗",
+            "segments": [
+              {
+                "text": "そこにいるの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そこにいるの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "時間よ　どうか待って",
+            "zh-CN": "时间啊 请等一等",
+            "segments": [
+              {
+                "text": "時間よ　どうか待って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "時間",
+                    "reading": "じかん"
+                  },
+                  {
+                    "text": "よ　どうか"
+                  },
+                  {
+                    "text": "待",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "僕だけが祈っている",
+            "zh-CN": "只有我在祈祷",
+            "segments": [
+              {
+                "text": "僕だけが祈っている",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "だけが"
+                  },
+                  {
+                    "text": "祈",
+                    "reading": "いの"
+                  },
+                  {
+                    "text": "っている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "産まれる前に　出会っていたよう",
+            "zh-CN": "像是出生之前就已相遇",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "産まれる前に　出会っていたよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "産",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "まれる"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に　"
+                  },
+                  {
+                    "text": "出会",
+                    "reading": "であ"
+                  },
+                  {
+                    "text": "っていたよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "寄せては返す　足跡も消して",
+            "zh-CN": "涌来又退去 连足迹也抹掉",
+            "segments": [
+              {
+                "text": "寄せては返す　足跡も消して",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "寄",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "せては"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "す　"
+                  },
+                  {
+                    "text": "足跡",
+                    "reading": "あしあと"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "消",
+                    "reading": "け"
+                  },
+                  {
+                    "text": "して"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "近づくほどに　遠ざかるあなた",
+            "zh-CN": "越靠近 越远去的你",
+            "segments": [
+              {
+                "text": "近づくほどに　遠ざかるあなた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "近",
+                    "reading": "ちか"
+                  },
+                  {
+                    "text": "づくほどに　"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "ざかるあなた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "ヴィーナス　風にしたためた詩",
+            "zh-CN": "维纳斯 写在风里的诗",
+            "segments": [
+              {
+                "text": "ヴィーナス　風にしたためた詩",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ヴィーナス　"
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "にしたためた"
+                  },
+                  {
+                    "text": "詩",
+                    "reading": "うた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "眠れるように　握っては目覚め",
+            "zh-CN": "为了睡着 攥住又醒来",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "眠れるように　握っては目覚め",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "れるように　"
+                  },
+                  {
+                    "text": "握",
+                    "reading": "にぎ"
+                  },
+                  {
+                    "text": "っては"
+                  },
+                  {
+                    "text": "目覚",
+                    "reading": "めざ"
+                  },
+                  {
+                    "text": "め"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "大人になれば　ざわめきも消えて",
+            "zh-CN": "长大以后 喧嚣也会消失",
+            "segments": [
+              {
+                "text": "大人になれば　ざわめきも消えて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大人",
+                    "reading": "おとな"
+                  },
+                  {
+                    "text": "になれば　ざわめきも"
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "息づくほどに　遠のいてゆくもの",
+            "zh-CN": "越是活着 越远去的东西",
+            "segments": [
+              {
+                "text": "息づくほどに　遠のいてゆくもの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "づくほどに　"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "のいてゆくもの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "ヴィーナス　いつか思い出す",
+            "zh-CN": "维纳斯 总有一天会想起",
+            "segments": [
+              {
+                "text": "ヴィーナス　いつか思い出す",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ヴィーナス　いつか"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "す"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "産まれる前に　出会っていたよう",
+            "zh-CN": "像是出生之前就已相遇",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "産まれる前に　出会っていたよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "産",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "まれる"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に　"
+                  },
+                  {
+                    "text": "出会",
+                    "reading": "であ"
+                  },
+                  {
+                    "text": "っていたよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "寄せては返す　足跡も消して",
+            "zh-CN": "涌来又退去 连足迹也抹掉",
+            "segments": [
+              {
+                "text": "寄せては返す　足跡も消して",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "寄",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "せては"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "す　"
+                  },
+                  {
+                    "text": "足跡",
+                    "reading": "あしあと"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "消",
+                    "reading": "け"
+                  },
+                  {
+                    "text": "して"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "近づくほどに　遠ざかるあなた",
+            "zh-CN": "越靠近 越远去的你",
+            "segments": [
+              {
+                "text": "近づくほどに　遠ざかるあなた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "近",
+                    "reading": "ちか"
+                  },
+                  {
+                    "text": "づくほどに　"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "ざかるあなた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "ヴィーナス　風にしたためた詩",
+            "zh-CN": "维纳斯 写在风里的诗",
+            "segments": [
+              {
+                "text": "ヴィーナス　風にしたためた詩",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ヴィーナス　"
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "にしたためた"
+                  },
+                  {
+                    "text": "詩",
+                    "reading": "うた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "背が伸びた頃　ねえ　きっと会いましょう",
+            "zh-CN": "等我长高了 呐 一定要见面哦",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "背が伸びた頃　ねえ　きっと会いましょう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "背",
+                    "reading": "せ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "伸",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "びた"
+                  },
+                  {
+                    "text": "頃",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "　ねえ　きっと"
+                  },
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "いましょう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "砂に埋めた　涙も還して",
+            "zh-CN": "把埋进沙里的泪也还回去",
+            "segments": [
+              {
+                "text": "砂に埋めた　涙も還して",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "砂",
+                    "reading": "すな"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "埋",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "めた　"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "還",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "して"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "生まれ変われど　もう一度あなたの",
+            "zh-CN": "就算转世 也想再一次",
+            "segments": [
+              {
+                "text": "生まれ変われど　もう一度あなたの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "生",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "まれ"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "われど　もう"
+                  },
+                  {
+                    "text": "一度",
+                    "reading": "いちど"
+                  },
+                  {
+                    "text": "あなたの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "ヴィーナス　微笑みと生きていたい",
+            "zh-CN": "维纳斯 和你的微笑一起活着",
+            "segments": [
+              {
+                "text": "ヴィーナス　微笑みと生きていたい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ヴィーナス　"
+                  },
+                  {
+                    "text": "微笑",
+                    "reading": "ほほえ"
+                  },
+                  {
+                    "text": "みと"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きていたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
             "order": 25,
             "japanese": "ヴィーナス　巡る　あたたかな音",
-            "zh-CN": "维纳斯 循环流转的 温暖音符",
+            "zh-CN": "维纳斯 流转的温暖的声音",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -888,6 +2203,24 @@
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "ヴィーナス (Venus)",
+          "revisionId": 1492864,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%B4%E3%82%A3%E3%83%BC%E3%83%8A%E3%82%B9_%28Venus%29?oldid=1492864",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "ヴィーナス (Venus)",
+          "revisionId": 1492864,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%B4%E3%82%A3%E3%83%BC%E3%83%8A%E3%82%B9_%28Venus%29?oldid=1492864",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Venus",
           "revisionId": 289229,
@@ -896,7 +2229,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Venus",
           "revisionId": 289229,
@@ -915,12 +2248,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Venus",
-          "revisionId": 289229,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Venus?oldid=289229",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "ヴィーナス (Venus)",
+          "revisionId": 1492864,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%B4%E3%82%A3%E3%83%BC%E3%83%8A%E3%82%B9_%28Venus%29?oldid=1492864",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 335,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:25Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T13:45:13Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "いらないものはどんどん持って来て",
-            "zh-CN": "用不上的东西尽管拿过来",
+            "zh-CN": "不要的东西 尽管拿过来吧",
             "segments": [
               {
                 "text": "いらないものはどんどん持って来て",
@@ -55,7 +56,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "僕は今 職業体験 清掃員",
-            "zh-CN": "我现在可是 职业体验中的清洁工",
+            "zh-CN": "我现在是 职业体验中的清洁工",
             "segments": [
               {
                 "text": "僕は今 職業体験 清掃員",
@@ -95,7 +96,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "ミニマルな生活こそが理想でしょ？",
-            "zh-CN": "极简生活才是最理想的状态吧？",
+            "zh-CN": "极简生活 才是理想吧？",
             "segments": [
               {
                 "text": "ミニマルな生活こそが理想でしょ？",
@@ -127,7 +128,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "大切に抱えてるソレ、必要かな？",
-            "zh-CN": "紧紧抱在怀里的那个东西 真的有必要留着吗？",
+            "zh-CN": "你宝贝似的抱着的那个、真的需要吗？",
             "segments": [
               {
                 "text": "大切に抱えてるソレ、必要かな？",
@@ -182,7 +183,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "持ってる物が",
-            "zh-CN": "手头拥有的东西",
+            "zh-CN": "你手里的东西",
             "segments": [
               {
                 "text": "持ってる物が",
@@ -247,7 +248,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "だから",
-            "zh-CN": "所以说",
+            "zh-CN": "所以",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -266,7 +267,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "トラッシュ トラッシュ 何もかも",
-            "zh-CN": "垃圾 垃圾 统统都是",
+            "zh-CN": "扔掉 扔掉 什么都",
             "segments": [
               {
                 "text": "トラッシュ トラッシュ 何もかも",
@@ -291,7 +292,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "何もかも捨てちまえ！",
-            "zh-CN": "统统都给我扔掉吧！",
+            "zh-CN": "什么都给我扔掉！",
             "segments": [
               {
                 "text": "何もかも捨てちまえ！",
@@ -320,7 +321,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "トラッシュ トラッシュ 断捨離は",
-            "zh-CN": "垃圾 垃圾 断舍离",
+            "zh-CN": "扔掉 扔掉 断舍离",
             "segments": [
               {
                 "text": "トラッシュ トラッシュ 断捨離は",
@@ -345,7 +346,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "身体にいいんです！",
-            "zh-CN": "可是对身心大有益处的！",
+            "zh-CN": "对身体可好了！",
             "segments": [
               {
                 "text": "身体にいいんです！",
@@ -367,8 +368,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "使ってないなら捨てましょねー",
-            "zh-CN": "没在用的话就扔了吧",
-            "stanzaBreakBefore": true,
+            "zh-CN": "用不上的话 就扔掉吧——",
             "segments": [
               {
                 "text": "使ってないなら捨てましょねー",
@@ -397,7 +397,7 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "もったいなくても捨てましょねー",
-            "zh-CN": "哪怕舍不得也扔了吧",
+            "zh-CN": "就算可惜 也扔掉吧——",
             "segments": [
               {
                 "text": "もったいなくても捨てましょねー",
@@ -422,7 +422,7 @@
             "id": "full-000015",
             "order": 14,
             "japanese": "思い出つまった宝物",
-            "zh-CN": "满载回忆的宝物",
+            "zh-CN": "装满回忆的宝贝",
             "segments": [
               {
                 "text": "思い出つまった宝物",
@@ -455,7 +455,7 @@
             "id": "full-000016",
             "order": 15,
             "japanese": "捨てましょねー",
-            "zh-CN": "扔了吧",
+            "zh-CN": "也扔掉吧——",
             "segments": [
               {
                 "text": "捨てましょねー",
@@ -476,8 +476,400 @@
           {
             "id": "full-000017",
             "order": 16,
+            "japanese": "いらないでしょ？ほら、僕が捨てたげる",
+            "zh-CN": "不需要了吧？ 来、我替你扔",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "いらないでしょ？ほら、僕が捨てたげる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いらないでしょ？ほら、"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てたげる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "煩わしい 人間関係 必要かな？",
+            "zh-CN": "烦人的人际关系 真的需要吗？",
+            "segments": [
+              {
+                "text": "煩わしい 人間関係 必要かな？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "煩",
+                    "reading": "わずら"
+                  },
+                  {
+                    "text": "わしい "
+                  },
+                  {
+                    "text": "人間",
+                    "reading": "にんげん"
+                  },
+                  {
+                    "text": "関係",
+                    "reading": "かんけい"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "必要",
+                    "reading": "ひつよう"
+                  },
+                  {
+                    "text": "かな？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "ほれ捨てろ",
+            "zh-CN": "快扔掉",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ほれ捨てろ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ほれ"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てろ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "やれ捨てろ",
+            "zh-CN": "赶紧扔掉",
+            "segments": [
+              {
+                "text": "やれ捨てろ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "やれ"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てろ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "誰も助けてくれないさ",
+            "zh-CN": "反正谁也不会来帮你",
+            "segments": [
+              {
+                "text": "誰も助けてくれないさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "助",
+                    "reading": "たす"
+                  },
+                  {
+                    "text": "けてくれないさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "だから",
+            "zh-CN": "所以",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "だから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "トラッシュ トラッシュ 誰もかも",
+            "zh-CN": "扔掉 扔掉 不管是谁",
+            "segments": [
+              {
+                "text": "トラッシュ トラッシュ 誰もかも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "トラッシュ トラッシュ "
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "もかも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "誰もかも捨てちまえ！",
+            "zh-CN": "不管是谁 都给我扔掉！",
+            "segments": [
+              {
+                "text": "誰もかも捨てちまえ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "もかも"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てちまえ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "トラッシュ トラッシュ 人間の",
+            "zh-CN": "扔掉 扔掉 人类的",
+            "segments": [
+              {
+                "text": "トラッシュ トラッシュ 人間の",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "トラッシュ トラッシュ "
+                  },
+                  {
+                    "text": "人間",
+                    "reading": "にんげん"
+                  },
+                  {
+                    "text": "の"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "大半 腐っている！",
+            "zh-CN": "一大半 都已经烂掉了！",
+            "segments": [
+              {
+                "text": "大半 腐っている！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大半",
+                    "reading": "たいはん"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "腐",
+                    "reading": "くさ"
+                  },
+                  {
+                    "text": "っている！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "めっちゃ臭いから捨てましょねー",
+            "zh-CN": "臭得要命 扔掉吧——",
+            "segments": [
+              {
+                "text": "めっちゃ臭いから捨てましょねー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "めっちゃ"
+                  },
+                  {
+                    "text": "臭",
+                    "reading": "くさ"
+                  },
+                  {
+                    "text": "いから"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てましょねー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "未練があっても捨てましょねー",
+            "zh-CN": "就算舍不得 也扔掉吧——",
+            "segments": [
+              {
+                "text": "未練があっても捨てましょねー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "未練",
+                    "reading": "みれん"
+                  },
+                  {
+                    "text": "があっても"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てましょねー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "愛してくれないあの人も",
+            "zh-CN": "那个不肯爱你的人",
+            "segments": [
+              {
+                "text": "愛してくれないあの人も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "してくれないあの"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "捨てましょねー！",
+            "zh-CN": "也扔掉吧——！",
+            "segments": [
+              {
+                "text": "捨てましょねー！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てましょねー！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
             "japanese": "ﾁｸｯﾃﾊﾞﾂｶﾉｾｲｷﾞﾉﾐｶﾀﾊ ﾎﾝﾄｳｻﾞｲｶﾗ ｽﾃﾏｼｮﾈ-",
-            "zh-CN": "打小报告找罚的正义伙伴真的烦死了 扔了吧",
+            "zh-CN": "爱打小报告的正义伙伴 真的好烦 扔掉吧——",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -493,10 +885,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000032",
+            "order": 31,
             "japanese": "ｼﾞﾌﾞﾝｶﾞｲﾁﾊﾞﾝﾄｸﾍﾞﾂﾅﾝﾀﾞﾄｶﾝﾁｶﾞｲﾉﾊﾞｶ ｽﾃﾏｼｮﾈ-",
-            "zh-CN": "误以为自己最特别的自恋蠢货 扔了吧",
+            "zh-CN": "以为自己最特别的傻瓜 扔掉吧——",
             "segments": [
               {
                 "text": "ｼﾞﾌﾞﾝｶﾞｲﾁﾊﾞﾝﾄｸﾍﾞﾂﾅﾝﾀﾞﾄｶﾝﾁｶﾞｲﾉﾊﾞｶ ｽﾃﾏｼｮﾈ-",
@@ -511,10 +903,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000033",
+            "order": 32,
             "japanese": "ｶﾏｯﾃﾎｼｸﾃｷｺｳﾆﾊｼｯﾀ ﾒﾝﾍﾗｵﾝﾅﾓ ｽﾃﾏｼｮﾈ-",
-            "zh-CN": "为了求关注做出怪异举动的作女也 扔了吧",
+            "zh-CN": "想被关注净干怪事的神经质女人 也扔掉吧——",
             "segments": [
               {
                 "text": "ｶﾏｯﾃﾎｼｸﾃｷｺｳﾆﾊｼｯﾀ ﾒﾝﾍﾗｵﾝﾅﾓ ｽﾃﾏｼｮﾈ-",
@@ -529,10 +921,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000034",
+            "order": 33,
             "japanese": "そうやって否定ばっかしてる奴",
-            "zh-CN": "整天只会一味否定的家伙",
+            "zh-CN": "像这样只会否定别人的家伙",
             "segments": [
               {
                 "text": "そうやって否定ばっかしてる奴",
@@ -558,10 +950,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "full-000035",
+            "order": 34,
             "japanese": "捨てましょねー",
-            "zh-CN": "扔了吧",
+            "zh-CN": "也扔掉吧——",
             "segments": [
               {
                 "text": "捨てましょねー",
@@ -580,8 +972,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
-            "order": 21,
+            "id": "full-000036",
+            "order": 35,
             "japanese": "そして",
             "zh-CN": "然后",
             "stanzaBreakBefore": true,
@@ -599,10 +991,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "full-000037",
+            "order": 36,
             "japanese": "トラッシュ トラッシュ 僕だって",
-            "zh-CN": "垃圾 垃圾 哪怕是我",
+            "zh-CN": "扔掉 扔掉 就连我",
             "segments": [
               {
                 "text": "トラッシュ トラッシュ 僕だって",
@@ -624,10 +1016,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
-            "order": 23,
+            "id": "full-000038",
+            "order": 37,
             "japanese": "僕だって ゴミになる",
-            "zh-CN": "哪怕我也 沦为了垃圾",
+            "zh-CN": "就连我 也会变成垃圾",
             "segments": [
               {
                 "text": "僕だって ゴミになる",
@@ -646,10 +1038,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
+            "id": "full-000039",
+            "order": 38,
             "japanese": "トラッシュ トラッシュ いらないや",
-            "zh-CN": "垃圾 垃圾 根本不需要",
+            "zh-CN": "扔掉 扔掉 不要了",
             "segments": [
               {
                 "text": "トラッシュ トラッシュ いらないや",
@@ -664,17 +1056,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
-            "order": 25,
-            "japanese": "やなとこばっかりさ",
-            "zh-CN": "全都是让人讨厌的地方",
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "やなとこばかりさ",
+            "zh-CN": "身上净是讨厌的地方",
             "segments": [
               {
-                "text": "やなとこばっかりさ",
+                "text": "やなとこばかりさ",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "やなとこばっかりさ"
+                    "text": "やなとこばかりさ"
                   }
                 ]
               }
@@ -682,11 +1074,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
-            "order": 26,
+            "id": "full-000041",
+            "order": 40,
             "japanese": "とっくに気付いていたけれどー",
-            "zh-CN": "虽然早就已经察觉到了",
-            "stanzaBreakBefore": true,
+            "zh-CN": "其实早就察觉到了——",
             "segments": [
               {
                 "text": "とっくに気付いていたけれどー",
@@ -697,7 +1088,7 @@
                   },
                   {
                     "text": "気付",
-                    "reading": "きず"
+                    "reading": "きづ"
                   },
                   {
                     "text": "いていたけれどー"
@@ -708,10 +1099,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
-            "order": 27,
+            "id": "full-000042",
+            "order": 41,
             "japanese": "直す気ないから捨てましょねー",
-            "zh-CN": "反正也没打算改那就扔了吧",
+            "zh-CN": "可我没打算改 所以扔掉吧——",
             "segments": [
               {
                 "text": "直す気ないから捨てましょねー",
@@ -744,10 +1135,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
-            "order": 28,
+            "id": "full-000043",
+            "order": 42,
             "japanese": "愛される要素あるわけないから",
-            "zh-CN": "反正根本没有任何值得被爱的要素",
+            "zh-CN": "我不可能有讨人喜欢的地方 所以",
             "segments": [
               {
                 "text": "愛される要素あるわけないから",
@@ -773,10 +1164,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
-            "order": 29,
+            "id": "full-000044",
+            "order": 43,
             "japanese": "トラッシュ トラッシュ さようなら",
-            "zh-CN": "垃圾 垃圾 再见啦",
+            "zh-CN": "扔掉 扔掉 再见了",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -792,17 +1183,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000031",
-            "order": 30,
-            "japanese": "さようなら  はい さようなら",
-            "zh-CN": "再见啦 没错 再见啦",
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "さようなら はい さようなら",
+            "zh-CN": "再见了 好了 再见了",
             "segments": [
               {
-                "text": "さようなら  はい さようなら",
+                "text": "さようなら はい さようなら",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "さようなら  はい さようなら"
+                    "text": "さようなら はい さようなら"
                   }
                 ]
               }
@@ -810,10 +1201,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000032",
-            "order": 31,
+            "id": "full-000046",
+            "order": 45,
             "japanese": "捨てたものが重すぎて",
-            "zh-CN": "舍弃之物沉重至极",
+            "zh-CN": "扔掉的东西太沉了",
             "segments": [
               {
                 "text": "捨てたものが重すぎて",
@@ -839,10 +1230,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000033",
-            "order": 32,
+            "id": "full-000047",
+            "order": 46,
             "japanese": "動けないんです",
-            "zh-CN": "让我动弹不得",
+            "zh-CN": "我动不了了",
             "segments": [
               {
                 "text": "動けないんです",
@@ -861,11 +1252,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000034",
-            "order": 33,
+            "id": "full-000048",
+            "order": 47,
             "japanese": "今更気付いたところでね",
-            "zh-CN": "就算事到如今才发觉",
-            "stanzaBreakBefore": true,
+            "zh-CN": "事到如今才察觉",
             "segments": [
               {
                 "text": "今更気付いたところでね",
@@ -873,7 +1263,7 @@
                 "ruby": [
                   {
                     "text": "今更気付",
-                    "reading": "いまさらきず"
+                    "reading": "いまさらきづ"
                   },
                   {
                     "text": "いたところでね"
@@ -884,10 +1274,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000035",
-            "order": 34,
+            "id": "full-000049",
+            "order": 48,
             "japanese": "仕方がないよねさようなら",
-            "zh-CN": "也无济于事了呢 再见啦",
+            "zh-CN": "也没办法了吧 再见了",
             "segments": [
               {
                 "text": "仕方がないよねさようなら",
@@ -906,10 +1296,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000036",
-            "order": 35,
+            "id": "full-000050",
+            "order": 49,
             "japanese": "世界で一番いらんやつさ",
-            "zh-CN": "世界上最最不需要的家伙啊",
+            "zh-CN": "我是全世界最没用的家伙",
             "segments": [
               {
                 "text": "世界で一番いらんやつさ",
@@ -935,10 +1325,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000037",
-            "order": 36,
+            "id": "full-000051",
+            "order": 50,
             "japanese": "捨てましょねー",
-            "zh-CN": "扔了吧",
+            "zh-CN": "也扔掉吧——",
             "segments": [
               {
                 "text": "捨てましょねー",
@@ -957,10 +1347,974 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000038",
+            "id": "full-000052",
+            "order": 51,
+            "japanese": "いらない！",
+            "zh-CN": "不要了！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "いらない！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いらない！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "いらないものはどんどん持って来て",
+            "zh-CN": "不要的东西 尽管拿过来吧",
+            "segments": [
+              {
+                "text": "いらないものはどんどん持って来て",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いらないものはどんどん"
+                  },
+                  {
+                    "text": "持",
+                    "reading": "も"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "来",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "て"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "僕は今 職業体験 清掃員",
+            "zh-CN": "我现在是 职业体验中的清洁工",
+            "segments": [
+              {
+                "text": "僕は今 職業体験 清掃員",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "職業体験",
+                    "reading": "しょくぎょうたいけん"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "清掃員",
+                    "reading": "せいそういん"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "ミニマルな生活こそが理想でしょ？",
+            "zh-CN": "极简生活 才是理想吧？",
+            "segments": [
+              {
+                "text": "ミニマルな生活こそが理想でしょ？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ミニマルな"
+                  },
+                  {
+                    "text": "生活",
+                    "reading": "せいかつ"
+                  },
+                  {
+                    "text": "こそが"
+                  },
+                  {
+                    "text": "理想",
+                    "reading": "りそう"
+                  },
+                  {
+                    "text": "でしょ？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "大切に抱えてるソレ、必要かな？",
+            "zh-CN": "你宝贝似的抱着的那个、真的需要吗？",
+            "segments": [
+              {
+                "text": "大切に抱えてるソレ、必要かな？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大切",
+                    "reading": "たいせつ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "抱",
+                    "reading": "かか"
+                  },
+                  {
+                    "text": "えてるソレ、"
+                  },
+                  {
+                    "text": "必要",
+                    "reading": "ひつよう"
+                  },
+                  {
+                    "text": "かな？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "がんじがらめ",
+            "zh-CN": "五花大绑",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "がんじがらめ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "がんじがらめ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "持ってる物が",
+            "zh-CN": "你手里的东西",
+            "segments": [
+              {
+                "text": "持ってる物が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "持",
+                    "reading": "も"
+                  },
+                  {
+                    "text": "ってる"
+                  },
+                  {
+                    "text": "物",
+                    "reading": "もん"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "君の自由を奪ってく！",
+            "zh-CN": "正在夺走你的自由！",
+            "segments": [
+              {
+                "text": "君の自由を奪ってく！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "自由",
+                    "reading": "じゆう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "奪",
+                    "reading": "うば"
+                  },
+                  {
+                    "text": "ってく！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "だから",
+            "zh-CN": "所以",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "だから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "トラッシュ トラッシュ 何もかも",
+            "zh-CN": "扔掉 扔掉 什么都",
+            "segments": [
+              {
+                "text": "トラッシュ トラッシュ 何もかも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "トラッシュ トラッシュ "
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "もかも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "何もかも捨てちまえ！",
+            "zh-CN": "什么都给我扔掉！",
+            "segments": [
+              {
+                "text": "何もかも捨てちまえ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "もかも"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てちまえ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "トラッシュ トラッシュ 断捨離は",
+            "zh-CN": "扔掉 扔掉 断舍离",
+            "segments": [
+              {
+                "text": "トラッシュ トラッシュ 断捨離は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "トラッシュ トラッシュ "
+                  },
+                  {
+                    "text": "断捨離",
+                    "reading": "だんしゃり"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "身体にいいんです！",
+            "zh-CN": "对身体可好了！",
+            "segments": [
+              {
+                "text": "身体にいいんです！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "身体",
+                    "reading": "からだ"
+                  },
+                  {
+                    "text": "にいいんです！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "使ってないなら捨てましょねー",
+            "zh-CN": "用不上的话 就扔掉吧——",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "使ってないなら捨てましょねー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "使",
+                    "reading": "つか"
+                  },
+                  {
+                    "text": "ってないなら"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てましょねー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "もったいなくても捨てましょねー",
+            "zh-CN": "就算可惜 也扔掉吧——",
+            "segments": [
+              {
+                "text": "もったいなくても捨てましょねー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もったいなくても"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てましょねー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "思い出つまった宝物",
+            "zh-CN": "装满回忆的宝贝",
+            "segments": [
+              {
+                "text": "思い出つまった宝物",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "つまった"
+                  },
+                  {
+                    "text": "宝物",
+                    "reading": "たからもの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "捨てましょねー",
+            "zh-CN": "也扔掉吧——",
+            "segments": [
+              {
+                "text": "捨てましょねー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てましょねー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "ﾁｸｯﾃﾊﾞﾂｶﾉｾｲｷﾞﾉﾐｶﾀﾊ ﾎﾝﾄｳｻﾞｲｶﾗ ｽﾃﾏｼｮﾈ-",
+            "zh-CN": "爱打小报告的正义伙伴 真的好烦 扔掉吧——",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ﾁｸｯﾃﾊﾞﾂｶﾉｾｲｷﾞﾉﾐｶﾀﾊ ﾎﾝﾄｳｻﾞｲｶﾗ ｽﾃﾏｼｮﾈ-",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ﾁｸｯﾃﾊﾞﾂｶﾉｾｲｷﾞﾉﾐｶﾀﾊ ﾎﾝﾄｳｻﾞｲｶﾗ ｽﾃﾏｼｮﾈ-"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "ｼﾞﾌﾞﾝｶﾞｲﾁﾊﾞﾝﾄｸﾍﾞﾂﾅﾝﾀﾞﾄｶﾝﾁｶﾞｲﾉﾊﾞｶ ｽﾃﾏｼｮﾈ-",
+            "zh-CN": "以为自己最特别的傻瓜 扔掉吧——",
+            "segments": [
+              {
+                "text": "ｼﾞﾌﾞﾝｶﾞｲﾁﾊﾞﾝﾄｸﾍﾞﾂﾅﾝﾀﾞﾄｶﾝﾁｶﾞｲﾉﾊﾞｶ ｽﾃﾏｼｮﾈ-",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ｼﾞﾌﾞﾝｶﾞｲﾁﾊﾞﾝﾄｸﾍﾞﾂﾅﾝﾀﾞﾄｶﾝﾁｶﾞｲﾉﾊﾞｶ ｽﾃﾏｼｮﾈ-"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "ｶﾏｯﾃﾎｼｸﾃｷｺｳﾆﾊｼｯﾀ ﾒﾝﾍﾗｵﾝﾅﾓ ｽﾃﾏｼｮﾈ-",
+            "zh-CN": "想被关注净干怪事的神经质女人 也扔掉吧——",
+            "segments": [
+              {
+                "text": "ｶﾏｯﾃﾎｼｸﾃｷｺｳﾆﾊｼｯﾀ ﾒﾝﾍﾗｵﾝﾅﾓ ｽﾃﾏｼｮﾈ-",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ｶﾏｯﾃﾎｼｸﾃｷｺｳﾆﾊｼｯﾀ ﾒﾝﾍﾗｵﾝﾅﾓ ｽﾃﾏｼｮﾈ-"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "そうやって否定ばっかしてる奴",
+            "zh-CN": "像这样只会否定别人的家伙",
+            "segments": [
+              {
+                "text": "そうやって否定ばっかしてる奴",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そうやって"
+                  },
+                  {
+                    "text": "否定",
+                    "reading": "ひてい"
+                  },
+                  {
+                    "text": "ばっかしてる"
+                  },
+                  {
+                    "text": "奴",
+                    "reading": "やつ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "捨てましょねー",
+            "zh-CN": "也扔掉吧——",
+            "segments": [
+              {
+                "text": "捨てましょねー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てましょねー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "そして",
+            "zh-CN": "然后",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そして",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "トラッシュ トラッシュ 僕だって",
+            "zh-CN": "扔掉 扔掉 就连我",
+            "segments": [
+              {
+                "text": "トラッシュ トラッシュ 僕だって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "トラッシュ トラッシュ "
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "だって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "僕だって ゴミになる",
+            "zh-CN": "就连我 也会变成垃圾",
+            "segments": [
+              {
+                "text": "僕だって ゴミになる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "だって ゴミになる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "トラッシュ トラッシュ いらないや",
+            "zh-CN": "扔掉 扔掉 不要了",
+            "segments": [
+              {
+                "text": "トラッシュ トラッシュ いらないや",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "トラッシュ トラッシュ いらないや"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "やなとこばっかりさ",
+            "zh-CN": "身上净是讨厌的地方",
+            "segments": [
+              {
+                "text": "やなとこばっかりさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "やなとこばっかりさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "とっくに気付いていたけれどー",
+            "zh-CN": "其实早就察觉到了——",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "とっくに気付いていたけれどー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "とっくに"
+                  },
+                  {
+                    "text": "気付",
+                    "reading": "きづ"
+                  },
+                  {
+                    "text": "いていたけれどー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
+            "order": 27,
+            "japanese": "直す気ないから捨てましょねー",
+            "zh-CN": "可我没打算改 所以扔掉吧——",
+            "segments": [
+              {
+                "text": "直す気ないから捨てましょねー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "直",
+                    "reading": "なお"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "ないから"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てましょねー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000029",
+            "order": 28,
+            "japanese": "愛される要素あるわけないから",
+            "zh-CN": "我不可能有讨人喜欢的地方 所以",
+            "segments": [
+              {
+                "text": "愛される要素あるわけないから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "される"
+                  },
+                  {
+                    "text": "要素",
+                    "reading": "ようそ"
+                  },
+                  {
+                    "text": "あるわけないから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000030",
+            "order": 29,
+            "japanese": "トラッシュ トラッシュ さようなら",
+            "zh-CN": "扔掉 扔掉 再见了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "トラッシュ トラッシュ さようなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "トラッシュ トラッシュ さようなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000031",
+            "order": 30,
+            "japanese": "さようなら  はい さようなら",
+            "zh-CN": "再见了 好了 再见了",
+            "segments": [
+              {
+                "text": "さようなら  はい さようなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さようなら  はい さようなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000032",
+            "order": 31,
+            "japanese": "捨てたものが重すぎて",
+            "zh-CN": "扔掉的东西太沉了",
+            "segments": [
+              {
+                "text": "捨てたものが重すぎて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てたものが"
+                  },
+                  {
+                    "text": "重",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "すぎて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000033",
+            "order": 32,
+            "japanese": "動けないんです",
+            "zh-CN": "我动不了了",
+            "segments": [
+              {
+                "text": "動けないんです",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "動",
+                    "reading": "うご"
+                  },
+                  {
+                    "text": "けないんです"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000034",
+            "order": 33,
+            "japanese": "今更気付いたところでね",
+            "zh-CN": "事到如今才察觉",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今更気付いたところでね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今更気付",
+                    "reading": "いまさらきづ"
+                  },
+                  {
+                    "text": "いたところでね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000035",
+            "order": 34,
+            "japanese": "仕方がないよねさようなら",
+            "zh-CN": "也没办法了吧 再见了",
+            "segments": [
+              {
+                "text": "仕方がないよねさようなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "仕方",
+                    "reading": "しかた"
+                  },
+                  {
+                    "text": "がないよねさようなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000036",
+            "order": 35,
+            "japanese": "世界で一番いらんやつさ",
+            "zh-CN": "我是全世界最没用的家伙",
+            "segments": [
+              {
+                "text": "世界で一番いらんやつさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "一番",
+                    "reading": "いちばん"
+                  },
+                  {
+                    "text": "いらんやつさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000037",
+            "order": 36,
+            "japanese": "捨てましょねー",
+            "zh-CN": "也扔掉吧——",
+            "segments": [
+              {
+                "text": "捨てましょねー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てましょねー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000038",
             "order": 37,
             "japanese": "いらない！",
-            "zh-CN": "不需要！",
+            "zh-CN": "不要了！",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -982,12 +2336,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "トラッシュ・アンド・トラッシュ！ (TRASH and TRASH!)",
+          "revisionId": 1460979,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%88%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%83%BB%E3%82%A2%E3%83%B3%E3%83%89%E3%83%BB%E3%83%88%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%EF%BC%81_%28TRASH_and_TRASH%21%29?oldid=1460979",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "トラッシュ・アンド・トラッシュ！ (TRASH and TRASH!)",
+          "revisionId": 1460979,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%88%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%83%BB%E3%82%A2%E3%83%B3%E3%83%89%E3%83%BB%E3%83%88%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%EF%BC%81_%28TRASH_and_TRASH%21%29?oldid=1460979",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "TRASH and TRASH!",
           "revisionId": 288982,
@@ -996,7 +2368,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "TRASH and TRASH!",
           "revisionId": 288982,
@@ -1015,12 +2387,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "TRASH and TRASH!",
-          "revisionId": 288982,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/TRASH_and_TRASH%21?oldid=288982",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "トラッシュ・アンド・トラッシュ！ (TRASH and TRASH!)",
+          "revisionId": 1460979,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%88%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%83%BB%E3%82%A2%E3%83%B3%E3%83%89%E3%83%BB%E3%83%88%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%EF%BC%81_%28TRASH_and_TRASH%21%29?oldid=1460979",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

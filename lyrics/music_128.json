@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 128,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:00:52Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:20:27Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -22,27 +23,8 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "(A Brand New Day)",
-            "zh-CN": "(A Brand New Day)",
-            "segments": [
-              {
-                "text": "(A Brand New Day)",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "(A Brand New Day)"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000002",
-            "order": 1,
             "japanese": "退屈な日を抜けて行こう",
-            "zh-CN": "让我们穿梭穿越过无聊的日子吧",
-            "stanzaBreakBefore": true,
+            "zh-CN": "冲破这无聊的日子吧",
             "segments": [
               {
                 "text": "退屈な日を抜けて行こう",
@@ -82,10 +64,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000003",
-            "order": 2,
+            "id": "full-000002",
+            "order": 1,
             "japanese": "めくらずにいたカレンダーを",
-            "zh-CN": "将未曾翻动的日历",
+            "zh-CN": "将不曾翻动的日历",
             "segments": [
               {
                 "text": "めくらずにいたカレンダーを",
@@ -100,10 +82,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000004",
-            "order": 3,
+            "id": "full-000003",
+            "order": 2,
             "japanese": "破り捨てて　行く宛てもなく走った",
-            "zh-CN": "撕下丢弃 漫无目的地奔跑向前",
+            "zh-CN": "一把撕去 漫无目的地奔跑",
             "segments": [
               {
                 "text": "破り捨てて　行く宛てもなく走った",
@@ -150,11 +132,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000005",
-            "order": 4,
+            "id": "full-000004",
+            "order": 3,
             "japanese": "今日という今日のページは",
-            "zh-CN": "名为今天的这一页",
-            "stanzaBreakBefore": true,
+            "zh-CN": "属于今天的这一页",
             "segments": [
               {
                 "text": "今日という今日のページは",
@@ -180,10 +161,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000005",
+            "order": 4,
             "japanese": "振り返らずに明日を迎えて",
-            "zh-CN": "不再回首 迎接崭新的明天",
+            "zh-CN": "不再回望 去迎接明天",
             "segments": [
               {
                 "text": "振り返らずに明日を迎えて",
@@ -223,10 +204,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000006",
+            "order": 5,
             "japanese": "非日常をもっと探したい",
-            "zh-CN": "好想寻觅更多非同寻常的日常",
+            "zh-CN": "想寻找更多的非日常",
             "segments": [
               {
                 "text": "非日常をもっと探したい",
@@ -252,10 +233,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "もう少しだ 遠くはない",
-            "zh-CN": "就差一点点了 并不遥远",
+            "zh-CN": "还差一点 并不遥远",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -285,10 +266,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000008",
+            "order": 7,
             "japanese": "答えは塗り替えられるから",
-            "zh-CN": "因为答案随时都可以重新涂改",
+            "zh-CN": "因为答案可以改写",
             "segments": [
               {
                 "text": "答えは塗り替えられるから",
@@ -321,8 +302,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000009",
+            "order": 8,
             "japanese": "新しいスタートライン",
             "zh-CN": "崭新的起跑线",
             "segments": [
@@ -343,10 +324,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000010",
+            "order": 9,
             "japanese": "今始まった",
-            "zh-CN": "就在此刻启程了",
+            "zh-CN": "此刻已开始",
             "segments": [
               {
                 "text": "今始まった",
@@ -365,11 +346,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000011",
+            "order": 10,
             "japanese": "明日の扉叩いてほら",
-            "zh-CN": "瞧 叩响明天的大门",
-            "stanzaBreakBefore": true,
+            "zh-CN": "来吧 敲响明日之门",
             "segments": [
               {
                 "text": "明日の扉叩いてほら",
@@ -395,10 +375,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000012",
+            "order": 11,
             "japanese": "チャンスを逃さないで",
-            "zh-CN": "千万不要错失良机",
+            "zh-CN": "别让机会溜走",
             "segments": [
               {
                 "text": "チャンスを逃さないで",
@@ -420,10 +400,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000013",
+            "order": 12,
             "japanese": "無限の空に遥か手を伸ばして",
-            "zh-CN": "向着无限的天空远远伸出双手",
+            "zh-CN": "向无限的天空远远伸出手",
             "segments": [
               {
                 "text": "無限の空に遥か手を伸ばして",
@@ -470,8 +450,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000014",
+            "order": 13,
             "japanese": "A Brand New Day",
             "zh-CN": "A Brand New Day",
             "stanzaBreakBefore": true,
@@ -489,10 +469,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000015",
+            "order": 14,
             "japanese": "駆け抜けたその先の先",
-            "zh-CN": "在飞奔穿过的彼方更远方",
+            "zh-CN": "飞奔而过 前方的前方",
             "segments": [
               {
                 "text": "駆け抜けたその先の先",
@@ -529,8 +509,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "瞬く未来はいつだって",
             "zh-CN": "闪烁的未来无论何时",
             "segments": [
@@ -558,10 +538,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000017",
+            "order": 16,
             "japanese": "遠くの空に描く希望で輝いているんだ",
-            "zh-CN": "都在遥远天空中描摹的希望里熠熠生辉",
+            "zh-CN": "都靠着画在远空的希望 闪闪发亮",
             "segments": [
               {
                 "text": "遠くの空に描く希望で輝いているんだ",
@@ -608,11 +588,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000018",
+            "order": 17,
             "japanese": "新しい景色さえ 眩しくて何度も",
-            "zh-CN": "连崭新的风景 都是如此耀眼 无数次",
-            "stanzaBreakBefore": true,
+            "zh-CN": "连崭新的风景 都耀眼得让人一次次",
             "segments": [
               {
                 "text": "新しい景色さえ 眩しくて何度も",
@@ -652,10 +631,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000019",
+            "order": 18,
             "japanese": "Ah ときめいてる",
-            "zh-CN": "啊 心潮澎湃",
+            "zh-CN": "Ah 心动不已",
             "segments": [
               {
                 "text": "Ah ときめいてる",
@@ -670,10 +649,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "full-000020",
+            "order": 19,
             "japanese": "確かなこの時を",
-            "zh-CN": "紧紧把握这真切的时刻",
+            "zh-CN": "在真切的此刻",
             "segments": [
               {
                 "text": "確かなこの時を",
@@ -699,10 +678,669 @@
             "trailingPerformerIds": []
           },
           {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "創造の先を見に行こう",
+            "zh-CN": "去看创造的前方吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "創造の先を見に行こう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "創造",
+                    "reading": "そうぞう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
             "id": "full-000022",
             "order": 21,
+            "japanese": "形のない日々を更新したら",
+            "zh-CN": "把还没成形的日子刷新一下",
+            "segments": [
+              {
+                "text": "形のない日々を更新したら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "形",
+                    "reading": "かたち"
+                  },
+                  {
+                    "text": "のない"
+                  },
+                  {
+                    "text": "日々",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "更新",
+                    "reading": "こうしん"
+                  },
+                  {
+                    "text": "したら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "見える世界が今目の前に",
+            "zh-CN": "看得见的世界 此刻就在眼前",
+            "segments": [
+              {
+                "text": "見える世界が今目の前に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "える"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "夢の中で輝いてた",
+            "zh-CN": "曾在梦中闪闪发光",
+            "segments": [
+              {
+                "text": "夢の中で輝いてた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "いてた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "彩られゆく今日はNo Brand Day",
+            "zh-CN": "渐染色彩的今天是 No Brand Day",
+            "segments": [
+              {
+                "text": "彩られゆく今日はNo Brand Day",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "彩",
+                    "reading": "いろど"
+                  },
+                  {
+                    "text": "られゆく"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "はNo Brand Day"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "迷わずにもっと進んでこう",
+            "zh-CN": "不再迷惘继续前进吧",
+            "segments": [
+              {
+                "text": "迷わずにもっと進んでこう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "迷",
+                    "reading": "まよ"
+                  },
+                  {
+                    "text": "わずにもっと"
+                  },
+                  {
+                    "text": "進",
+                    "reading": "すす"
+                  },
+                  {
+                    "text": "んでこう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "信じたこと願ったこと",
+            "zh-CN": "相信过的 祈愿过的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "信じたこと願ったこと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "信",
+                    "reading": "しん"
+                  },
+                  {
+                    "text": "じたこと"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "ったこと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "遠くに揺れる思いは",
+            "zh-CN": "在远方摇曳的思念",
+            "segments": [
+              {
+                "text": "遠くに揺れる思いは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "くに"
+                  },
+                  {
+                    "text": "揺",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "この空に輝いて光となった",
+            "zh-CN": "在这片天空化作光芒",
+            "segments": [
+              {
+                "text": "この空に輝いて光となった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "いて"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひかり"
+                  },
+                  {
+                    "text": "となった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "明日に歌うこの希望が",
+            "zh-CN": "向明天歌唱的这份希望",
+            "segments": [
+              {
+                "text": "明日に歌うこの希望が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "明日",
+                    "reading": "あす"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "うこの"
+                  },
+                  {
+                    "text": "希望",
+                    "reading": "きぼう"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "追い風に乗ってもっと",
+            "zh-CN": "将乘着顺风",
+            "segments": [
+              {
+                "text": "追い風に乗ってもっと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "追",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "ってもっと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "何万マイルの道 飛んでいくよ",
+            "zh-CN": "飞越几万里的道路",
+            "segments": [
+              {
+                "text": "何万マイルの道 飛んでいくよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "万",
+                    "reading": "まん"
+                  },
+                  {
+                    "text": "マイルの"
+                  },
+                  {
+                    "text": "道",
+                    "reading": "みち"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "んでいくよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "A Brand New World",
+            "zh-CN": "A Brand New World",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "A Brand New World",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "A Brand New World"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "追いかけたあの未来だって",
+            "zh-CN": "就连追逐过的那个未来",
+            "segments": [
+              {
+                "text": "追いかけたあの未来だって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "追",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "いかけたあの"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "だって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "地図にないあの場所にだって",
+            "zh-CN": "就连地图上没有的地方",
+            "segments": [
+              {
+                "text": "地図にないあの場所にだって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "地図",
+                    "reading": "ちず"
+                  },
+                  {
+                    "text": "にないあの"
+                  },
+                  {
+                    "text": "場所",
+                    "reading": "ばしょ"
+                  },
+                  {
+                    "text": "にだって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "止まらない速度で",
+            "zh-CN": "以永不停歇的速度",
+            "segments": [
+              {
+                "text": "止まらない速度で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "まらない"
+                  },
+                  {
+                    "text": "速度",
+                    "reading": "そくど"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "加速したら辿り着けるはずだよ",
+            "zh-CN": "一路加速 也一定能抵达",
+            "segments": [
+              {
+                "text": "加速したら辿り着けるはずだよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "加速",
+                    "reading": "かそく"
+                  },
+                  {
+                    "text": "したら"
+                  },
+                  {
+                    "text": "辿",
+                    "reading": "たど"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "着",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "けるはずだよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "鮮やかな虹色に 染まりゆく景色へ",
+            "zh-CN": "向着染成虹色的鲜艳风景",
+            "segments": [
+              {
+                "text": "鮮やかな虹色に 染まりゆく景色へ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "鮮",
+                    "reading": "あざ"
+                  },
+                  {
+                    "text": "やかな"
+                  },
+                  {
+                    "text": "虹",
+                    "reading": "にじ"
+                  },
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "に "
+                  },
+                  {
+                    "text": "染",
+                    "reading": "そ"
+                  },
+                  {
+                    "text": "まりゆく"
+                  },
+                  {
+                    "text": "景色",
+                    "reading": "けしき"
+                  },
+                  {
+                    "text": "へ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "もう超えられない壁などないだろう",
+            "zh-CN": "已经没有翻不过去的墙了吧",
+            "segments": [
+              {
+                "text": "もう超えられない壁などないだろう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "超",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えられない"
+                  },
+                  {
+                    "text": "壁",
+                    "reading": "かべ"
+                  },
+                  {
+                    "text": "などないだろう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
             "japanese": "まだ知らない世界がある",
-            "zh-CN": "还有尚不知晓的世界存在",
+            "zh-CN": "还有未曾知晓的世界",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -732,10 +1370,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "full-000041",
+            "order": 40,
             "japanese": "その一秒先へ",
-            "zh-CN": "向着那一秒之后的前方",
+            "zh-CN": "向着那一秒的前方",
             "segments": [
               {
                 "text": "その一秒先へ",
@@ -757,10 +1395,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
-            "order": 23,
+            "id": "full-000042",
+            "order": 41,
             "japanese": "昨日までの物語また繋いで",
-            "zh-CN": "再次连结起直到昨天为止的故事",
+            "zh-CN": "把昨天为止的故事 再接下去",
             "segments": [
               {
                 "text": "昨日までの物語また繋いで",
@@ -793,8 +1431,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
+            "id": "full-000043",
+            "order": 42,
             "japanese": "A Brand New Day",
             "zh-CN": "A Brand New Day",
             "stanzaBreakBefore": true,
@@ -812,10 +1450,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
-            "order": 25,
+            "id": "full-000044",
+            "order": 43,
             "japanese": "駆け抜けたその先の先",
-            "zh-CN": "在飞奔穿过的彼方更远方",
+            "zh-CN": "飞奔而过 前方的前方",
             "segments": [
               {
                 "text": "駆け抜けたその先の先",
@@ -852,8 +1490,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
-            "order": 26,
+            "id": "full-000045",
+            "order": 44,
             "japanese": "瞬く未来はいつだって",
             "zh-CN": "闪烁的未来无论何时",
             "segments": [
@@ -881,10 +1519,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
-            "order": 27,
+            "id": "full-000046",
+            "order": 45,
             "japanese": "遠くの空に描く希望で輝いているんだ",
-            "zh-CN": "都在遥远天空中描摹的希望里熠熠生辉",
+            "zh-CN": "都靠着画在远空的希望 闪闪发亮",
             "segments": [
               {
                 "text": "遠くの空に描く希望で輝いているんだ",
@@ -931,10 +1569,696 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
-            "order": 28,
+            "id": "full-000047",
+            "order": 46,
             "japanese": "新しい景色さえ 眩しくて何度も",
-            "zh-CN": "连崭新的风景 都是如此耀眼 无数次",
+            "zh-CN": "连崭新的风景 都耀眼得让人一次次",
+            "segments": [
+              {
+                "text": "新しい景色さえ 眩しくて何度も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "新",
+                    "reading": "あたら"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "景色",
+                    "reading": "けしき"
+                  },
+                  {
+                    "text": "さえ "
+                  },
+                  {
+                    "text": "眩",
+                    "reading": "まぶ"
+                  },
+                  {
+                    "text": "しくて"
+                  },
+                  {
+                    "text": "何度",
+                    "reading": "なんど"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
+            "japanese": "Ah ときめいてる",
+            "zh-CN": "Ah 心动不已",
+            "segments": [
+              {
+                "text": "Ah ときめいてる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Ah ときめいてる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000049",
+            "order": 48,
+            "japanese": "確かなこの時を",
+            "zh-CN": "在真切的此刻",
+            "segments": [
+              {
+                "text": "確かなこの時を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "確",
+                    "reading": "たし"
+                  },
+                  {
+                    "text": "かなこの"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "(A Brand New Day)",
+            "zh-CN": "(A Brand New Day)",
+            "segments": [
+              {
+                "text": "(A Brand New Day)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(A Brand New Day)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "退屈な日を抜けて行こう",
+            "zh-CN": "冲破这无聊的日子吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "退屈な日を抜けて行こう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "退屈",
+                    "reading": "たいくつ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "抜",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "けて"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "めくらずにいたカレンダーを",
+            "zh-CN": "将不曾翻动的日历",
+            "segments": [
+              {
+                "text": "めくらずにいたカレンダーを",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "めくらずにいたカレンダーを"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "破り捨てて　行く宛てもなく走った",
+            "zh-CN": "一把撕去 漫无目的地奔跑",
+            "segments": [
+              {
+                "text": "破り捨てて　行く宛てもなく走った",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "破",
+                    "reading": "やぶ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てて　"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "宛",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "てもなく"
+                  },
+                  {
+                    "text": "走",
+                    "reading": "はし"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "今日という今日のページは",
+            "zh-CN": "属于今天的这一页",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今日という今日のページは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "という"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "のページは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "振り返らずに明日を迎えて",
+            "zh-CN": "不再回望 去迎接明天",
+            "segments": [
+              {
+                "text": "振り返らずに明日を迎えて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "振",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "らずに"
+                  },
+                  {
+                    "text": "明日",
+                    "reading": "あす"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "迎",
+                    "reading": "むか"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "非日常をもっと探したい",
+            "zh-CN": "想寻找更多的非日常",
+            "segments": [
+              {
+                "text": "非日常をもっと探したい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "非日常",
+                    "reading": "ひにちじょう"
+                  },
+                  {
+                    "text": "をもっと"
+                  },
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "したい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "もう少しだ 遠くはない",
+            "zh-CN": "还差一点 并不遥远",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "もう少しだ 遠くはない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "しだ "
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "くはない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "答えは塗り替えられるから",
+            "zh-CN": "因为答案可以改写",
+            "segments": [
+              {
+                "text": "答えは塗り替えられるから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "答",
+                    "reading": "こた"
+                  },
+                  {
+                    "text": "えは"
+                  },
+                  {
+                    "text": "塗",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "替",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "えられるから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "新しいスタートライン",
+            "zh-CN": "崭新的起跑线",
+            "segments": [
+              {
+                "text": "新しいスタートライン",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "新",
+                    "reading": "あたら"
+                  },
+                  {
+                    "text": "しいスタートライン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "今始まった",
+            "zh-CN": "此刻已开始",
+            "segments": [
+              {
+                "text": "今始まった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今始",
+                    "reading": "いまはじ"
+                  },
+                  {
+                    "text": "まった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "明日の扉叩いてほら",
+            "zh-CN": "来吧 敲响明日之门",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "明日の扉叩いてほら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "明日",
+                    "reading": "あす"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "扉叩",
+                    "reading": "とびらたた"
+                  },
+                  {
+                    "text": "いてほら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "チャンスを逃さないで",
+            "zh-CN": "别让机会溜走",
+            "segments": [
+              {
+                "text": "チャンスを逃さないで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "チャンスを"
+                  },
+                  {
+                    "text": "逃",
+                    "reading": "のが"
+                  },
+                  {
+                    "text": "さないで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "無限の空に遥か手を伸ばして",
+            "zh-CN": "向无限的天空远远伸出手",
+            "segments": [
+              {
+                "text": "無限の空に遥か手を伸ばして",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "無限",
+                    "reading": "むげん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "遥",
+                    "reading": "はる"
+                  },
+                  {
+                    "text": "か"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "伸",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "ばして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "A Brand New Day",
+            "zh-CN": "A Brand New Day",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "A Brand New Day",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "A Brand New Day"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "駆け抜けたその先の先",
+            "zh-CN": "飞奔而过 前方的前方",
+            "segments": [
+              {
+                "text": "駆け抜けたその先の先",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "駆",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "抜",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "けたその"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "瞬く未来はいつだって",
+            "zh-CN": "闪烁的未来无论何时",
+            "segments": [
+              {
+                "text": "瞬く未来はいつだって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "瞬",
+                    "reading": "またた"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "はいつだって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "遠くの空に描く希望で輝いているんだ",
+            "zh-CN": "都靠着画在远空的希望 闪闪发亮",
+            "segments": [
+              {
+                "text": "遠くの空に描く希望で輝いているんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "くの"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "希望",
+                    "reading": "きぼう"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "いているんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "新しい景色さえ 眩しくて何度も",
+            "zh-CN": "连崭新的风景 都耀眼得让人一次次",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -975,10 +2299,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
-            "order": 29,
+            "id": "game-000020",
+            "order": 19,
             "japanese": "Ah ときめいてる",
-            "zh-CN": "啊 心潮澎湃",
+            "zh-CN": "Ah 心动不已",
             "segments": [
               {
                 "text": "Ah ときめいてる",
@@ -993,10 +2317,333 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000031",
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "確かなこの時を",
+            "zh-CN": "在真切的此刻",
+            "segments": [
+              {
+                "text": "確かなこの時を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "確",
+                    "reading": "たし"
+                  },
+                  {
+                    "text": "かなこの"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "まだ知らない世界がある",
+            "zh-CN": "还有未曾知晓的世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "まだ知らない世界がある",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "まだ"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "らない"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "がある"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "その一秒先へ",
+            "zh-CN": "向着那一秒的前方",
+            "segments": [
+              {
+                "text": "その一秒先へ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "一秒先",
+                    "reading": "いちびょうさき"
+                  },
+                  {
+                    "text": "へ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "昨日までの物語また繋いで",
+            "zh-CN": "把昨天为止的故事 再接下去",
+            "segments": [
+              {
+                "text": "昨日までの物語また繋いで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "昨日",
+                    "reading": "きのう"
+                  },
+                  {
+                    "text": "までの"
+                  },
+                  {
+                    "text": "物語",
+                    "reading": "ものがたり"
+                  },
+                  {
+                    "text": "また"
+                  },
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "いで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "A Brand New Day",
+            "zh-CN": "A Brand New Day",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "A Brand New Day",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "A Brand New Day"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "駆け抜けたその先の先",
+            "zh-CN": "飞奔而过 前方的前方",
+            "segments": [
+              {
+                "text": "駆け抜けたその先の先",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "駆",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "抜",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "けたその"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "瞬く未来はいつだって",
+            "zh-CN": "闪烁的未来无论何时",
+            "segments": [
+              {
+                "text": "瞬く未来はいつだって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "瞬",
+                    "reading": "またた"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "はいつだって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
+            "order": 27,
+            "japanese": "遠くの空に描く希望で輝いているんだ",
+            "zh-CN": "都靠着画在远空的希望 闪闪发亮",
+            "segments": [
+              {
+                "text": "遠くの空に描く希望で輝いているんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "くの"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "希望",
+                    "reading": "きぼう"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "いているんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000029",
+            "order": 28,
+            "japanese": "新しい景色さえ 眩しくて何度も",
+            "zh-CN": "连崭新的风景 都耀眼得让人一次次",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "新しい景色さえ 眩しくて何度も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "新",
+                    "reading": "あたら"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "景色",
+                    "reading": "けしき"
+                  },
+                  {
+                    "text": "さえ "
+                  },
+                  {
+                    "text": "眩",
+                    "reading": "まぶ"
+                  },
+                  {
+                    "text": "しくて"
+                  },
+                  {
+                    "text": "何度",
+                    "reading": "なんど"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000030",
+            "order": 29,
+            "japanese": "Ah ときめいてる",
+            "zh-CN": "Ah 心动不已",
+            "segments": [
+              {
+                "text": "Ah ときめいてる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Ah ときめいてる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000031",
             "order": 30,
             "japanese": "確かなこの時を",
-            "zh-CN": "紧紧把握这真切的时刻",
+            "zh-CN": "在真切的此刻",
             "segments": [
               {
                 "text": "確かなこの時を",
@@ -1028,12 +2675,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Brand New Day",
+          "revisionId": 1496296,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Brand_New_Day?oldid=1496296",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Brand New Day",
+          "revisionId": 1496296,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Brand_New_Day?oldid=1496296",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Brand New Day",
           "revisionId": 328971,
@@ -1042,7 +2707,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Brand New Day",
           "revisionId": 328971,
@@ -1061,12 +2726,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Brand New Day",
-          "revisionId": 328971,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Brand_New_Day?oldid=328971",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1496296,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Brand_New_Day?oldid=1496296",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

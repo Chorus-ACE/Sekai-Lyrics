@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 104,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:00:47Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T13:18:49Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [
         {
@@ -31,49 +32,8 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "(Ah...)",
-            "zh-CN": "(Ah...)",
-            "segments": [
-              {
-                "text": "(Ah...)",
-                "performerIds": [
-                  "歌唱者-21"
-                ],
-                "ruby": [
-                  {
-                    "text": "(Ah...)"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000002",
-            "order": 1,
-            "japanese": "(ah...)",
-            "zh-CN": "(ah...)",
-            "segments": [
-              {
-                "text": "(ah...)",
-                "performerIds": [
-                  "歌唱者-21"
-                ],
-                "ruby": [
-                  {
-                    "text": "(ah...)"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000003",
-            "order": 2,
             "japanese": "朝まで踊る夢だけ見せて",
-            "zh-CN": "仅让我做一场起舞至天明的梦吧",
-            "stanzaBreakBefore": true,
+            "zh-CN": "只让我见 舞至天明的梦",
             "segments": [
               {
                 "text": "朝まで踊る夢だけ見せて",
@@ -115,10 +75,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000004",
-            "order": 3,
+            "id": "full-000002",
+            "order": 1,
             "japanese": "時計の鐘が解く魔法",
-            "zh-CN": "钟楼的钟声解除魔法",
+            "zh-CN": "时钟鸣响 魔法便解开",
             "segments": [
               {
                 "text": "時計の鐘が解く魔法",
@@ -157,10 +117,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000005",
-            "order": 4,
+            "id": "full-000003",
+            "order": 2,
             "japanese": "曖昧な指誘う階段",
-            "zh-CN": "暧昧的手指引向阶梯",
+            "zh-CN": "暧昧的指尖 诱人踏上阶梯",
             "segments": [
               {
                 "text": "曖昧な指誘う階段",
@@ -192,10 +152,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000004",
+            "order": 3,
             "japanese": "三段飛ばしに跳ねていく",
-            "zh-CN": "三段跳跃着攀登而上",
+            "zh-CN": "一跃三阶 奔腾而上",
             "segments": [
               {
                 "text": "三段飛ばしに跳ねていく",
@@ -223,10 +183,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000005",
+            "order": 4,
             "japanese": "馬車の中で震えてた",
-            "zh-CN": "在马车中瑟瑟发抖",
+            "zh-CN": "曾在马车中颤抖",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -262,10 +222,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000006",
+            "order": 5,
             "japanese": "みじめな古着　めくり廻れ夜の舞踏",
-            "zh-CN": "褪去悲惨的旧衣 旋转起舞吧 夜晚的舞会",
+            "zh-CN": "掀起寒酸旧衣 旋转吧 夜之舞会",
             "segments": [
               {
                 "text": "みじめな古着　めくり廻れ夜の舞踏",
@@ -308,10 +268,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "見知らぬ顔探す　囁くあの声が",
-            "zh-CN": "搜寻陌生的面孔 那个声音在耳畔低语",
+            "zh-CN": "寻找陌生的面孔 那声音在低语",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -355,10 +315,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000008",
+            "order": 7,
             "japanese": "握り締めた刃衝きたて　すべてを奪えと",
-            "zh-CN": "刺下紧握的利刃 夺走一切",
+            "zh-CN": "刺出紧握的利刃 夺走一切",
             "segments": [
               {
                 "text": "握り締めた刃衝きたて　すべてを奪えと",
@@ -401,21 +361,25 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
-            "japanese": "集う城　笑み仮面に描いて",
-            "zh-CN": "齐聚的城堡 将笑容描摹在面具上",
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "孤児集う城　笑み仮面に描いて",
+            "zh-CN": "孤儿聚集之城 在假面上描绘笑容",
             "segments": [
               {
-                "text": "集う城　笑み仮面に描いて",
+                "text": "孤児集う城　笑み仮面に描いて",
                 "performerIds": [
                   "歌唱者-21",
                   "歌唱者-26"
                 ],
                 "ruby": [
                   {
+                    "text": "孤児",
+                    "reading": "みなしご"
+                  },
+                  {
                     "text": "集",
-                    "reading": "みなしごつど"
+                    "reading": "つど"
                   },
                   {
                     "text": "う"
@@ -454,10 +418,1505 @@
             "trailingPerformerIds": []
           },
           {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "偽りの慈しみさえ　羽で包む熾天使",
+            "zh-CN": "连虚伪的慈爱也 以羽翼包裹的炽天使",
+            "segments": [
+              {
+                "text": "偽りの慈しみさえ　羽で包む熾天使",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "偽",
+                    "reading": "いつわ"
+                  },
+                  {
+                    "text": "りの"
+                  },
+                  {
+                    "text": "慈",
+                    "reading": "いつく"
+                  },
+                  {
+                    "text": "しみさえ　"
+                  },
+                  {
+                    "text": "羽",
+                    "reading": "はね"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "包",
+                    "reading": "つつ"
+                  },
+                  {
+                    "text": "む"
+                  },
+                  {
+                    "text": "熾天使",
+                    "reading": "セラフ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "灰の中で赤く溶けて混じる硝子の靴",
+            "zh-CN": "灰烬中赤红融化 混杂的玻璃鞋",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "灰の中で赤く溶けて混じる硝子の靴",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "灰",
+                    "reading": "はい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "赤",
+                    "reading": "あか"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "けて"
+                  },
+                  {
+                    "text": "混",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "じる"
+                  },
+                  {
+                    "text": "硝子",
+                    "reading": "がらす"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "靴",
+                    "reading": "くつ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
             "id": "full-000012",
             "order": 11,
+            "japanese": "今更帰る震えているの",
+            "zh-CN": "事到如今才要归去 你在颤抖吗",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今更帰る震えているの",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "今更",
+                    "reading": "いまさら"
+                  },
+                  {
+                    "text": "帰",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "震",
+                    "reading": "ふる"
+                  },
+                  {
+                    "text": "えているの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "あなたが目をやる時計",
+            "zh-CN": "你望向的时钟",
+            "segments": [
+              {
+                "text": "あなたが目をやる時計",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "あなたが"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "をやる"
+                  },
+                  {
+                    "text": "時計",
+                    "reading": "とけい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "靴脱ぎ踊るスロープ抜けて",
+            "zh-CN": "脱下舞鞋起舞 穿过斜坡",
+            "segments": [
+              {
+                "text": "靴脱ぎ踊るスロープ抜けて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "靴",
+                    "reading": "くつ"
+                  },
+                  {
+                    "text": "脱",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "るスロープ"
+                  },
+                  {
+                    "text": "抜",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "けて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "喉まで伸びる指の先で",
+            "zh-CN": "以伸向喉间的指尖",
+            "segments": [
+              {
+                "text": "喉まで伸びる指の先で",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "喉",
+                    "reading": "のど"
+                  },
+                  {
+                    "text": "まで"
+                  },
+                  {
+                    "text": "伸",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "びる"
+                  },
+                  {
+                    "text": "指",
+                    "reading": "ゆび"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "すくう雫口付けて",
+            "zh-CN": "掬起水滴落下一吻",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "すくう雫口付けて",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "すくう"
+                  },
+                  {
+                    "text": "雫",
+                    "reading": "しずく"
+                  },
+                  {
+                    "text": "口付",
+                    "reading": "くちづ"
+                  },
+                  {
+                    "text": "けて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "走る衝動　背骨抜けていく刹那",
+            "zh-CN": "奔涌的冲动 窜过脊背的刹那",
+            "segments": [
+              {
+                "text": "走る衝動　背骨抜けていく刹那",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "走",
+                    "reading": "はし"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "衝動",
+                    "reading": "しょうどう"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "背骨",
+                    "reading": "せぼね"
+                  },
+                  {
+                    "text": "抜",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "けていく"
+                  },
+                  {
+                    "text": "刹那",
+                    "reading": "せつな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "鐘は鳴らさないで　あなたにひざまずき",
+            "zh-CN": "请别敲响钟声 我跪在你面前",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "鐘は鳴らさないで　あなたにひざまずき",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "鐘",
+                    "reading": "かね"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "鳴",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "らさないで　あなたにひざまずき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "まだダメと叫んだ右手が　突き刺すサヨナラ",
+            "zh-CN": "喊着还不行的右手 刺出了永别",
+            "segments": [
+              {
+                "text": "まだダメと叫んだ右手が　突き刺すサヨナラ",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "まだダメと"
+                  },
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "んだ"
+                  },
+                  {
+                    "text": "右手",
+                    "reading": "みぎて"
+                  },
+                  {
+                    "text": "が　"
+                  },
+                  {
+                    "text": "突",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "刺",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "すサヨナラ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "消せない硝煙を香水にまとう姫",
+            "zh-CN": "以不散硝烟 为香水的公主",
+            "segments": [
+              {
+                "text": "消せない硝煙を香水にまとう姫",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "消",
+                    "reading": "け"
+                  },
+                  {
+                    "text": "せない"
+                  },
+                  {
+                    "text": "硝煙",
+                    "reading": "しょうえん"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "香水",
+                    "reading": "こうすい"
+                  },
+                  {
+                    "text": "にまとう"
+                  },
+                  {
+                    "text": "姫",
+                    "reading": "ひめ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "強い瞳僕の凍った　仮面ごと撃ち抜く",
+            "zh-CN": "那强烈的目光 连我冻结的面具一同射穿",
+            "segments": [
+              {
+                "text": "強い瞳僕の凍った　仮面ごと撃ち抜く",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "強",
+                    "reading": "つよ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "瞳",
+                    "reading": "ひとみ"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "凍",
+                    "reading": "こお"
+                  },
+                  {
+                    "text": "った　"
+                  },
+                  {
+                    "text": "仮面",
+                    "reading": "かめん"
+                  },
+                  {
+                    "text": "ごと"
+                  },
+                  {
+                    "text": "撃",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "ち"
+                  },
+                  {
+                    "text": "抜",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "く"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "今も耳にあなたの吐息が",
+            "zh-CN": "你的吐息至今仍在耳畔",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今も耳にあなたの吐息が",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "耳",
+                    "reading": "みみ"
+                  },
+                  {
+                    "text": "にあなたの"
+                  },
+                  {
+                    "text": "吐息",
+                    "reading": "といき"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "突き刺さるの遠い夢",
+            "zh-CN": "深深刺痛 遥远的梦",
+            "segments": [
+              {
+                "text": "突き刺さるの遠い夢",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "突",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "刺",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "さるの"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "ステンドグラスごし光る月が",
+            "zh-CN": "透过彩窗闪耀的月光",
+            "segments": [
+              {
+                "text": "ステンドグラスごし光る月が",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "ステンドグラスごし"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "月",
+                    "reading": "つき"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "君にかぶせたベール",
+            "zh-CN": "为你披上头纱",
+            "segments": [
+              {
+                "text": "君にかぶせたベール",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "にかぶせたベール"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "ドレス膝で裂いて　ティアラは投げ捨てて",
+            "zh-CN": "裂开裙摆至膝 抛却冠冕",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ドレス膝で裂いて　ティアラは投げ捨てて",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "ドレス"
+                  },
+                  {
+                    "text": "膝",
+                    "reading": "ひざ"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "裂",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "いて　ティアラは"
+                  },
+                  {
+                    "text": "投",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "げ"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "見つめあう瞳と瞳が　火花を放つ",
+            "zh-CN": "相望的双眸之间 迸发出火花",
+            "segments": [
+              {
+                "text": "見つめあう瞳と瞳が　火花を放つ",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "つめあう"
+                  },
+                  {
+                    "text": "瞳",
+                    "reading": "ひとみ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "瞳",
+                    "reading": "ひとみ"
+                  },
+                  {
+                    "text": "が　"
+                  },
+                  {
+                    "text": "火花",
+                    "reading": "ひばな"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "放",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "つ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "孤独な魂が炎あげ惹かれあう",
+            "zh-CN": "孤独的灵魂燃起火焰 互相吸引",
+            "segments": [
+              {
+                "text": "孤独な魂が炎あげ惹かれあう",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "孤独",
+                    "reading": "こどく"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "魂",
+                    "reading": "たましい"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "炎",
+                    "reading": "ほのお"
+                  },
+                  {
+                    "text": "あげ"
+                  },
+                  {
+                    "text": "惹",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "かれあう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "その涙すくえないなら　まるで一人遊び",
+            "zh-CN": "若无法掬起那滴泪 便如独自的游戏",
+            "segments": [
+              {
+                "text": "その涙すくえないなら　まるで一人遊び",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "すくえないなら　まるで"
+                  },
+                  {
+                    "text": "一人",
+                    "reading": "ひとり"
+                  },
+                  {
+                    "text": "遊",
+                    "reading": "あそ"
+                  },
+                  {
+                    "text": "び"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "時よ止まれ今は　あなたに酔いしれて",
+            "zh-CN": "时间啊停下吧 此刻沉醉于你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "時よ止まれ今は　あなたに酔いしれて",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "よ"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "まれ"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "は　あなたに"
+                  },
+                  {
+                    "text": "酔",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "いしれて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "揺れる鼓動一つ一つを　刻み付けてたい",
+            "zh-CN": "摇曳的心跳一声一声 都想铭刻下来",
+            "segments": [
+              {
+                "text": "揺れる鼓動一つ一つを　刻み付けてたい",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "揺",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "鼓動",
+                    "reading": "こどう"
+                  },
+                  {
+                    "text": "一",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "つ"
+                  },
+                  {
+                    "text": "一",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "つを　"
+                  },
+                  {
+                    "text": "刻",
+                    "reading": "きざ"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "付",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "けてたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "とどまれ熱く濡れ　打ち付ける昂まりに",
+            "zh-CN": "停留吧 在炽热濡湿 拍击而来的激昂中",
+            "segments": [
+              {
+                "text": "とどまれ熱く濡れ　打ち付ける昂まりに",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "とどまれ"
+                  },
+                  {
+                    "text": "熱",
+                    "reading": "あつ"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "濡",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "れ　"
+                  },
+                  {
+                    "text": "打",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "ち"
+                  },
+                  {
+                    "text": "付",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "ける"
+                  },
+                  {
+                    "text": "昂",
+                    "reading": "たか"
+                  },
+                  {
+                    "text": "まりに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "これ以上は動けないよ　まるで御伽噺",
+            "zh-CN": "再也无法动弹 宛如童话",
+            "segments": [
+              {
+                "text": "これ以上は動けないよ　まるで御伽噺",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "これ"
+                  },
+                  {
+                    "text": "以上",
+                    "reading": "いじょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "動",
+                    "reading": "うご"
+                  },
+                  {
+                    "text": "けないよ　まるで"
+                  },
+                  {
+                    "text": "御伽噺",
+                    "reading": "フェアリーテイル"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "(Ah...)",
+            "zh-CN": "(Ah......)",
+            "segments": [
+              {
+                "text": "(Ah...)",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "(Ah...)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "(ah...)",
+            "zh-CN": "(ah......)",
+            "segments": [
+              {
+                "text": "(ah...)",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "(ah...)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "朝まで踊る夢だけ見せて",
+            "zh-CN": "只让我见 舞至天明的梦",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "朝まで踊る夢だけ見せて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "まで"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "だけ"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "せて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "時計の鐘が解く魔法",
+            "zh-CN": "时钟鸣响 魔法便解开",
+            "segments": [
+              {
+                "text": "時計の鐘が解く魔法",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "時計",
+                    "reading": "とけい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "鐘",
+                    "reading": "かね"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "解",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "魔法",
+                    "reading": "まほう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "曖昧な指誘う階段",
+            "zh-CN": "暧昧的指尖 诱人踏上阶梯",
+            "segments": [
+              {
+                "text": "曖昧な指誘う階段",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "曖昧",
+                    "reading": "あいまい"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "指誘",
+                    "reading": "ゆびさそ"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "階段",
+                    "reading": "かいだん"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "三段飛ばしに跳ねていく",
+            "zh-CN": "一跃三阶 奔腾而上",
+            "segments": [
+              {
+                "text": "三段飛ばしに跳ねていく",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "三段飛",
+                    "reading": "さんだんと"
+                  },
+                  {
+                    "text": "ばしに"
+                  },
+                  {
+                    "text": "跳",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "ねていく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "馬車の中で震えてた",
+            "zh-CN": "曾在马车中颤抖",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "馬車の中で震えてた",
+                "performerIds": [
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "馬車",
+                    "reading": "ばしゃ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "震",
+                    "reading": "ふる"
+                  },
+                  {
+                    "text": "えてた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "みじめな古着　めくり廻れ夜の舞踏",
+            "zh-CN": "掀起寒酸旧衣 旋转吧 夜之舞会",
+            "segments": [
+              {
+                "text": "みじめな古着　めくり廻れ夜の舞踏",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "みじめな"
+                  },
+                  {
+                    "text": "古着",
+                    "reading": "ふるぎ"
+                  },
+                  {
+                    "text": "　めくり"
+                  },
+                  {
+                    "text": "廻",
+                    "reading": "めぐ"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "舞踏",
+                    "reading": "ぶとう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "見知らぬ顔探す　囁くあの声が",
+            "zh-CN": "寻找陌生的面孔 那声音在低语",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "見知らぬ顔探す　囁くあの声が",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "見知",
+                    "reading": "みし"
+                  },
+                  {
+                    "text": "らぬ"
+                  },
+                  {
+                    "text": "顔探",
+                    "reading": "かおさが"
+                  },
+                  {
+                    "text": "す　"
+                  },
+                  {
+                    "text": "囁",
+                    "reading": "ささや"
+                  },
+                  {
+                    "text": "くあの"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "握り締めた刃衝きたて　すべてを奪えと",
+            "zh-CN": "刺出紧握的利刃 夺走一切",
+            "segments": [
+              {
+                "text": "握り締めた刃衝きたて　すべてを奪えと",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "握",
+                    "reading": "にぎ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "締",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "めた"
+                  },
+                  {
+                    "text": "刃衝",
+                    "reading": "やいばつ"
+                  },
+                  {
+                    "text": "きたて　すべてを"
+                  },
+                  {
+                    "text": "奪",
+                    "reading": "うば"
+                  },
+                  {
+                    "text": "えと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "集う城　笑み仮面に描いて",
+            "zh-CN": "聚集之城 在假面上描绘笑容",
+            "segments": [
+              {
+                "text": "集う城　笑み仮面に描いて",
+                "performerIds": [
+                  "歌唱者-21",
+                  "歌唱者-26"
+                ],
+                "ruby": [
+                  {
+                    "text": "集",
+                    "reading": "つど"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "城",
+                    "reading": "しろ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "え"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "仮面",
+                    "reading": "かめん"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
             "japanese": "偽りの慈しみさえ　羽で包む",
-            "zh-CN": "连虚伪的慈爱 亦用羽翼包裹",
+            "zh-CN": "连虚伪的慈爱也 以羽翼包裹",
             "segments": [
               {
                 "text": "偽りの慈しみさえ　羽で包む",
@@ -489,7 +1948,7 @@
                   },
                   {
                     "text": "包",
-                    "reading": "つつむせら"
+                    "reading": "つつ"
                   },
                   {
                     "text": "む"
@@ -506,21 +1965,39 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
-          "provider": "sekaipedia",
-          "title": "Cendrillon 10th Anniversary",
-          "revisionId": 326664,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Cendrillon_10th_Anniversary?oldid=326664",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "サンドリヨン (Cendrillon)",
+          "revisionId": 1499368,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AA%E3%83%A8%E3%83%B3_%28Cendrillon%29?oldid=1499368",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "サンドリヨン (Cendrillon)",
+          "revisionId": 1499368,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AA%E3%83%A8%E3%83%B3_%28Cendrillon%29?oldid=1499368",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "サンドリヨン (Cendrillon)",
+          "revisionId": 1499368,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AA%E3%83%A8%E3%83%B3_%28Cendrillon%29?oldid=1499368",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Cendrillon 10th Anniversary",
           "revisionId": 326664,
@@ -529,7 +2006,16 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "Cendrillon 10th Anniversary",
+          "revisionId": 326664,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Cendrillon_10th_Anniversary?oldid=326664",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Cendrillon 10th Anniversary",
           "revisionId": 326664,
@@ -548,12 +2034,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Cendrillon 10th Anniversary",
-          "revisionId": 326664,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Cendrillon_10th_Anniversary?oldid=326664",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "サンドリヨン (Cendrillon)",
+          "revisionId": 1499368,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B5%E3%83%B3%E3%83%89%E3%83%AA%E3%83%A8%E3%83%B3_%28Cendrillon%29?oldid=1499368",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 794,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:02:22Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T14:37:23Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "ドミニカの大砲　デロスサントスが",
-            "zh-CN": "多米尼加的大炮 德洛斯桑托斯",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯",
             "segments": [
               {
                 "text": "ドミニカの大砲　デロスサントスが",
@@ -48,7 +49,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "ヒットを量産　しているというのに",
-            "zh-CN": "明明正在疯狂量产安打",
+            "zh-CN": "明明正量产着安打",
             "segments": [
               {
                 "text": "ヒットを量産　しているというのに",
@@ -73,7 +74,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "ドミニカの大砲　デロスサントスが作ったチャンスで",
-            "zh-CN": "在多米尼加的大炮 德洛斯桑托斯创造的得分良机下",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯造出的机会里",
             "segments": [
               {
                 "text": "ドミニカの大砲　デロスサントスが作ったチャンスで",
@@ -105,7 +106,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "僕は追い込まれ　外スラを空振る",
-            "zh-CN": "我却被逼入绝境 挥空外角滑球被三振",
+            "zh-CN": "我却被逼到两好球 对着外角滑球挥空",
             "segments": [
               {
                 "text": "僕は追い込まれ　外スラを空振る",
@@ -154,8 +155,166 @@
           {
             "id": "full-000005",
             "order": 4,
+            "japanese": "ドミニカの大砲　デロスサントスが",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスが",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスが"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "夏の夜空に　放物線を描いたというのに",
+            "zh-CN": "明明在夏日夜空画出了抛物线",
+            "segments": [
+              {
+                "text": "夏の夜空に　放物線を描いたというのに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "夏",
+                    "reading": "なつ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "夜空",
+                    "reading": "よぞら"
+                  },
+                  {
+                    "text": "に　"
+                  },
+                  {
+                    "text": "放物線",
+                    "reading": "ほうぶつせん"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いたというのに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000007",
+            "order": 6,
+            "japanese": "ドミニカの大砲　デロスサントスが掴んだ流れで",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯抢来的势头里",
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスが掴んだ流れで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスが"
+                  },
+                  {
+                    "text": "掴",
+                    "reading": "つか"
+                  },
+                  {
+                    "text": "んだ"
+                  },
+                  {
+                    "text": "流",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "れで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "僕は追い込まれ　外スラを空振る",
+            "zh-CN": "我却被逼到两好球 对着外角滑球挥空",
+            "segments": [
+              {
+                "text": "僕は追い込まれ　外スラを空振る",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "追",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "まれ　"
+                  },
+                  {
+                    "text": "外",
+                    "reading": "そと"
+                  },
+                  {
+                    "text": "スラを"
+                  },
+                  {
+                    "text": "空振",
+                    "reading": "からぶ"
+                  },
+                  {
+                    "text": "る"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
             "japanese": "ドミニカの大砲　デロスサントスは",
-            "zh-CN": "多米尼加的大炮 德洛斯桑托斯",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -178,10 +337,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000010",
+            "order": 9,
             "japanese": "相手チームのデータ分析を　欠かしてないけど",
-            "zh-CN": "从不落下对对手球队的数据分析",
+            "zh-CN": "对手球队的数据分析 从不落下",
             "segments": [
               {
                 "text": "相手チームのデータ分析を　欠かしてないけど",
@@ -214,10 +373,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000011",
+            "order": 10,
             "japanese": "ドミニカの大砲　デロスサントスの研鑽の裏で",
-            "zh-CN": "在多米尼加的大炮 德洛斯桑托斯刻苦钻研的背后",
+            "zh-CN": "就在多米尼加的大炮 德罗斯桑托斯埋头钻研的背后",
             "segments": [
               {
                 "text": "ドミニカの大砲　デロスサントスの研鑽の裏で",
@@ -253,10 +412,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000012",
+            "order": 11,
             "japanese": "僕はゲームの能力査定を　異様に気にしている！",
-            "zh-CN": "我却在异常在意自己在游戏里的能力值评定！",
+            "zh-CN": "我却格外在意 游戏里给我打的能力值！",
             "segments": [
               {
                 "text": "僕はゲームの能力査定を　異様に気にしている！",
@@ -296,10 +455,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000013",
+            "order": 12,
             "japanese": "ドミニカの大砲　デロスサントスが",
-            "zh-CN": "多米尼加的大炮 德洛斯桑托斯",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -322,10 +481,145 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "オフに日本国籍を　取ったというのに",
+            "zh-CN": "明明在休赛期 取得了日本国籍",
+            "segments": [
+              {
+                "text": "オフに日本国籍を　取ったというのに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "オフに"
+                  },
+                  {
+                    "text": "日本",
+                    "reading": "にほん"
+                  },
+                  {
+                    "text": "国籍",
+                    "reading": "こくせき"
+                  },
+                  {
+                    "text": "を　"
+                  },
+                  {
+                    "text": "取",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ったというのに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "ドミニカの大砲　デロスサントスの真反対",
+            "zh-CN": "和多米尼加的大炮 德罗斯桑托斯正相反",
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスの真反対",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスの"
+                  },
+                  {
+                    "text": "真",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "反対",
+                    "reading": "はんたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "僕はメキシコリーグで　外スラを空振る",
+            "zh-CN": "我却跑去墨西哥联赛 对着外角滑球挥空",
+            "segments": [
+              {
+                "text": "僕はメキシコリーグで　外スラを空振る",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "はメキシコリーグで　"
+                  },
+                  {
+                    "text": "外",
+                    "reading": "そと"
+                  },
+                  {
+                    "text": "スラを"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "から"
+                  },
+                  {
+                    "text": "振",
+                    "reading": "ぶ"
+                  },
+                  {
+                    "text": "る"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "ドミニカの大砲　デロスサントスが",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスが",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスが"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
             "japanese": "ファンイベントで思わぬユーモアを　発揮しているというのに",
-            "zh-CN": "明明在粉丝活动中展现出意想不到的幽默感",
+            "zh-CN": "明明在粉丝活动上 展现出意外的幽默",
             "segments": [
               {
                 "text": "ファンイベントで思わぬユーモアを　発揮しているというのに",
@@ -354,10 +648,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000019",
+            "order": 18,
             "japanese": "ドミニカのデロスサントスとは　別のブースにて",
-            "zh-CN": "在与多米尼加的德洛斯桑托斯不同的展台处",
+            "zh-CN": "在和多米尼加的德罗斯桑托斯 不同的摊位上",
             "segments": [
               {
                 "text": "ドミニカのデロスサントスとは　別のブースにて",
@@ -379,10 +673,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000020",
+            "order": 19,
             "japanese": "僕はファンとの１打席勝負で　外スラを空振る",
-            "zh-CN": "我却在与粉丝的一打席对决中 挥空外角滑球",
+            "zh-CN": "我在和粉丝的一打席对决里 对着外角滑球挥空",
             "segments": [
               {
                 "text": "僕はファンとの１打席勝負で　外スラを空振る",
@@ -397,7 +691,7 @@
                   },
                   {
                     "text": "打席勝負",
-                    "reading": "いちだせきしょうぶ"
+                    "reading": "だせきしょうぶ"
                   },
                   {
                     "text": "で　"
@@ -422,10 +716,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000021",
+            "order": 20,
             "japanese": "ドミニカの大砲　デロスサントスは",
-            "zh-CN": "多米尼加的大炮 德洛斯桑托斯",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -448,10 +742,206 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "球団の打ち上げの幹事を　進んで務めているけど",
+            "zh-CN": "球队庆功宴的张罗人 他总是主动揽下",
+            "segments": [
+              {
+                "text": "球団の打ち上げの幹事を　進んで務めているけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "球団",
+                    "reading": "きゅうだん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "打",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "ち"
+                  },
+                  {
+                    "text": "上",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "げの"
+                  },
+                  {
+                    "text": "幹事",
+                    "reading": "かんじ"
+                  },
+                  {
+                    "text": "を　"
+                  },
+                  {
+                    "text": "進",
+                    "reading": "すす"
+                  },
+                  {
+                    "text": "んで"
+                  },
+                  {
+                    "text": "務",
+                    "reading": "つと"
+                  },
+                  {
+                    "text": "めているけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "「掘りごたつ」「イタリアン」「海の見える店」",
+            "zh-CN": "「要下沉式座位」 「要意大利菜」 「要看得见海的店」",
+            "segments": [
+              {
+                "text": "「掘りごたつ」「イタリアン」「海の見える店」",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "掘",
+                    "reading": "ほ"
+                  },
+                  {
+                    "text": "りごたつ」「イタリアン」「"
+                  },
+                  {
+                    "text": "海",
+                    "reading": "うみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "える"
+                  },
+                  {
+                    "text": "店",
+                    "reading": "みせ"
+                  },
+                  {
+                    "text": "」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "てな感じで　僕ら適当な希望を出しては彼を困らせている！",
+            "zh-CN": "我们就这么着 随口乱提要求 让他头疼！",
+            "segments": [
+              {
+                "text": "てな感じで　僕ら適当な希望を出しては彼を困らせている！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "てな"
+                  },
+                  {
+                    "text": "感",
+                    "reading": "かん"
+                  },
+                  {
+                    "text": "じで　"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "ら"
+                  },
+                  {
+                    "text": "適当",
+                    "reading": "てきとう"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "希望",
+                    "reading": "きぼう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "しては"
+                  },
+                  {
+                    "text": "彼",
+                    "reading": "かれ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "困",
+                    "reading": "こま"
+                  },
+                  {
+                    "text": "らせている！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "ドミニカの大砲　デロスサントスは",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
             "japanese": "手術を控えた少年のために　打席に立つけど",
-            "zh-CN": "为了即将接受手术的少年 毅然站上打击区",
+            "zh-CN": "为了即将动手术的少年 他站上了打席",
             "segments": [
               {
                 "text": "手術を控えた少年のために　打席に立つけど",
@@ -498,10 +988,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000027",
+            "order": 26,
             "japanese": "ドミニカの大砲　デロスサントスの真似をした僕は",
-            "zh-CN": "盲目模仿多米尼加的大炮德洛斯桑托斯的我",
+            "zh-CN": "而学着多米尼加的大炮 德罗斯桑托斯的我",
             "segments": [
               {
                 "text": "ドミニカの大砲　デロスサントスの真似をした僕は",
@@ -537,10 +1027,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000028",
+            "order": 27,
             "japanese": "約束交わした翌日　公示で二軍に落とされる！",
-            "zh-CN": "在许下约定的次日 就被官方公告下放二军！",
+            "zh-CN": "许下约定的第二天 就被公告降到了二军！",
             "segments": [
               {
                 "text": "約束交わした翌日　公示で二軍に落とされる！",
@@ -587,7 +1077,810 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "ドミニカの大砲　デロスサントスの",
+            "zh-CN": "紧跟着多米尼加的大炮 德罗斯桑托斯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "後ろを僕が打つことは　しばらく無いけど",
+            "zh-CN": "后面一棒由我来打 暂时是不会有了",
+            "segments": [
+              {
+                "text": "後ろを僕が打つことは　しばらく無いけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "後",
+                    "reading": "うし"
+                  },
+                  {
+                    "text": "ろを"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "打",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "つことは　しばらく"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "ドミニカの大砲　デロスサントスは今日もどこかで",
+            "zh-CN": "可多米尼加的大炮 德罗斯桑托斯今天也在某处",
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスは今日もどこかで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスは"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "もどこかで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "夏の夜空に　アーチを描いている",
+            "zh-CN": "向夏日夜空画出一道本垒打的弧线",
+            "segments": [
+              {
+                "text": "夏の夜空に　アーチを描いている",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "夏",
+                    "reading": "なつ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "夜空",
+                    "reading": "よぞら"
+                  },
+                  {
+                    "text": "に　アーチを"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "モヤ　セサル　ロサリオ　ブランコ　サンタナ",
+            "zh-CN": "莫亚 塞萨尔 罗萨里奥 布兰科 桑塔纳",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "モヤ　セサル　ロサリオ　ブランコ　サンタナ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "モヤ　セサル　ロサリオ　ブランコ　サンタナ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "ナニータ　シリアコ　レイエス　オーティズ",
+            "zh-CN": "纳尼塔 西里亚科 雷耶斯 奥尔蒂斯",
+            "segments": [
+              {
+                "text": "ナニータ　シリアコ　レイエス　オーティズ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ナニータ　シリアコ　レイエス　オーティズ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "フェルナンデス　ペゲーロ　アルモンテ　ルナ　（ロハスJr.）",
+            "zh-CN": "费尔南德斯 佩盖罗 阿尔蒙特 卢纳 （小罗哈斯）",
+            "segments": [
+              {
+                "text": "フェルナンデス　ペゲーロ　アルモンテ　ルナ　（ロハスJr.）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "フェルナンデス　ペゲーロ　アルモンテ　ルナ　（ロハスJr.）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "パラデス　ゴメス　ポランコ　マルテ　ペーニャ",
+            "zh-CN": "帕雷德斯 戈麦斯 波兰科 马特 佩尼亚",
+            "segments": [
+              {
+                "text": "パラデス　ゴメス　ポランコ　マルテ　ペーニャ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "パラデス　ゴメス　ポランコ　マルテ　ペーニャ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "オオオ⋯　デロスサントス",
+            "zh-CN": "喔喔喔...... 德罗斯桑托斯",
+            "segments": [
+              {
+                "text": "オオオ⋯　デロスサントス",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "オオオ⋯　デロスサントス"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "ドミニカの大砲　デロスサントスが",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯",
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスが",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスが"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "ヒットを量産　しているというのに",
+            "zh-CN": "明明正量产着安打",
+            "segments": [
+              {
+                "text": "ヒットを量産　しているというのに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ヒットを"
+                  },
+                  {
+                    "text": "量産",
+                    "reading": "りょうさん"
+                  },
+                  {
+                    "text": "　しているというのに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "ドミニカの大砲　デロスサントスが作ったチャンスで",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯造出的机会里",
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスが作ったチャンスで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスが"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "ったチャンスで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "僕は追い込まれ　外スラを空振る",
+            "zh-CN": "我却被逼到两好球 对着外角滑球挥空",
+            "segments": [
+              {
+                "text": "僕は追い込まれ　外スラを空振る",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "追",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "まれ　"
+                  },
+                  {
+                    "text": "外",
+                    "reading": "そと"
+                  },
+                  {
+                    "text": "スラを"
+                  },
+                  {
+                    "text": "空振",
+                    "reading": "からぶ"
+                  },
+                  {
+                    "text": "る"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "ドミニカの大砲　デロスサントスは",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "相手チームのデータ分析を　欠かしてないけど",
+            "zh-CN": "对手球队的数据分析 从不落下",
+            "segments": [
+              {
+                "text": "相手チームのデータ分析を　欠かしてないけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "相手",
+                    "reading": "あいて"
+                  },
+                  {
+                    "text": "チームのデータ"
+                  },
+                  {
+                    "text": "分析",
+                    "reading": "ぶんせき"
+                  },
+                  {
+                    "text": "を　"
+                  },
+                  {
+                    "text": "欠",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "かしてないけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "ドミニカの大砲　デロスサントスの研鑽の裏で",
+            "zh-CN": "就在多米尼加的大炮 德罗斯桑托斯埋头钻研的背后",
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスの研鑽の裏で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスの"
+                  },
+                  {
+                    "text": "研鑽",
+                    "reading": "けんさん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "裏",
+                    "reading": "うら"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "僕はゲームの能力査定を　異様に気にしている！",
+            "zh-CN": "我却格外在意 游戏里给我打的能力值！",
+            "segments": [
+              {
+                "text": "僕はゲームの能力査定を　異様に気にしている！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "はゲームの"
+                  },
+                  {
+                    "text": "能力査定",
+                    "reading": "のうりょくさてい"
+                  },
+                  {
+                    "text": "を　"
+                  },
+                  {
+                    "text": "異様",
+                    "reading": "いよう"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "にしている！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "ドミニカの大砲　デロスサントスが",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスが",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスが"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "ファンイベントで思わぬユーモアを　発揮しているというのに",
+            "zh-CN": "明明在粉丝活动上 展现出意外的幽默",
+            "segments": [
+              {
+                "text": "ファンイベントで思わぬユーモアを　発揮しているというのに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ファンイベントで"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "わぬユーモアを　"
+                  },
+                  {
+                    "text": "発揮",
+                    "reading": "はっき"
+                  },
+                  {
+                    "text": "しているというのに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "ドミニカのデロスサントスとは　別のブースにて",
+            "zh-CN": "在和多米尼加的德罗斯桑托斯 不同的摊位上",
+            "segments": [
+              {
+                "text": "ドミニカのデロスサントスとは　別のブースにて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカのデロスサントスとは　"
+                  },
+                  {
+                    "text": "別",
+                    "reading": "べつ"
+                  },
+                  {
+                    "text": "のブースにて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "僕はファンとの１打席勝負で　外スラを空振る",
+            "zh-CN": "我在和粉丝的一打席对决里 对着外角滑球挥空",
+            "segments": [
+              {
+                "text": "僕はファンとの１打席勝負で　外スラを空振る",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "はファンとの１"
+                  },
+                  {
+                    "text": "打席勝負",
+                    "reading": "だせきしょうぶ"
+                  },
+                  {
+                    "text": "で　"
+                  },
+                  {
+                    "text": "外",
+                    "reading": "そと"
+                  },
+                  {
+                    "text": "スラを"
+                  },
+                  {
+                    "text": "空振",
+                    "reading": "からぶ"
+                  },
+                  {
+                    "text": "る"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "ドミニカの大砲　デロスサントスは",
+            "zh-CN": "多米尼加的大炮 德罗斯桑托斯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "手術を控えた少年のために　打席に立つけど",
+            "zh-CN": "为了即将动手术的少年 他站上了打席",
+            "segments": [
+              {
+                "text": "手術を控えた少年のために　打席に立つけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "手術",
+                    "reading": "しゅじゅつ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "控",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "えた"
+                  },
+                  {
+                    "text": "少年",
+                    "reading": "しょうねん"
+                  },
+                  {
+                    "text": "のために　"
+                  },
+                  {
+                    "text": "打席",
+                    "reading": "だせき"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "立",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "つけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "ドミニカの大砲　デロスサントスの真似をした僕は",
+            "zh-CN": "而学着多米尼加的大炮 德罗斯桑托斯的我",
+            "segments": [
+              {
+                "text": "ドミニカの大砲　デロスサントスの真似をした僕は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドミニカの"
+                  },
+                  {
+                    "text": "大砲",
+                    "reading": "たいほう"
+                  },
+                  {
+                    "text": "　デロスサントスの"
+                  },
+                  {
+                    "text": "真似",
+                    "reading": "まね"
+                  },
+                  {
+                    "text": "をした"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "約束交わした翌日　公示で二軍に落とされる！",
+            "zh-CN": "许下约定的第二天 就被公告降到了二军！",
+            "segments": [
+              {
+                "text": "約束交わした翌日　公示で二軍に落とされる！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "約束交",
+                    "reading": "やくそくか"
+                  },
+                  {
+                    "text": "わした"
+                  },
+                  {
+                    "text": "翌日",
+                    "reading": "よくじつ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "公示",
+                    "reading": "こうじ"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "二軍",
+                    "reading": "にぐん"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "とされる！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
             "order": 16,
             "japanese": "モヤ　セサル　ロサリオ　ブランコ　サンタナ",
             "zh-CN": "莫亚 塞萨尔 罗萨里奥 布兰科 桑塔纳",
@@ -606,7 +1899,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
+            "id": "game-000018",
             "order": 17,
             "japanese": "ナニータ　シリアコ　レイエス　オーティズ",
             "zh-CN": "纳尼塔 西里亚科 雷耶斯 奥尔蒂斯",
@@ -624,10 +1917,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
+            "id": "game-000019",
             "order": 18,
             "japanese": "フェルナンデス　ペゲーロ　アルモンテ　ルナ　（ロハスJr.）",
-            "zh-CN": "费尔南德斯 佩格罗 阿尔蒙特 卢纳（小罗哈斯）",
+            "zh-CN": "费尔南德斯 佩盖罗 阿尔蒙特 卢纳 （小罗哈斯）",
             "segments": [
               {
                 "text": "フェルナンデス　ペゲーロ　アルモンテ　ルナ　（ロハスJr.）",
@@ -642,10 +1935,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
+            "id": "game-000020",
             "order": 19,
             "japanese": "パラデス　ゴメス　ポランコ　マルテ　ペーニャ",
-            "zh-CN": "帕雷德斯 戈麦斯 波兰科 马尔特 佩尼亚",
+            "zh-CN": "帕雷德斯 戈麦斯 波兰科 马特 佩尼亚",
             "segments": [
               {
                 "text": "パラデス　ゴメス　ポランコ　マルテ　ペーニャ",
@@ -660,10 +1953,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
+            "id": "game-000021",
             "order": 20,
             "japanese": "オオオ⋯　デロスサントス",
-            "zh-CN": "噢噢噢…… 德洛斯桑托斯",
+            "zh-CN": "喔喔喔...... 德罗斯桑托斯",
             "segments": [
               {
                 "text": "オオオ⋯　デロスサントス",
@@ -684,12 +1977,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "デロスサントス (De Los Santos)",
+          "revisionId": 1941516,
+          "revisionUrl": "https://vocaloidlyrics.miraheze.org/wiki/%E3%83%87%E3%83%AD%E3%82%B9%E3%82%B5%E3%83%B3%E3%83%88%E3%82%B9_%28De_Los_Santos%29?oldid=1941516",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "デロスサントス (De Los Santos)",
+          "revisionId": 1941516,
+          "revisionUrl": "https://vocaloidlyrics.miraheze.org/wiki/%E3%83%87%E3%83%AD%E3%82%B9%E3%82%B5%E3%83%B3%E3%83%88%E3%82%B9_%28De_Los_Santos%29?oldid=1941516",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "De Los Santos",
           "revisionId": 337700,
@@ -698,7 +2009,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "De Los Santos",
           "revisionId": 337700,
@@ -717,10 +2028,10 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "De Los Santos",
-          "revisionId": 337700,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/De_Los_Santos?oldid=337700",
+          "provider": "vocaloid_fandom",
+          "title": "デロスサントス (De Los Santos)",
+          "revisionId": 1941516,
+          "revisionUrl": "https://vocaloidlyrics.miraheze.org/wiki/%E3%83%87%E3%83%AD%E3%82%B9%E3%82%B5%E3%83%B3%E3%83%88%E3%82%B9_%28De_Los_Santos%29?oldid=1941516",
           "licenseName": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }

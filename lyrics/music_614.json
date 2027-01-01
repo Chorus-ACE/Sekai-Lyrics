@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 614,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:02:03Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T14:19:41Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "また冬が来るたびに",
-            "zh-CN": "每当冬日再次来临",
+            "zh-CN": "每当冬天又来临",
             "segments": [
               {
                 "text": "また冬が来るたびに",
@@ -55,7 +56,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "ほら大人になるのさ",
-            "zh-CN": "瞧啊便又长大了一岁呢",
+            "zh-CN": "你看 我们又长大了一点",
             "segments": [
               {
                 "text": "ほら大人になるのさ",
@@ -80,7 +81,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "雪を手に何を作ろうかって震えた声",
-            "zh-CN": "手捧白雪用颤抖的声音问着究竟该堆些什么好",
+            "zh-CN": "手捧着雪 颤着声说 拿它做点什么好呢",
             "segments": [
               {
                 "text": "雪を手に何を作ろうかって震えた声",
@@ -134,7 +135,8 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "星の降る街をうつむいて歩く",
-            "zh-CN": "垂着头颅漫步在繁星洒落的街市",
+            "zh-CN": "低着头走在星光洒落的街上",
+            "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "星の降る街をうつむいて歩く",
@@ -177,7 +179,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "いつかまた泣くならば笑って 笑って",
-            "zh-CN": "若有朝一日再次落泪那就尽情欢笑吧 尽情欢笑吧",
+            "zh-CN": "若是总有一天还会哭 就笑吧 笑吧",
             "segments": [
               {
                 "text": "いつかまた泣くならば笑って 笑って",
@@ -216,7 +218,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "Starlight Stage いつのまにか",
-            "zh-CN": "Starlight Stage 不知不觉间",
+            "zh-CN": "星光舞台 不知不觉间",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -235,7 +237,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "今日が今日じゃなくなってったって",
-            "zh-CN": "哪怕今天早已不再是今天",
+            "zh-CN": "就算今天不再是今天",
             "segments": [
               {
                 "text": "今日が今日じゃなくなってったって",
@@ -264,7 +266,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "吐いた息はほら 僕ら生きているんだ",
-            "zh-CN": "瞧呼出的白气 正证明我们好好活着啊",
+            "zh-CN": "你看呼出的气 我们正活着",
             "segments": [
               {
                 "text": "吐いた息はほら 僕ら生きているんだ",
@@ -307,7 +309,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "積もっていく想い出がずっと何年も重なって",
-            "zh-CN": "不断堆积的回忆持续重叠了漫长岁月",
+            "zh-CN": "堆积的回忆 年复一年重叠",
             "segments": [
               {
                 "text": "積もっていく想い出がずっと何年も重なって",
@@ -357,7 +359,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "地球を覆うまできっと愛を歌うよ",
-            "zh-CN": "直到将整颗地球温柔包裹前 我一定会高声歌唱爱",
+            "zh-CN": "直到盖满地球 一定会唱着爱",
             "segments": [
               {
                 "text": "地球を覆うまできっと愛を歌うよ",
@@ -399,8 +401,639 @@
           {
             "id": "full-000011",
             "order": 10,
+            "japanese": "こみ上げてくばかりで",
+            "zh-CN": "心里的情绪一个劲往上涌",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "こみ上げてくばかりで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "こみ"
+                  },
+                  {
+                    "text": "上",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "げてくばかりで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "ほら何も残せない",
+            "zh-CN": "你看 却什么都留不下",
+            "segments": [
+              {
+                "text": "ほら何も残せない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ほら"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "残",
+                    "reading": "のこ"
+                  },
+                  {
+                    "text": "せない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "私はもう私のままでいようと星に願う",
+            "zh-CN": "向星星许愿 就做原来的我吧",
+            "segments": [
+              {
+                "text": "私はもう私のままでいようと星に願う",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "はもう"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "のままでいようと"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "う"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "さぁ、新雪に足をとられるまま",
+            "zh-CN": "来、就这样任新雪绊着脚步",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "さぁ、新雪に足をとられるまま",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さぁ、"
+                  },
+                  {
+                    "text": "新雪",
+                    "reading": "しんせつ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "足",
+                    "reading": "あし"
+                  },
+                  {
+                    "text": "をとられるまま"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "歩く街が綺麗だ そんな顔で笑って",
+            "zh-CN": "走过的街好美 带着这样的神情笑吧",
+            "segments": [
+              {
+                "text": "歩く街が綺麗だ そんな顔で笑って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "歩",
+                    "reading": "ある"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "街",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "綺麗",
+                    "reading": "きれい"
+                  },
+                  {
+                    "text": "だ そんな"
+                  },
+                  {
+                    "text": "顔",
+                    "reading": "かお"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "White Landscape 追いかけてた",
+            "zh-CN": "雪白的景色 一直追逐着",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "White Landscape 追いかけてた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "White Landscape "
+                  },
+                  {
+                    "text": "追",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "いかけてた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "きっと何年過ぎ去ったって",
+            "zh-CN": "一定 就算再过多少年",
+            "segments": [
+              {
+                "text": "きっと何年過ぎ去ったって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きっと"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "年",
+                    "reading": "ねん"
+                  },
+                  {
+                    "text": "過",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "去",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "ったって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "描いた日にはまだ 届かなくて泣くんだ",
+            "zh-CN": "也还够不到描绘的那一天 于是哭了",
+            "segments": [
+              {
+                "text": "描いた日にはまだ 届かなくて泣くんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いた"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "にはまだ "
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "かなくて"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "くんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "雪が降った後のこの世界がまだ好きだって",
+            "zh-CN": "雪后的这个世界 还是喜欢",
+            "segments": [
+              {
+                "text": "雪が降った後のこの世界がまだ好きだって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "った"
+                  },
+                  {
+                    "text": "後",
+                    "reading": "あと"
+                  },
+                  {
+                    "text": "のこの"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "がまだ"
+                  },
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きだって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "笑ってみせるには今日はちょっと寒いよ",
+            "zh-CN": "要笑着这么说 今天有点太冷了",
+            "segments": [
+              {
+                "text": "笑ってみせるには今日はちょっと寒いよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "ってみせるには"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "はちょっと"
+                  },
+                  {
+                    "text": "寒",
+                    "reading": "さむ"
+                  },
+                  {
+                    "text": "いよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "星の降る街 夜空に浮かぶメロディー",
+            "zh-CN": "星光洒落的街 浮在夜空的旋律",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "星の降る街 夜空に浮かぶメロディー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "街",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "夜空",
+                    "reading": "よぞら"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "浮",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "かぶメロディー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "生きていく どうせならば笑って 笑って",
+            "zh-CN": "活下去吧 反正都要活 就笑吧 笑吧",
+            "segments": [
+              {
+                "text": "生きていく どうせならば笑って 笑って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きていく どうせならば"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "って "
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "繋がってく星空をこんなふうに眺めている",
+            "zh-CN": "就这样望着连成一片的星空",
+            "segments": [
+              {
+                "text": "繋がってく星空をこんなふうに眺めている",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "がってく"
+                  },
+                  {
+                    "text": "星空",
+                    "reading": "ほしぞら"
+                  },
+                  {
+                    "text": "をこんなふうに"
+                  },
+                  {
+                    "text": "眺",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "めている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "それもいつの日か懐かしいと思うかな",
+            "zh-CN": "将来某天 这也会让人怀念吧",
+            "segments": [
+              {
+                "text": "それもいつの日か懐かしいと思うかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それもいつの"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "か"
+                  },
+                  {
+                    "text": "懐",
+                    "reading": "なつ"
+                  },
+                  {
+                    "text": "かしいと"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "うかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "積もっていく想い出に息苦しくならないよう",
+            "zh-CN": "为了不被堆积的回忆压得喘不过气",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "積もっていく想い出に息苦しくならないよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "積",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "もっていく"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "息苦",
+                    "reading": "いきぐる"
+                  },
+                  {
+                    "text": "しくならないよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "せめて僕ら今日もただ今日を生きていくんだ",
+            "zh-CN": "至少今天 我们也只管活过今天",
+            "segments": [
+              {
+                "text": "せめて僕ら今日もただ今日を生きていくんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "せめて"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "ら"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "もただ"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きていくんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
             "japanese": "Starlight Stage いつのまにか",
-            "zh-CN": "Starlight Stage 不知不觉间",
+            "zh-CN": "星光舞台 不知不觉间",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -416,10 +1049,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000028",
+            "order": 27,
             "japanese": "今日が今日じゃなくなってったって",
-            "zh-CN": "哪怕今天早已不再是今天",
+            "zh-CN": "就算今天不再是今天",
             "segments": [
               {
                 "text": "今日が今日じゃなくなってったって",
@@ -445,10 +1078,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000029",
+            "order": 28,
             "japanese": "吐いた息はほら 僕ら生きているんだ",
-            "zh-CN": "瞧呼出的白气 正证明我们好好活着啊",
+            "zh-CN": "你看呼出的气 我们正活着",
             "segments": [
               {
                 "text": "吐いた息はほら 僕ら生きているんだ",
@@ -488,10 +1121,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000030",
+            "order": 29,
             "japanese": "積もっていく想い出がずっと何年も重なって",
-            "zh-CN": "不断堆积的回忆持续重叠了漫长岁月",
+            "zh-CN": "堆积的回忆 年复一年重叠",
             "segments": [
               {
                 "text": "積もっていく想い出がずっと何年も重なって",
@@ -538,10 +1171,579 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "地球を覆うまできっと愛を歌うよ",
+            "zh-CN": "直到盖满地球 一定会唱着爱",
+            "segments": [
+              {
+                "text": "地球を覆うまできっと愛を歌うよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "地球",
+                    "reading": "ちきゅう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "覆",
+                    "reading": "おお"
+                  },
+                  {
+                    "text": "うまできっと"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "うよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "また冬が来るたびに",
+            "zh-CN": "每当冬天又来临",
+            "segments": [
+              {
+                "text": "また冬が来るたびに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "また"
+                  },
+                  {
+                    "text": "冬",
+                    "reading": "ふゆ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "来",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "るたびに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "ほら大人になるのさ",
+            "zh-CN": "你看 我们又长大了一点",
+            "segments": [
+              {
+                "text": "ほら大人になるのさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ほら"
+                  },
+                  {
+                    "text": "大人",
+                    "reading": "おとな"
+                  },
+                  {
+                    "text": "になるのさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "雪を手に何を作ろうかって震えた声",
+            "zh-CN": "手捧着雪 颤着声说 拿它做点什么好呢",
+            "segments": [
+              {
+                "text": "雪を手に何を作ろうかって震えた声",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "ろうかって"
+                  },
+                  {
+                    "text": "震",
+                    "reading": "ふる"
+                  },
+                  {
+                    "text": "えた"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "星の降る街をうつむいて歩く",
+            "zh-CN": "低着头走在星光洒落的街上",
+            "segments": [
+              {
+                "text": "星の降る街をうつむいて歩く",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "街",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "をうつむいて"
+                  },
+                  {
+                    "text": "歩",
+                    "reading": "ある"
+                  },
+                  {
+                    "text": "く"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "いつかまた泣くならば笑って 笑って",
+            "zh-CN": "若是总有一天还会哭 就笑吧 笑吧",
+            "segments": [
+              {
+                "text": "いつかまた泣くならば笑って 笑って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつかまた"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "くならば"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "って "
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "Starlight Stage いつのまにか",
+            "zh-CN": "星光舞台 不知不觉间",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Starlight Stage いつのまにか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Starlight Stage いつのまにか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "今日が今日じゃなくなってったって",
+            "zh-CN": "就算今天不再是今天",
+            "segments": [
+              {
+                "text": "今日が今日じゃなくなってったって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "じゃなくなってったって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "吐いた息はほら 僕ら生きているんだ",
+            "zh-CN": "你看呼出的气 我们正活着",
+            "segments": [
+              {
+                "text": "吐いた息はほら 僕ら生きているんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "吐",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "いた"
+                  },
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "はほら "
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "ら"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きているんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "積もっていく想い出がずっと何年も重なって",
+            "zh-CN": "堆积的回忆 年复一年重叠",
+            "segments": [
+              {
+                "text": "積もっていく想い出がずっと何年も重なって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "積",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "もっていく"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "がずっと"
+                  },
+                  {
+                    "text": "何年",
+                    "reading": "なんねん"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "重",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": "なって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "地球を覆うまできっと愛を歌うよ",
+            "zh-CN": "直到盖满地球 一定会唱着爱",
+            "segments": [
+              {
+                "text": "地球を覆うまできっと愛を歌うよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "地球",
+                    "reading": "ちきゅう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "覆",
+                    "reading": "おお"
+                  },
+                  {
+                    "text": "うまできっと"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "うよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "Starlight Stage いつのまにか",
+            "zh-CN": "星光舞台 不知不觉间",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Starlight Stage いつのまにか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Starlight Stage いつのまにか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "今日が今日じゃなくなってったって",
+            "zh-CN": "就算今天不再是今天",
+            "segments": [
+              {
+                "text": "今日が今日じゃなくなってったって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "じゃなくなってったって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "吐いた息はほら 僕ら生きているんだ",
+            "zh-CN": "你看呼出的气 我们正活着",
+            "segments": [
+              {
+                "text": "吐いた息はほら 僕ら生きているんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "吐",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "いた"
+                  },
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "はほら "
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "ら"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きているんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "積もっていく想い出がずっと何年も重なって",
+            "zh-CN": "堆积的回忆 年复一年重叠",
+            "segments": [
+              {
+                "text": "積もっていく想い出がずっと何年も重なって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "積",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "もっていく"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "がずっと"
+                  },
+                  {
+                    "text": "何年",
+                    "reading": "なんねん"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "重",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": "なって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
             "order": 14,
             "japanese": "地球を覆うまできっと愛を歌うよ",
-            "zh-CN": "直到将整颗地球温柔包裹前 我一定会高声歌唱爱",
+            "zh-CN": "直到盖满地球 一定会唱着爱",
             "segments": [
               {
                 "text": "地球を覆うまできっと愛を歌うよ",
@@ -587,12 +1789,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "スターナイトスノウ (Star Night Snow)",
+          "revisionId": 1499191,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%88%E3%82%B9%E3%83%8E%E3%82%A6_%28Star_Night_Snow%29?oldid=1499191",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "スターナイトスノウ (Star Night Snow)",
+          "revisionId": 1499191,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%88%E3%82%B9%E3%83%8E%E3%82%A6_%28Star_Night_Snow%29?oldid=1499191",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Star Night Snow",
           "revisionId": 278442,
@@ -601,7 +1821,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Star Night Snow",
           "revisionId": 278442,
@@ -620,12 +1840,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Star Night Snow",
-          "revisionId": 278442,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Star_Night_Snow?oldid=278442",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "スターナイトスノウ (Star Night Snow)",
+          "revisionId": 1499191,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%8A%E3%82%A4%E3%83%88%E3%82%B9%E3%83%8E%E3%82%A6_%28Star_Night_Snow%29?oldid=1499191",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

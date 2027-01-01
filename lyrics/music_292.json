@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 292,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:19Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T13:39:17Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "「だけど大丈夫」",
-            "zh-CN": "「但是没关系的」",
+            "zh-CN": "「不过没关系」",
             "segments": [
               {
                 "text": "「だけど大丈夫」",
@@ -47,11 +48,11 @@
           {
             "id": "full-000002",
             "order": 1,
-            "japanese": "そんなたやすい言葉が僕にのしかかって",
-            "zh-CN": "那样轻巧的话语沉沉压在我身上",
+            "japanese": "そんなたやすい言葉が",
+            "zh-CN": "这样一句轻巧的话",
             "segments": [
               {
-                "text": "そんなたやすい言葉が僕にのしかかって",
+                "text": "そんなたやすい言葉が",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -63,7 +64,22 @@
                   },
                   {
                     "text": "が"
-                  },
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000003",
+            "order": 2,
+            "japanese": "僕にのしかかって",
+            "zh-CN": "却重重压在我身上",
+            "segments": [
+              {
+                "text": "僕にのしかかって",
+                "performerIds": [],
+                "ruby": [
                   {
                     "text": "僕",
                     "reading": "ぼく"
@@ -77,10 +93,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000003",
-            "order": 2,
+            "id": "full-000004",
+            "order": 3,
             "japanese": "今日もどうにかなりそうだ",
-            "zh-CN": "今天也快要支撑不住了",
+            "zh-CN": "今天也快要撑不住了",
             "segments": [
               {
                 "text": "今日もどうにかなりそうだ",
@@ -99,10 +115,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000004",
-            "order": 3,
+            "id": "full-000005",
+            "order": 4,
             "japanese": "ここからはずっと",
-            "zh-CN": "从这里开始一直",
+            "zh-CN": "从今往后 我就一直",
             "segments": [
               {
                 "text": "ここからはずっと",
@@ -117,10 +133,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000005",
-            "order": 4,
+            "id": "full-000006",
+            "order": 5,
             "japanese": "各駅停車の片道切符を握って",
-            "zh-CN": "紧握各站停车的单程车票",
+            "zh-CN": "攥着一张慢车的单程票",
             "segments": [
               {
                 "text": "各駅停車の片道切符を握って",
@@ -153,10 +169,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "ただ眠りにつくの",
-            "zh-CN": "只是沉沉睡去",
+            "zh-CN": "只管睡去",
             "segments": [
               {
                 "text": "ただ眠りにつくの",
@@ -178,10 +194,1704 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "思い出の地図も",
+            "zh-CN": "就连回忆的地图",
+            "segments": [
+              {
+                "text": "思い出の地図も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "地図",
+                    "reading": "ちず"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "色褪せて読めなくなってしまっていて",
+            "zh-CN": "也褪色得看不清了",
+            "segments": [
+              {
+                "text": "色褪せて読めなくなってしまっていて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "色褪",
+                    "reading": "いろあ"
+                  },
+                  {
+                    "text": "せて"
+                  },
+                  {
+                    "text": "読",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "めなくなってしまっていて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "でも破り捨てずにいたんだ",
+            "zh-CN": "可我始终没把它撕掉",
+            "segments": [
+              {
+                "text": "でも破り捨てずにいたんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "でも"
+                  },
+                  {
+                    "text": "破",
+                    "reading": "やぶ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てずにいたんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "今更だ",
+            "zh-CN": "事到如今了",
+            "segments": [
+              {
+                "text": "今更だ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今更",
+                    "reading": "いまさら"
+                  },
+                  {
+                    "text": "だ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "これから",
+            "zh-CN": "接下来",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "これから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "これから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "いちにのさんで",
+            "zh-CN": "数着一二三",
+            "segments": [
+              {
+                "text": "いちにのさんで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いちにのさんで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "世界を 飛び出したとして",
+            "zh-CN": "就算跳出这个世界",
+            "segments": [
+              {
+                "text": "世界を 飛び出したとして",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "を "
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "び"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "したとして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "何が変わるの？",
+            "zh-CN": "又能改变什么呢？",
+            "segments": [
+              {
+                "text": "何が変わるの？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わるの？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "何も変わらないよな",
+            "zh-CN": "什么都不会变吧",
+            "segments": [
+              {
+                "text": "何も変わらないよな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わらないよな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "その先 よんごろくの後の",
+            "zh-CN": "再往后 四五六之后的",
+            "segments": [
+              {
+                "text": "その先 よんごろくの後の",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": " よんごろくの"
+                  },
+                  {
+                    "text": "後",
+                    "reading": "あと"
+                  },
+                  {
+                    "text": "の"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "未来を ぶち壊していける",
+            "zh-CN": "未来 我也能砸个粉碎",
+            "segments": [
+              {
+                "text": "未来を ぶち壊していける",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "を ぶち"
+                  },
+                  {
+                    "text": "壊",
+                    "reading": "こわ"
+                  },
+                  {
+                    "text": "していける"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "みたいな 強がりも安堵に変わる",
+            "zh-CN": "这样的逞强 也会变成安心",
+            "segments": [
+              {
+                "text": "みたいな 強がりも安堵に変わる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "みたいな "
+                  },
+                  {
+                    "text": "強",
+                    "reading": "つよ"
+                  },
+                  {
+                    "text": "がりも"
+                  },
+                  {
+                    "text": "安堵",
+                    "reading": "あんど"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "その日まで",
+            "zh-CN": "直到那一天",
+            "segments": [
+              {
+                "text": "その日まで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "まで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "ただ僕を待っていて",
+            "zh-CN": "只要等着我就好",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ただ僕を待っていて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ただ"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "待",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っていて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "たまに落ち込んで",
+            "zh-CN": "就算偶尔消沉",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "たまに落ち込んで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "たまに"
+                  },
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ち"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "んで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "ひどく憂鬱な朝を迎えたって",
+            "zh-CN": "迎来糟透了的忧郁早晨",
+            "segments": [
+              {
+                "text": "ひどく憂鬱な朝を迎えたって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ひどく"
+                  },
+                  {
+                    "text": "憂鬱",
+                    "reading": "ゆううつ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "迎",
+                    "reading": "むか"
+                  },
+                  {
+                    "text": "えたって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "平然を装った",
+            "zh-CN": "我也装作若无其事",
+            "segments": [
+              {
+                "text": "平然を装った",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "平然",
+                    "reading": "へいぜん"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "装",
+                    "reading": "よそお"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "そうやって段々と輝きを失ってしまうんだろうか？",
+            "zh-CN": "就这样 一点一点失去光彩了吗？",
+            "segments": [
+              {
+                "text": "そうやって段々と輝きを失ってしまうんだろうか？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そうやって"
+                  },
+                  {
+                    "text": "段々",
+                    "reading": "だんだん"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "きを"
+                  },
+                  {
+                    "text": "失",
+                    "reading": "うしな"
+                  },
+                  {
+                    "text": "ってしまうんだろうか？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "そっか",
+            "zh-CN": "这样啊",
+            "segments": [
+              {
+                "text": "そっか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そっか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "考えたくないや",
+            "zh-CN": "不想去想啊",
+            "segments": [
+              {
+                "text": "考えたくないや",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "考",
+                    "reading": "かんが"
+                  },
+                  {
+                    "text": "えたくないや"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "存在価値だって徐々に",
+            "zh-CN": "就连自己存在的价值",
+            "segments": [
+              {
+                "text": "存在価値だって徐々に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "存在",
+                    "reading": "そんざい"
+                  },
+                  {
+                    "text": "価値",
+                    "reading": "かち"
+                  },
+                  {
+                    "text": "だって"
+                  },
+                  {
+                    "text": "徐々",
+                    "reading": "じょじょ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "はっきりと伝えられなくなっている",
+            "zh-CN": "也渐渐说不清了",
+            "segments": [
+              {
+                "text": "はっきりと伝えられなくなっている",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "はっきりと"
+                  },
+                  {
+                    "text": "伝",
+                    "reading": "つた"
+                  },
+                  {
+                    "text": "えられなくなっている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "溜め息ばかりが増えてしまう",
+            "zh-CN": "叹气越来越多",
+            "segments": [
+              {
+                "text": "溜め息ばかりが増えてしまう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "溜",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "め"
+                  },
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "ばかりが"
+                  },
+                  {
+                    "text": "増",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "えてしまう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "そんな日々に流され続けて",
+            "zh-CN": "被这样的日子一直推着走",
+            "segments": [
+              {
+                "text": "そんな日々に流され続けて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そんな"
+                  },
+                  {
+                    "text": "日々",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "流",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "され"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "罪を重ねる",
+            "zh-CN": "一再犯下罪过",
+            "segments": [
+              {
+                "text": "罪を重ねる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "罪",
+                    "reading": "つみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "重",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": "ねる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "例えば さんにいちの魔法で",
+            "zh-CN": "比方说 就算用三二一的魔法",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "例えば さんにいちの魔法で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "例",
+                    "reading": "たと"
+                  },
+                  {
+                    "text": "えば さんにいちの"
+                  },
+                  {
+                    "text": "魔法",
+                    "reading": "まほう"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "宇宙を 作り直したとして",
+            "zh-CN": "把宇宙重造一遍",
+            "segments": [
+              {
+                "text": "宇宙を 作り直したとして",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "宇宙",
+                    "reading": "うちゅう"
+                  },
+                  {
+                    "text": "を "
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "直",
+                    "reading": "なお"
+                  },
+                  {
+                    "text": "したとして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "きっと未来は今に収束するの",
+            "zh-CN": "未来也一定会收束到现在",
+            "segments": [
+              {
+                "text": "きっと未来は今に収束するの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きっと"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "収束",
+                    "reading": "しゅうそく"
+                  },
+                  {
+                    "text": "するの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "それから 最終章までずっと",
+            "zh-CN": "那么 一直到最终章",
+            "segments": [
+              {
+                "text": "それから 最終章までずっと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それから "
+                  },
+                  {
+                    "text": "最",
+                    "reading": "さい"
+                  },
+                  {
+                    "text": "終章",
+                    "reading": "しゅうしょう"
+                  },
+                  {
+                    "text": "までずっと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "滲んだ思い吐き出していけばいいか",
+            "zh-CN": "把洇开的心情 吐出来就好了吧",
+            "segments": [
+              {
+                "text": "滲んだ思い吐き出していけばいいか",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "滲",
+                    "reading": "にじ"
+                  },
+                  {
+                    "text": "んだ"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "吐",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "していけばいいか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "それぞれのやり方で",
+            "zh-CN": "用各自的方式",
+            "segments": [
+              {
+                "text": "それぞれのやり方で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それぞれのやり"
+                  },
+                  {
+                    "text": "方",
+                    "reading": "かた"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "ありふれていた答えも 次第にあやふやになって",
+            "zh-CN": "曾经随处可见的答案 也渐渐模糊了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ありふれていた答えも 次第にあやふやになって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ありふれていた"
+                  },
+                  {
+                    "text": "答",
+                    "reading": "こた"
+                  },
+                  {
+                    "text": "えも "
+                  },
+                  {
+                    "text": "次第",
+                    "reading": "しだい"
+                  },
+                  {
+                    "text": "にあやふやになって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "どうでもいいね",
+            "zh-CN": "无所谓了呢",
+            "segments": [
+              {
+                "text": "どうでもいいね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どうでもいいね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "本当どうでもいいよね",
+            "zh-CN": "真的无所谓了吧",
+            "segments": [
+              {
+                "text": "本当どうでもいいよね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "本当",
+                    "reading": "ほんとう"
+                  },
+                  {
+                    "text": "どうでもいいよね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "過去に残した思いは",
+            "zh-CN": "留在过去的心意",
+            "segments": [
+              {
+                "text": "過去に残した思いは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "過去",
+                    "reading": "かこ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "残",
+                    "reading": "のこ"
+                  },
+                  {
+                    "text": "した"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "あの日に取りに行けやしない",
+            "zh-CN": "根本没法回到那天去拿",
+            "segments": [
+              {
+                "text": "あの日に取りに行けやしない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あの"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "取",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "りに"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "けやしない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "だから 僕ら前に進むの",
+            "zh-CN": "所以 我们往前走",
+            "segments": [
+              {
+                "text": "だから 僕ら前に進むの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だから "
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "ら"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "進",
+                    "reading": "すす"
+                  },
+                  {
+                    "text": "むの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "これから いちにのさんで",
+            "zh-CN": "接下来 数着一二三",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "これから いちにのさんで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "これから いちにのさんで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000046",
+            "order": 45,
+            "japanese": "世界を 飛び出したとして",
+            "zh-CN": "就算跳出这个世界",
+            "segments": [
+              {
+                "text": "世界を 飛び出したとして",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "を "
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "び"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "したとして"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000047",
+            "order": 46,
+            "japanese": "何が変わるの？",
+            "zh-CN": "又能改变什么呢？",
+            "segments": [
+              {
+                "text": "何が変わるの？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わるの？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
+            "japanese": "何も変わらないよな",
+            "zh-CN": "什么都不会变吧",
+            "segments": [
+              {
+                "text": "何も変わらないよな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わらないよな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000049",
+            "order": 48,
+            "japanese": "その先 よんごろくの後の",
+            "zh-CN": "再往后 四五六之后的",
+            "segments": [
+              {
+                "text": "その先 よんごろくの後の",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": " よんごろくの"
+                  },
+                  {
+                    "text": "後",
+                    "reading": "あと"
+                  },
+                  {
+                    "text": "の"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000050",
+            "order": 49,
+            "japanese": "未来を ぶち壊していける",
+            "zh-CN": "未来 我也能砸个粉碎",
+            "segments": [
+              {
+                "text": "未来を ぶち壊していける",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "を ぶち"
+                  },
+                  {
+                    "text": "壊",
+                    "reading": "こわ"
+                  },
+                  {
+                    "text": "していける"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000051",
+            "order": 50,
+            "japanese": "みたいな 強がりも安堵に変わる",
+            "zh-CN": "这样的逞强 也会变成安心",
+            "segments": [
+              {
+                "text": "みたいな 強がりも安堵に変わる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "みたいな "
+                  },
+                  {
+                    "text": "強",
+                    "reading": "つよ"
+                  },
+                  {
+                    "text": "がりも"
+                  },
+                  {
+                    "text": "安堵",
+                    "reading": "あんど"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000052",
+            "order": 51,
+            "japanese": "その日まで",
+            "zh-CN": "直到那一天",
+            "segments": [
+              {
+                "text": "その日まで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "まで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000053",
+            "order": 52,
+            "japanese": "僕はもう待っていない",
+            "zh-CN": "我已经不再等了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "僕はもう待っていない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "はもう"
+                  },
+                  {
+                    "text": "待",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っていない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000054",
+            "order": 53,
+            "japanese": "で少しずつ変わり始めるから",
+            "zh-CN": "要一点一点开始改变",
+            "segments": [
+              {
+                "text": "で少しずつ変わり始めるから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "しずつ"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わり"
+                  },
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "めるから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000055",
+            "order": 54,
+            "japanese": "一握りの期待を糧に生きていく",
+            "zh-CN": "以一小把期待为食粮活下去",
+            "segments": [
+              {
+                "text": "一握りの期待を糧に生きていく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "一握",
+                    "reading": "ひとにぎ"
+                  },
+                  {
+                    "text": "りの"
+                  },
+                  {
+                    "text": "期待",
+                    "reading": "きたい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "糧",
+                    "reading": "かて"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きていく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000056",
+            "order": 55,
+            "japanese": "これまでの自分に胸を張れるように",
+            "zh-CN": "好对一路走来的自己挺起胸膛",
+            "segments": [
+              {
+                "text": "これまでの自分に胸を張れるように",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "これまでの"
+                  },
+                  {
+                    "text": "自分",
+                    "reading": "じぶん"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "胸",
+                    "reading": "むね"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "張",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "れるように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "「だけど大丈夫」",
+            "zh-CN": "「不过没关系」",
+            "segments": [
+              {
+                "text": "「だけど大丈夫」",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「だけど"
+                  },
+                  {
+                    "text": "大丈夫",
+                    "reading": "だいじょうぶ"
+                  },
+                  {
+                    "text": "」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "そんなたやすい言葉が僕にのしかかって",
+            "zh-CN": "这样一句轻巧的话 却重重压在我身上",
+            "segments": [
+              {
+                "text": "そんなたやすい言葉が僕にのしかかって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そんなたやすい"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "にのしかかって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "今日もどうにかなりそうだ",
+            "zh-CN": "今天也快要撑不住了",
+            "segments": [
+              {
+                "text": "今日もどうにかなりそうだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "もどうにかなりそうだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "ここからはずっと",
+            "zh-CN": "从今往后 我就一直",
+            "segments": [
+              {
+                "text": "ここからはずっと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ここからはずっと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "各駅停車の片道切符を握って",
+            "zh-CN": "攥着一张慢车的单程票",
+            "segments": [
+              {
+                "text": "各駅停車の片道切符を握って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "各駅停車",
+                    "reading": "かくえきていしゃ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "片道切符",
+                    "reading": "かたみちきっぷ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "握",
+                    "reading": "にぎ"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "ただ眠りにつくの",
+            "zh-CN": "只管睡去",
+            "segments": [
+              {
+                "text": "ただ眠りにつくの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ただ"
+                  },
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "りにつくの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
             "order": 6,
             "japanese": "思い出の地図も",
-            "zh-CN": "回忆的地图也",
+            "zh-CN": "就连回忆的地图",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -215,10 +1925,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
+            "id": "game-000008",
             "order": 7,
             "japanese": "色褪せて読めなくなってしまっていて",
-            "zh-CN": "褪色得难以辨认读懂",
+            "zh-CN": "也褪色得看不清了",
             "segments": [
               {
                 "text": "色褪せて読めなくなってしまっていて",
@@ -244,10 +1954,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
+            "id": "game-000009",
             "order": 8,
             "japanese": "でも破り捨てずにいたんだ",
-            "zh-CN": "却始终没有撕碎丢弃",
+            "zh-CN": "可我始终没把它撕掉",
             "segments": [
               {
                 "text": "でも破り捨てずにいたんだ",
@@ -276,10 +1986,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
+            "id": "game-000010",
             "order": 9,
             "japanese": "今更だ",
-            "zh-CN": "事到如今",
+            "zh-CN": "事到如今了",
             "segments": [
               {
                 "text": "今更だ",
@@ -298,10 +2008,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
+            "id": "game-000011",
             "order": 10,
             "japanese": "これからいちにのさんで",
-            "zh-CN": "此刻开始一二三",
+            "zh-CN": "接下来 数着一二三",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -317,10 +2027,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
+            "id": "game-000012",
             "order": 11,
             "japanese": "世界を飛び出したとして",
-            "zh-CN": "纵然飞跃冲出这个世界",
+            "zh-CN": "就算跳出这个世界",
             "segments": [
               {
                 "text": "世界を飛び出したとして",
@@ -353,10 +2063,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
+            "id": "game-000013",
             "order": 12,
             "japanese": "何が変わるの？何も変わらないよな",
-            "zh-CN": "又能改变什么呢？什么都改变不了吧",
+            "zh-CN": "又能改变什么呢？ 什么都不会变吧",
             "segments": [
               {
                 "text": "何が変わるの？何も変わらないよな",
@@ -396,10 +2106,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
+            "id": "game-000014",
             "order": 13,
             "japanese": "その先よんごろくの後の",
-            "zh-CN": "那之后四五六之后",
+            "zh-CN": "再往后 四五六之后的",
             "segments": [
               {
                 "text": "その先よんごろくの後の",
@@ -428,10 +2138,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
+            "id": "game-000015",
             "order": 14,
             "japanese": "未来をぶち壊していける",
-            "zh-CN": "能够将未来彻底击碎",
+            "zh-CN": "未来 我也能砸个粉碎",
             "segments": [
               {
                 "text": "未来をぶち壊していける",
@@ -457,10 +2167,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
+            "id": "game-000016",
             "order": 15,
             "japanese": "みたいな強がりも安堵に変わるその日まで",
-            "zh-CN": "这样的逞强终将化为安心的那一天前",
+            "zh-CN": "这样的逞强 也会变成安心 直到那一天",
             "segments": [
               {
                 "text": "みたいな強がりも安堵に変わるその日まで",
@@ -503,10 +2213,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
+            "id": "game-000017",
             "order": 16,
             "japanese": "ありふれていた答えも次第にあやふやになって",
-            "zh-CN": "司空见惯的答案也逐渐变得模糊不清",
+            "zh-CN": "曾经随处可见的答案 也渐渐模糊了",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -536,10 +2246,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
+            "id": "game-000018",
             "order": 17,
             "japanese": "どうでもいいね本当どうでもいいよね",
-            "zh-CN": "怎样都无所谓了 真的怎样都好呢",
+            "zh-CN": "无所谓了呢 真的无所谓了吧",
             "segments": [
               {
                 "text": "どうでもいいね本当どうでもいいよね",
@@ -561,10 +2271,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
+            "id": "game-000019",
             "order": 18,
             "japanese": "過去に残した思いはあの日に取りに行けやしない",
-            "zh-CN": "遗留在过去的思念 再也无法回到那天取回",
+            "zh-CN": "留在过去的心意 根本没法回到那天去拿",
             "segments": [
               {
                 "text": "過去に残した思いはあの日に取りに行けやしない",
@@ -618,10 +2328,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
+            "id": "game-000020",
             "order": 19,
             "japanese": "だから僕ら前に進むの",
-            "zh-CN": "所以我们唯有向前迈步",
+            "zh-CN": "所以 我们往前走",
             "segments": [
               {
                 "text": "だから僕ら前に進むの",
@@ -657,10 +2367,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
+            "id": "game-000021",
             "order": 20,
             "japanese": "これからいちにのさんで",
-            "zh-CN": "此刻开始一二三",
+            "zh-CN": "接下来 数着一二三",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -676,10 +2386,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
+            "id": "game-000022",
             "order": 21,
             "japanese": "世界を飛び出したとして",
-            "zh-CN": "纵然飞跃冲出这个世界",
+            "zh-CN": "就算跳出这个世界",
             "segments": [
               {
                 "text": "世界を飛び出したとして",
@@ -712,10 +2422,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
+            "id": "game-000023",
             "order": 22,
             "japanese": "何が変わるの？何も変わらないよな",
-            "zh-CN": "又能改变什么呢？什么都改变不了吧",
+            "zh-CN": "又能改变什么呢？ 什么都不会变吧",
             "segments": [
               {
                 "text": "何が変わるの？何も変わらないよな",
@@ -755,10 +2465,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
+            "id": "game-000024",
             "order": 23,
             "japanese": "その先よんごろくの",
-            "zh-CN": "那之后四五六的",
+            "zh-CN": "再往后 四五六之后的",
             "segments": [
               {
                 "text": "その先よんごろくの",
@@ -780,10 +2490,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
+            "id": "game-000025",
             "order": 24,
             "japanese": "後の未来をぶち壊していける",
-            "zh-CN": "之后的未来能够彻底击碎",
+            "zh-CN": "未来 我也能砸个粉碎",
             "segments": [
               {
                 "text": "後の未来をぶち壊していける",
@@ -791,14 +2501,14 @@
                 "ruby": [
                   {
                     "text": "後",
-                    "reading": "み"
+                    "reading": "あと"
                   },
                   {
                     "text": "の"
                   },
                   {
                     "text": "未来",
-                    "reading": "らい"
+                    "reading": "みらい"
                   },
                   {
                     "text": "をぶち"
@@ -816,10 +2526,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
+            "id": "game-000026",
             "order": 25,
             "japanese": "みたいな強がりも安堵に変わるその日まで",
-            "zh-CN": "这样的逞强终将化为安心的那一天前",
+            "zh-CN": "这样的逞强 也会变成安心 直到那一天",
             "segments": [
               {
                 "text": "みたいな強がりも安堵に変わるその日まで",
@@ -862,10 +2572,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
+            "id": "game-000027",
             "order": 26,
             "japanese": "僕はもう待っていない",
-            "zh-CN": "我已不再驻足等待",
+            "zh-CN": "我已经不再等了",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -892,10 +2602,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
+            "id": "game-000028",
             "order": 27,
             "japanese": "で少しずつ変わり始めるから",
-            "zh-CN": "因而开始逐渐有所改变",
+            "zh-CN": "要一点一点开始改变",
             "segments": [
               {
                 "text": "で少しずつ変わり始めるから",
@@ -931,10 +2641,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
+            "id": "game-000029",
             "order": 28,
             "japanese": "一握りの期待を糧に生きていく",
-            "zh-CN": "抓紧仅存的一丝期待作为养分活下去",
+            "zh-CN": "以一小把期待为食粮活下去",
             "segments": [
               {
                 "text": "一握りの期待を糧に生きていく",
@@ -974,10 +2684,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
+            "id": "game-000030",
             "order": 29,
             "japanese": "これまでの自分に胸を張れるように",
-            "zh-CN": "为了能够挺起胸膛面对过往的自己",
+            "zh-CN": "好对一路走来的自己挺起胸膛",
             "segments": [
               {
                 "text": "これまでの自分に胸を張れるように",
@@ -1019,12 +2729,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "いちにのさんで (Ichi Ni no San de)",
+          "revisionId": 1492105,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%84%E3%81%A1%E3%81%AB%E3%81%AE%E3%81%95%E3%82%93%E3%81%A7_%28Ichi_Ni_no_San_de%29?oldid=1492105",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "いちにのさんで (Ichi Ni no San de)",
+          "revisionId": 1492105,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%84%E3%81%A1%E3%81%AB%E3%81%AE%E3%81%95%E3%82%93%E3%81%A7_%28Ichi_Ni_no_San_de%29?oldid=1492105",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Ichi Ni no San de",
           "revisionId": 288958,
@@ -1033,7 +2761,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Ichi Ni no San de",
           "revisionId": 288958,
@@ -1052,12 +2780,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Ichi Ni no San de",
-          "revisionId": 288958,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Ichi_Ni_no_San_de?oldid=288958",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "いちにのさんで (Ichi Ni no San de)",
+          "revisionId": 1492105,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%81%84%E3%81%A1%E3%81%AB%E3%81%AE%E3%81%95%E3%82%93%E3%81%A7_%28Ichi_Ni_no_San_de%29?oldid=1492105",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 275,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:17Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:37:09Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [
         {
@@ -31,14 +32,12 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "ボクは何のために歌う？　パラジクロロベンゼン",
-            "zh-CN": "我究竟是为了什么而歌唱？ 对二氯苯",
+            "japanese": "ボクは何の為に歌う？　パラジクロロベンゼン",
+            "zh-CN": "我到底为什么而唱？ 对二氯苯",
             "segments": [
               {
-                "text": "ボクは何のために歌う？　パラジクロロベンゼン",
-                "performerIds": [
-                  "歌唱者-23"
-                ],
+                "text": "ボクは何の為に歌う？　パラジクロロベンゼン",
+                "performerIds": [],
                 "ruby": [
                   {
                     "text": "ボクは"
@@ -48,7 +47,14 @@
                     "reading": "なん"
                   },
                   {
-                    "text": "のために"
+                    "text": "の"
+                  },
+                  {
+                    "text": "為",
+                    "reading": "ため"
+                  },
+                  {
+                    "text": "に"
                   },
                   {
                     "text": "歌",
@@ -66,7 +72,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "ただ意味も理解せずに歌う　パラジクロロベンゼン",
-            "zh-CN": "只是不明其意地歌唱着 对二氯苯",
+            "zh-CN": "连意思都不懂 只是唱 对二氯苯",
             "segments": [
               {
                 "text": "ただ意味も理解せずに歌う　パラジクロロベンゼン",
@@ -107,8 +113,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "そう答え求め走り出した　パラジクロロベンゼン",
-            "zh-CN": "没错 追寻答案奔跑而出 对二氯苯",
-            "stanzaBreakBefore": true,
+            "zh-CN": "为了找答案 我跑了出去 对二氯苯",
             "segments": [
               {
                 "text": "そう答え求め走り出した　パラジクロロベンゼン",
@@ -156,7 +161,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "その先にたどり着いて何もないと知ったけど",
-            "zh-CN": "虽然抵达前方后才明白一无所有",
+            "zh-CN": "跑到尽头 才知道那里什么都没有 可是",
             "segments": [
               {
                 "text": "その先にたどり着いて何もないと知ったけど",
@@ -204,7 +209,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "さあ 歌いましょう踊りましょう　パラジクロロベンゼン",
-            "zh-CN": "来吧 尽情歌唱尽情起舞 对二氯苯",
+            "zh-CN": "来 唱吧 跳吧 对二氯苯",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -240,7 +245,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "さあ 喚きましょう叫びましょう　パラジクロロベンゼン",
-            "zh-CN": "来吧 放声呼喊放声尖叫 对二氯苯",
+            "zh-CN": "来 嚷吧 喊吧 对二氯苯",
             "segments": [
               {
                 "text": "さあ 喚きましょう叫びましょう　パラジクロロベンゼン",
@@ -275,8 +280,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "犬も猫も牛も豚もみな　パラジクロロベンゼン",
-            "zh-CN": "狗也猫也牛也猪也统统 对二氯苯",
-            "stanzaBreakBefore": true,
+            "zh-CN": "狗啊猫啊牛啊猪啊 全都来 对二氯苯",
             "segments": [
               {
                 "text": "犬も猫も牛も豚もみな　パラジクロロベンゼン",
@@ -321,11 +325,11 @@
           {
             "id": "full-000008",
             "order": 7,
-            "japanese": "さあ 狂いましょう眠りましょう　朽ち果てるまで　さぁ",
-            "zh-CN": "来吧 陷入疯狂沉沉睡去 直至腐朽殆尽 来吧",
+            "japanese": "さあ 狂いましょう眠りましょう　朽ち果てるまで　さぁ！",
+            "zh-CN": "来 发疯吧 睡去吧 直到烂透为止 来吧！",
             "segments": [
               {
-                "text": "さあ 狂いましょう眠りましょう　朽ち果てるまで　さぁ",
+                "text": "さあ 狂いましょう眠りましょう　朽ち果てるまで　さぁ！",
                 "performerIds": [
                   "歌唱者-22",
                   "歌唱者-23"
@@ -360,7 +364,7 @@
                     "reading": "は"
                   },
                   {
-                    "text": "てるまで　さぁ"
+                    "text": "てるまで　さぁ！"
                   }
                 ]
               }
@@ -371,7 +375,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "ルールがボクは嫌で　ただ縛られたくなくて",
-            "zh-CN": "我讨厌规则 只是不想被束缚",
+            "zh-CN": "我讨厌规矩 只是不想被管着",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -406,7 +410,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "だからボクは逃げ出して　後先の事は忘れ",
-            "zh-CN": "所以我逃了出去 抛下了前因后果",
+            "zh-CN": "所以我逃了出来 后果全抛在脑后",
             "segments": [
               {
                 "text": "だからボクは逃げ出して　後先の事は忘れ",
@@ -461,8 +465,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "指図されるのが嫌で　少し悪になりたくて",
-            "zh-CN": "讨厌被人指手画脚 想要变得叛逆一点",
-            "stanzaBreakBefore": true,
+            "zh-CN": "讨厌被人指使 想稍微学坏一点",
             "segments": [
               {
                 "text": "指図されるのが嫌で　少し悪になりたくて",
@@ -508,7 +511,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "深夜家を抜け出して　夜の街を走り抜け",
-            "zh-CN": "深夜溜出家门 奔跑穿过夜色中的街巷",
+            "zh-CN": "深夜溜出家门 跑过夜里的街",
             "segments": [
               {
                 "text": "深夜家を抜け出して　夜の街を走り抜け",
@@ -575,7 +578,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "何の為に生きるのか　ボクは野良猫に話しかけた",
-            "zh-CN": "人究竟是为了什么而活着 我向野猫搭话道",
+            "zh-CN": "人到底为什么活着 我问野猫",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -629,7 +632,7 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "猫は何も答えずに　ただ見下した眼でボクを見た",
-            "zh-CN": "猫咪什么也没有回答 只是用鄙夷的眼神看着我",
+            "zh-CN": "猫什么也没答 只用瞧不起人的眼神看我",
             "segments": [
               {
                 "text": "猫は何も答えずに　ただ見下した眼でボクを見た",
@@ -689,8 +692,7 @@
             "id": "full-000015",
             "order": 14,
             "japanese": "飲めもしないコーヒー飲み干して　曇り空を見上げたんだ",
-            "zh-CN": "喝光了本咽不下的咖啡 抬头仰望着阴云密布的天空",
-            "stanzaBreakBefore": true,
+            "zh-CN": "把根本喝不了的咖啡一口灌下 抬头看着阴天",
             "segments": [
               {
                 "text": "飲めもしないコーヒー飲み干して　曇り空を見上げたんだ",
@@ -749,7 +751,7 @@
             "id": "full-000016",
             "order": 15,
             "japanese": "今のボクに何が出来る？　それすらわからない",
-            "zh-CN": "现在的我能做些什么？ 连这个都不知道",
+            "zh-CN": "现在的我能做什么？ 连这个都不知道",
             "segments": [
               {
                 "text": "今のボクに何が出来る？　それすらわからない",
@@ -786,8 +788,659 @@
           {
             "id": "full-000017",
             "order": 16,
+            "japanese": "だからボクは歌い叫ぶんだ　パラジクロロベンゼン",
+            "zh-CN": "所以我又唱又喊 对二氯苯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "だからボクは歌い叫ぶんだ　パラジクロロベンゼン",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だからボクは"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "ぶんだ　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "その意味も理解せずに喚く　パラジクロロベンゼン",
+            "zh-CN": "连意思都不懂 只是乱嚷 对二氯苯",
+            "segments": [
+              {
+                "text": "その意味も理解せずに喚く　パラジクロロベンゼン",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "理解",
+                    "reading": "りかい"
+                  },
+                  {
+                    "text": "せずに"
+                  },
+                  {
+                    "text": "喚",
+                    "reading": "わめ"
+                  },
+                  {
+                    "text": "く　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "これでキミは満足出来るの？　パラジクロロベンゼン",
+            "zh-CN": "这样你就满意了吗？ 对二氯苯",
+            "segments": [
+              {
+                "text": "これでキミは満足出来るの？　パラジクロロベンゼン",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "これでキミは"
+                  },
+                  {
+                    "text": "満足",
+                    "reading": "まんぞく"
+                  },
+                  {
+                    "text": "出来",
+                    "reading": "でき"
+                  },
+                  {
+                    "text": "るの？　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "掟規則破ったらキミは何か変わるの？",
+            "zh-CN": "破了规矩 你就会变吗？",
+            "segments": [
+              {
+                "text": "掟規則破ったらキミは何か変わるの？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "掟",
+                    "reading": "おきて"
+                  },
+                  {
+                    "text": "規則",
+                    "reading": "きそく"
+                  },
+                  {
+                    "text": "破",
+                    "reading": "やぶ"
+                  },
+                  {
+                    "text": "ったらキミは"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "か"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わるの？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "そう 誰でもいいぶちまけたい 　パラジクロロベンゼン",
+            "zh-CN": "没错 对谁都行 就想一股脑倒出来 对二氯苯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そう 誰でもいいぶちまけたい 　パラジクロロベンゼン",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そう "
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "でもいいぶちまけたい 　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "悪を叩く正義ふりかざす　パラジクロロベンゼン",
+            "zh-CN": "挥舞着打击邪恶的正义 对二氯苯",
+            "segments": [
+              {
+                "text": "悪を叩く正義ふりかざす　パラジクロロベンゼン",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "悪",
+                    "reading": "あく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "叩",
+                    "reading": "たた"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "正義",
+                    "reading": "せいぎ"
+                  },
+                  {
+                    "text": "ふりかざす　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "正義盾にストレス解消　パラジクロロベンゼン",
+            "zh-CN": "拿正义当盾牌 发泄压力 对二氯苯",
+            "segments": [
+              {
+                "text": "正義盾にストレス解消　パラジクロロベンゼン",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "正義",
+                    "reading": "せいぎ"
+                  },
+                  {
+                    "text": "盾",
+                    "reading": "たて"
+                  },
+                  {
+                    "text": "にストレス"
+                  },
+                  {
+                    "text": "解消",
+                    "reading": "かいしょう"
+                  },
+                  {
+                    "text": "　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "周り止めるボクら気付かない　愚かな行為",
+            "zh-CN": "旁人劝阻 我们也没察觉 这愚蠢的行径",
+            "segments": [
+              {
+                "text": "周り止めるボクら気付かない　愚かな行為",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "周",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "めるボクら"
+                  },
+                  {
+                    "text": "気付",
+                    "reading": "きづ"
+                  },
+                  {
+                    "text": "かない　"
+                  },
+                  {
+                    "text": "愚",
+                    "reading": "おろ"
+                  },
+                  {
+                    "text": "かな"
+                  },
+                  {
+                    "text": "行為",
+                    "reading": "こうい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "この歌に意味はあるの？　この詩に意味はないよ",
+            "zh-CN": "这首歌有意义吗？ 这首诗没有意义",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この歌に意味はあるの？　この詩に意味はないよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": "はあるの？　この"
+                  },
+                  {
+                    "text": "詩",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": "はないよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "この歌に罪はあるの？　この詩に罪はないよ",
+            "zh-CN": "这首歌有罪吗？ 这首诗没有罪",
+            "segments": [
+              {
+                "text": "この歌に罪はあるの？　この詩に罪はないよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "罪",
+                    "reading": "つみ"
+                  },
+                  {
+                    "text": "はあるの？　この"
+                  },
+                  {
+                    "text": "詩",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "罪",
+                    "reading": "つみ"
+                  },
+                  {
+                    "text": "はないよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "ベンゼンに意味はあるの？　ベンゼンに意味はないよ",
+            "zh-CN": "苯有意义吗？ 苯没有意义",
+            "segments": [
+              {
+                "text": "ベンゼンに意味はあるの？　ベンゼンに意味はないよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ベンゼンに"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": "はあるの？　ベンゼンに"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": "はないよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "ベンゼンに罪はあるの？　この歌の意味は・・・ベンゼン",
+            "zh-CN": "苯有罪吗？ 这首歌的意义是......苯",
+            "segments": [
+              {
+                "text": "ベンゼンに罪はあるの？　この歌の意味は・・・ベンゼン",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ベンゼンに"
+                  },
+                  {
+                    "text": "罪",
+                    "reading": "つみ"
+                  },
+                  {
+                    "text": "はあるの？　この"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": "は・・・ベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "ボクはそして気付く　所詮はすべて偽善なんだと",
+            "zh-CN": "于是我终于发现 说到底一切都是伪善",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ボクはそして気付く　所詮はすべて偽善なんだと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ボクはそして"
+                  },
+                  {
+                    "text": "気付",
+                    "reading": "きづ"
+                  },
+                  {
+                    "text": "く　"
+                  },
+                  {
+                    "text": "所詮",
+                    "reading": "しょせん"
+                  },
+                  {
+                    "text": "はすべて"
+                  },
+                  {
+                    "text": "偽善",
+                    "reading": "ぎぜん"
+                  },
+                  {
+                    "text": "なんだと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "ボクの生きる価値は何？　野良猫は水に溺れ死んだ",
+            "zh-CN": "我活着的价值是什么？ 那只野猫淹死在了水里",
+            "segments": [
+              {
+                "text": "ボクの生きる価値は何？　野良猫は水に溺れ死んだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ボクの"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きる"
+                  },
+                  {
+                    "text": "価値",
+                    "reading": "かち"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "？　"
+                  },
+                  {
+                    "text": "野良猫",
+                    "reading": "のらねこ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "水",
+                    "reading": "みず"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "溺",
+                    "reading": "おぼ"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "死",
+                    "reading": "じ"
+                  },
+                  {
+                    "text": "んだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "空になったコーヒー投げ捨てて　闇に覆われた空を見た",
+            "zh-CN": "把喝空的咖啡一扔 望着被黑暗盖住的天空",
+            "segments": [
+              {
+                "text": "空になったコーヒー投げ捨てて　闇に覆われた空を見た",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "から"
+                  },
+                  {
+                    "text": "になったコーヒー"
+                  },
+                  {
+                    "text": "投",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "げ"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "てて　"
+                  },
+                  {
+                    "text": "闇",
+                    "reading": "やみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "覆",
+                    "reading": "おお"
+                  },
+                  {
+                    "text": "われた"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "た"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "今のボクは何をしてる？　それすらわからない",
+            "zh-CN": "现在的我在做什么？ 连这个都不知道",
+            "segments": [
+              {
+                "text": "今のボクは何をしてる？　それすらわからない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "のボクは"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "をしてる？　それすらわからない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
             "japanese": "もうなんにもわからない",
-            "zh-CN": "已经什么都不明白了",
+            "zh-CN": "已经什么都不知道了",
             "segments": [
               {
                 "text": "もうなんにもわからない",
@@ -804,10 +1457,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000034",
+            "order": 33,
             "japanese": "そしてキミはボクを笑うんだ　パラジクロロベンゼン",
-            "zh-CN": "然后你嘲笑着我 对二氯苯",
+            "zh-CN": "于是你笑我 对二氯苯",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -832,10 +1485,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000035",
+            "order": 34,
             "japanese": "そしてボクはキミを突き飛ばす　パラジクロロベンゼン",
-            "zh-CN": "然后我将你推倒开来 对二氯苯",
+            "zh-CN": "于是我把你推开 对二氯苯",
             "segments": [
               {
                 "text": "そしてボクはキミを突き飛ばす　パラジクロロベンゼン",
@@ -866,11 +1519,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000036",
+            "order": 35,
             "japanese": "ボクが正しくてキミは違う　パラジクロロベンゼン",
-            "zh-CN": "我才是正确的你全都错了 对二氯苯",
-            "stanzaBreakBefore": true,
+            "zh-CN": "我是对的 你是错的 对二氯苯",
             "segments": [
               {
                 "text": "ボクが正しくてキミは違う　パラジクロロベンゼン",
@@ -901,10 +1553,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "full-000037",
+            "order": 36,
             "japanese": "虚無に包まれては消える　ぼくが消え去るまで",
-            "zh-CN": "被虚无吞噬消弭 直至我彻底消逝",
+            "zh-CN": "被虚无裹住 又消失 直到我彻底消失",
             "segments": [
               {
                 "text": "虚無に包まれては消える　ぼくが消え去るまで",
@@ -953,10 +1605,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
-            "order": 21,
+            "id": "full-000038",
+            "order": 37,
             "japanese": "さあ　歌いましょう踊りましょう　パラジクロロベンゼン",
-            "zh-CN": "来吧 尽情歌唱尽情起舞 对二氯苯",
+            "zh-CN": "来 唱吧 跳吧 对二氯苯",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -989,10 +1641,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "full-000039",
+            "order": 38,
             "japanese": "さあ　笑いましょう妬みましょう　パラジクロロベンゼン",
-            "zh-CN": "来吧 尽情嘲笑尽情嫉妒 对二氯苯",
+            "zh-CN": "来 嘲笑吧 嫉妒吧 对二氯苯",
             "segments": [
               {
                 "text": "さあ　笑いましょう妬みましょう　パラジクロロベンゼン",
@@ -1024,10 +1676,1097 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "ボクもキミも何もかも全部　パラジクロロベンゼン",
+            "zh-CN": "我也好 你也好 一切的一切 对二氯苯",
+            "segments": [
+              {
+                "text": "ボクもキミも何もかも全部　パラジクロロベンゼン",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "ボクもキミも"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "もかも"
+                  },
+                  {
+                    "text": "全部",
+                    "reading": "ぜんぶ"
+                  },
+                  {
+                    "text": "　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "さあ　狂いましょう眠りましょう　朽ち果てるまで　さぁ！",
+            "zh-CN": "来 发疯吧 睡去吧 直到烂透为止 来吧！",
+            "segments": [
+              {
+                "text": "さあ　狂いましょう眠りましょう　朽ち果てるまで　さぁ！",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "さあ　"
+                  },
+                  {
+                    "text": "狂",
+                    "reading": "くる"
+                  },
+                  {
+                    "text": "いましょう"
+                  },
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "りましょう　"
+                  },
+                  {
+                    "text": "朽",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "ち"
+                  },
+                  {
+                    "text": "果",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "てるまで　さぁ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "ボクは何のために歌う？　パラジクロロベンゼン",
+            "zh-CN": "我到底为什么而唱？ 对二氯苯",
+            "segments": [
+              {
+                "text": "ボクは何のために歌う？　パラジクロロベンゼン",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "ボクは"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "のために"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "う？　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "ただ意味も理解せずに歌う　パラジクロロベンゼン",
+            "zh-CN": "连意思都不懂 只是唱 对二氯苯",
+            "segments": [
+              {
+                "text": "ただ意味も理解せずに歌う　パラジクロロベンゼン",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "ただ"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "理解",
+                    "reading": "りかい"
+                  },
+                  {
+                    "text": "せずに"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "う　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "そう答え求め走り出した　パラジクロロベンゼン",
+            "zh-CN": "为了找答案 我跑了出去 对二氯苯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そう答え求め走り出した　パラジクロロベンゼン",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "そう"
+                  },
+                  {
+                    "text": "答",
+                    "reading": "こた"
+                  },
+                  {
+                    "text": "え"
+                  },
+                  {
+                    "text": "求",
+                    "reading": "もと"
+                  },
+                  {
+                    "text": "め"
+                  },
+                  {
+                    "text": "走",
+                    "reading": "はし"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "した　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "その先にたどり着いて何もないと知ったけど",
+            "zh-CN": "跑到尽头 才知道那里什么都没有 可是",
+            "segments": [
+              {
+                "text": "その先にたどり着いて何もないと知ったけど",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": "にたどり"
+                  },
+                  {
+                    "text": "着",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "いて"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "もないと"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "ったけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "さあ 歌いましょう踊りましょう　パラジクロロベンゼン",
+            "zh-CN": "来 唱吧 跳吧 对二氯苯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "さあ 歌いましょう踊りましょう　パラジクロロベンゼン",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "さあ "
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "いましょう"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "りましょう　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "さあ 喚きましょう叫びましょう　パラジクロロベンゼン",
+            "zh-CN": "来 嚷吧 喊吧 对二氯苯",
+            "segments": [
+              {
+                "text": "さあ 喚きましょう叫びましょう　パラジクロロベンゼン",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "さあ "
+                  },
+                  {
+                    "text": "喚",
+                    "reading": "わめ"
+                  },
+                  {
+                    "text": "きましょう"
+                  },
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "びましょう　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "犬も猫も牛も豚もみな　パラジクロロベンゼン",
+            "zh-CN": "狗啊猫啊牛啊猪啊 全都来 对二氯苯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "犬も猫も牛も豚もみな　パラジクロロベンゼン",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "犬",
+                    "reading": "いぬ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "猫",
+                    "reading": "ねこ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "牛",
+                    "reading": "うし"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "豚",
+                    "reading": "ぶた"
+                  },
+                  {
+                    "text": "もみな　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "さあ 狂いましょう眠りましょう　朽ち果てるまで　さぁ",
+            "zh-CN": "来 发疯吧 睡去吧 直到烂透为止 来吧",
+            "segments": [
+              {
+                "text": "さあ 狂いましょう眠りましょう　朽ち果てるまで　さぁ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "さあ "
+                  },
+                  {
+                    "text": "狂",
+                    "reading": "くる"
+                  },
+                  {
+                    "text": "いましょう"
+                  },
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "りましょう　"
+                  },
+                  {
+                    "text": "朽",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "ち"
+                  },
+                  {
+                    "text": "果",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "てるまで　さぁ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "ルールがボクは嫌で　ただ縛られたくなくて",
+            "zh-CN": "我讨厌规矩 只是不想被管着",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ルールがボクは嫌で　ただ縛られたくなくて",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "ルールがボクは"
+                  },
+                  {
+                    "text": "嫌",
+                    "reading": "いや"
+                  },
+                  {
+                    "text": "で　ただ"
+                  },
+                  {
+                    "text": "縛",
+                    "reading": "しば"
+                  },
+                  {
+                    "text": "られたくなくて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "だからボクは逃げ出して　後先の事は忘れ",
+            "zh-CN": "所以我逃了出来 后果全抛在脑后",
+            "segments": [
+              {
+                "text": "だからボクは逃げ出して　後先の事は忘れ",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "だからボクは"
+                  },
+                  {
+                    "text": "逃",
+                    "reading": "に"
+                  },
+                  {
+                    "text": "げ"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "して　"
+                  },
+                  {
+                    "text": "後先",
+                    "reading": "あとさき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "指図されるのが嫌で　少し悪になりたくて",
+            "zh-CN": "讨厌被人指使 想稍微学坏一点",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "指図されるのが嫌で　少し悪になりたくて",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "指図",
+                    "reading": "さしず"
+                  },
+                  {
+                    "text": "されるのが"
+                  },
+                  {
+                    "text": "嫌",
+                    "reading": "いや"
+                  },
+                  {
+                    "text": "で　"
+                  },
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "悪",
+                    "reading": "あく"
+                  },
+                  {
+                    "text": "になりたくて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "深夜家を抜け出して　夜の街を走り抜け",
+            "zh-CN": "深夜溜出家门 跑过夜里的街",
+            "segments": [
+              {
+                "text": "深夜家を抜け出して　夜の街を走り抜け",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "深夜家",
+                    "reading": "しんやいえ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "抜",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "して　"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "街",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "走",
+                    "reading": "はし"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "抜",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "け"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "何の為に生きるのか　ボクは野良猫に話しかけた",
+            "zh-CN": "人到底为什么活着 我问野猫",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "何の為に生きるのか　ボクは野良猫に話しかけた",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "為",
+                    "reading": "ため"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きるのか　ボクは"
+                  },
+                  {
+                    "text": "野良猫",
+                    "reading": "のらねこ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "話",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "しかけた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "猫は何も答えずに　ただ見下した眼でボクを見た",
+            "zh-CN": "猫什么也没答 只用瞧不起人的眼神看我",
+            "segments": [
+              {
+                "text": "猫は何も答えずに　ただ見下した眼でボクを見た",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "猫",
+                    "reading": "ねこ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "答",
+                    "reading": "こた"
+                  },
+                  {
+                    "text": "えずに　ただ"
+                  },
+                  {
+                    "text": "見下",
+                    "reading": "みくだ"
+                  },
+                  {
+                    "text": "した"
+                  },
+                  {
+                    "text": "眼",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "でボクを"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "た"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "飲めもしないコーヒー飲み干して　曇り空を見上げたんだ",
+            "zh-CN": "把根本喝不了的咖啡一口灌下 抬头看着阴天",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "飲めもしないコーヒー飲み干して　曇り空を見上げたんだ",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "飲",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "めもしないコーヒー"
+                  },
+                  {
+                    "text": "飲",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "干",
+                    "reading": "ほ"
+                  },
+                  {
+                    "text": "して　"
+                  },
+                  {
+                    "text": "曇",
+                    "reading": "くも"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "ぞら"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "見上",
+                    "reading": "みあ"
+                  },
+                  {
+                    "text": "げたんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "今のボクに何が出来る？　それすらわからない",
+            "zh-CN": "现在的我能做什么？ 连这个都不知道",
+            "segments": [
+              {
+                "text": "今のボクに何が出来る？　それすらわからない",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "のボクに"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "出来",
+                    "reading": "でき"
+                  },
+                  {
+                    "text": "る？　それすらわからない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "もうなんにもわからない",
+            "zh-CN": "已经什么都不知道了",
+            "segments": [
+              {
+                "text": "もうなんにもわからない",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "もうなんにもわからない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "そしてキミはボクを笑うんだ　パラジクロロベンゼン",
+            "zh-CN": "于是你笑我 对二氯苯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そしてキミはボクを笑うんだ　パラジクロロベンゼン",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "そしてキミはボクを"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "うんだ　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "そしてボクはキミを突き飛ばす　パラジクロロベンゼン",
+            "zh-CN": "于是我把你推开 对二氯苯",
+            "segments": [
+              {
+                "text": "そしてボクはキミを突き飛ばす　パラジクロロベンゼン",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "そしてボクはキミを"
+                  },
+                  {
+                    "text": "突",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ばす　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "ボクが正しくてキミは違う　パラジクロロベンゼン",
+            "zh-CN": "我是对的 你是错的 对二氯苯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ボクが正しくてキミは違う　パラジクロロベンゼン",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "ボクが"
+                  },
+                  {
+                    "text": "正",
+                    "reading": "ただ"
+                  },
+                  {
+                    "text": "しくてキミは"
+                  },
+                  {
+                    "text": "違",
+                    "reading": "ちが"
+                  },
+                  {
+                    "text": "う　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "虚無に包まれては消える　ぼくが消え去るまで",
+            "zh-CN": "被虚无裹住 又消失 直到我彻底消失",
+            "segments": [
+              {
+                "text": "虚無に包まれては消える　ぼくが消え去るまで",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "虚無",
+                    "reading": "きょむ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "包",
+                    "reading": "つつ"
+                  },
+                  {
+                    "text": "まれては"
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "える　ぼくが"
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "え"
+                  },
+                  {
+                    "text": "去",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "るまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "さあ　歌いましょう踊りましょう　パラジクロロベンゼン",
+            "zh-CN": "来 唱吧 跳吧 对二氯苯",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "さあ　歌いましょう踊りましょう　パラジクロロベンゼン",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "さあ　"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "いましょう"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "りましょう　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "さあ　笑いましょう妬みましょう　パラジクロロベンゼン",
+            "zh-CN": "来 嘲笑吧 嫉妒吧 对二氯苯",
+            "segments": [
+              {
+                "text": "さあ　笑いましょう妬みましょう　パラジクロロベンゼン",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "さあ　"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "いましょう"
+                  },
+                  {
+                    "text": "妬",
+                    "reading": "ねた"
+                  },
+                  {
+                    "text": "みましょう　パラジクロロベンゼン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
             "order": 23,
             "japanese": "ボクもキミも何もかも全部　パラジクロロベンゼン",
-            "zh-CN": "我也是你也是世间万物统统 对二氯苯",
+            "zh-CN": "我也好 你也好 一切的一切 对二氯苯",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1060,10 +2799,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
+            "id": "game-000025",
             "order": 24,
             "japanese": "さあ　狂いましょう眠りましょう　朽ち果てるまで",
-            "zh-CN": "来吧 陷入疯狂沉沉睡去 直至腐朽殆尽",
+            "zh-CN": "来 发疯吧 睡去吧 直到烂透为止",
             "segments": [
               {
                 "text": "さあ　狂いましょう眠りましょう　朽ち果てるまで",
@@ -1109,7 +2848,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
+            "id": "game-000026",
             "order": 25,
             "japanese": "さぁ",
             "zh-CN": "来吧",
@@ -1136,21 +2875,39 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
-          "provider": "sekaipedia",
-          "title": "Paradichlorobenzene",
-          "revisionId": 326672,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Paradichlorobenzene?oldid=326672",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "パラジクロロベンゼン (Paradichlorobenzene)",
+          "revisionId": 1497483,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%91%E3%83%A9%E3%82%B8%E3%82%AF%E3%83%AD%E3%83%AD%E3%83%99%E3%83%B3%E3%82%BC%E3%83%B3_%28Paradichlorobenzene%29?oldid=1497483",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "パラジクロロベンゼン (Paradichlorobenzene)",
+          "revisionId": 1497483,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%91%E3%83%A9%E3%82%B8%E3%82%AF%E3%83%AD%E3%83%AD%E3%83%99%E3%83%B3%E3%82%BC%E3%83%B3_%28Paradichlorobenzene%29?oldid=1497483",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "パラジクロロベンゼン (Paradichlorobenzene)",
+          "revisionId": 1497483,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%91%E3%83%A9%E3%82%B8%E3%82%AF%E3%83%AD%E3%83%AD%E3%83%99%E3%83%B3%E3%82%BC%E3%83%B3_%28Paradichlorobenzene%29?oldid=1497483",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Paradichlorobenzene",
           "revisionId": 326672,
@@ -1159,7 +2916,16 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "Paradichlorobenzene",
+          "revisionId": 326672,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Paradichlorobenzene?oldid=326672",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Paradichlorobenzene",
           "revisionId": 326672,
@@ -1178,12 +2944,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Paradichlorobenzene",
-          "revisionId": 326672,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Paradichlorobenzene?oldid=326672",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "パラジクロロベンゼン (Paradichlorobenzene)",
+          "revisionId": 1497483,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%91%E3%83%A9%E3%82%B8%E3%82%AF%E3%83%AD%E3%83%AD%E3%83%99%E3%83%B3%E3%82%BC%E3%83%B3_%28Paradichlorobenzene%29?oldid=1497483",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

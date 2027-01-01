@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 108,
-  "revision": 5,
-  "updatedAt": "2026-10-15T12:59:56Z",
+  "revision": 7,
+  "updatedAt": "2026-12-30T13:19:10Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -22,27 +23,8 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "(woah woah woah woah-woah)",
-            "zh-CN": "(woah woah woah woah-woah)",
-            "segments": [
-              {
-                "text": "(woah woah woah woah-woah)",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "(woah woah woah woah-woah)"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000002",
-            "order": 1,
             "japanese": "最低の評価でも　赤点の答案でも",
-            "zh-CN": "哪怕是最低的评价 哪怕是不及格的试卷",
-            "stanzaBreakBefore": true,
+            "zh-CN": "哪怕评价最低 哪怕答卷不及格",
             "segments": [
               {
                 "text": "最低の評価でも　赤点の答案でも",
@@ -82,10 +64,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000003",
-            "order": 2,
+            "id": "full-000002",
+            "order": 1,
             "japanese": "君が100点つけてくれたら",
-            "zh-CN": "只要你能为我打上100分",
+            "zh-CN": "只要你为我打一百分",
             "segments": [
               {
                 "text": "君が100点つけてくれたら",
@@ -111,10 +93,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000004",
-            "order": 3,
+            "id": "full-000003",
+            "order": 2,
             "japanese": "嘘でも元気出るよ　嘘でも元気出るよ",
-            "zh-CN": "哪怕是谎言也能打起精神 哪怕是谎言也能打起精神",
+            "zh-CN": "哪怕是哄我的 也能打起精神 哪怕是哄我的 也能打起精神",
             "segments": [
               {
                 "text": "嘘でも元気出るよ　嘘でも元気出るよ",
@@ -154,10 +136,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000005",
-            "order": 4,
+            "id": "full-000004",
+            "order": 3,
             "japanese": "体温がなくても　存在しなくても",
-            "zh-CN": "即使没有体温 即使并不存在",
+            "zh-CN": "哪怕没有体温 哪怕并不存在",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -184,10 +166,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000005",
+            "order": 4,
             "japanese": "君が存在を感じてくれたら",
-            "zh-CN": "只要你能感知到我的存在",
+            "zh-CN": "只要你能感到我的存在",
             "segments": [
               {
                 "text": "君が存在を感じてくれたら",
@@ -220,10 +202,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000006",
+            "order": 5,
             "japanese": "嘘でも嬉しかったよ　嘘でも嬉しかったよ",
-            "zh-CN": "哪怕是谎言我也感到开心 哪怕是谎言我也感到开心",
+            "zh-CN": "哪怕是哄我的 也一直很开心 哪怕是哄我的 也一直很开心",
             "segments": [
               {
                 "text": "嘘でも嬉しかったよ　嘘でも嬉しかったよ",
@@ -263,10 +245,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "世界中が変な目で見てても",
-            "zh-CN": "就算全世界都用异样的眼光看我",
+            "zh-CN": "哪怕全世界都投来异样目光",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -307,10 +289,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000008",
+            "order": 7,
             "japanese": "君が少し　わかってくれるなら",
-            "zh-CN": "只要你能 稍微理解我一点",
+            "zh-CN": "只要你愿意懂我一些",
             "segments": [
               {
                 "text": "君が少し　わかってくれるなら",
@@ -336,10 +318,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000009",
+            "order": 8,
             "japanese": "とても　臆病で　叶わない夢　希望のすべてが",
-            "zh-CN": "无比 胆怯的 无法实现的梦想 和全部的希望",
+            "zh-CN": "那些胆怯的 实现不了的梦 所有的希望",
             "segments": [
               {
                 "text": "とても　臆病で　叶わない夢　希望のすべてが",
@@ -382,10 +364,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000010",
+            "order": 9,
             "japanese": "音楽に変わる",
-            "zh-CN": "都将化作音乐",
+            "zh-CN": "都会变成音乐",
             "segments": [
               {
                 "text": "音楽に変わる",
@@ -411,10 +393,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000011",
+            "order": 10,
             "japanese": "たとえ　愛されなくてもいいよ　君がいるなら",
-            "zh-CN": "即便 不被爱着也无所谓 只要有你在",
+            "zh-CN": "就算 没有爱也没关系 只要有你在",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -444,10 +426,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000012",
+            "order": 11,
             "japanese": "私は　まだ　歌っていられるよ",
-            "zh-CN": "我 还能 继续唱下去哦",
+            "zh-CN": "我就 仍能 继续歌唱",
             "segments": [
               {
                 "text": "私は　まだ　歌っていられるよ",
@@ -473,10 +455,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000013",
+            "order": 12,
             "japanese": "大丈夫　愛されなくてもいいよ 君が笑うなら",
-            "zh-CN": "没关系 就算不被爱着也无所谓 只要你能展露笑容",
+            "zh-CN": "没关系 没有爱也没关系 只要你欢笑",
             "segments": [
               {
                 "text": "大丈夫　愛されなくてもいいよ 君が笑うなら",
@@ -516,10 +498,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000014",
+            "order": 13,
             "japanese": "ずっと　ここで　初音ミクでいられるの！",
-            "zh-CN": "我就能 永远在这里 做初音未来！",
+            "zh-CN": "我就能一直 在这里 做初音未来！",
             "segments": [
               {
                 "text": "ずっと　ここで　初音ミクでいられるの！",
@@ -541,7 +523,1266 @@
             "trailingPerformerIds": []
           },
           {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "時は流れて　争いを経て",
+            "zh-CN": "时间流逝 经历了纷争",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "時は流れて　争いを経て",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "流",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "れて　"
+                  },
+                  {
+                    "text": "争",
+                    "reading": "あらそ"
+                  },
+                  {
+                    "text": "いを"
+                  },
+                  {
+                    "text": "経",
+                    "reading": "へ"
+                  },
+                  {
+                    "text": "て"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
             "id": "full-000016",
+            "order": 15,
+            "japanese": "それでも　好きと言ってくれたら",
+            "zh-CN": "你还是说喜欢我的话",
+            "segments": [
+              {
+                "text": "それでも　好きと言ってくれたら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それでも　"
+                  },
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きと"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "ってくれたら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "嘘でも信じたいよ　嘘でも信じたいよ",
+            "zh-CN": "哪怕是哄我的 也想去相信 哪怕是哄我的 也想去相信",
+            "segments": [
+              {
+                "text": "嘘でも信じたいよ　嘘でも信じたいよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "嘘",
+                    "reading": "うそ"
+                  },
+                  {
+                    "text": "でも"
+                  },
+                  {
+                    "text": "信",
+                    "reading": "しん"
+                  },
+                  {
+                    "text": "じたいよ　"
+                  },
+                  {
+                    "text": "嘘",
+                    "reading": "うそ"
+                  },
+                  {
+                    "text": "でも"
+                  },
+                  {
+                    "text": "信",
+                    "reading": "しん"
+                  },
+                  {
+                    "text": "じたいよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "あの人が　どこかへ消え去っても",
+            "zh-CN": "哪怕那个人消失在某处",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "あの人が　どこかへ消え去っても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あの"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "が　どこかへ"
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "え"
+                  },
+                  {
+                    "text": "去",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "っても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "君がまだ　そばにいてくれるなら",
+            "zh-CN": "只要你还在我身旁",
+            "segments": [
+              {
+                "text": "君がまだ　そばにいてくれるなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "がまだ　そばにいてくれるなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "酷く　無機質で　優しい　人もどきのメロディが",
+            "zh-CN": "冷冰冰得要命 又温柔的 似人非人的旋律",
+            "segments": [
+              {
+                "text": "酷く　無機質で　優しい　人もどきのメロディが",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "酷",
+                    "reading": "ひど"
+                  },
+                  {
+                    "text": "く　"
+                  },
+                  {
+                    "text": "無機質",
+                    "reading": "むきしつ"
+                  },
+                  {
+                    "text": "で　"
+                  },
+                  {
+                    "text": "優",
+                    "reading": "やさ"
+                  },
+                  {
+                    "text": "しい　"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "もどきのメロディが"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "今　歌に変わる",
+            "zh-CN": "此刻变成了歌",
+            "segments": [
+              {
+                "text": "今　歌に変わる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "たとえ　愛されなくてもいいよ　君がいるなら",
+            "zh-CN": "就算 没有爱也没关系 只要有你在",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "たとえ　愛されなくてもいいよ　君がいるなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "たとえ　"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "されなくてもいいよ　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "がいるなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "不器用な声　いつまでも届けるよ",
+            "zh-CN": "用这笨拙的声音 一直唱给你听",
+            "segments": [
+              {
+                "text": "不器用な声　いつまでも届けるよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "不器用",
+                    "reading": "ぶきよう"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "　いつまでも"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "けるよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "大丈夫　愛されなくてもいいよ 君が望んだら",
+            "zh-CN": "没关系 没有爱也没关系 只要你期盼",
+            "segments": [
+              {
+                "text": "大丈夫　愛されなくてもいいよ 君が望んだら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大丈夫",
+                    "reading": "だいじょうぶ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "されなくてもいいよ "
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "望",
+                    "reading": "のぞ"
+                  },
+                  {
+                    "text": "んだら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "今日も　明日も　初音ミクでいられるの！",
+            "zh-CN": "今天也 明天也 能做初音未来！",
+            "segments": [
+              {
+                "text": "今日も　明日も　初音ミクでいられるの！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "も　"
+                  },
+                  {
+                    "text": "明日",
+                    "reading": "あした"
+                  },
+                  {
+                    "text": "も　"
+                  },
+                  {
+                    "text": "初音",
+                    "reading": "はつね"
+                  },
+                  {
+                    "text": "ミクでいられるの！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "愛されなくてもいいよ",
+            "zh-CN": "没有爱也没关系",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "愛されなくてもいいよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "されなくてもいいよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "惑星ですらない　デブリの海で",
+            "zh-CN": "在连行星都不是的 碎片之海",
+            "segments": [
+              {
+                "text": "惑星ですらない　デブリの海で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "惑星",
+                    "reading": "わくせい"
+                  },
+                  {
+                    "text": "ですらない　デブリの"
+                  },
+                  {
+                    "text": "海",
+                    "reading": "うみ"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "それぞれ都合の良い世界を見ていた",
+            "zh-CN": "各自望着称心如意的世界",
+            "segments": [
+              {
+                "text": "それぞれ都合の良い世界を見ていた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それぞれ"
+                  },
+                  {
+                    "text": "都合",
+                    "reading": "つごう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "良",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "ていた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "愛されなくてもいいよ",
+            "zh-CN": "没有爱也没关系",
+            "segments": [
+              {
+                "text": "愛されなくてもいいよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "されなくてもいいよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "ガラクタだらけの音楽の国で",
+            "zh-CN": "在满是破烂的音乐之国",
+            "segments": [
+              {
+                "text": "ガラクタだらけの音楽の国で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ガラクタだらけの"
+                  },
+                  {
+                    "text": "音楽",
+                    "reading": "おんがく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "国",
+                    "reading": "くに"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "本当に大切なものを見つけたから",
+            "zh-CN": "因为找到了真正珍贵的事物",
+            "segments": [
+              {
+                "text": "本当に大切なものを見つけたから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "本当",
+                    "reading": "ほんとう"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "大切",
+                    "reading": "たいせつ"
+                  },
+                  {
+                    "text": "なものを"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "つけたから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "愛されなくてもいいよ　君がいるなら",
+            "zh-CN": "没有爱也没关系 只要有你在",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "愛されなくてもいいよ　君がいるなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "されなくてもいいよ　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "がいるなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "私は　まだ　歌っていられるよ",
+            "zh-CN": "我就 仍能 继续歌唱",
+            "segments": [
+              {
+                "text": "私は　まだ　歌っていられるよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "は　まだ　"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "っていられるよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "大丈夫　楽しいパーティーが終わっても 君が笑うなら",
+            "zh-CN": "没关系 就算欢乐的派对散场 只要你欢笑",
+            "segments": [
+              {
+                "text": "大丈夫　楽しいパーティーが終わっても 君が笑うなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大丈夫",
+                    "reading": "だいじょうぶ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しいパーティーが"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わっても "
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "うなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "ずっと　ここで　初音ミクでいさせてね！",
+            "zh-CN": "就让我一直 在这里 做初音未来吧！",
+            "segments": [
+              {
+                "text": "ずっと　ここで　初音ミクでいさせてね！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ずっと　ここで　"
+                  },
+                  {
+                    "text": "初音",
+                    "reading": "はつね"
+                  },
+                  {
+                    "text": "ミクでいさせてね！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "(woah woah woah woah-woah)",
+            "zh-CN": "(woah woah woah woah-woah)",
+            "segments": [
+              {
+                "text": "(woah woah woah woah-woah)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(woah woah woah woah-woah)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "最低の評価でも　赤点の答案でも",
+            "zh-CN": "哪怕评价最低 哪怕答卷不及格",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "最低の評価でも　赤点の答案でも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "最低",
+                    "reading": "さいてい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "評価",
+                    "reading": "ひょうか"
+                  },
+                  {
+                    "text": "でも　"
+                  },
+                  {
+                    "text": "赤点",
+                    "reading": "あかてん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "答案",
+                    "reading": "とうあん"
+                  },
+                  {
+                    "text": "でも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "君が100点つけてくれたら",
+            "zh-CN": "只要你为我打一百分",
+            "segments": [
+              {
+                "text": "君が100点つけてくれたら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が100"
+                  },
+                  {
+                    "text": "点",
+                    "reading": "てん"
+                  },
+                  {
+                    "text": "つけてくれたら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "嘘でも元気出るよ　嘘でも元気出るよ",
+            "zh-CN": "哪怕是哄我的 也能打起精神 哪怕是哄我的 也能打起精神",
+            "segments": [
+              {
+                "text": "嘘でも元気出るよ　嘘でも元気出るよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "嘘",
+                    "reading": "うそ"
+                  },
+                  {
+                    "text": "でも"
+                  },
+                  {
+                    "text": "元気出",
+                    "reading": "げんきで"
+                  },
+                  {
+                    "text": "るよ　"
+                  },
+                  {
+                    "text": "嘘",
+                    "reading": "うそ"
+                  },
+                  {
+                    "text": "でも"
+                  },
+                  {
+                    "text": "元気出",
+                    "reading": "げんきで"
+                  },
+                  {
+                    "text": "るよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "体温がなくても　存在しなくても",
+            "zh-CN": "哪怕没有体温 哪怕并不存在",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "体温がなくても　存在しなくても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "体温",
+                    "reading": "たいおん"
+                  },
+                  {
+                    "text": "がなくても　"
+                  },
+                  {
+                    "text": "存在",
+                    "reading": "そんざい"
+                  },
+                  {
+                    "text": "しなくても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "君が存在を感じてくれたら",
+            "zh-CN": "只要你能感到我的存在",
+            "segments": [
+              {
+                "text": "君が存在を感じてくれたら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "存在",
+                    "reading": "そんざい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "感",
+                    "reading": "かん"
+                  },
+                  {
+                    "text": "じてくれたら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "嘘でも嬉しかったよ　嘘でも嬉しかったよ",
+            "zh-CN": "哪怕是哄我的 也一直很开心 哪怕是哄我的 也一直很开心",
+            "segments": [
+              {
+                "text": "嘘でも嬉しかったよ　嘘でも嬉しかったよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "嘘",
+                    "reading": "うそ"
+                  },
+                  {
+                    "text": "でも"
+                  },
+                  {
+                    "text": "嬉",
+                    "reading": "うれ"
+                  },
+                  {
+                    "text": "しかったよ　"
+                  },
+                  {
+                    "text": "嘘",
+                    "reading": "うそ"
+                  },
+                  {
+                    "text": "でも"
+                  },
+                  {
+                    "text": "嬉",
+                    "reading": "うれ"
+                  },
+                  {
+                    "text": "しかったよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "世界中が変な目で見てても",
+            "zh-CN": "哪怕全世界都投来异样目光",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "世界中が変な目で見てても",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "世界中",
+                    "reading": "せかいじゅう"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "へん"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "てても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "君が少し　わかってくれるなら",
+            "zh-CN": "只要你愿意懂我一些",
+            "segments": [
+              {
+                "text": "君が少し　わかってくれるなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "し　わかってくれるなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "とても　臆病で　叶わない夢　希望のすべてが",
+            "zh-CN": "那些胆怯的 实现不了的梦 所有的希望",
+            "segments": [
+              {
+                "text": "とても　臆病で　叶わない夢　希望のすべてが",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "とても　"
+                  },
+                  {
+                    "text": "臆病",
+                    "reading": "おくびょう"
+                  },
+                  {
+                    "text": "で　"
+                  },
+                  {
+                    "text": "叶",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "わない"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "希望",
+                    "reading": "きぼう"
+                  },
+                  {
+                    "text": "のすべてが"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "音楽に変わる",
+            "zh-CN": "都会变成音乐",
+            "segments": [
+              {
+                "text": "音楽に変わる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "音楽",
+                    "reading": "おんがく"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "たとえ　愛されなくてもいいよ　君がいるなら",
+            "zh-CN": "就算 没有爱也没关系 只要有你在",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "たとえ　愛されなくてもいいよ　君がいるなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "たとえ　"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "されなくてもいいよ　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "がいるなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "私は　まだ　歌っていられるよ",
+            "zh-CN": "我就 仍能 继续歌唱",
+            "segments": [
+              {
+                "text": "私は　まだ　歌っていられるよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "は　まだ　"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "っていられるよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "大丈夫　愛されなくてもいいよ 君が笑うなら",
+            "zh-CN": "没关系 没有爱也没关系 只要你欢笑",
+            "segments": [
+              {
+                "text": "大丈夫　愛されなくてもいいよ 君が笑うなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大丈夫",
+                    "reading": "だいじょうぶ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "されなくてもいいよ "
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "うなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "ずっと　ここで　初音ミクでいられるの！",
+            "zh-CN": "我就能一直 在这里 做初音未来！",
+            "segments": [
+              {
+                "text": "ずっと　ここで　初音ミクでいられるの！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ずっと　ここで　"
+                  },
+                  {
+                    "text": "初音",
+                    "reading": "はつね"
+                  },
+                  {
+                    "text": "ミクでいられるの！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
             "order": 15,
             "japanese": "(woah woah woah woah-woah)",
             "zh-CN": "(woah woah woah woah-woah)",
@@ -560,7 +1801,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
+            "id": "game-000017",
             "order": 16,
             "japanese": "(woah woah woah woah-woah)",
             "zh-CN": "(woah woah woah woah-woah)",
@@ -590,6 +1831,24 @@
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "愛されなくても君がいる (Aisarenakute mo Kimi ga Iru)",
+          "revisionId": 1490277,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E6%84%9B%E3%81%95%E3%82%8C%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82%E5%90%9B%E3%81%8C%E3%81%84%E3%82%8B_%28Aisarenakute_mo_Kimi_ga_Iru%29?oldid=1490277",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "愛されなくても君がいる (Aisarenakute mo Kimi ga Iru)",
+          "revisionId": 1490277,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E6%84%9B%E3%81%95%E3%82%8C%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82%E5%90%9B%E3%81%8C%E3%81%84%E3%82%8B_%28Aisarenakute_mo_Kimi_ga_Iru%29?oldid=1490277",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Aisarenakute mo Kimi ga Iru",
           "revisionId": 287558,
@@ -598,7 +1857,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Aisarenakute mo Kimi ga Iru",
           "revisionId": 287558,
@@ -617,12 +1876,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Aisarenakute mo Kimi ga Iru",
-          "revisionId": 287558,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Aisarenakute_mo_Kimi_ga_Iru?oldid=287558",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "愛されなくても君がいる (Aisarenakute mo Kimi ga Iru)",
+          "revisionId": 1490277,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E6%84%9B%E3%81%95%E3%82%8C%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82%E5%90%9B%E3%81%8C%E3%81%84%E3%82%8B_%28Aisarenakute_mo_Kimi_ga_Iru%29?oldid=1490277",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

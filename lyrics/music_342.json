@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 342,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:26Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T13:46:04Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "ぼくらはこの大きな星のなかでずっと踊り続けるんだ",
-            "zh-CN": "我们会在这颗浩瀚的星球中一直起舞下去",
+            "zh-CN": "在这颗辽阔的星球上 我们会一直跳下去",
             "segments": [
               {
                 "text": "ぼくらはこの大きな星のなかでずっと踊り続けるんだ",
@@ -55,7 +56,7 @@
                   },
                   {
                     "text": "続",
-                    "reading": "とぅず"
+                    "reading": "つづ"
                   },
                   {
                     "text": "けるんだ"
@@ -69,7 +70,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "色も言葉も混ざり合って",
-            "zh-CN": "色彩与语言相互交融",
+            "zh-CN": "肤色与语言交融在一起",
             "segments": [
               {
                 "text": "色も言葉も混ざり合って",
@@ -112,7 +113,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "今ひとつに",
-            "zh-CN": "如今合二为一",
+            "zh-CN": "此刻合而为一",
             "segments": [
               {
                 "text": "今ひとつに",
@@ -134,7 +135,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "想いが重なって",
-            "zh-CN": "心愿相互重叠",
+            "zh-CN": "心意层层重叠",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -164,7 +165,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "遠く遠く彼方まで",
-            "zh-CN": "直到遥远的彼方",
+            "zh-CN": "向着遥远遥远的远方",
             "segments": [
               {
                 "text": "遠く遠く彼方まで",
@@ -199,11 +200,11 @@
           {
             "id": "full-000006",
             "order": 5,
-            "japanese": "届くよ　響くよ",
-            "zh-CN": "传达吧 回荡吧",
+            "japanese": "届くよ 響くよ",
+            "zh-CN": "传过去吧 响起来吧",
             "segments": [
               {
-                "text": "届くよ　響くよ",
+                "text": "届くよ 響くよ",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -211,7 +212,7 @@
                     "reading": "とど"
                   },
                   {
-                    "text": "くよ　"
+                    "text": "くよ "
                   },
                   {
                     "text": "響",
@@ -228,11 +229,11 @@
           {
             "id": "full-000007",
             "order": 6,
-            "japanese": "光り輝く　Blue Star",
-            "zh-CN": "璀璨闪耀的 Blue Star",
+            "japanese": "光り輝く 　Blue Star",
+            "zh-CN": "闪闪发光的 蔚蓝星球",
             "segments": [
               {
-                "text": "光り輝く　Blue Star",
+                "text": "光り輝く 　Blue Star",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -247,7 +248,7 @@
                     "reading": "かがや"
                   },
                   {
-                    "text": "く　Blue Star"
+                    "text": "く 　Blue Star"
                   }
                 ]
               }
@@ -257,8 +258,478 @@
           {
             "id": "full-000008",
             "order": 7,
+            "japanese": "ぼくらはこの大きな星のなかでずっと踊り続けるんだ",
+            "zh-CN": "在这颗辽阔的星球上 我们会一直跳下去",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ぼくらはこの大きな星のなかでずっと踊り続けるんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ぼくらはこの"
+                  },
+                  {
+                    "text": "大",
+                    "reading": "おお"
+                  },
+                  {
+                    "text": "きな"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "のなかでずっと"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けるんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "時間も距離も飛び超えて",
+            "zh-CN": "越过时间与距离",
+            "segments": [
+              {
+                "text": "時間も距離も飛び超えて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "時間",
+                    "reading": "じかん"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "距離",
+                    "reading": "きょり"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "び"
+                  },
+                  {
+                    "text": "超",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "繋がっていく",
+            "zh-CN": "一点点相连",
+            "segments": [
+              {
+                "text": "繋がっていく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "がっていく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "小さな部屋で生まれたメロディ 溢れるくらいの思い乗せ",
+            "zh-CN": "小房间里诞生的旋律 载着满溢的心意",
+            "segments": [
+              {
+                "text": "小さな部屋で生まれたメロディ 溢れるくらいの思い乗せ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "小",
+                    "reading": "ちい"
+                  },
+                  {
+                    "text": "さな"
+                  },
+                  {
+                    "text": "部屋",
+                    "reading": "へや"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "まれたメロディ "
+                  },
+                  {
+                    "text": "溢",
+                    "reading": "あふ"
+                  },
+                  {
+                    "text": "れるくらいの"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "せ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "駆け巡っていく　世界中の",
+            "zh-CN": "奔遍各地 全世界的",
+            "segments": [
+              {
+                "text": "駆け巡っていく　世界中の",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "駆",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "巡",
+                    "reading": "めぐ"
+                  },
+                  {
+                    "text": "っていく　"
+                  },
+                  {
+                    "text": "世界中",
+                    "reading": "せかいじゅう"
+                  },
+                  {
+                    "text": "の"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "この歌声が",
+            "zh-CN": "这阵阵歌声",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この歌声が",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  },
+                  {
+                    "text": "が"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "お願いが重なって",
+            "zh-CN": "这份份心愿 重叠在一起",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "お願いが重なって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "いが"
+                  },
+                  {
+                    "text": "重",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": "なって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "遠く遠く彼方まで",
+            "zh-CN": "向着遥远遥远的远方",
+            "segments": [
+              {
+                "text": "遠く遠く彼方まで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "彼方",
+                    "reading": "かなた"
+                  },
+                  {
+                    "text": "まで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "届くよ 響くよ",
+            "zh-CN": "传过去吧 响起来吧",
+            "segments": [
+              {
+                "text": "届くよ 響くよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "くよ "
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "くよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "未来にまで",
+            "zh-CN": "一直传到未来",
+            "segments": [
+              {
+                "text": "未来にまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "にまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "僕らが愛した",
+            "zh-CN": "我们所爱的",
+            "segments": [
+              {
+                "text": "僕らが愛した",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らが"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "した"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "この星は希望だから",
+            "zh-CN": "这颗星球就是希望 所以",
+            "segments": [
+              {
+                "text": "この星は希望だから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "希望",
+                    "reading": "きぼう"
+                  },
+                  {
+                    "text": "だから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "歌うよ　描くよ",
+            "zh-CN": "歌唱吧 描绘吧",
+            "segments": [
+              {
+                "text": "歌うよ　描くよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "うよ　"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "くよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "輝きを増す　Blue Star",
+            "zh-CN": "越来越闪耀的 蔚蓝星球",
+            "segments": [
+              {
+                "text": "輝きを増す　Blue Star",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "きを"
+                  },
+                  {
+                    "text": "増",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "す　Blue Star"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
             "japanese": "踏み出せなかった明日への一歩も",
-            "zh-CN": "就连迟迟未能迈向明天的步伐",
+            "zh-CN": "就连当初没能迈出的 走向明天的一步",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -299,10 +770,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000023",
+            "order": 22,
             "japanese": "その歌声が導いてくれたんだ",
-            "zh-CN": "也是那份歌声给予了我指引",
+            "zh-CN": "也是那歌声 引领了我",
             "segments": [
               {
                 "text": "その歌声が導いてくれたんだ",
@@ -331,10 +802,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000024",
+            "order": 23,
             "japanese": "この瞬間　この場所は",
-            "zh-CN": "此时此刻 这里的风景",
+            "zh-CN": "这一刻 这个地方",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -364,17 +835,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
-            "japanese": "もう2度と来ないから",
-            "zh-CN": "绝不会再次重来",
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "もう２度と来ないから",
+            "zh-CN": "再也不会有第二次",
             "segments": [
               {
-                "text": "もう2度と来ないから",
+                "text": "もう２度と来ないから",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "もう2"
+                    "text": "もう２"
                   },
                   {
                     "text": "度",
@@ -396,10 +867,11 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000026",
+            "order": 25,
             "japanese": "ココロをひとつに",
-            "zh-CN": "让我们心意相通",
+            "zh-CN": "让我们的心合而为一",
+            "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "ココロをひとつに",
@@ -414,10 +886,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000027",
+            "order": 26,
             "japanese": "想いが重なって",
-            "zh-CN": "心愿相互重叠",
+            "zh-CN": "心意层层重叠",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -444,10 +916,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000028",
+            "order": 27,
             "japanese": "遠く遠く彼方まで",
-            "zh-CN": "直到遥远的彼方",
+            "zh-CN": "向着遥远遥远的远方",
             "segments": [
               {
                 "text": "遠く遠く彼方まで",
@@ -480,13 +952,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
-            "japanese": "届くよ　響くよ",
-            "zh-CN": "传达吧 回荡吧",
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "届くよ 響くよ",
+            "zh-CN": "传过去吧 响起来吧",
             "segments": [
               {
-                "text": "届くよ　響くよ",
+                "text": "届くよ 響くよ",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -494,7 +966,7 @@
                     "reading": "とど"
                   },
                   {
-                    "text": "くよ　"
+                    "text": "くよ "
                   },
                   {
                     "text": "響",
@@ -509,10 +981,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000030",
+            "order": 29,
             "japanese": "未来にまで",
-            "zh-CN": "直达未来",
+            "zh-CN": "一直传到未来",
             "segments": [
               {
                 "text": "未来にまで",
@@ -531,11 +1003,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000031",
+            "order": 30,
             "japanese": "僕らが愛した",
-            "zh-CN": "我们所深爱的",
-            "stanzaBreakBefore": true,
+            "zh-CN": "我们所爱的",
             "segments": [
               {
                 "text": "僕らが愛した",
@@ -561,10 +1032,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000032",
+            "order": 31,
             "japanese": "この星はいつまでも",
-            "zh-CN": "这颗星球无论何时",
+            "zh-CN": "这颗星球会永远",
             "segments": [
               {
                 "text": "この星はいつまでも",
@@ -586,10 +1057,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000033",
+            "order": 32,
             "japanese": "歌い続ける",
-            "zh-CN": "都会继续歌唱",
+            "zh-CN": "唱下去",
             "segments": [
               {
                 "text": "歌い続ける",
@@ -615,10 +1086,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000034",
+            "order": 33,
             "japanese": "光り輝く　Blue Star",
-            "zh-CN": "璀璨闪耀的 Blue Star",
+            "zh-CN": "闪闪发光的 蔚蓝星球",
             "segments": [
               {
                 "text": "光り輝く　Blue Star",
@@ -644,10 +1115,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "full-000035",
+            "order": 34,
             "japanese": "Blue Star",
-            "zh-CN": "Blue Star",
+            "zh-CN": "蔚蓝星球",
             "segments": [
               {
                 "text": "Blue Star",
@@ -662,10 +1133,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
-            "order": 21,
+            "id": "full-000036",
+            "order": 35,
             "japanese": "ぼくらはこの大きな星のなかでずっと踊り続けるんだ",
-            "zh-CN": "我们会在这颗浩瀚的星球中一直起舞下去",
+            "zh-CN": "在这颗辽阔的星球上 我们会一直跳下去",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -698,7 +1169,7 @@
                   },
                   {
                     "text": "続",
-                    "reading": "とぅず"
+                    "reading": "つづ"
                   },
                   {
                     "text": "けるんだ"
@@ -709,10 +1180,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "full-000037",
+            "order": 36,
             "japanese": "色も言葉も混ざり合って",
-            "zh-CN": "色彩与语言相互交融",
+            "zh-CN": "肤色与语言交融在一起",
             "segments": [
               {
                 "text": "色も言葉も混ざり合って",
@@ -752,10 +1223,772 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "今ひとつになっていく",
+            "zh-CN": "此刻 渐渐合而为一",
+            "segments": [
+              {
+                "text": "今ひとつになっていく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "ひとつになっていく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "ぼくらはこの大きな星のなかでずっと踊り続けるんだ",
+            "zh-CN": "在这颗辽阔的星球上 我们会一直跳下去",
+            "segments": [
+              {
+                "text": "ぼくらはこの大きな星のなかでずっと踊り続けるんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ぼくらはこの"
+                  },
+                  {
+                    "text": "大",
+                    "reading": "おお"
+                  },
+                  {
+                    "text": "きな"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "のなかでずっと"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けるんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "色も言葉も混ざり合って",
+            "zh-CN": "肤色与语言交融在一起",
+            "segments": [
+              {
+                "text": "色も言葉も混ざり合って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "混",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "ざり"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "今ひとつに",
+            "zh-CN": "此刻合而为一",
+            "segments": [
+              {
+                "text": "今ひとつに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "ひとつに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "想いが重なって",
+            "zh-CN": "心意层层重叠",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "想いが重なって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いが"
+                  },
+                  {
+                    "text": "重",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": "なって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "遠く遠く彼方まで",
+            "zh-CN": "向着遥远遥远的远方",
+            "segments": [
+              {
+                "text": "遠く遠く彼方まで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "彼方",
+                    "reading": "かなた"
+                  },
+                  {
+                    "text": "まで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "届くよ　響くよ",
+            "zh-CN": "传过去吧 响起来吧",
+            "segments": [
+              {
+                "text": "届くよ　響くよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "くよ　"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "くよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "光り輝く　Blue Star",
+            "zh-CN": "闪闪发光的 蔚蓝星球",
+            "segments": [
+              {
+                "text": "光り輝く　Blue Star",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "く　Blue Star"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "踏み出せなかった明日への一歩も",
+            "zh-CN": "就连当初没能迈出的 走向明天的一步",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "踏み出せなかった明日への一歩も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "踏",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "せなかった"
+                  },
+                  {
+                    "text": "明日",
+                    "reading": "あす"
+                  },
+                  {
+                    "text": "への"
+                  },
+                  {
+                    "text": "一歩",
+                    "reading": "いっぽ"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "その歌声が導いてくれたんだ",
+            "zh-CN": "也是那歌声 引领了我",
+            "segments": [
+              {
+                "text": "その歌声が導いてくれたんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "導",
+                    "reading": "みちび"
+                  },
+                  {
+                    "text": "いてくれたんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "この瞬間　この場所は",
+            "zh-CN": "这一刻 这个地方",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "この瞬間　この場所は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "瞬間",
+                    "reading": "しゅんかん"
+                  },
+                  {
+                    "text": "　この"
+                  },
+                  {
+                    "text": "場所",
+                    "reading": "ばしょ"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "もう2度と来ないから",
+            "zh-CN": "再也不会有第二次",
+            "segments": [
+              {
+                "text": "もう2度と来ないから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もう2"
+                  },
+                  {
+                    "text": "度",
+                    "reading": "ど"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "来",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "ないから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "ココロをひとつに",
+            "zh-CN": "让我们的心合而为一",
+            "segments": [
+              {
+                "text": "ココロをひとつに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ココロをひとつに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "想いが重なって",
+            "zh-CN": "心意层层重叠",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "想いが重なって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いが"
+                  },
+                  {
+                    "text": "重",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": "なって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "遠く遠く彼方まで",
+            "zh-CN": "向着遥远遥远的远方",
+            "segments": [
+              {
+                "text": "遠く遠く彼方まで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "彼方",
+                    "reading": "かなた"
+                  },
+                  {
+                    "text": "まで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "届くよ　響くよ",
+            "zh-CN": "传过去吧 响起来吧",
+            "segments": [
+              {
+                "text": "届くよ　響くよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "くよ　"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "くよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "未来にまで",
+            "zh-CN": "一直传到未来",
+            "segments": [
+              {
+                "text": "未来にまで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "にまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "僕らが愛した",
+            "zh-CN": "我们所爱的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "僕らが愛した",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らが"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "した"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "この星はいつまでも",
+            "zh-CN": "这颗星球会永远",
+            "segments": [
+              {
+                "text": "この星はいつまでも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "はいつまでも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "歌い続ける",
+            "zh-CN": "唱下去",
+            "segments": [
+              {
+                "text": "歌い続ける",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "ける"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "光り輝く　Blue Star",
+            "zh-CN": "闪闪发光的 蔚蓝星球",
+            "segments": [
+              {
+                "text": "光り輝く　Blue Star",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "輝",
+                    "reading": "かがや"
+                  },
+                  {
+                    "text": "く　Blue Star"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "Blue Star",
+            "zh-CN": "蔚蓝星球",
+            "segments": [
+              {
+                "text": "Blue Star",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Blue Star"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "ぼくらはこの大きな星のなかでずっと踊り続けるんだ",
+            "zh-CN": "在这颗辽阔的星球上 我们会一直跳下去",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ぼくらはこの大きな星のなかでずっと踊り続けるんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ぼくらはこの"
+                  },
+                  {
+                    "text": "大",
+                    "reading": "おお"
+                  },
+                  {
+                    "text": "きな"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "のなかでずっと"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "けるんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "色も言葉も混ざり合って",
+            "zh-CN": "肤色与语言交融在一起",
+            "segments": [
+              {
+                "text": "色も言葉も混ざり合って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "混",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "ざり"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
             "order": 23,
             "japanese": "今ひとつになっていく",
-            "zh-CN": "如今渐渐合二为一",
+            "zh-CN": "此刻 渐渐合而为一",
             "segments": [
               {
                 "text": "今ひとつになっていく",
@@ -780,12 +2013,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Blue Star",
+          "revisionId": 1490291,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Blue_Star?oldid=1490291",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Blue Star",
+          "revisionId": 1490291,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Blue_Star?oldid=1490291",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Blue Star",
           "revisionId": 288986,
@@ -794,7 +2045,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Blue Star",
           "revisionId": 288986,
@@ -813,12 +2064,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Blue Star",
-          "revisionId": 288986,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Blue_Star?oldid=288986",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1490291,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Blue_Star?oldid=1490291",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

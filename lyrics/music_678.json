@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 678,
-  "revision": 4,
-  "updatedAt": "2026-10-14T16:47:37Z",
+  "revision": 7,
+  "updatedAt": "2026-12-30T14:27:37Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "あれは確か雨が降る夏のことでした",
-            "zh-CN": "那确实是一个下着细雨的夏日之事",
+            "zh-CN": "记得那是下着雨的夏天",
             "segments": [
               {
                 "text": "あれは確か雨が降る夏のことでした",
@@ -69,7 +70,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "名古屋駅での待ち合わせは時計台前",
-            "zh-CN": "在名古屋站的碰头地点是在时钟台前",
+            "zh-CN": "约在名古屋站 时钟台前",
             "segments": [
               {
                 "text": "名古屋駅での待ち合わせは時計台前",
@@ -109,7 +110,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "金と銀色に光る　二つの時計が刻んでる",
-            "zh-CN": "闪耀着金色与银色光辉的 两座时钟正在细细刻画",
+            "zh-CN": "闪着金银两色的光 两座钟刻着时间",
             "segments": [
               {
                 "text": "金と銀色に光る　二つの時計が刻んでる",
@@ -166,7 +167,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "その針はまだ　離れ離れでも同じ刻を示す",
-            "zh-CN": "纵然指针各自分隔两地 却依然指示着相同的时刻",
+            "zh-CN": "那指针 哪怕分隔两处 也指着同一时刻",
             "segments": [
               {
                 "text": "その針はまだ　離れ離れでも同じ刻を示す",
@@ -226,8 +227,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "私とあなたみたいだね",
-            "zh-CN": "简直就如同我和你一样呢",
-            "stanzaBreakBefore": true,
+            "zh-CN": "像我和你一样呢",
             "segments": [
               {
                 "text": "私とあなたみたいだね",
@@ -249,7 +249,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "元気に過ごしていますか？",
-            "zh-CN": "你最近过得还好吗？",
+            "zh-CN": "你过得好吗？",
             "segments": [
               {
                 "text": "元気に過ごしていますか？",
@@ -278,7 +278,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "\"If you want me to stay here with you forever\" she said me.",
-            "zh-CN": "\"If you want me to stay here with you forever\" she said me.",
+            "zh-CN": "「要是你想 我永远留在你身边」 她这样对我说。",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -297,7 +297,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "But I just couldn't figure it out. How I could miss it.",
-            "zh-CN": "But I just couldn't figure it out. How I could miss it.",
+            "zh-CN": "可我就是没能明白。 我怎么会错过呢。",
             "segments": [
               {
                 "text": "But I just couldn't figure it out. How I could miss it.",
@@ -315,7 +315,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "Did you know this a long time ago?",
-            "zh-CN": "Did you know this a long time ago?",
+            "zh-CN": "这件事 你很久以前就知道了吗？",
             "segments": [
               {
                 "text": "Did you know this a long time ago?",
@@ -333,7 +333,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "あなたの笑い方や声も全部覚えているよ",
-            "zh-CN": "你的笑声与说话的声音我全部都清晰记得哦",
+            "zh-CN": "你的笑法和声音 我全都记得",
             "segments": [
               {
                 "text": "あなたの笑い方や声も全部覚えているよ",
@@ -379,7 +379,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "懐かしくなるけど　色褪せることはないから",
-            "zh-CN": "虽然不免泛起怀念 却永远不会褪色凋零",
+            "zh-CN": "会怀念 却不会褪色",
             "segments": [
               {
                 "text": "懐かしくなるけど　色褪せることはないから",
@@ -407,8 +407,545 @@
           {
             "id": "full-000012",
             "order": 11,
+            "japanese": "例えば明日あなたがいなくなると知って",
+            "zh-CN": "要是知道明天你就不在了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "例えば明日あなたがいなくなると知って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "例",
+                    "reading": "たと"
+                  },
+                  {
+                    "text": "えば"
+                  },
+                  {
+                    "text": "明日",
+                    "reading": "あす"
+                  },
+                  {
+                    "text": "あなたがいなくなると"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "その時まで何をしているのだろう",
+            "zh-CN": "在那之前 我会做什么呢",
+            "segments": [
+              {
+                "text": "その時まで何をしているのだろう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "まで"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "をしているのだろう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "「探し出して、まだ間に合うはずだから。」",
+            "zh-CN": "「来找我吧、应该还来得及。」",
+            "segments": [
+              {
+                "text": "「探し出して、まだ間に合うはずだから。」",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "して、まだ"
+                  },
+                  {
+                    "text": "間",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "うはずだから。」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "あなたがそう言った気がした",
+            "zh-CN": "我觉得你这样说过",
+            "segments": [
+              {
+                "text": "あなたがそう言った気がした",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あなたがそう"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "った"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "がした"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "悲しむには遅くて",
+            "zh-CN": "要难过已经太迟",
+            "segments": [
+              {
+                "text": "悲しむには遅くて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "悲",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "しむには"
+                  },
+                  {
+                    "text": "遅",
+                    "reading": "おそ"
+                  },
+                  {
+                    "text": "くて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "忘れ物は　返せないまま",
+            "zh-CN": "落下的东西 还没还回去",
+            "segments": [
+              {
+                "text": "忘れ物は　返せないまま",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "物",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "は　"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "せないまま"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "秒針はいつまでも回り続け時を刻んでいる金色があなたなら銀色が私",
+            "zh-CN": "秒针一直转着 刻着时间 金色若是你 银色就是我",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "秒針はいつまでも回り続け時を刻んでいる金色があなたなら銀色が私",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "秒針",
+                    "reading": "びょうしん"
+                  },
+                  {
+                    "text": "はいつまでも"
+                  },
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "刻",
+                    "reading": "きざ"
+                  },
+                  {
+                    "text": "んでいる"
+                  },
+                  {
+                    "text": "金色",
+                    "reading": "きんいろ"
+                  },
+                  {
+                    "text": "があなたなら"
+                  },
+                  {
+                    "text": "銀色",
+                    "reading": "ぎんいろ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "仲良しなままでいたい",
+            "zh-CN": "想一直这样要好",
+            "segments": [
+              {
+                "text": "仲良しなままでいたい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "仲良",
+                    "reading": "なかよ"
+                  },
+                  {
+                    "text": "しなままでいたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "あなたの笑い方や声の所為で寂しくなるんだよ",
+            "zh-CN": "都怪你的笑法和声音 我才这么寂寞",
+            "segments": [
+              {
+                "text": "あなたの笑い方や声の所為で寂しくなるんだよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あなたの"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "方",
+                    "reading": "かた"
+                  },
+                  {
+                    "text": "や"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "所為",
+                    "reading": "せい"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "寂",
+                    "reading": "さみ"
+                  },
+                  {
+                    "text": "しくなるんだよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "いつか十二階の中華料理にもまた行こうよ",
+            "zh-CN": "改天再去十二楼那家中餐吧",
+            "segments": [
+              {
+                "text": "いつか十二階の中華料理にもまた行こうよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつか"
+                  },
+                  {
+                    "text": "十",
+                    "reading": "じゅう"
+                  },
+                  {
+                    "text": "二",
+                    "reading": "に"
+                  },
+                  {
+                    "text": "階",
+                    "reading": "かい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中華",
+                    "reading": "ちゅうか"
+                  },
+                  {
+                    "text": "料理",
+                    "reading": "りょうり"
+                  },
+                  {
+                    "text": "にもまた"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こうよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "\"If you want me to stay here with you forever\" she said me.",
+            "zh-CN": "「要是你想 我永远留在你身边」 她这样对我说。",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "\"If you want me to stay here with you forever\" she said me.",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "\"If you want me to stay here with you forever\" she said me."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "But I just couldn't figure it out. How I could miss it.",
+            "zh-CN": "可我就是没能明白。 我怎么会错过呢。",
+            "segments": [
+              {
+                "text": "But I just couldn't figure it out. How I could miss it.",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "But I just couldn't figure it out. How I could miss it."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "Did you know this a long time ago?",
+            "zh-CN": "这件事 你很久以前就知道了吗？",
+            "segments": [
+              {
+                "text": "Did you know this a long time ago?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Did you know this a long time ago?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "あなたの笑い方や声も全部覚えているよ",
+            "zh-CN": "你的笑法和声音 我全都记得",
+            "segments": [
+              {
+                "text": "あなたの笑い方や声も全部覚えているよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あなたの"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "方",
+                    "reading": "かた"
+                  },
+                  {
+                    "text": "や"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "全部覚",
+                    "reading": "ぜんぶおぼ"
+                  },
+                  {
+                    "text": "えているよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "懐かしくなるけど　色褪せることはないから",
+            "zh-CN": "会怀念 却不会褪色",
+            "segments": [
+              {
+                "text": "懐かしくなるけど　色褪せることはないから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "懐",
+                    "reading": "なつ"
+                  },
+                  {
+                    "text": "かしくなるけど　"
+                  },
+                  {
+                    "text": "色褪",
+                    "reading": "いろあ"
+                  },
+                  {
+                    "text": "せることはないから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
             "japanese": "もういいや",
-            "zh-CN": "已经足够啦",
+            "zh-CN": "算了",
             "segments": [
               {
                 "text": "もういいや",
@@ -423,10 +960,440 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "Golden clock",
+            "zh-CN": "金色的时钟",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Golden clock",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Golden clock"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "あれは確か雨が降る夏のことでした",
+            "zh-CN": "记得那是下着雨的夏天",
+            "segments": [
+              {
+                "text": "あれは確か雨が降る夏のことでした",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あれは"
+                  },
+                  {
+                    "text": "確",
+                    "reading": "たし"
+                  },
+                  {
+                    "text": "か"
+                  },
+                  {
+                    "text": "雨",
+                    "reading": "あめ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "夏",
+                    "reading": "なつ"
+                  },
+                  {
+                    "text": "のことでした"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "名古屋駅での待ち合わせは時計台前",
+            "zh-CN": "约在名古屋站 时钟台前",
+            "segments": [
+              {
+                "text": "名古屋駅での待ち合わせは時計台前",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "名古屋駅",
+                    "reading": "なごやえき"
+                  },
+                  {
+                    "text": "での"
+                  },
+                  {
+                    "text": "待",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "ち"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "わせは"
+                  },
+                  {
+                    "text": "時計台前",
+                    "reading": "とけいだいまえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "金と銀色に光る　二つの時計が刻んでる",
+            "zh-CN": "闪着金银两色的光 两座钟刻着时间",
+            "segments": [
+              {
+                "text": "金と銀色に光る　二つの時計が刻んでる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "金",
+                    "reading": "きん"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "銀色",
+                    "reading": "ぎんいろ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "る　"
+                  },
+                  {
+                    "text": "二",
+                    "reading": "ふた"
+                  },
+                  {
+                    "text": "つの"
+                  },
+                  {
+                    "text": "時計",
+                    "reading": "とけい"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "刻",
+                    "reading": "きざ"
+                  },
+                  {
+                    "text": "んでる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "その針はまだ　離れ離れでも同じ刻を示す",
+            "zh-CN": "那指针 哪怕分隔两处 也指着同一时刻",
+            "segments": [
+              {
+                "text": "その針はまだ　離れ離れでも同じ刻を示す",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "針",
+                    "reading": "はり"
+                  },
+                  {
+                    "text": "はまだ　"
+                  },
+                  {
+                    "text": "離",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "離",
+                    "reading": "ばな"
+                  },
+                  {
+                    "text": "れでも"
+                  },
+                  {
+                    "text": "同",
+                    "reading": "おな"
+                  },
+                  {
+                    "text": "じ"
+                  },
+                  {
+                    "text": "刻",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "示",
+                    "reading": "しめ"
+                  },
+                  {
+                    "text": "す"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "私とあなたみたいだね",
+            "zh-CN": "像我和你一样呢",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "私とあなたみたいだね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "とあなたみたいだね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "元気に過ごしていますか？",
+            "zh-CN": "你过得好吗？",
+            "segments": [
+              {
+                "text": "元気に過ごしていますか？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "元気",
+                    "reading": "げんき"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "過",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ごしていますか？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "\"If you want me to stay here with you forever\" she said me.",
+            "zh-CN": "「要是你想 我永远留在你身边」 她这样对我说。",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "\"If you want me to stay here with you forever\" she said me.",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "\"If you want me to stay here with you forever\" she said me."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "But I just couldn't figure it out. How I could miss it.",
+            "zh-CN": "可我就是没能明白。 我怎么会错过呢。",
+            "segments": [
+              {
+                "text": "But I just couldn't figure it out. How I could miss it.",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "But I just couldn't figure it out. How I could miss it."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "Did you know this a long time ago?",
+            "zh-CN": "这件事 你很久以前就知道了吗？",
+            "segments": [
+              {
+                "text": "Did you know this a long time ago?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Did you know this a long time ago?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "あなたの笑い方や声も全部覚えているよ",
+            "zh-CN": "你的笑法和声音 我全都记得",
+            "segments": [
+              {
+                "text": "あなたの笑い方や声も全部覚えているよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あなたの"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "方",
+                    "reading": "かた"
+                  },
+                  {
+                    "text": "や"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "全部覚",
+                    "reading": "ぜんぶおぼ"
+                  },
+                  {
+                    "text": "えているよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "懐かしくなるけど　色褪せることはないから",
+            "zh-CN": "会怀念 却不会褪色",
+            "segments": [
+              {
+                "text": "懐かしくなるけど　色褪せることはないから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "懐",
+                    "reading": "なつ"
+                  },
+                  {
+                    "text": "かしくなるけど　"
+                  },
+                  {
+                    "text": "色褪",
+                    "reading": "いろあ"
+                  },
+                  {
+                    "text": "せることはないから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "もういいや",
+            "zh-CN": "算了",
+            "segments": [
+              {
+                "text": "もういいや",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もういいや"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
             "order": 12,
             "japanese": "Golden clock",
-            "zh-CN": "Golden clock",
+            "zh-CN": "金色的时钟",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -454,6 +1421,24 @@
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "金時計 (Kindokei)",
+          "revisionId": 1471977,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E9%87%91%E6%99%82%E8%A8%88_%28Kindokei%29?oldid=1471977",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "金時計 (Kindokei)",
+          "revisionId": 1471977,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E9%87%91%E6%99%82%E8%A8%88_%28Kindokei%29?oldid=1471977",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Kindokei",
           "revisionId": 289235,
@@ -462,7 +1447,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Kindokei",
           "revisionId": 289235,
@@ -481,12 +1466,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Kindokei",
-          "revisionId": 289235,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Kindokei?oldid=289235",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "金時計 (Kindokei)",
+          "revisionId": 1471977,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E9%87%91%E6%99%82%E8%A8%88_%28Kindokei%29?oldid=1471977",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

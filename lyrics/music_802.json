@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 802,
-  "revision": 1,
-  "updatedAt": "2026-08-28T00:00:00Z",
+  "revision": 3,
+  "updatedAt": "2026-12-22T17:49:20Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -349,8 +350,8 @@
           {
             "id": "full-000009",
             "order": 8,
-            "japanese": "目の前の「あと一歩」で続く夢が見えるかい（ララララ）",
-            "zh-CN": "眼前这只需“再迈出一步”便能延续的梦想 你是否能看见（啦啦啦啦）",
+            "japanese": "目の前の「あと一歩」で続く夢が見えるかい",
+            "zh-CN": "眼前这只需“再迈出一步”便能延续的梦想 你是否能看见",
             "segments": [
               {
                 "text": "目の前の「あと一歩」で続く夢が見えるかい",
@@ -379,7 +380,7 @@
                   },
                   {
                     "text": "続",
-                    "reading": "つず"
+                    "reading": "つづ"
                   },
                   {
                     "text": "く"
@@ -397,15 +398,6 @@
                   },
                   {
                     "text": "えるかい"
-                  }
-                ]
-              },
-              {
-                "text": "（ララララ）",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "（ララララ）"
                   }
                 ]
               }
@@ -500,6 +492,1033 @@
           {
             "id": "full-000012",
             "order": 11,
+            "japanese": "暗い夜が怖くたって",
+            "zh-CN": "纵使漆黑的夜晚令人恐惧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "暗い夜が怖くたって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "暗",
+                    "reading": "くら"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "怖",
+                    "reading": "こわ"
+                  },
+                  {
+                    "text": "くたって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "グシャグシャの心塞いだって",
+            "zh-CN": "纵使支离破碎的心就此封闭",
+            "segments": [
+              {
+                "text": "グシャグシャの心塞いだって",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "グシャグシャの"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "塞",
+                    "reading": "ふさ"
+                  },
+                  {
+                    "text": "いだって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "私たちはいつだって歌おう",
+            "zh-CN": "我们无论何时都会放声歌唱",
+            "segments": [
+              {
+                "text": "私たちはいつだって歌おう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "たちはいつだって"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "おう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "君が君でいられるように叫ぶんだ",
+            "zh-CN": "为了让你能够做你自己而呐喊",
+            "segments": [
+              {
+                "text": "君が君でいられるように叫ぶんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "でいられるように"
+                  },
+                  {
+                    "text": "叫",
+                    "reading": "さけ"
+                  },
+                  {
+                    "text": "ぶんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "そう何回もそう何回も",
+            "zh-CN": "是啊 无论经历多少次 经历千百回",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そう何回もそう何回も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そう"
+                  },
+                  {
+                    "text": "何回",
+                    "reading": "なんかい"
+                  },
+                  {
+                    "text": "もそう"
+                  },
+                  {
+                    "text": "何回",
+                    "reading": "なんかい"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "何回でも奏でていくんだ",
+            "zh-CN": "无论多少遍我都会一直奏响下去",
+            "segments": [
+              {
+                "text": "何回でも奏でていくんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "何回",
+                    "reading": "なんかい"
+                  },
+                  {
+                    "text": "でも"
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でていくんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "いえないいらないしらないこと衝動を声に乗せて",
+            "zh-CN": "将无法言明、无需留恋、懵懂未知的思绪与冲动 全都寄托于歌声之中",
+            "segments": [
+              {
+                "text": "いえないいらないしらないこと衝動を声に乗せて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いえないいらないしらないこと"
+                  },
+                  {
+                    "text": "衝動",
+                    "reading": "しょうどう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "せて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "愛を　愛を",
+            "zh-CN": "怀着爱意 怀着爱意",
+            "segments": [
+              {
+                "text": "愛を　愛を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "を　"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "宿した願い気づいて気づいて",
+            "zh-CN": "许下的这份心愿 请察觉吧 请察觉吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "宿した願い気づいて気づいて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "宿",
+                    "reading": "やど"
+                  },
+                  {
+                    "text": "した"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "づいて"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "づいて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "君は君が思うより無力じゃないってこと",
+            "zh-CN": "你并不像你所想的那般无力",
+            "segments": [
+              {
+                "text": "君は君が思うより無力じゃないってこと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "うより"
+                  },
+                  {
+                    "text": "無力",
+                    "reading": "むりょく"
+                  },
+                  {
+                    "text": "じゃないってこと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "さあ踏み出そう未来へ未来へ",
+            "zh-CN": "来吧 迈出脚步 迎向未来 迎向未来",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "さあ踏み出そう未来へ未来へ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さあ"
+                  },
+                  {
+                    "text": "踏",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "そう"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "へ"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "へ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "繰り返したその一歩で綴る夢が見たいのさ",
+            "zh-CN": "想要看见 用不断重复的那一步谱写的梦想",
+            "segments": [
+              {
+                "text": "繰り返したその一歩で綴る夢が見たいのさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "繰",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "返",
+                    "reading": "かえ"
+                  },
+                  {
+                    "text": "したその"
+                  },
+                  {
+                    "text": "一歩",
+                    "reading": "いっぽ"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "綴",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "たいのさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "終わることない世界を世界を",
+            "zh-CN": "在永无止境的世界里 世界里",
+            "segments": [
+              {
+                "text": "終わることない世界を世界を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わることない"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "いつまでもこの祈りが光る軌跡残すのさ",
+            "zh-CN": "这份祈愿将永远留下闪光的轨迹",
+            "segments": [
+              {
+                "text": "いつまでもこの祈りが光る軌跡残すのさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつまでもこの"
+                  },
+                  {
+                    "text": "祈",
+                    "reading": "いの"
+                  },
+                  {
+                    "text": "りが"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "軌跡",
+                    "reading": "きせき"
+                  },
+                  {
+                    "text": "残",
+                    "reading": "のこ"
+                  },
+                  {
+                    "text": "すのさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "La la la...",
+            "zh-CN": "La la la...",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "La la la...",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "La la la..."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "目覚めれば窓に散らばる書きかけのストーリー",
+            "zh-CN": "晨光初醒 窗前散落着未完待续的故事",
+            "segments": [
+              {
+                "text": "目覚めれば窓に散らばる書きかけのストーリー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "目覚",
+                    "reading": "めざ"
+                  },
+                  {
+                    "text": "めれば"
+                  },
+                  {
+                    "text": "窓",
+                    "reading": "まど"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "散",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "らばる"
+                  },
+                  {
+                    "text": "書",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "きかけのストーリー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "どれもまだ足りない足りないってさ掃き捨ててしまった想いだ",
+            "zh-CN": "全都是曾因“还远远不够” 而被轻易扫落丢弃的心意",
+            "segments": [
+              {
+                "text": "どれもまだ足りない足りないってさ掃き捨ててしまった想いだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どれもまだ"
+                  },
+                  {
+                    "text": "足",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "りない"
+                  },
+                  {
+                    "text": "足",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "りないってさ"
+                  },
+                  {
+                    "text": "掃",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "捨",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ててしまった"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "気がつけば幾つの日々を見過ごしてきたんだろう",
+            "zh-CN": "蓦然回首 究竟已在不经意间错过了多少岁月",
+            "segments": [
+              {
+                "text": "気がつけば幾つの日々を見過ごしてきたんだろう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "がつけば"
+                  },
+                  {
+                    "text": "幾",
+                    "reading": "いく"
+                  },
+                  {
+                    "text": "つの"
+                  },
+                  {
+                    "text": "日々",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "見過",
+                    "reading": "みす"
+                  },
+                  {
+                    "text": "ごしてきたんだろう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "でもそれはお終いお終いだよそんな空へ響くアリア",
+            "zh-CN": "但从此刻起便彻底告一段落 向着长空悠扬回荡的咏叹调",
+            "segments": [
+              {
+                "text": "でもそれはお終いお終いだよそんな空へ響くアリア",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "でもそれはお"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "しま"
+                  },
+                  {
+                    "text": "いお"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "しま"
+                  },
+                  {
+                    "text": "いだよそんな"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "へ"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "くアリア"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "次元さえも超えて",
+            "zh-CN": "纵然跨越重重次元",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "次元さえも超えて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "次元",
+                    "reading": "じげん"
+                  },
+                  {
+                    "text": "さえも"
+                  },
+                  {
+                    "text": "超",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "今手を伸ばそう",
+            "zh-CN": "此刻也要奋力伸出双手",
+            "segments": [
+              {
+                "text": "今手を伸ばそう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今手",
+                    "reading": "いまて"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "伸",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "ばそう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "継ぎ接ぎの言葉で",
+            "zh-CN": "凭这拼凑缝缀的心声字句",
+            "segments": [
+              {
+                "text": "継ぎ接ぎの言葉で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "継",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "接",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "ぎの"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "さあ迎えに行こう未来を未来を",
+            "zh-CN": "来吧 启程去迎向未来 迎向未来",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "さあ迎えに行こう未来を未来を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さあ"
+                  },
+                  {
+                    "text": "迎",
+                    "reading": "むか"
+                  },
+                  {
+                    "text": "えに"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "目の前の「あと一歩」で続く夢が見えるかい（ララララ）",
+            "zh-CN": "眼前这只需“再迈出一步”便能延续的梦想 你是否能看见（啦啦啦啦）",
+            "segments": [
+              {
+                "text": "目の前の「あと一歩」で続く夢が見えるかい（ララララ）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "の「あと"
+                  },
+                  {
+                    "text": "一歩",
+                    "reading": "いっぽ"
+                  },
+                  {
+                    "text": "」で"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "えるかい（ララララ）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "かけがえのない出会いを出会いを",
+            "zh-CN": "去迎接那无可替代的相遇 独一无二的相遇",
+            "segments": [
+              {
+                "text": "かけがえのない出会いを出会いを",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "かけがえのない"
+                  },
+                  {
+                    "text": "出会",
+                    "reading": "であ"
+                  },
+                  {
+                    "text": "いを"
+                  },
+                  {
+                    "text": "出会",
+                    "reading": "であ"
+                  },
+                  {
+                    "text": "いを"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "いつか巡り合う答えがその奇跡を起こすのさ",
+            "zh-CN": "终将宿命相逢的答案 定会唤起那份奇迹",
+            "segments": [
+              {
+                "text": "いつか巡り合う答えがその奇跡を起こすのさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いつか"
+                  },
+                  {
+                    "text": "巡",
+                    "reading": "めぐ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "答",
+                    "reading": "こた"
+                  },
+                  {
+                    "text": "えがその"
+                  },
+                  {
+                    "text": "奇跡",
+                    "reading": "きせき"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "起",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "こすのさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
             "japanese": "はー",
             "zh-CN": "啊——",
             "segments": [
@@ -516,7 +1535,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
+            "id": "game-000013",
             "order": 12,
             "japanese": "そう何回もそう何回も",
             "zh-CN": "是啊 无论经历多少次 经历千百回",
@@ -549,7 +1568,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
+            "id": "game-000014",
             "order": 13,
             "japanese": "何回でも奏でていくんだ",
             "zh-CN": "无论多少遍我都会一直奏响下去",
@@ -578,7 +1597,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
+            "id": "game-000015",
             "order": 14,
             "japanese": "いえないいらないしらないこと衝動を声に乗せて",
             "zh-CN": "将无法言明、无需留恋、懵懂未知的思绪与冲动 全都寄托于歌声之中",
@@ -617,7 +1636,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
+            "id": "game-000016",
             "order": 15,
             "japanese": "愛を",
             "zh-CN": "将这份爱意——",
@@ -639,7 +1658,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
+            "id": "game-000017",
             "order": 16,
             "japanese": "ラララ...",
             "zh-CN": "啦啦啦……",
@@ -664,12 +1683,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "君に贈る未来 (Kimi ni Okuru Mirai)",
+          "revisionId": 1493463,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%90%9B%E3%81%AB%E8%B4%88%E3%82%8B%E6%9C%AA%E6%9D%A5_%28Kimi_ni_Okuru_Mirai%29?oldid=1493463",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "君に贈る未来 (Kimi ni Okuru Mirai)",
+          "revisionId": 1493463,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%90%9B%E3%81%AB%E8%B4%88%E3%82%8B%E6%9C%AA%E6%9D%A5_%28Kimi_ni_Okuru_Mirai%29?oldid=1493463",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Kimi ni Okuru Mirai",
           "revisionId": 343476,
@@ -678,7 +1715,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Kimi ni Okuru Mirai",
           "revisionId": 343476,
@@ -697,12 +1734,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Kimi ni Okuru Mirai",
-          "revisionId": 343476,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Kimi_ni_Okuru_Mirai?oldid=343476",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "君に贈る未来 (Kimi ni Okuru Mirai)",
+          "revisionId": 1493463,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%90%9B%E3%81%AB%E8%B4%88%E3%82%8B%E6%9C%AA%E6%9D%A5_%28Kimi_ni_Okuru_Mirai%29?oldid=1493463",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

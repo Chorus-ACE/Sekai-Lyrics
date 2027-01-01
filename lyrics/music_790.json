@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 790,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:02:21Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T14:36:55Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "それはたったひとつで どこにいるよ? そこにいるよ?",
-            "zh-CN": "那唯独仅有一份 你在哪里呀？就在那里哦？",
+            "zh-CN": "它只有一个 在哪里呢? 在那里吗?",
             "segments": [
               {
                 "text": "それはたったひとつで どこにいるよ? そこにいるよ?",
@@ -41,7 +42,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "それすらもきっと忘れる 数字の声 数字の星",
-            "zh-CN": "甚至连这也一定会遗忘 数字的声音 数字的星辰",
+            "zh-CN": "连它也一定会忘掉 数字的声音 数字的星",
             "segments": [
               {
                 "text": "それすらもきっと忘れる 数字の声 数字の星",
@@ -91,7 +92,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "ここはたったひとつで 壊れていく そこにいるよ",
-            "zh-CN": "这里唯独仅有一处 逐渐毁坏崩解 就在那里哦",
+            "zh-CN": "这里也只有一处 正在坏掉 它在那里哦",
             "segments": [
               {
                 "text": "ここはたったひとつで 壊れていく そこにいるよ",
@@ -116,7 +117,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "僕らはからっぽの正解に 侵されてく 浸されてく 満たされてく",
-            "zh-CN": "我们被空空如也的正确答案 侵蚀 浸润 填满",
+            "zh-CN": "我们被空洞的正确答案 侵蚀着 浸泡着 灌满着",
             "segments": [
               {
                 "text": "僕らはからっぽの正解に 侵されてく 浸されてく 満たされてく",
@@ -166,7 +167,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "12312341212345で再生",
-            "zh-CN": "伴着12312341212345播放",
+            "zh-CN": "按12312341212345 播放",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -189,7 +190,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "12112345611234で削除",
-            "zh-CN": "伴着12112345611234删除",
+            "zh-CN": "按12112345611234 删除",
             "segments": [
               {
                 "text": "12112345611234で削除",
@@ -211,7 +212,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "彼はきっとさよなら あなたもきっとさよなら",
-            "zh-CN": "他一定会道声再见 你也一定会道声再见",
+            "zh-CN": "他一定会说再见 你也一定会说再见",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -234,7 +235,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "彼女もきっとさよならだ きみもやがてさよならかい?",
-            "zh-CN": "她也必定会道声再见 你不久后也会道声再见吗？",
+            "zh-CN": "她也一定会说再见 那你 终究也要说再见吗?",
             "segments": [
               {
                 "text": "彼女もきっとさよならだ きみもやがてさよならかい?",
@@ -256,7 +257,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "まだたったひとつで 繋がりつつ ほつれている",
-            "zh-CN": "依然唯独仅有一份 虽彼此相连 却在悄然瓦解脱线",
+            "zh-CN": "它还是只有一个 一边连着 一边散开",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -282,7 +283,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "これからももっと「切ない」 数字の声 数字の波",
-            "zh-CN": "从今往后更加「令人难过」 数字的声音 数字的波澜",
+            "zh-CN": "往后还会更「揪心」 数字的声音 数字的浪",
             "segments": [
               {
                 "text": "これからももっと「切ない」 数字の声 数字の波",
@@ -332,7 +333,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "ダレに全部決められ 動いている 動いている?",
-            "zh-CN": "被谁擅自决定了一切 在行动运转着 还在行动运转着吗？",
+            "zh-CN": "全被某个谁定好了 动着 这也算在动吗?",
             "segments": [
               {
                 "text": "ダレに全部決められ 動いている 動いている?",
@@ -371,7 +372,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "僕らは「からっぽ」の正解を 忘れている 塞いでいる 背けている",
-            "zh-CN": "我们将「空洞」的正确答案 遗忘 堵塞 背向逃避",
+            "zh-CN": "那「空洞」的正确答案 我们忘了 捂住了耳 别过了脸",
             "segments": [
               {
                 "text": "僕らは「からっぽ」の正解を 忘れている 塞いでいる 背けている",
@@ -420,8 +421,245 @@
           {
             "id": "full-000013",
             "order": 12,
+            "japanese": "それをみんなあつめて かけらつなげてつくった",
+            "zh-CN": "把它们全都收集起来 拼起碎片做成的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "それをみんなあつめて かけらつなげてつくった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それをみんなあつめて かけらつなげてつくった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "それはあまりに脆いまま 8の数字に戻される",
+            "zh-CN": "它还是太脆弱 被打回数字8",
+            "segments": [
+              {
+                "text": "それはあまりに脆いまま 8の数字に戻される",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それはあまりに"
+                  },
+                  {
+                    "text": "脆",
+                    "reading": "もろ"
+                  },
+                  {
+                    "text": "いまま 8の"
+                  },
+                  {
+                    "text": "数字",
+                    "reading": "すうじ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "戻",
+                    "reading": "もど"
+                  },
+                  {
+                    "text": "される"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "そのまった無しのさ ルールにただ従うまま",
+            "zh-CN": "那不许悔棋的规则 只是一味地服从",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そのまった無しのさ ルールにただ従うまま",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そのまった"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "しのさ ルールにただ"
+                  },
+                  {
+                    "text": "従",
+                    "reading": "したが"
+                  },
+                  {
+                    "text": "うまま"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "君とは違ったこの世界で 息をしてた 息をしてた",
+            "zh-CN": "在与你相隔的这个世界里 一直呼吸着 呼吸着",
+            "segments": [
+              {
+                "text": "君とは違ったこの世界で 息をしてた 息をしてた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "とは"
+                  },
+                  {
+                    "text": "違",
+                    "reading": "ちが"
+                  },
+                  {
+                    "text": "ったこの"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "で "
+                  },
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "をしてた "
+                  },
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "をしてた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "きみと去った昨日を 思い出して 消えたくなる",
+            "zh-CN": "想起随你一同逝去的昨天 就想消失",
+            "segments": [
+              {
+                "text": "きみと去った昨日を 思い出して 消えたくなる",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "きみと"
+                  },
+                  {
+                    "text": "去",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "った"
+                  },
+                  {
+                    "text": "昨日",
+                    "reading": "きのう"
+                  },
+                  {
+                    "text": "を "
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "して "
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えたくなる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "僕らはからっぽな解答を 忘れていく 塞いでいく",
+            "zh-CN": "那空洞的解答 我们渐渐忘了 渐渐捂住了耳",
+            "segments": [
+              {
+                "text": "僕らはからっぽな解答を 忘れていく 塞いでいく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らはからっぽな"
+                  },
+                  {
+                    "text": "解答",
+                    "reading": "かいとう"
+                  },
+                  {
+                    "text": "を "
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れていく "
+                  },
+                  {
+                    "text": "塞",
+                    "reading": "ふさ"
+                  },
+                  {
+                    "text": "いでいく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
             "japanese": "まだきっと拙くて 傷のついた 熱を持った",
-            "zh-CN": "依然定是笨拙不堪 满带伤痕 怀抱温热",
+            "zh-CN": "那一定还很稚拙 带着伤 带着热度的",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -465,10 +703,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000020",
+            "order": 19,
             "japanese": "君の流した涙を また数えた また数えた",
-            "zh-CN": "将你滑落的泪水 再次数了数 再次数了数",
+            "zh-CN": "你流下的眼泪 又数了一遍 又数了一遍",
             "segments": [
               {
                 "text": "君の流した涙を また数えた また数えた",
@@ -515,10 +753,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000021",
+            "order": 20,
             "japanese": "それはきっとひとつで そこにいるよ ここにいるよ",
-            "zh-CN": "那必定仅有唯一一份 就在那里哦 就在这里哦",
+            "zh-CN": "它一定只有一个 在那里哦 在这里哦",
             "segments": [
               {
                 "text": "それはきっとひとつで そこにいるよ ここにいるよ",
@@ -533,10 +771,403 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000022",
+            "order": 21,
             "japanese": "僕はまだきっと覚えている つぎはぎでも 壊れてても がらくたでも",
-            "zh-CN": "我一定还牢牢铭记着 哪怕缝缝补补 哪怕破败损坏 哪怕沦为破铜烂铁",
+            "zh-CN": "我一定还记得 哪怕满是补丁 哪怕坏了 哪怕是破烂",
+            "segments": [
+              {
+                "text": "僕はまだきっと覚えている つぎはぎでも 壊れてても がらくたでも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "はまだきっと"
+                  },
+                  {
+                    "text": "覚",
+                    "reading": "おぼ"
+                  },
+                  {
+                    "text": "えている つぎはぎでも "
+                  },
+                  {
+                    "text": "壊",
+                    "reading": "こわ"
+                  },
+                  {
+                    "text": "れてても がらくたでも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "それはたったひとつで どこにいるよ? そこにいるよ?",
+            "zh-CN": "它只有一个 在哪里呢? 在那里吗?",
+            "segments": [
+              {
+                "text": "それはたったひとつで どこにいるよ? そこにいるよ?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それはたったひとつで どこにいるよ? そこにいるよ?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "それすらもきっと忘れる 数字の声 数字の星",
+            "zh-CN": "连它也一定会忘掉 数字的声音 数字的星",
+            "segments": [
+              {
+                "text": "それすらもきっと忘れる 数字の声 数字の星",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それすらもきっと"
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れる "
+                  },
+                  {
+                    "text": "数字",
+                    "reading": "すうじ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "数字",
+                    "reading": "すうじ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "12312341212345で再生",
+            "zh-CN": "按12312341212345 播放",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "12312341212345で再生",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "12312341212345で"
+                  },
+                  {
+                    "text": "再生",
+                    "reading": "さいせい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "12112345611234で削除",
+            "zh-CN": "按12112345611234 删除",
+            "segments": [
+              {
+                "text": "12112345611234で削除",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "12112345611234で"
+                  },
+                  {
+                    "text": "削除",
+                    "reading": "さくじょ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "彼はきっとさよなら あなたもきっとさよなら",
+            "zh-CN": "他一定会说再见 你也一定会说再见",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "彼はきっとさよなら あなたもきっとさよなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "彼",
+                    "reading": "かれ"
+                  },
+                  {
+                    "text": "はきっとさよなら あなたもきっとさよなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "彼女もきっとさよならだ きみもやがてさよならかい?",
+            "zh-CN": "她也一定会说再见 那你 终究也要说再见吗?",
+            "segments": [
+              {
+                "text": "彼女もきっとさよならだ きみもやがてさよならかい?",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "彼女",
+                    "reading": "かのじょ"
+                  },
+                  {
+                    "text": "もきっとさよならだ きみもやがてさよならかい?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "まだたったひとつで 繋がりつつ ほつれている",
+            "zh-CN": "它还是只有一个 一边连着 一边散开",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "まだたったひとつで 繋がりつつ ほつれている",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "まだたったひとつで "
+                  },
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "がりつつ ほつれている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "これからももっと「切ない」 数字の声 数字の波",
+            "zh-CN": "往后还会更「揪心」 数字的声音 数字的浪",
+            "segments": [
+              {
+                "text": "これからももっと「切ない」 数字の声 数字の波",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "これからももっと「"
+                  },
+                  {
+                    "text": "切",
+                    "reading": "せつ"
+                  },
+                  {
+                    "text": "ない」 "
+                  },
+                  {
+                    "text": "数字",
+                    "reading": "すうじ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "数字",
+                    "reading": "すうじ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "波",
+                    "reading": "なみ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "まだきっと拙くて 傷のついた 熱を持った",
+            "zh-CN": "那一定还很稚拙 带着伤 带着热度的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "まだきっと拙くて 傷のついた 熱を持った",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "まだきっと"
+                  },
+                  {
+                    "text": "拙",
+                    "reading": "つたな"
+                  },
+                  {
+                    "text": "くて "
+                  },
+                  {
+                    "text": "傷",
+                    "reading": "きず"
+                  },
+                  {
+                    "text": "のついた "
+                  },
+                  {
+                    "text": "熱",
+                    "reading": "ねつ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "持",
+                    "reading": "も"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "君の流した涙を また数えた また数えた",
+            "zh-CN": "你流下的眼泪 又数了一遍 又数了一遍",
+            "segments": [
+              {
+                "text": "君の流した涙を また数えた また数えた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "流",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "した"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "を また"
+                  },
+                  {
+                    "text": "数",
+                    "reading": "かぞ"
+                  },
+                  {
+                    "text": "えた また"
+                  },
+                  {
+                    "text": "数",
+                    "reading": "かぞ"
+                  },
+                  {
+                    "text": "えた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "それはきっとひとつで そこにいるよ ここにいるよ",
+            "zh-CN": "它一定只有一个 在那里哦 在这里哦",
+            "segments": [
+              {
+                "text": "それはきっとひとつで そこにいるよ ここにいるよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それはきっとひとつで そこにいるよ ここにいるよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "僕はまだきっと覚えている つぎはぎでも 壊れてても がらくたでも",
+            "zh-CN": "我一定还记得 哪怕满是补丁 哪怕坏了 哪怕是破烂",
             "segments": [
               {
                 "text": "僕はまだきっと覚えている つぎはぎでも 壊れてても がらくたでも",
@@ -575,45 +1206,63 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
-          "provider": "sekaipedia",
-          "title": "Pikkooon!!",
-          "revisionId": 334454,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Pikkooon%21%21?oldid=334454",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "ピッコーン！！ (Pikkoon!!)",
+          "revisionId": 1492159,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%94%E3%83%83%E3%82%B3%E3%83%BC%E3%83%B3%EF%BC%81%EF%BC%81_%28Pikkoon%21%21%29?oldid=1492159",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/full_ruby",
-          "provider": "sekaipedia",
-          "title": "Pikkooon!!",
-          "revisionId": 334454,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Pikkooon%21%21?oldid=334454",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "ピッコーン！！ (Pikkoon!!)",
+          "revisionId": 1492159,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%94%E3%83%83%E3%82%B3%E3%83%BC%E3%83%B3%EF%BC%81%EF%BC%81_%28Pikkoon%21%21%29?oldid=1492159",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
+          "provider": "vocaloid_fandom",
+          "title": "Pikkoon!!",
+          "revisionId": 387416,
+          "revisionUrl": "https://projectsekai.fandom.com/wiki/Pikkoon%21%21?oldid=387416",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Pikkoon!!",
+          "revisionId": 387416,
+          "revisionUrl": "https://projectsekai.fandom.com/wiki/Pikkoon%21%21?oldid=387416",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/relation",
-          "provider": "sekaipedia",
-          "title": "Pikkooon!!",
-          "revisionId": 334454,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Pikkooon%21%21?oldid=334454",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "Pikkoon!!",
+          "revisionId": 387416,
+          "revisionUrl": "https://projectsekai.fandom.com/wiki/Pikkoon%21%21?oldid=387416",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Pikkooon!!",
-          "revisionId": 334454,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Pikkooon%21%21?oldid=334454",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "ピッコーン！！ (Pikkoon!!)",
+          "revisionId": 1492159,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%94%E3%83%83%E3%82%B3%E3%83%BC%E3%83%B3%EF%BC%81%EF%BC%81_%28Pikkoon%21%21%29?oldid=1492159",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

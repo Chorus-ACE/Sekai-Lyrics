@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 206,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:06Z",
+  "revision": 7,
+  "updatedAt": "2026-12-30T13:25:28Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "れっつごー！",
-            "zh-CN": "Let's Go！",
+            "zh-CN": "出发咯！",
             "segments": [
               {
                 "text": "れっつごー！",
@@ -41,7 +42,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "海を越えてさぁ行こう！！！",
-            "zh-CN": "跨越大海出发吧！！！",
+            "zh-CN": "越过大海 出发吧！！！",
             "segments": [
               {
                 "text": "海を越えてさぁ行こう！！！",
@@ -49,7 +50,7 @@
                 "ruby": [
                   {
                     "text": "海",
-                    "reading": "かい"
+                    "reading": "うみ"
                   },
                   {
                     "text": "を"
@@ -77,7 +78,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "真っ白な宝物に会いに行こう！！！",
-            "zh-CN": "去和纯白无瑕的宝物相遇吧！！！",
+            "zh-CN": "去见那雪白的宝藏吧！！！",
             "segments": [
               {
                 "text": "真っ白な宝物に会いに行こう！！！",
@@ -127,7 +128,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "サメナイ・トケナイ・大冒険であったかい！！！",
-            "zh-CN": "绝不降温・绝不融化・大冒险暖洋洋！！！",
+            "zh-CN": "不会冷 不会化 大冒险里暖洋洋！！！",
             "segments": [
               {
                 "text": "サメナイ・トケナイ・大冒険であったかい！！！",
@@ -152,7 +153,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "どんな夢も作って飾っちゃえばいい！！！",
-            "zh-CN": "无论怎样的梦想创造出来装点就好啦！！！",
+            "zh-CN": "什么梦都堆出来 摆起来就好啦！！！",
             "segments": [
               {
                 "text": "どんな夢も作って飾っちゃえばいい！！！",
@@ -209,15 +210,15 @@
           {
             "id": "full-000007",
             "order": 6,
-            "japanese": "（どっこいしょ～どっこいしょ！！）",
-            "zh-CN": "（嘿咻～嘿咻！！）",
+            "japanese": "(どっこいしょ～どっこいしょ！！)",
+            "zh-CN": "(嘿咻～嘿咻！！)",
             "segments": [
               {
-                "text": "（どっこいしょ～どっこいしょ！！）",
+                "text": "(どっこいしょ～どっこいしょ！！)",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "（どっこいしょ～どっこいしょ！！）"
+                    "text": "(どっこいしょ～どっこいしょ！！)"
                   }
                 ]
               }
@@ -228,7 +229,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "ソーラン！ソーラン！",
-            "zh-CN": "索兰！索兰！",
+            "zh-CN": "索朗！索朗！",
             "segments": [
               {
                 "text": "ソーラン！ソーラン！",
@@ -245,15 +246,15 @@
           {
             "id": "full-000009",
             "order": 8,
-            "japanese": "（ソーラン！ソーラン！）",
-            "zh-CN": "（索兰！索兰！）",
+            "japanese": "(ソーラン！ソーラン！)",
+            "zh-CN": "(索朗！索朗！)",
             "segments": [
               {
-                "text": "（ソーラン！ソーラン！）",
+                "text": "(ソーラン！ソーラン！)",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "（ソーラン！ソーラン！）"
+                    "text": "(ソーラン！ソーラン！)"
                   }
                 ]
               }
@@ -265,6 +266,7 @@
             "order": 9,
             "japanese": "どっこいしょ～どっこいしょ！！",
             "zh-CN": "嘿咻～嘿咻！！",
+            "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "どっこいしょ～どっこいしょ！！",
@@ -281,15 +283,15 @@
           {
             "id": "full-000011",
             "order": 10,
-            "japanese": "（どっこいしょ～どっこいしょ！！）",
-            "zh-CN": "（嘿咻～嘿咻！！）",
+            "japanese": "(どっこいしょ～どっこいしょ！！)",
+            "zh-CN": "(嘿咻～嘿咻！！)",
             "segments": [
               {
-                "text": "（どっこいしょ～どっこいしょ！！）",
+                "text": "(どっこいしょ～どっこいしょ！！)",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "（どっこいしょ～どっこいしょ！！）"
+                    "text": "(どっこいしょ～どっこいしょ！！)"
                   }
                 ]
               }
@@ -300,7 +302,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "ソーラン！ソーラン！",
-            "zh-CN": "索兰！索兰！",
+            "zh-CN": "索朗！索朗！",
             "segments": [
               {
                 "text": "ソーラン！ソーラン！",
@@ -336,7 +338,7 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "イェーイ！流氷に乗って行こう！",
-            "zh-CN": "耶！乘着流冰出发吧！",
+            "zh-CN": "Yeah！ 乘着流冰出发吧！",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -376,7 +378,7 @@
             "id": "full-000015",
             "order": 14,
             "japanese": "冒険はALL DAY LONG！",
-            "zh-CN": "冒险可是 ALL DAY LONG！",
+            "zh-CN": "冒险从早到晚！",
             "segments": [
               {
                 "text": "冒険はALL DAY LONG！",
@@ -398,7 +400,7 @@
             "id": "full-000016",
             "order": 15,
             "japanese": "超ハッピーなメンバー連れた珍道中！",
-            "zh-CN": "带着超级快乐的成员踏上奇妙旅程！",
+            "zh-CN": "带着超快乐的伙伴 一路笑料不断！",
             "segments": [
               {
                 "text": "超ハッピーなメンバー連れた珍道中！",
@@ -434,7 +436,7 @@
             "id": "full-000017",
             "order": 16,
             "japanese": "なんてったって船長！",
-            "zh-CN": "不管怎么说我可是船长！",
+            "zh-CN": "谁叫我是船长呢！",
             "segments": [
               {
                 "text": "なんてったって船長！",
@@ -459,7 +461,7 @@
             "id": "full-000018",
             "order": 17,
             "japanese": "ラビットも全力",
-            "zh-CN": "小兔子也是全力以赴",
+            "zh-CN": "雪兔也拼尽全力",
             "segments": [
               {
                 "text": "ラビットも全力",
@@ -481,7 +483,7 @@
             "id": "full-000019",
             "order": 18,
             "japanese": "主舵なゲン担ぎで進行中！",
-            "zh-CN": "掌稳主舵图个好兆头顺利航行中！",
+            "zh-CN": "右满舵 讨个好彩头 一路前进！",
             "segments": [
               {
                 "text": "主舵なゲン担ぎで進行中！",
@@ -517,7 +519,7 @@
             "id": "full-000020",
             "order": 19,
             "japanese": "疲れたらかまくらに…",
-            "zh-CN": "累了的话就钻进雪屋里…",
+            "zh-CN": "累了就钻进雪屋......",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -540,7 +542,7 @@
             "id": "full-000021",
             "order": 20,
             "japanese": "さぁ！ラーメンとシースーとジンギスカンキメて！",
-            "zh-CN": "来吧！拉面和寿司还有成吉思汗烤肉尽情享用！",
+            "zh-CN": "来！ 拉面寿司成吉思汗烤肉 吃个痛快！",
             "segments": [
               {
                 "text": "さぁ！ラーメンとシースーとジンギスカンキメて！",
@@ -558,7 +560,7 @@
             "id": "full-000022",
             "order": 21,
             "japanese": "また行くのさ！",
-            "zh-CN": "再次踏上征程吧！",
+            "zh-CN": "然后再出发！",
             "segments": [
               {
                 "text": "また行くのさ！",
@@ -583,7 +585,7 @@
             "id": "full-000023",
             "order": 22,
             "japanese": "れっつごー！",
-            "zh-CN": "Let's Go！",
+            "zh-CN": "出发咯！",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -602,7 +604,7 @@
             "id": "full-000024",
             "order": 23,
             "japanese": "海を越えてさぁ行こう！！！",
-            "zh-CN": "跨越大海出发吧！！！",
+            "zh-CN": "越过大海 出发吧！！！",
             "segments": [
               {
                 "text": "海を越えてさぁ行こう！！！",
@@ -610,7 +612,7 @@
                 "ruby": [
                   {
                     "text": "海",
-                    "reading": "かい"
+                    "reading": "うみ"
                   },
                   {
                     "text": "を"
@@ -638,7 +640,7 @@
             "id": "full-000025",
             "order": 24,
             "japanese": "真っ白な宝物に会いに行こう！！！",
-            "zh-CN": "去和纯白无瑕的宝物相遇吧！！！",
+            "zh-CN": "去见那雪白的宝藏吧！！！",
             "segments": [
               {
                 "text": "真っ白な宝物に会いに行こう！！！",
@@ -688,7 +690,7 @@
             "id": "full-000026",
             "order": 25,
             "japanese": "サメナイ・トケナイ・大冒険であったかい！！！",
-            "zh-CN": "绝不降温・绝不融化・大冒险暖洋洋！！！",
+            "zh-CN": "不会冷 不会化 大冒险里暖洋洋！！！",
             "segments": [
               {
                 "text": "サメナイ・トケナイ・大冒険であったかい！！！",
@@ -712,11 +714,11 @@
           {
             "id": "full-000027",
             "order": 26,
-            "japanese": "どんな夢も作って飾っちゃえばいいさ！！！",
-            "zh-CN": "无论怎样的梦想创造出来装点就好啦！！！",
+            "japanese": "どんな夢も作って飾っちゃえばいい！！！",
+            "zh-CN": "什么梦都堆出来 摆起来就好啦！！！",
             "segments": [
               {
-                "text": "どんな夢も作って飾っちゃえばいいさ！！！",
+                "text": "どんな夢も作って飾っちゃえばいい！！！",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -741,7 +743,7 @@
                     "reading": "かざ"
                   },
                   {
-                    "text": "っちゃえばいいさ！！！"
+                    "text": "っちゃえばいい！！！"
                   }
                 ]
               }
@@ -752,7 +754,7 @@
             "id": "full-000028",
             "order": 27,
             "japanese": "歌いながらさぁ　行こう！！！",
-            "zh-CN": "一边放声歌唱一边出发吧！！！",
+            "zh-CN": "一边唱歌 一边出发吧！！！",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -782,7 +784,7 @@
             "id": "full-000029",
             "order": 28,
             "japanese": "目標は君色のマリンスノウ！！！",
-            "zh-CN": "目标是属于你色彩的深海之雪！！！",
+            "zh-CN": "目标是你的颜色Marine Snow！！！",
             "segments": [
               {
                 "text": "目標は君色のマリンスノウ！！！",
@@ -811,7 +813,7 @@
             "id": "full-000030",
             "order": 29,
             "japanese": "サメナイ・トケナイ・大興奮であったかい！！！",
-            "zh-CN": "绝不降温・绝不融化・大兴奋暖洋洋！！！",
+            "zh-CN": "不会冷 不会化 大狂欢里暖洋洋！！！",
             "segments": [
               {
                 "text": "サメナイ・トケナイ・大興奮であったかい！！！",
@@ -836,7 +838,7 @@
             "id": "full-000031",
             "order": 30,
             "japanese": "どんな退屈も雪だるまにしちゃったら",
-            "zh-CN": "无论怎样的无聊全都堆成大雪人的话",
+            "zh-CN": "再无聊的事 都滚成雪人的话",
             "segments": [
               {
                 "text": "どんな退屈も雪だるまにしちゃったら",
@@ -867,34 +869,27 @@
           {
             "id": "full-000032",
             "order": 31,
-            "japanese": "暗い夜だって　ともしびのような音楽を",
-            "zh-CN": "纵使漆黑黑夜 也能奏响宛如灯火般的音乐",
+            "japanese": "航海日誌が道しるべ！！！",
+            "zh-CN": "航海日志就是路标！！！",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "暗い夜だって　ともしびのような音楽を",
+                "text": "航海日誌が道しるべ！！！",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "暗",
-                    "reading": "くら"
+                    "text": "航海日誌",
+                    "reading": "こうかいにっし"
                   },
                   {
-                    "text": "い"
+                    "text": "が"
                   },
                   {
-                    "text": "夜",
-                    "reading": "よる"
+                    "text": "道",
+                    "reading": "みち"
                   },
                   {
-                    "text": "だって　ともしびのような"
-                  },
-                  {
-                    "text": "音楽",
-                    "reading": "おんがく"
-                  },
-                  {
-                    "text": "を"
+                    "text": "しるべ！！！"
                   }
                 ]
               }
@@ -904,47 +899,40 @@
           {
             "id": "full-000033",
             "order": 32,
-            "japanese": "光る船に希望とイカを乗せてまた行くのさ！！！",
-            "zh-CN": "在闪耀的船上载满希望与乌贼再次出发吧！！！",
+            "japanese": "カニさんと寄り道で横歩き",
+            "zh-CN": "和螃蟹先生绕个远路 横着走",
             "segments": [
               {
-                "text": "光る船に希望とイカを乗せてまた行くのさ！！！",
+                "text": "カニさんと寄り道で横歩き",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "光",
-                    "reading": "ひか"
+                    "text": "カニさんと"
                   },
                   {
-                    "text": "る"
+                    "text": "寄",
+                    "reading": "よ"
                   },
                   {
-                    "text": "船",
-                    "reading": "ふね"
+                    "text": "り"
                   },
                   {
-                    "text": "に"
+                    "text": "道",
+                    "reading": "みち"
                   },
                   {
-                    "text": "希望",
-                    "reading": "きぼう"
+                    "text": "で"
                   },
                   {
-                    "text": "とイカを"
+                    "text": "横",
+                    "reading": "よこ"
                   },
                   {
-                    "text": "乗",
-                    "reading": "の"
+                    "text": "歩",
+                    "reading": "ある"
                   },
                   {
-                    "text": "せてまた"
-                  },
-                  {
-                    "text": "行",
-                    "reading": "い"
-                  },
-                  {
-                    "text": "くのさ！！！"
+                    "text": "き"
                   }
                 ]
               }
@@ -954,16 +942,29 @@
           {
             "id": "full-000034",
             "order": 33,
-            "japanese": "れっつごー！",
-            "zh-CN": "Let's Go！",
-            "stanzaBreakBefore": true,
+            "japanese": "どんな一日も地味にすげ～！",
+            "zh-CN": "平凡的每一天 也悄悄超厉害～！",
             "segments": [
               {
-                "text": "れっつごー！",
+                "text": "どんな一日も地味にすげ～！",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "れっつごー！"
+                    "text": "どんな"
+                  },
+                  {
+                    "text": "一日",
+                    "reading": "いちにち"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "地味",
+                    "reading": "じみ"
+                  },
+                  {
+                    "text": "にすげ～！"
                   }
                 ]
               }
@@ -973,40 +974,22 @@
           {
             "id": "full-000035",
             "order": 34,
-            "japanese": "海を乗り越えてさぁ行こう",
-            "zh-CN": "乘风破浪跨越大海出发吧",
+            "japanese": "また一歩進めたでしょでしょ！！！",
+            "zh-CN": "又往前迈了一步 对吧对吧！！！",
             "segments": [
               {
-                "text": "海を乗り越えてさぁ行こう",
+                "text": "また一歩進めたでしょでしょ！！！",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "海",
-                    "reading": "か"
+                    "text": "また"
                   },
                   {
-                    "text": "を"
+                    "text": "一歩進",
+                    "reading": "いっぽすす"
                   },
                   {
-                    "text": "乗",
-                    "reading": "い"
-                  },
-                  {
-                    "text": "り"
-                  },
-                  {
-                    "text": "越",
-                    "reading": "おこ"
-                  },
-                  {
-                    "text": "えてさぁ"
-                  },
-                  {
-                    "text": "行",
-                    "reading": "い"
-                  },
-                  {
-                    "text": "こう"
+                    "text": "めたでしょでしょ！！！"
                   }
                 ]
               }
@@ -1016,43 +999,16 @@
           {
             "id": "full-000036",
             "order": 35,
-            "japanese": "そう遠くない未来に手、繋ごう",
-            "zh-CN": "在并不遥远的未来手牵着手吧",
+            "japanese": "どっこいしょ～どっこいしょ！！",
+            "zh-CN": "嘿咻～嘿咻！！",
+            "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "そう遠くない未来に手、繋ごう",
+                "text": "どっこいしょ～どっこいしょ！！",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "そう"
-                  },
-                  {
-                    "text": "遠",
-                    "reading": "とお"
-                  },
-                  {
-                    "text": "くない"
-                  },
-                  {
-                    "text": "未来",
-                    "reading": "みらい"
-                  },
-                  {
-                    "text": "に"
-                  },
-                  {
-                    "text": "手",
-                    "reading": "て"
-                  },
-                  {
-                    "text": "、"
-                  },
-                  {
-                    "text": "繋",
-                    "reading": "つな"
-                  },
-                  {
-                    "text": "ごう"
+                    "text": "どっこいしょ～どっこいしょ！！"
                   }
                 ]
               }
@@ -1062,15 +1018,15 @@
           {
             "id": "full-000037",
             "order": 36,
-            "japanese": "サメナイ・トケナイ",
-            "zh-CN": "绝不降温・绝不融化",
+            "japanese": "(どっこいしょ～どっこいしょ！！)",
+            "zh-CN": "(嘿咻～嘿咻！！)",
             "segments": [
               {
-                "text": "サメナイ・トケナイ",
+                "text": "(どっこいしょ～どっこいしょ！！)",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "サメナイ・トケナイ"
+                    "text": "(どっこいしょ～どっこいしょ！！)"
                   }
                 ]
               }
@@ -1080,19 +1036,15 @@
           {
             "id": "full-000038",
             "order": 37,
-            "japanese": "大丈夫さ、あったかい！",
-            "zh-CN": "没关系的、暖洋洋！",
+            "japanese": "ソーラン！ソーラン！",
+            "zh-CN": "索朗！索朗！",
             "segments": [
               {
-                "text": "大丈夫さ、あったかい！",
+                "text": "ソーラン！ソーラン！",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "大丈夫",
-                    "reading": "だいじょうぶ"
-                  },
-                  {
-                    "text": "さ、あったかい！"
+                    "text": "ソーラン！ソーラン！"
                   }
                 ]
               }
@@ -1102,36 +1054,15 @@
           {
             "id": "full-000039",
             "order": 38,
-            "japanese": "どんな夢も作って叶っちゃえば！！！",
-            "zh-CN": "无论怎样的梦想创造出来只要实现就好啦！！！",
+            "japanese": "(ソーラン！ソーラン！)",
+            "zh-CN": "(索朗！索朗！)",
             "segments": [
               {
-                "text": "どんな夢も作って叶っちゃえば！！！",
+                "text": "(ソーラン！ソーラン！)",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "どんな"
-                  },
-                  {
-                    "text": "夢",
-                    "reading": "ゆめ"
-                  },
-                  {
-                    "text": "も"
-                  },
-                  {
-                    "text": "作",
-                    "reading": "つく"
-                  },
-                  {
-                    "text": "って"
-                  },
-                  {
-                    "text": "叶",
-                    "reading": "かな"
-                  },
-                  {
-                    "text": "っちゃえば！！！"
+                    "text": "(ソーラン！ソーラン！)"
                   }
                 ]
               }
@@ -1141,8 +1072,435 @@
           {
             "id": "full-000040",
             "order": 39,
+            "japanese": "どっこいしょ～どっこいしょ！！",
+            "zh-CN": "嘿咻～嘿咻！！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どっこいしょ～どっこいしょ！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どっこいしょ～どっこいしょ！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "(どっこいしょ～どっこいしょ！！)",
+            "zh-CN": "(嘿咻～嘿咻！！)",
+            "segments": [
+              {
+                "text": "(どっこいしょ～どっこいしょ！！)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(どっこいしょ～どっこいしょ！！)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "ソーラン！ソーラン！",
+            "zh-CN": "索朗！索朗！",
+            "segments": [
+              {
+                "text": "ソーラン！ソーラン！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ソーラン！ソーラン！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "いぇ～～い！↑",
+            "zh-CN": "耶～～！↑",
+            "segments": [
+              {
+                "text": "いぇ～～い！↑",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いぇ～～い！↑"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "アザラシみたいにあたたかい",
+            "zh-CN": "像海豹一样暖暖的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "アザラシみたいにあたたかい",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "アザラシみたいにあたたかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "優しいペンギンは戦わない",
+            "zh-CN": "温柔的企鹅从不打架",
+            "segments": [
+              {
+                "text": "優しいペンギンは戦わない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "優",
+                    "reading": "やさ"
+                  },
+                  {
+                    "text": "しいペンギンは"
+                  },
+                  {
+                    "text": "戦",
+                    "reading": "たたか"
+                  },
+                  {
+                    "text": "わない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000046",
+            "order": 45,
+            "japanese": "シロクマ師匠に学び取る",
+            "zh-CN": "拜北极熊为师 学到了",
+            "segments": [
+              {
+                "text": "シロクマ師匠に学び取る",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "シロクマ"
+                  },
+                  {
+                    "text": "師匠",
+                    "reading": "ししょう"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "学",
+                    "reading": "まな"
+                  },
+                  {
+                    "text": "び"
+                  },
+                  {
+                    "text": "取",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "る"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000047",
+            "order": 46,
+            "japanese": "破壊力いらないサバイバル",
+            "zh-CN": "不需要破坏力的生存之道",
+            "segments": [
+              {
+                "text": "破壊力いらないサバイバル",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "破壊",
+                    "reading": "はかい"
+                  },
+                  {
+                    "text": "力",
+                    "reading": "りょく"
+                  },
+                  {
+                    "text": "いらないサバイバル"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
+            "japanese": "イェーイ！ビートに乗ってこう！",
+            "zh-CN": "Yeah！ 踩着节拍走吧！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "イェーイ！ビートに乗ってこう！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "イェーイ！ビートに"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "ってこう！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000049",
+            "order": 48,
+            "japanese": "ペンギンとロッケンロ〜！！",
+            "zh-CN": "和企鹅一起摇滚～！！",
+            "segments": [
+              {
+                "text": "ペンギンとロッケンロ〜！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ペンギンとロッケンロ〜！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000050",
+            "order": 49,
+            "japanese": "音楽性もバラバラな珍道中！",
+            "zh-CN": "曲风也各走各路的爆笑之旅！",
+            "segments": [
+              {
+                "text": "音楽性もバラバラな珍道中！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "音楽",
+                    "reading": "おんがく"
+                  },
+                  {
+                    "text": "性",
+                    "reading": "せい"
+                  },
+                  {
+                    "text": "もバラバラな"
+                  },
+                  {
+                    "text": "珍",
+                    "reading": "ちん"
+                  },
+                  {
+                    "text": "道中",
+                    "reading": "どうちゅう"
+                  },
+                  {
+                    "text": "！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000051",
+            "order": 50,
+            "japanese": "なんてったって順調！",
+            "zh-CN": "谁叫我们一帆风顺呢！",
+            "segments": [
+              {
+                "text": "なんてったって順調！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なんてったって"
+                  },
+                  {
+                    "text": "順調",
+                    "reading": "じゅんちょう"
+                  },
+                  {
+                    "text": "！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000052",
+            "order": 51,
+            "japanese": "ラビット猛勉強",
+            "zh-CN": "雪兔也在猛用功",
+            "segments": [
+              {
+                "text": "ラビット猛勉強",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ラビット"
+                  },
+                  {
+                    "text": "猛",
+                    "reading": "もう"
+                  },
+                  {
+                    "text": "勉強",
+                    "reading": "べんきょう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000053",
+            "order": 52,
+            "japanese": "取り舵な縁結びで進行中！",
+            "zh-CN": "左满舵 结个好缘分 一路前进！",
+            "segments": [
+              {
+                "text": "取り舵な縁結びで進行中！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "取",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "舵",
+                    "reading": "かじ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "縁結",
+                    "reading": "えんむす"
+                  },
+                  {
+                    "text": "びで"
+                  },
+                  {
+                    "text": "進行",
+                    "reading": "しんこう"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "ちゅう"
+                  },
+                  {
+                    "text": "！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000054",
+            "order": 53,
+            "japanese": "とりあえずかまくらに…",
+            "zh-CN": "总之先钻进雪屋......",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "とりあえずかまくらに…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "とりあえずかまくらに…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000055",
+            "order": 54,
+            "japanese": "さぁ！バーガーとザンギとスープカレーやっちゃって！",
+            "zh-CN": "来！ 汉堡炸鸡汤咖喱 尽管开吃！",
+            "segments": [
+              {
+                "text": "さぁ！バーガーとザンギとスープカレーやっちゃって！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さぁ！バーガーとザンギとスープカレーやっちゃって！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000056",
+            "order": 55,
+            "japanese": "また行くのさ！",
+            "zh-CN": "然后再出发！",
+            "segments": [
+              {
+                "text": "また行くのさ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "また"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "くのさ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000057",
+            "order": 56,
             "japanese": "れっつごー！",
-            "zh-CN": "Let's Go！",
+            "zh-CN": "出发咯！",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1158,10 +1516,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000041",
-            "order": 40,
+            "id": "full-000058",
+            "order": 57,
             "japanese": "海を越えてさぁ行こう！！！",
-            "zh-CN": "跨越大海出发吧！！！",
+            "zh-CN": "越过大海 出发吧！！！",
             "segments": [
               {
                 "text": "海を越えてさぁ行こう！！！",
@@ -1169,7 +1527,7 @@
                 "ruby": [
                   {
                     "text": "海",
-                    "reading": "かい"
+                    "reading": "うみ"
                   },
                   {
                     "text": "を"
@@ -1194,10 +1552,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000042",
-            "order": 41,
+            "id": "full-000059",
+            "order": 58,
             "japanese": "真っ白な宝物に会いに行こう！！！",
-            "zh-CN": "去和纯白无瑕的宝物相遇吧！！！",
+            "zh-CN": "去见那雪白的宝藏吧！！！",
             "segments": [
               {
                 "text": "真っ白な宝物に会いに行こう！！！",
@@ -1244,10 +1602,557 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000043",
-            "order": 42,
+            "id": "full-000060",
+            "order": 59,
+            "japanese": "サメナイ・トケナイ・大長編なパラダイス！！！",
+            "zh-CN": "不会冷 不会化 大长篇般的乐园！！！",
+            "segments": [
+              {
+                "text": "サメナイ・トケナイ・大長編なパラダイス！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "サメナイ・トケナイ・"
+                  },
+                  {
+                    "text": "大",
+                    "reading": "だい"
+                  },
+                  {
+                    "text": "長編",
+                    "reading": "ちょうへん"
+                  },
+                  {
+                    "text": "なパラダイス！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000061",
+            "order": 60,
+            "japanese": "どんなピンチもゴーカイに笑っちゃえばいいさ！！！",
+            "zh-CN": "再大的危机 都豪爽地笑过去就好！！！",
+            "segments": [
+              {
+                "text": "どんなピンチもゴーカイに笑っちゃえばいいさ！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どんなピンチもゴーカイに"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "っちゃえばいいさ！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000062",
+            "order": 61,
+            "japanese": "歌いながらさぁ　行こう！！！",
+            "zh-CN": "一边唱歌 一边出发吧！！！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "歌いながらさぁ　行こう！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "いながらさぁ　"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000063",
+            "order": 62,
+            "japanese": "目標は君色のマリンスノウ！！！",
+            "zh-CN": "目标是你的颜色Marine Snow！！！",
+            "segments": [
+              {
+                "text": "目標は君色のマリンスノウ！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "目標",
+                    "reading": "もくひょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "君色",
+                    "reading": "きみいろ"
+                  },
+                  {
+                    "text": "のマリンスノウ！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000064",
+            "order": 63,
+            "japanese": "サメナイ・トケナイ・大興奮でハンパない！！！",
+            "zh-CN": "不会冷 不会化 大狂欢 嗨翻天！！！",
+            "segments": [
+              {
+                "text": "サメナイ・トケナイ・大興奮でハンパない！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "サメナイ・トケナイ・"
+                  },
+                  {
+                    "text": "大",
+                    "reading": "だい"
+                  },
+                  {
+                    "text": "興奮",
+                    "reading": "こうふん"
+                  },
+                  {
+                    "text": "でハンパない！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000065",
+            "order": 64,
+            "japanese": "問題解決も雪合戦しちゃったらいい！！！",
+            "zh-CN": "有问题 打一场雪仗就解决啦！！！",
+            "segments": [
+              {
+                "text": "問題解決も雪合戦しちゃったらいい！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "問題",
+                    "reading": "もんだい"
+                  },
+                  {
+                    "text": "解決",
+                    "reading": "かいけつ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "雪合戦",
+                    "reading": "ゆきがっせん"
+                  },
+                  {
+                    "text": "しちゃったらいい！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000066",
+            "order": 65,
+            "japanese": "暗い夜だって　ともしびのような音楽を",
+            "zh-CN": "就算是漆黑的夜 也把灯火般的音乐",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "暗い夜だって　ともしびのような音楽を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "暗",
+                    "reading": "くら"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "だって　ともしびのような"
+                  },
+                  {
+                    "text": "音楽",
+                    "reading": "おんがく"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000067",
+            "order": 66,
+            "japanese": "光る船に希望とイカを乗せてまた行くのさ！！！",
+            "zh-CN": "连同希望和鱿鱼 装上发光的船 再出发！！！",
+            "segments": [
+              {
+                "text": "光る船に希望とイカを乗せてまた行くのさ！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "船",
+                    "reading": "ふね"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "希望",
+                    "reading": "きぼう"
+                  },
+                  {
+                    "text": "とイカを"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "せてまた"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "くのさ！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000068",
+            "order": 67,
+            "japanese": "れっつごー！",
+            "zh-CN": "出发咯！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "れっつごー！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "れっつごー！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000069",
+            "order": 68,
+            "japanese": "海を越えてさぁ行こう",
+            "zh-CN": "越过大海 出发吧",
+            "segments": [
+              {
+                "text": "海を越えてさぁ行こう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "海",
+                    "reading": "うみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "越",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えてさぁ"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000070",
+            "order": 69,
+            "japanese": "そう遠くない未来に手、繋ごう",
+            "zh-CN": "在不远的将来 牵起手吧",
+            "segments": [
+              {
+                "text": "そう遠くない未来に手、繋ごう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そう"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "くない"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "、"
+                  },
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "ごう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000071",
+            "order": 70,
+            "japanese": "サメナイ・トケナイ",
+            "zh-CN": "不会冷 不会化",
+            "segments": [
+              {
+                "text": "サメナイ・トケナイ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "サメナイ・トケナイ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000072",
+            "order": 71,
+            "japanese": "大丈夫さ、あったかい！",
+            "zh-CN": "没关系，暖洋洋的！",
+            "segments": [
+              {
+                "text": "大丈夫さ、あったかい！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大丈夫",
+                    "reading": "だいじょうぶ"
+                  },
+                  {
+                    "text": "さ、あったかい！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000073",
+            "order": 72,
+            "japanese": "どんな夢も作って叶っちゃえば！！！",
+            "zh-CN": "什么梦都堆出来 让它成真吧！！！",
+            "segments": [
+              {
+                "text": "どんな夢も作って叶っちゃえば！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どんな"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "叶",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "っちゃえば！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000074",
+            "order": 73,
+            "japanese": "れっつごー！",
+            "zh-CN": "出发咯！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "れっつごー！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "れっつごー！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000075",
+            "order": 74,
+            "japanese": "海を越えてさぁ行こう！！！",
+            "zh-CN": "越过大海 出发吧！！！",
+            "segments": [
+              {
+                "text": "海を越えてさぁ行こう！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "海",
+                    "reading": "うみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "越",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えてさぁ"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000076",
+            "order": 75,
+            "japanese": "真っ白な宝物に会いに行こう！！！",
+            "zh-CN": "去见那雪白的宝藏吧！！！",
+            "segments": [
+              {
+                "text": "真っ白な宝物に会いに行こう！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "真",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っ"
+                  },
+                  {
+                    "text": "白",
+                    "reading": "しろ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "宝物",
+                    "reading": "たからもの"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "いに"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000077",
+            "order": 76,
             "japanese": "サメナイ・トケナイ・大冒険であったかい！！！",
-            "zh-CN": "绝不降温・绝不融化・大冒险暖洋洋！！！",
+            "zh-CN": "不会冷 不会化 大冒险里暖洋洋！！！",
             "segments": [
               {
                 "text": "サメナイ・トケナイ・大冒険であったかい！！！",
@@ -1269,10 +2174,133 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000044",
-            "order": 43,
+            "id": "full-000078",
+            "order": 77,
+            "japanese": "どんな夢も飛ばして光っちゃえばいいさ",
+            "zh-CN": "什么梦都放飞上天 闪闪发光就好",
+            "segments": [
+              {
+                "text": "どんな夢も飛ばして光っちゃえばいいさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どんな"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ばして"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "っちゃえばいいさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000079",
+            "order": 78,
+            "japanese": "歌いながらさぁ　行こう！！！",
+            "zh-CN": "一边唱歌 一边出发吧！！！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "歌いながらさぁ　行こう！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "いながらさぁ　"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000080",
+            "order": 79,
+            "japanese": "目標は君色のマリンスノウ！！！",
+            "zh-CN": "目标是你的颜色Marine Snow！！！",
+            "segments": [
+              {
+                "text": "目標は君色のマリンスノウ！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "目標",
+                    "reading": "もくひょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "君色",
+                    "reading": "きみいろ"
+                  },
+                  {
+                    "text": "のマリンスノウ！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000081",
+            "order": 80,
+            "japanese": "サメナイ・トケナイ・大団円であったかい！！！",
+            "zh-CN": "不会冷 不会化 大团圆里暖洋洋！！！",
+            "segments": [
+              {
+                "text": "サメナイ・トケナイ・大団円であったかい！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "サメナイ・トケナイ・"
+                  },
+                  {
+                    "text": "大団円",
+                    "reading": "だいだんえん"
+                  },
+                  {
+                    "text": "であったかい！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000082",
+            "order": 81,
             "japanese": "ハッピーエンドまで雪だるまにしちゃったら",
-            "zh-CN": "连同美好结局一起堆成大雪人的话",
+            "zh-CN": "直到圆满结局 都滚成雪人的话",
             "segments": [
               {
                 "text": "ハッピーエンドまで雪だるまにしちゃったら",
@@ -1294,10 +2322,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000045",
-            "order": 44,
+            "id": "full-000083",
+            "order": 82,
             "japanese": "航海日誌が道しるべ！！！",
-            "zh-CN": "航海日志就是我们的指路明灯！！！",
+            "zh-CN": "航海日志就是路标！！！",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1324,10 +2352,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000046",
-            "order": 45,
+            "id": "full-000084",
+            "order": 83,
             "japanese": "カニさんだって七転び八起き",
-            "zh-CN": "就算是小螃蟹也会百折不挠七倒八起",
+            "zh-CN": "螃蟹先生也是跌倒七次爬起八次",
             "segments": [
               {
                 "text": "カニさんだって七転び八起き",
@@ -1356,10 +2384,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000047",
-            "order": 46,
+            "id": "full-000085",
+            "order": 84,
             "japanese": "どんな一日も地味にすげ～！！！",
-            "zh-CN": "无论怎样的一天都超乎寻常的棒～！！！",
+            "zh-CN": "平凡的每一天 也悄悄超厉害～！！！",
             "segments": [
               {
                 "text": "どんな一日も地味にすげ～！！！",
@@ -1388,10 +2416,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000048",
-            "order": 47,
+            "id": "full-000086",
+            "order": 85,
             "japanese": "また一歩進めたでしょでしょ！！！",
-            "zh-CN": "又向前迈进了一步对吧对吧！！！",
+            "zh-CN": "又往前迈了一步 对吧对吧！！！",
             "segments": [
               {
                 "text": "また一歩進めたでしょでしょ！！！",
@@ -1413,7 +2441,1549 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000049",
+            "id": "full-000087",
+            "order": 86,
+            "japanese": "どっこいしょ～どっこいしょ！！",
+            "zh-CN": "嘿咻～嘿咻！！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どっこいしょ～どっこいしょ！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どっこいしょ～どっこいしょ！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000088",
+            "order": 87,
+            "japanese": "(どっこいしょ～どっこいしょ！！)",
+            "zh-CN": "(嘿咻～嘿咻！！)",
+            "segments": [
+              {
+                "text": "(どっこいしょ～どっこいしょ！！)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(どっこいしょ～どっこいしょ！！)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000089",
+            "order": 88,
+            "japanese": "ソーラン！ソーラン！",
+            "zh-CN": "索朗！索朗！",
+            "segments": [
+              {
+                "text": "ソーラン！ソーラン！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ソーラン！ソーラン！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000090",
+            "order": 89,
+            "japanese": "(ソーラン！ソーラン！)",
+            "zh-CN": "(索朗！索朗！)",
+            "segments": [
+              {
+                "text": "(ソーラン！ソーラン！)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(ソーラン！ソーラン！)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000091",
+            "order": 90,
+            "japanese": "どっこいしょ～どっこいしょ！！",
+            "zh-CN": "嘿咻～嘿咻！！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どっこいしょ～どっこいしょ！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どっこいしょ～どっこいしょ！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000092",
+            "order": 91,
+            "japanese": "(どっこいしょ～どっこいしょ！！)",
+            "zh-CN": "(嘿咻～嘿咻！！)",
+            "segments": [
+              {
+                "text": "(どっこいしょ～どっこいしょ！！)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(どっこいしょ～どっこいしょ！！)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000093",
+            "order": 92,
+            "japanese": "ソーラン！ソーラン！",
+            "zh-CN": "索朗！索朗！",
+            "segments": [
+              {
+                "text": "ソーラン！ソーラン！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ソーラン！ソーラン！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000094",
+            "order": 93,
+            "japanese": "いぇ～～い！↑",
+            "zh-CN": "耶～～！↑",
+            "segments": [
+              {
+                "text": "いぇ～～い！↑",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いぇ～～い！↑"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "れっつごー！",
+            "zh-CN": "出发咯！",
+            "segments": [
+              {
+                "text": "れっつごー！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "れっつごー！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "海を越えてさぁ行こう！！！",
+            "zh-CN": "越过大海 出发吧！！！",
+            "segments": [
+              {
+                "text": "海を越えてさぁ行こう！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "海",
+                    "reading": "うみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "越",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えてさぁ"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "真っ白な宝物に会いに行こう！！！",
+            "zh-CN": "去见那雪白的宝藏吧！！！",
+            "segments": [
+              {
+                "text": "真っ白な宝物に会いに行こう！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "真",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っ"
+                  },
+                  {
+                    "text": "白",
+                    "reading": "しろ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "宝物",
+                    "reading": "たからもの"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "いに"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "サメナイ・トケナイ・大冒険であったかい！！！",
+            "zh-CN": "不会冷 不会化 大冒险里暖洋洋！！！",
+            "segments": [
+              {
+                "text": "サメナイ・トケナイ・大冒険であったかい！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "サメナイ・トケナイ・"
+                  },
+                  {
+                    "text": "大冒険",
+                    "reading": "だいぼうけん"
+                  },
+                  {
+                    "text": "であったかい！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "どんな夢も作って飾っちゃえばいい！！！",
+            "zh-CN": "什么梦都堆出来 摆起来就好啦！！！",
+            "segments": [
+              {
+                "text": "どんな夢も作って飾っちゃえばいい！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どんな"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "飾",
+                    "reading": "かざ"
+                  },
+                  {
+                    "text": "っちゃえばいい！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "どっこいしょ～どっこいしょ！！",
+            "zh-CN": "嘿咻～嘿咻！！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "どっこいしょ～どっこいしょ！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どっこいしょ～どっこいしょ！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "（どっこいしょ～どっこいしょ！！）",
+            "zh-CN": "（嘿咻～嘿咻！！）",
+            "segments": [
+              {
+                "text": "（どっこいしょ～どっこいしょ！！）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "（どっこいしょ～どっこいしょ！！）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "ソーラン！ソーラン！",
+            "zh-CN": "索朗！索朗！",
+            "segments": [
+              {
+                "text": "ソーラン！ソーラン！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ソーラン！ソーラン！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "（ソーラン！ソーラン！）",
+            "zh-CN": "（索朗！索朗！）",
+            "segments": [
+              {
+                "text": "（ソーラン！ソーラン！）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "（ソーラン！ソーラン！）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "どっこいしょ～どっこいしょ！！",
+            "zh-CN": "嘿咻～嘿咻！！",
+            "segments": [
+              {
+                "text": "どっこいしょ～どっこいしょ！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どっこいしょ～どっこいしょ！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "（どっこいしょ～どっこいしょ！！）",
+            "zh-CN": "（嘿咻～嘿咻！！）",
+            "segments": [
+              {
+                "text": "（どっこいしょ～どっこいしょ！！）",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "（どっこいしょ～どっこいしょ！！）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "ソーラン！ソーラン！",
+            "zh-CN": "索朗！索朗！",
+            "segments": [
+              {
+                "text": "ソーラン！ソーラン！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ソーラン！ソーラン！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "いぇ～～い！↑",
+            "zh-CN": "耶～～！↑",
+            "segments": [
+              {
+                "text": "いぇ～～い！↑",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いぇ～～い！↑"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "イェーイ！流氷に乗って行こう！",
+            "zh-CN": "Yeah！ 乘着流冰出发吧！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "イェーイ！流氷に乗って行こう！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "イェーイ！"
+                  },
+                  {
+                    "text": "流氷",
+                    "reading": "りゅうひょう"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "冒険はALL DAY LONG！",
+            "zh-CN": "冒险从早到晚！",
+            "segments": [
+              {
+                "text": "冒険はALL DAY LONG！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "冒険",
+                    "reading": "ぼうけん"
+                  },
+                  {
+                    "text": "はALL DAY LONG！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "超ハッピーなメンバー連れた珍道中！",
+            "zh-CN": "带着超快乐的伙伴 一路笑料不断！",
+            "segments": [
+              {
+                "text": "超ハッピーなメンバー連れた珍道中！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "超",
+                    "reading": "ちょう"
+                  },
+                  {
+                    "text": "ハッピーなメンバー"
+                  },
+                  {
+                    "text": "連",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "れた"
+                  },
+                  {
+                    "text": "珍道中",
+                    "reading": "ちんどうちゅう"
+                  },
+                  {
+                    "text": "！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "なんてったって船長！",
+            "zh-CN": "谁叫我是船长呢！",
+            "segments": [
+              {
+                "text": "なんてったって船長！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なんてったって"
+                  },
+                  {
+                    "text": "船長",
+                    "reading": "せんちょう"
+                  },
+                  {
+                    "text": "！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "ラビットも全力",
+            "zh-CN": "雪兔也拼尽全力",
+            "segments": [
+              {
+                "text": "ラビットも全力",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ラビットも"
+                  },
+                  {
+                    "text": "全力",
+                    "reading": "ぜんりょく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "主舵なゲン担ぎで進行中！",
+            "zh-CN": "右满舵 讨个好彩头 一路前进！",
+            "segments": [
+              {
+                "text": "主舵なゲン担ぎで進行中！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "主舵",
+                    "reading": "おもかじ"
+                  },
+                  {
+                    "text": "なゲン"
+                  },
+                  {
+                    "text": "担",
+                    "reading": "かつ"
+                  },
+                  {
+                    "text": "ぎで"
+                  },
+                  {
+                    "text": "進行中",
+                    "reading": "しんこうちゅう"
+                  },
+                  {
+                    "text": "！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "疲れたらかまくらに…",
+            "zh-CN": "累了就钻进雪屋......",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "疲れたらかまくらに…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "疲",
+                    "reading": "つか"
+                  },
+                  {
+                    "text": "れたらかまくらに…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "さぁ！ラーメンとシースーとジンギスカンキメて！",
+            "zh-CN": "来！ 拉面寿司成吉思汗烤肉 吃个痛快！",
+            "segments": [
+              {
+                "text": "さぁ！ラーメンとシースーとジンギスカンキメて！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さぁ！ラーメンとシースーとジンギスカンキメて！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "また行くのさ！",
+            "zh-CN": "然后再出发！",
+            "segments": [
+              {
+                "text": "また行くのさ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "また"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "くのさ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "れっつごー！",
+            "zh-CN": "出发咯！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "れっつごー！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "れっつごー！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "海を越えてさぁ行こう！！！",
+            "zh-CN": "越过大海 出发吧！！！",
+            "segments": [
+              {
+                "text": "海を越えてさぁ行こう！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "海",
+                    "reading": "うみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "越",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えてさぁ"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "真っ白な宝物に会いに行こう！！！",
+            "zh-CN": "去见那雪白的宝藏吧！！！",
+            "segments": [
+              {
+                "text": "真っ白な宝物に会いに行こう！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "真",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っ"
+                  },
+                  {
+                    "text": "白",
+                    "reading": "しろ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "宝物",
+                    "reading": "たからもの"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "いに"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "サメナイ・トケナイ・大長編なパラダイス！！！",
+            "zh-CN": "不会冷 不会化 大长篇般的乐园！！！",
+            "segments": [
+              {
+                "text": "サメナイ・トケナイ・大長編なパラダイス！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "サメナイ・トケナイ・"
+                  },
+                  {
+                    "text": "大",
+                    "reading": "だい"
+                  },
+                  {
+                    "text": "長編",
+                    "reading": "ちょうへん"
+                  },
+                  {
+                    "text": "なパラダイス！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "どんなピンチもゴーカイに笑っちゃえばいいさ！！！",
+            "zh-CN": "再大的危机 都豪爽地笑过去就好！！！",
+            "segments": [
+              {
+                "text": "どんなピンチもゴーカイに笑っちゃえばいいさ！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どんなピンチもゴーカイに"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "っちゃえばいいさ！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
+            "order": 27,
+            "japanese": "歌いながらさぁ　行こう！！！",
+            "zh-CN": "一边唱歌 一边出发吧！！！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "歌いながらさぁ　行こう！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "いながらさぁ　"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000029",
+            "order": 28,
+            "japanese": "目標は君色のマリンスノウ！！！",
+            "zh-CN": "目标是你的颜色Marine Snow！！！",
+            "segments": [
+              {
+                "text": "目標は君色のマリンスノウ！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "目標",
+                    "reading": "もくひょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "君色",
+                    "reading": "きみいろ"
+                  },
+                  {
+                    "text": "のマリンスノウ！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000030",
+            "order": 29,
+            "japanese": "サメナイ・トケナイ・大興奮でハンパない！！！",
+            "zh-CN": "不会冷 不会化 大狂欢 嗨翻天！！！",
+            "segments": [
+              {
+                "text": "サメナイ・トケナイ・大興奮でハンパない！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "サメナイ・トケナイ・"
+                  },
+                  {
+                    "text": "大",
+                    "reading": "だい"
+                  },
+                  {
+                    "text": "興奮",
+                    "reading": "こうふん"
+                  },
+                  {
+                    "text": "でハンパない！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000031",
+            "order": 30,
+            "japanese": "問題解決も雪合戦しちゃったらいい！！！",
+            "zh-CN": "有问题 打一场雪仗就解决啦！！！",
+            "segments": [
+              {
+                "text": "問題解決も雪合戦しちゃったらいい！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "問題",
+                    "reading": "もんだい"
+                  },
+                  {
+                    "text": "解決",
+                    "reading": "かいけつ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "雪合戦",
+                    "reading": "ゆきがっせん"
+                  },
+                  {
+                    "text": "しちゃったらいい！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000032",
+            "order": 31,
+            "japanese": "暗い夜だって　ともしびのような音楽を",
+            "zh-CN": "就算是漆黑的夜 也把灯火般的音乐",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "暗い夜だって　ともしびのような音楽を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "暗",
+                    "reading": "くら"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よる"
+                  },
+                  {
+                    "text": "だって　ともしびのような"
+                  },
+                  {
+                    "text": "音楽",
+                    "reading": "おんがく"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000033",
+            "order": 32,
+            "japanese": "光る船に希望とイカを乗せてまた行くのさ！！！",
+            "zh-CN": "连同希望和鱿鱼 装上发光的船 再出发！！！",
+            "segments": [
+              {
+                "text": "光る船に希望とイカを乗せてまた行くのさ！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "船",
+                    "reading": "ふね"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "希望",
+                    "reading": "きぼう"
+                  },
+                  {
+                    "text": "とイカを"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "せてまた"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "くのさ！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000034",
+            "order": 33,
+            "japanese": "れっつごー！",
+            "zh-CN": "出发咯！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "れっつごー！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "れっつごー！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000035",
+            "order": 34,
+            "japanese": "海を乗り越えてさぁ行こう",
+            "zh-CN": "越过大海 出发吧",
+            "segments": [
+              {
+                "text": "海を乗り越えてさぁ行こう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "海",
+                    "reading": "うみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "越",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えてさぁ"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000036",
+            "order": 35,
+            "japanese": "そう遠くない未来に手、繋ごう",
+            "zh-CN": "在不远的将来 牵起手吧",
+            "segments": [
+              {
+                "text": "そう遠くない未来に手、繋ごう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そう"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "くない"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "、"
+                  },
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "ごう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000037",
+            "order": 36,
+            "japanese": "サメナイ・トケナイ",
+            "zh-CN": "不会冷 不会化",
+            "segments": [
+              {
+                "text": "サメナイ・トケナイ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "サメナイ・トケナイ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000038",
+            "order": 37,
+            "japanese": "大丈夫さ、あったかい！",
+            "zh-CN": "没关系，暖洋洋的！",
+            "segments": [
+              {
+                "text": "大丈夫さ、あったかい！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "大丈夫",
+                    "reading": "だいじょうぶ"
+                  },
+                  {
+                    "text": "さ、あったかい！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000039",
+            "order": 38,
+            "japanese": "どんな夢も作って叶っちゃえば！！！",
+            "zh-CN": "什么梦都堆出来 让它成真吧！！！",
+            "segments": [
+              {
+                "text": "どんな夢も作って叶っちゃえば！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どんな"
+                  },
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "作",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "叶",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "っちゃえば！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000040",
+            "order": 39,
+            "japanese": "れっつごー！",
+            "zh-CN": "出发咯！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "れっつごー！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "れっつごー！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000041",
+            "order": 40,
+            "japanese": "海を越えてさぁ行こう！！！",
+            "zh-CN": "越过大海 出发吧！！！",
+            "segments": [
+              {
+                "text": "海を越えてさぁ行こう！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "海",
+                    "reading": "うみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "越",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "えてさぁ"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000042",
+            "order": 41,
+            "japanese": "真っ白な宝物に会いに行こう！！！",
+            "zh-CN": "去见那雪白的宝藏吧！！！",
+            "segments": [
+              {
+                "text": "真っ白な宝物に会いに行こう！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "真",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っ"
+                  },
+                  {
+                    "text": "白",
+                    "reading": "しろ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "宝物",
+                    "reading": "たからもの"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "いに"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "こう！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000043",
+            "order": 42,
+            "japanese": "サメナイ・トケナイ・大冒険であったかい！！！",
+            "zh-CN": "不会冷 不会化 大冒险里暖洋洋！！！",
+            "segments": [
+              {
+                "text": "サメナイ・トケナイ・大冒険であったかい！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "サメナイ・トケナイ・"
+                  },
+                  {
+                    "text": "大冒険",
+                    "reading": "だいぼうけん"
+                  },
+                  {
+                    "text": "であったかい！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000044",
+            "order": 43,
+            "japanese": "ハッピーエンドまで雪だるまにしちゃったら",
+            "zh-CN": "直到圆满结局 都滚成雪人的话",
+            "segments": [
+              {
+                "text": "ハッピーエンドまで雪だるまにしちゃったら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ハッピーエンドまで"
+                  },
+                  {
+                    "text": "雪",
+                    "reading": "ゆき"
+                  },
+                  {
+                    "text": "だるまにしちゃったら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000045",
+            "order": 44,
+            "japanese": "航海日誌が道しるべ！！！",
+            "zh-CN": "航海日志就是路标！！！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "航海日誌が道しるべ！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "航海日誌",
+                    "reading": "こうかいにっし"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "道",
+                    "reading": "みち"
+                  },
+                  {
+                    "text": "しるべ！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000046",
+            "order": 45,
+            "japanese": "カニさんだって七転び八起き",
+            "zh-CN": "螃蟹先生也是跌倒七次爬起八次",
+            "segments": [
+              {
+                "text": "カニさんだって七転び八起き",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "カニさんだって"
+                  },
+                  {
+                    "text": "七転",
+                    "reading": "ななころ"
+                  },
+                  {
+                    "text": "び"
+                  },
+                  {
+                    "text": "八起",
+                    "reading": "やお"
+                  },
+                  {
+                    "text": "き"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000047",
+            "order": 46,
+            "japanese": "どんな一日も地味にすげ～！！！",
+            "zh-CN": "平凡的每一天 也悄悄超厉害～！！！",
+            "segments": [
+              {
+                "text": "どんな一日も地味にすげ～！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "どんな"
+                  },
+                  {
+                    "text": "一日",
+                    "reading": "いちにち"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "地味",
+                    "reading": "じみ"
+                  },
+                  {
+                    "text": "にすげ～！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000048",
+            "order": 47,
+            "japanese": "また一歩進めたでしょでしょ！！！",
+            "zh-CN": "又往前迈了一步 对吧对吧！！！",
+            "segments": [
+              {
+                "text": "また一歩進めたでしょでしょ！！！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "また"
+                  },
+                  {
+                    "text": "一歩進",
+                    "reading": "いっぽすす"
+                  },
+                  {
+                    "text": "めたでしょでしょ！！！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000049",
             "order": 48,
             "japanese": "どっこいしょ～どっこいしょ！！",
             "zh-CN": "嘿咻～嘿咻！！",
@@ -1432,7 +4002,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000050",
+            "id": "game-000050",
             "order": 49,
             "japanese": "（どっこいしょ～どっこいしょ！！）",
             "zh-CN": "（嘿咻～嘿咻！！）",
@@ -1450,10 +4020,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000051",
+            "id": "game-000051",
             "order": 50,
             "japanese": "ソーラン！ソーラン！",
-            "zh-CN": "索兰！索兰！",
+            "zh-CN": "索朗！索朗！",
             "segments": [
               {
                 "text": "ソーラン！ソーラン！",
@@ -1468,10 +4038,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000052",
+            "id": "game-000052",
             "order": 51,
             "japanese": "（ソーラン！ソーラン！）",
-            "zh-CN": "（索兰！索兰！）",
+            "zh-CN": "（索朗！索朗！）",
             "segments": [
               {
                 "text": "（ソーラン！ソーラン！）",
@@ -1486,7 +4056,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000053",
+            "id": "game-000053",
             "order": 52,
             "japanese": "どっこいしょ～どっこいしょ！！",
             "zh-CN": "嘿咻～嘿咻！！",
@@ -1504,7 +4074,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000054",
+            "id": "game-000054",
             "order": 53,
             "japanese": "（どっこいしょ～どっこいしょ！！）",
             "zh-CN": "（嘿咻～嘿咻！！）",
@@ -1522,10 +4092,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000055",
+            "id": "game-000055",
             "order": 54,
             "japanese": "ソーラン！ソーラン！",
-            "zh-CN": "索兰！索兰！",
+            "zh-CN": "索朗！索朗！",
             "segments": [
               {
                 "text": "ソーラン！ソーラン！",
@@ -1540,7 +4110,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000056",
+            "id": "game-000056",
             "order": 55,
             "japanese": "いぇ～～い！↑",
             "zh-CN": "耶～～！↑",
@@ -1564,12 +4134,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "君色マリンスノウ (Kimiiro Marine Snow)",
+          "revisionId": 1479769,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%90%9B%E8%89%B2%E3%83%9E%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%8E%E3%82%A6_%28Kimiiro_Marine_Snow%29?oldid=1479769",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "君色マリンスノウ (Kimiiro Marine Snow)",
+          "revisionId": 1479769,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%90%9B%E8%89%B2%E3%83%9E%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%8E%E3%82%A6_%28Kimiiro_Marine_Snow%29?oldid=1479769",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Kimiiro Marine Snow",
           "revisionId": 328967,
@@ -1578,7 +4166,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Kimiiro Marine Snow",
           "revisionId": 328967,
@@ -1597,12 +4185,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Kimiiro Marine Snow",
-          "revisionId": 328967,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Kimiiro_Marine_Snow?oldid=328967",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "君色マリンスノウ (Kimiiro Marine Snow)",
+          "revisionId": 1479769,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%90%9B%E8%89%B2%E3%83%9E%E3%83%AA%E3%83%B3%E3%82%B9%E3%83%8E%E3%82%A6_%28Kimiiro_Marine_Snow%29?oldid=1479769",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

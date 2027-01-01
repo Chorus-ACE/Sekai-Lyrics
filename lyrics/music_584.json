@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 584,
-  "revision": 4,
-  "updatedAt": "2026-10-14T16:39:07Z",
+  "revision": 8,
+  "updatedAt": "2026-12-30T14:16:21Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "ドラマを見るのが好きだった",
-            "zh-CN": "曾经很喜欢看电视剧",
+            "zh-CN": "从前喜欢看电视剧",
             "segments": [
               {
                 "text": "ドラマを見るのが好きだった",
@@ -55,7 +56,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "甘いハッピーエンドに浸っては眠るのが好きだった",
-            "zh-CN": "喜欢沉浸在甜美的圆满大结局中安然入眠",
+            "zh-CN": "喜欢浸在甜美的大团圆里 沉沉睡去",
             "segments": [
               {
                 "text": "甘いハッピーエンドに浸っては眠るのが好きだった",
@@ -98,7 +99,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "窓から差し込む光とそよ風が朝を教えた",
-            "zh-CN": "从窗户透射进来的光芒与微风昭示着清晨的到来",
+            "zh-CN": "窗边的光与微风 轻声告知了清晨",
             "segments": [
               {
                 "text": "窓から差し込む光とそよ風が朝を教えた",
@@ -162,8 +163,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "布団の中さえ冷えていた朝に",
-            "zh-CN": "在连被窝里都冰冷刺骨的早晨",
-            "stanzaBreakBefore": true,
+            "zh-CN": "在连被窝都冰冷的早晨",
             "segments": [
               {
                 "text": "布団の中さえ冷えていた朝に",
@@ -206,7 +206,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "誰にも会いたくなくなって太陽を睨んでいた",
-            "zh-CN": "谁也不想见 狠狠瞪着窗外的太阳",
+            "zh-CN": "谁也不想再见 只怒视着太阳",
             "segments": [
               {
                 "text": "誰にも会いたくなくなって太陽を睨んでいた",
@@ -249,7 +249,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "結露越しの街に 白い翼を見た その四肢を見た",
-            "zh-CN": "隔着凝结水珠的窗户眺望街市 看见了洁白的羽翼 看见了那副四肢",
+            "zh-CN": "隔着结露的窗望向街道 看见白色翅膀 看见那副身躯",
             "segments": [
               {
                 "text": "結露越しの街に 白い翼を見た その四肢を見た",
@@ -313,8 +313,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "間違いなくあなたは私の天使だ",
-            "zh-CN": "毫无疑问你就是我的天使",
-            "stanzaBreakBefore": true,
+            "zh-CN": "千真万确 你就是我的天使",
             "segments": [
               {
                 "text": "間違いなくあなたは私の天使だ",
@@ -373,7 +372,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "仰いだ哀れなサクリファイス",
-            "zh-CN": "抬头仰望的可怜牺牲品",
+            "zh-CN": "仰望它的可悲祭品",
             "segments": [
               {
                 "text": "仰いだ哀れなサクリファイス",
@@ -401,11 +400,11 @@
           {
             "id": "full-000010",
             "order": 9,
-            "japanese": "幸福の定義さえ覆るほどに綺麗なその瞳に",
-            "zh-CN": "那双甚至足以颠覆幸福定义的纯澈美丽双眸",
+            "japanese": "幸福の定義さえ覆るほど に綺麗なその瞳に",
+            "zh-CN": "美到足以颠覆幸福定义的 那双眼眸",
             "segments": [
               {
-                "text": "幸福の定義さえ覆るほどに綺麗なその瞳に",
+                "text": "幸福の定義さえ覆るほど に綺麗なその瞳に",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -427,7 +426,7 @@
                     "reading": "くつがえ"
                   },
                   {
-                    "text": "るほどに"
+                    "text": "るほど に"
                   },
                   {
                     "text": "綺麗",
@@ -452,7 +451,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "全てを奪われた",
-            "zh-CN": "将我的一切悉数剥夺",
+            "zh-CN": "夺走了我的一切",
             "segments": [
               {
                 "text": "全てを奪われた",
@@ -481,8 +480,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "もう嫌んなったの全部 今はひたすらあなたと",
-            "zh-CN": "一切全都被我抛诸脑后 如今只想一心一意与你",
-            "stanzaBreakBefore": true,
+            "zh-CN": "什么都已经厌倦了 此刻只想和你一起",
             "segments": [
               {
                 "text": "もう嫌んなったの全部 今はひたすらあなたと",
@@ -521,7 +519,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "もっと もうちょっと居たいなって 思った",
-            "zh-CN": "想着希望能更加 稍微再多相伴一会儿",
+            "zh-CN": "再多待 再多待一会儿就好 这样想着",
             "segments": [
               {
                 "text": "もっと もうちょっと居たいなって 思った",
@@ -553,7 +551,7 @@
             "id": "full-000014",
             "order": 13,
             "japanese": "暗いほうは見ないで抱きしめた",
-            "zh-CN": "别看阴暗的那一边 紧紧相拥",
+            "zh-CN": "不看黑暗的那一边 将你抱紧",
             "segments": [
               {
                 "text": "暗いほうは見ないで抱きしめた",
@@ -588,8 +586,473 @@
           {
             "id": "full-000015",
             "order": 14,
+            "japanese": "ドラマを見るのが好きだった",
+            "zh-CN": "从前喜欢看电视剧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ドラマを見るのが好きだった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドラマを"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "るのが"
+                  },
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きだった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "甘いハッピーエンドに浸っては眠るのが好きだった",
+            "zh-CN": "喜欢浸在甜美的大团圆里 沉沉睡去",
+            "segments": [
+              {
+                "text": "甘いハッピーエンドに浸っては眠るのが好きだった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "甘",
+                    "reading": "あま"
+                  },
+                  {
+                    "text": "いハッピーエンドに"
+                  },
+                  {
+                    "text": "浸",
+                    "reading": "ひた"
+                  },
+                  {
+                    "text": "っては"
+                  },
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "るのが"
+                  },
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きだった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "窓から差し込む光とそよ風が朝を教えた",
+            "zh-CN": "窗边的光与微风 轻声告知了清晨",
+            "segments": [
+              {
+                "text": "窓から差し込む光とそよ風が朝を教えた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "窓",
+                    "reading": "まど"
+                  },
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "差",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "む"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひかり"
+                  },
+                  {
+                    "text": "とそよ"
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "教",
+                    "reading": "おし"
+                  },
+                  {
+                    "text": "えた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "此処に無いもの 此処に居ない人",
+            "zh-CN": "不在此处之物 不在此处之人",
+            "segments": [
+              {
+                "text": "此処に無いもの 此処に居ない人",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "此処",
+                    "reading": "ここ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いもの "
+                  },
+                  {
+                    "text": "此処",
+                    "reading": "ここ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "居",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "ない"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "凍った床のワンルームから連れ出してくれたら",
+            "zh-CN": "若能带我离开 这地板冰封的单间",
+            "segments": [
+              {
+                "text": "凍った床のワンルームから連れ出してくれたら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "凍",
+                    "reading": "こお"
+                  },
+                  {
+                    "text": "った"
+                  },
+                  {
+                    "text": "床",
+                    "reading": "ゆか"
+                  },
+                  {
+                    "text": "のワンルームから"
+                  },
+                  {
+                    "text": "連",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "してくれたら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "甘いエンジェルヘイロー",
+            "zh-CN": "甜美的天使光环",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "甘いエンジェルヘイロー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "甘",
+                    "reading": "あま"
+                  },
+                  {
+                    "text": "いエンジェルヘイロー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "噛んだ憐れなアノニマス",
+            "zh-CN": "咬住它的可悲无名氏",
+            "segments": [
+              {
+                "text": "噛んだ憐れなアノニマス",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "噛",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "んだ"
+                  },
+                  {
+                    "text": "憐",
+                    "reading": "あわ"
+                  },
+                  {
+                    "text": "れなアノニマス"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "幸福の定義さえ覆るほどに薬漬けでも構わない",
+            "zh-CN": "哪怕浸满药物 颠覆了幸福的定义也无妨",
+            "segments": [
+              {
+                "text": "幸福の定義さえ覆るほどに薬漬けでも構わない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "幸福",
+                    "reading": "こうふく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "定義",
+                    "reading": "ていぎ"
+                  },
+                  {
+                    "text": "さえ"
+                  },
+                  {
+                    "text": "覆",
+                    "reading": "くつがえ"
+                  },
+                  {
+                    "text": "るほどに"
+                  },
+                  {
+                    "text": "薬",
+                    "reading": "くすり"
+                  },
+                  {
+                    "text": "漬",
+                    "reading": "づ"
+                  },
+                  {
+                    "text": "けでも"
+                  },
+                  {
+                    "text": "構",
+                    "reading": "かま"
+                  },
+                  {
+                    "text": "わない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "夢を見たいだけだ",
+            "zh-CN": "只不过想做一场梦",
+            "segments": [
+              {
+                "text": "夢を見たいだけだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "夢",
+                    "reading": "ゆめ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "たいだけだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "もう嫌んなったの全部 今はひたすらあなたと",
+            "zh-CN": "什么都已经厌倦了 此刻只想和你一起",
+            "segments": [
+              {
+                "text": "もう嫌んなったの全部 今はひたすらあなたと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "嫌",
+                    "reading": "いや"
+                  },
+                  {
+                    "text": "んなったの"
+                  },
+                  {
+                    "text": "全部",
+                    "reading": "ぜんぶ"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "はひたすらあなたと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "もっと もうちょっと居たいなって 思った",
+            "zh-CN": "再多待 再多待一会儿就好 这样想着",
+            "segments": [
+              {
+                "text": "もっと もうちょっと居たいなって 思った",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もっと もうちょっと"
+                  },
+                  {
+                    "text": "居",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "たいなって "
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "暗いほうは見ないで キスをしたのさ",
+            "zh-CN": "不看黑暗的那一边 吻了上去",
+            "segments": [
+              {
+                "text": "暗いほうは見ないで キスをしたのさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "暗",
+                    "reading": "くら"
+                  },
+                  {
+                    "text": "いほうは"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "ないで キスをしたのさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
             "japanese": "間違いなくあなたは私の天使だった",
-            "zh-CN": "毫无疑问你曾是我的天使",
+            "zh-CN": "千真万确 你曾是我的天使",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -623,10 +1086,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000028",
+            "order": 27,
             "japanese": "光差すバルコニーから 手を伸ばした",
-            "zh-CN": "从洒满阳光的阳台上 伸出了双手",
+            "zh-CN": "从洒满阳光的阳台 伸出了手",
             "segments": [
               {
                 "text": "光差すバルコニーから 手を伸ばした",
@@ -659,10 +1122,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000029",
+            "order": 28,
             "japanese": "掴んだんだ、確かに",
-            "zh-CN": "确凿无疑地 紧紧抓住了",
+            "zh-CN": "抓住了，确确实实",
             "segments": [
               {
                 "text": "掴んだんだ、確かに",
@@ -688,10 +1151,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000030",
+            "order": 29,
             "japanese": "今際の際にて とろけた哀れなサクリファイス",
-            "zh-CN": "在弥留之际 悄然融化的可怜牺牲品",
+            "zh-CN": "弥留之际 融化了的可悲祭品",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -725,10 +1188,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000031",
+            "order": 30,
             "japanese": "幸福の定義さえ覆るほどに綺麗なその瞳に",
-            "zh-CN": "那双甚至足以颠覆幸福定义的纯澈美丽双眸",
+            "zh-CN": "美到足以颠覆幸福定义的 那双眼眸",
             "segments": [
               {
                 "text": "幸福の定義さえ覆るほどに綺麗なその瞳に",
@@ -775,10 +1238,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000032",
+            "order": 31,
             "japanese": "全てを奪われた",
-            "zh-CN": "将我的一切悉数剥夺",
+            "zh-CN": "夺走了我的一切",
             "segments": [
               {
                 "text": "全てを奪われた",
@@ -804,10 +1267,923 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "もう嫌んなったの全部 今は ひたすらあなたと",
+            "zh-CN": "什么都已经厌倦了 此刻只想和你一起",
+            "segments": [
+              {
+                "text": "もう嫌んなったの全部 今は ひたすらあなたと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "嫌",
+                    "reading": "いや"
+                  },
+                  {
+                    "text": "んなったの"
+                  },
+                  {
+                    "text": "全部",
+                    "reading": "ぜんぶ"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "は ひたすらあなたと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "「いっそ、天国が見たいな」って笑った",
+            "zh-CN": "「索性，真想看看天国啊」 说着便笑了",
+            "segments": [
+              {
+                "text": "「いっそ、天国が見たいな」って笑った",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「いっそ、"
+                  },
+                  {
+                    "text": "天国",
+                    "reading": "てんごく"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "たいな」って"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "暗いほうは見ないで飛び立っていくのさ",
+            "zh-CN": "不看黑暗的那一边 就此飞去吧",
+            "segments": [
+              {
+                "text": "暗いほうは見ないで飛び立っていくのさ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "暗",
+                    "reading": "くら"
+                  },
+                  {
+                    "text": "いほうは"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "ないで"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "び"
+                  },
+                  {
+                    "text": "立",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "っていくのさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "ドラマを見るのが好きだった",
+            "zh-CN": "从前喜欢看电视剧",
+            "segments": [
+              {
+                "text": "ドラマを見るのが好きだった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドラマを"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "るのが"
+                  },
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きだった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "甘いハッピーエンドに浸っては眠るのが好きだった",
+            "zh-CN": "喜欢浸在甜美的大团圆里 沉沉睡去",
+            "segments": [
+              {
+                "text": "甘いハッピーエンドに浸っては眠るのが好きだった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "甘",
+                    "reading": "あま"
+                  },
+                  {
+                    "text": "いハッピーエンドに"
+                  },
+                  {
+                    "text": "浸",
+                    "reading": "ひた"
+                  },
+                  {
+                    "text": "っては"
+                  },
+                  {
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "るのが"
+                  },
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きだった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "窓から差し込む光とそよ風が朝を教えた",
+            "zh-CN": "窗边的光与微风 轻声告知了清晨",
+            "segments": [
+              {
+                "text": "窓から差し込む光とそよ風が朝を教えた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "窓",
+                    "reading": "まど"
+                  },
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "差",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "む"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひかり"
+                  },
+                  {
+                    "text": "とそよ"
+                  },
+                  {
+                    "text": "風",
+                    "reading": "かぜ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "教",
+                    "reading": "おし"
+                  },
+                  {
+                    "text": "えた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "布団の中さえ冷えていた朝に",
+            "zh-CN": "在连被窝都冰冷的早晨",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "布団の中さえ冷えていた朝に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "布団",
+                    "reading": "ふとん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "さえ"
+                  },
+                  {
+                    "text": "冷",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "えていた"
+                  },
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "誰にも会いたくなくなって太陽を睨んでいた",
+            "zh-CN": "谁也不想再见 只怒视着太阳",
+            "segments": [
+              {
+                "text": "誰にも会いたくなくなって太陽を睨んでいた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "にも"
+                  },
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "いたくなくなって"
+                  },
+                  {
+                    "text": "太陽",
+                    "reading": "たいよう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "睨",
+                    "reading": "にら"
+                  },
+                  {
+                    "text": "んでいた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "結露越しの街に 白い翼を見た その四肢を見た",
+            "zh-CN": "隔着结露的窗望向街道 看见白色翅膀 看见那副身躯",
+            "segments": [
+              {
+                "text": "結露越しの街に 白い翼を見た その四肢を見た",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "結露越",
+                    "reading": "けつろご"
+                  },
+                  {
+                    "text": "しの"
+                  },
+                  {
+                    "text": "街",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "に "
+                  },
+                  {
+                    "text": "白",
+                    "reading": "しろ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "翼",
+                    "reading": "つばさ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "た その"
+                  },
+                  {
+                    "text": "四肢",
+                    "reading": "あし"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "た"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "間違いなくあなたは私の天使だ",
+            "zh-CN": "千真万确 你就是我的天使",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "間違いなくあなたは私の天使だ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "間違",
+                    "reading": "まちが"
+                  },
+                  {
+                    "text": "いなくあなたは"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "天使",
+                    "reading": "てんし"
+                  },
+                  {
+                    "text": "だ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "甘いエンジェルヘイロー",
+            "zh-CN": "甜美的天使光环",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "甘いエンジェルヘイロー",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "甘",
+                    "reading": "あま"
+                  },
+                  {
+                    "text": "いエンジェルヘイロー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "仰いだ哀れなサクリファイス",
+            "zh-CN": "仰望它的可悲祭品",
+            "segments": [
+              {
+                "text": "仰いだ哀れなサクリファイス",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "仰",
+                    "reading": "あお"
+                  },
+                  {
+                    "text": "いだ"
+                  },
+                  {
+                    "text": "哀",
+                    "reading": "あわ"
+                  },
+                  {
+                    "text": "れなサクリファイス"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "幸福の定義さえ覆るほどに綺麗なその瞳に",
+            "zh-CN": "美到足以颠覆幸福定义的 那双眼眸",
+            "segments": [
+              {
+                "text": "幸福の定義さえ覆るほどに綺麗なその瞳に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "幸福",
+                    "reading": "こうふく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "定義",
+                    "reading": "ていぎ"
+                  },
+                  {
+                    "text": "さえ"
+                  },
+                  {
+                    "text": "覆",
+                    "reading": "くつがえ"
+                  },
+                  {
+                    "text": "るほどに"
+                  },
+                  {
+                    "text": "綺麗",
+                    "reading": "きれい"
+                  },
+                  {
+                    "text": "なその"
+                  },
+                  {
+                    "text": "瞳",
+                    "reading": "ひとみ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "全てを奪われた",
+            "zh-CN": "夺走了我的一切",
+            "segments": [
+              {
+                "text": "全てを奪われた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "てを"
+                  },
+                  {
+                    "text": "奪",
+                    "reading": "うば"
+                  },
+                  {
+                    "text": "われた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "もう嫌んなったの全部 今はひたすらあなたと",
+            "zh-CN": "什么都已经厌倦了 此刻只想和你一起",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "もう嫌んなったの全部 今はひたすらあなたと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "嫌",
+                    "reading": "いや"
+                  },
+                  {
+                    "text": "んなったの"
+                  },
+                  {
+                    "text": "全部",
+                    "reading": "ぜんぶ"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "はひたすらあなたと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "もっと もうちょっと居たいなって 思った",
+            "zh-CN": "再多待 再多待一会儿就好 这样想着",
+            "segments": [
+              {
+                "text": "もっと もうちょっと居たいなって 思った",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もっと もうちょっと"
+                  },
+                  {
+                    "text": "居",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "たいなって "
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "暗いほうは見ないで抱きしめた",
+            "zh-CN": "不看黑暗的那一边 将你抱紧",
+            "segments": [
+              {
+                "text": "暗いほうは見ないで抱きしめた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "暗",
+                    "reading": "くら"
+                  },
+                  {
+                    "text": "いほうは"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "ないで"
+                  },
+                  {
+                    "text": "抱",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "きしめた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "間違いなくあなたは私の天使だった",
+            "zh-CN": "千真万确 你曾是我的天使",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "間違いなくあなたは私の天使だった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "間違",
+                    "reading": "まちが"
+                  },
+                  {
+                    "text": "いなくあなたは"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "天使",
+                    "reading": "てんし"
+                  },
+                  {
+                    "text": "だった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "光差すバルコニーから 手を伸ばした",
+            "zh-CN": "从洒满阳光的阳台 伸出了手",
+            "segments": [
+              {
+                "text": "光差すバルコニーから 手を伸ばした",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "光差",
+                    "reading": "ひかりさ"
+                  },
+                  {
+                    "text": "すバルコニーから "
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "伸",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "ばした"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "掴んだんだ、確かに",
+            "zh-CN": "抓住了，确确实实",
+            "segments": [
+              {
+                "text": "掴んだんだ、確かに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "掴",
+                    "reading": "つか"
+                  },
+                  {
+                    "text": "んだんだ、"
+                  },
+                  {
+                    "text": "確",
+                    "reading": "たし"
+                  },
+                  {
+                    "text": "かに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "今際の際にて とろけた哀れなサクリファイス",
+            "zh-CN": "弥留之际 融化了的可悲祭品",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今際の際にて とろけた哀れなサクリファイス",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今際",
+                    "reading": "いまわ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "際",
+                    "reading": "きわ"
+                  },
+                  {
+                    "text": "にて とろけた"
+                  },
+                  {
+                    "text": "哀",
+                    "reading": "あわ"
+                  },
+                  {
+                    "text": "れなサクリファイス"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "幸福の定義さえ覆るほどに綺麗なその瞳に",
+            "zh-CN": "美到足以颠覆幸福定义的 那双眼眸",
+            "segments": [
+              {
+                "text": "幸福の定義さえ覆るほどに綺麗なその瞳に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "幸福",
+                    "reading": "こうふく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "定義",
+                    "reading": "ていぎ"
+                  },
+                  {
+                    "text": "さえ"
+                  },
+                  {
+                    "text": "覆",
+                    "reading": "くつがえ"
+                  },
+                  {
+                    "text": "るほどに"
+                  },
+                  {
+                    "text": "綺麗",
+                    "reading": "きれい"
+                  },
+                  {
+                    "text": "なその"
+                  },
+                  {
+                    "text": "瞳",
+                    "reading": "ひとみ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "全てを奪われた",
+            "zh-CN": "夺走了我的一切",
+            "segments": [
+              {
+                "text": "全てを奪われた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "全",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "てを"
+                  },
+                  {
+                    "text": "奪",
+                    "reading": "うば"
+                  },
+                  {
+                    "text": "われた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
             "order": 20,
             "japanese": "もう嫌んなったの全部 今は ひたすらあなたと",
-            "zh-CN": "一切全都被我抛诸脑后 如今 只想一心一意与你",
+            "zh-CN": "什么都已经厌倦了 此刻只想和你一起",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -844,10 +2220,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
+            "id": "game-000022",
             "order": 21,
             "japanese": "「いっそ、天国が見たいな」って笑った",
-            "zh-CN": "笑着说「索性，好想见识一番天国啊」",
+            "zh-CN": "「索性，真想看看天国啊」 说着便笑了",
             "segments": [
               {
                 "text": "「いっそ、天国が見たいな」って笑った",
@@ -883,13 +2259,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
+            "id": "game-000023",
             "order": 22,
-            "japanese": "暗いほうは見ないで飛び立 飛び立っていくのさ",
-            "zh-CN": "别看阴暗的那一边 展翅 展翅高飞而去啊",
+            "japanese": "暗いほうは見ないで飛び立っていくのさ",
+            "zh-CN": "不看黑暗的那一边 就此飞去吧",
             "segments": [
               {
-                "text": "暗いほうは見ないで飛び立 飛び立っていくのさ",
+                "text": "暗いほうは見ないで飛び立っていくのさ",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -905,20 +2281,6 @@
                   },
                   {
                     "text": "ないで"
-                  },
-                  {
-                    "text": "飛",
-                    "reading": "と"
-                  },
-                  {
-                    "text": "び"
-                  },
-                  {
-                    "text": "立",
-                    "reading": "た"
-                  },
-                  {
-                    "text": " "
                   },
                   {
                     "text": "飛",
@@ -952,39 +2314,57 @@
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "IMAWANOKIWA",
-          "revisionId": 289200,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/IMAWANOKIWA?oldid=289200",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1494957,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/IMAWANOKIWA?oldid=1494957",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/full_ruby",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "IMAWANOKIWA",
-          "revisionId": 289200,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/IMAWANOKIWA?oldid=289200",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1494957,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/IMAWANOKIWA?oldid=1494957",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
+          "provider": "vocaloid_fandom",
+          "title": "IMAWANOKIWA",
+          "revisionId": 386305,
+          "revisionUrl": "https://projectsekai.fandom.com/wiki/IMAWANOKIWA?oldid=386305",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "IMAWANOKIWA",
+          "revisionId": 386305,
+          "revisionUrl": "https://projectsekai.fandom.com/wiki/IMAWANOKIWA?oldid=386305",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/relation",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "IMAWANOKIWA",
-          "revisionId": 289200,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/IMAWANOKIWA?oldid=289200",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 386305,
+          "revisionUrl": "https://projectsekai.fandom.com/wiki/IMAWANOKIWA?oldid=386305",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "IMAWANOKIWA",
-          "revisionId": 289200,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/IMAWANOKIWA?oldid=289200",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1494957,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/IMAWANOKIWA?oldid=1494957",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

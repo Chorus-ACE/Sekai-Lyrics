@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 618,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:02:04Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T14:20:24Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "一歩を踏み出して　ちょっと悩んで少し泣いて",
-            "zh-CN": "迈出坚定的一步 稍许有些苦恼 泛起几分啜泣",
+            "zh-CN": "迈出一步 有点烦恼 掉了几滴泪",
             "segments": [
               {
                 "text": "一歩を踏み出して　ちょっと悩んで少し泣いて",
@@ -80,7 +81,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "頭の中は自由だなんて　すっかり忘れたな",
-            "zh-CN": "说什么脑海之中尽是绝对自由 早就忘得一干二净啦",
+            "zh-CN": "脑子里想什么都是自由的 这件事我全忘了",
             "segments": [
               {
                 "text": "頭の中は自由だなんて　すっかり忘れたな",
@@ -123,7 +124,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "なんだか静かだし　何やったって間違え探し",
-            "zh-CN": "不知为何这般静谧 无论做什么都仿佛在玩大家来找茬",
+            "zh-CN": "四下静得有些发怵 做什么都像在挑错",
             "segments": [
               {
                 "text": "なんだか静かだし　何やったって間違え探し",
@@ -169,7 +170,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "楽しい気分なら　縛らなくていいのに",
-            "zh-CN": "只要心情欢快愉悦 本就无需横加任何束缚拘束",
+            "zh-CN": "心情愉快的话 明明不必捆住自己",
             "segments": [
               {
                 "text": "楽しい気分なら　縛らなくていいのに",
@@ -205,7 +206,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "lalala　さいしょは　ハナウタでも",
-            "zh-CN": "啦啦啦 哪怕最初 仅仅是一缕随性哼唱",
+            "zh-CN": "lalala 一开始 哼哼歌也行",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -224,7 +225,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "lalala　リズムきいて　歩いてみよう",
-            "zh-CN": "啦啦啦 侧耳倾听节拍律动 试着迈步前行吧",
+            "zh-CN": "lalala 听着节奏 走走看吧",
             "segments": [
               {
                 "text": "lalala　リズムきいて　歩いてみよう",
@@ -249,7 +250,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "慣れない気持ちがあったり　恥ずかしささえあるけど",
-            "zh-CN": "纵然心中偶有生疏陌生之感 甚至夹杂着几分羞赧害羞",
+            "zh-CN": "有些不习惯 甚至有些害羞",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -286,7 +287,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "さり気なく歌って　踊って足跡をつけるの",
-            "zh-CN": "亦要若无其事地高歌 翩跹起舞踏出清晰的足迹印记",
+            "zh-CN": "可我若无其事地唱着 跳着 留下脚印",
             "segments": [
               {
                 "text": "さり気なく歌って　踊って足跡をつけるの",
@@ -332,7 +333,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "見つけてね　私が描いた　Fondant Step",
-            "zh-CN": "请找寻发现吧 我所精心勾勒的 融心舞步",
+            "zh-CN": "要找到哦 我画下的融化舞步",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -369,7 +370,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "はにかんじゃって　転んでしまいそうだけど",
-            "zh-CN": "因害羞而略带腼腆 甚至几乎要踉跄跌倒",
+            "zh-CN": "腼腆得 好像就要摔倒了",
             "segments": [
               {
                 "text": "はにかんじゃって　転んでしまいそうだけど",
@@ -393,11 +394,11 @@
           {
             "id": "full-000011",
             "order": 10,
-            "japanese": "不思議とね　軽やかに響くあなたの　Fondant Step",
-            "zh-CN": "却不可思议地 伴随你轻快响起的 融心舞步",
+            "japanese": "不思議とね　寂しさも消えてゆくの",
+            "zh-CN": "不可思议呢 连寂寞也渐渐消失了",
             "segments": [
               {
-                "text": "不思議とね　軽やかに響くあなたの　Fondant Step",
+                "text": "不思議とね　寂しさも消えてゆくの",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -408,18 +409,18 @@
                     "text": "とね　"
                   },
                   {
-                    "text": "軽",
-                    "reading": "かろ"
+                    "text": "寂",
+                    "reading": "さび"
                   },
                   {
-                    "text": "やかに"
+                    "text": "しさも"
                   },
                   {
-                    "text": "響",
-                    "reading": "ひび"
+                    "text": "消",
+                    "reading": "き"
                   },
                   {
-                    "text": "くあなたの　Fondant Step"
+                    "text": "えてゆくの"
                   }
                 ]
               }
@@ -429,29 +430,33 @@
           {
             "id": "full-000012",
             "order": 11,
-            "japanese": "それをまた　誰か奏でるの",
-            "zh-CN": "再度由某个人 悉心奏响演绎",
+            "japanese": "追いついたら　手を握って",
+            "zh-CN": "追上我的话 就握住我的手",
             "segments": [
               {
-                "text": "それをまた　誰か奏でるの",
+                "text": "追いついたら　手を握って",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "それをまた　"
+                    "text": "追",
+                    "reading": "お"
                   },
                   {
-                    "text": "誰",
-                    "reading": "だれ"
+                    "text": "いついたら　"
                   },
                   {
-                    "text": "か"
+                    "text": "手",
+                    "reading": "て"
                   },
                   {
-                    "text": "奏",
-                    "reading": "かな"
+                    "text": "を"
                   },
                   {
-                    "text": "でるの"
+                    "text": "握",
+                    "reading": "にぎ"
+                  },
+                  {
+                    "text": "って"
                   }
                 ]
               }
@@ -462,7 +467,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "夜が明ければ　新しい舞台でまた",
-            "zh-CN": "待到黎明破晓时分 便在崭新的璀璨舞台之上",
+            "zh-CN": "等天亮了 在新的舞台上",
             "segments": [
               {
                 "text": "夜が明ければ　新しい舞台でまた",
@@ -504,8 +509,625 @@
           {
             "id": "full-000014",
             "order": 13,
+            "japanese": "ワルツを踊りましょう",
+            "zh-CN": "再跳一支华尔兹吧",
+            "segments": [
+              {
+                "text": "ワルツを踊りましょう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ワルツを"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "りましょう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "ダンスを始めなきゃ　オルゴールの四重奏がエスコート",
+            "zh-CN": "得开始跳舞了 八音盒的四重奏来引路",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ダンスを始めなきゃ　オルゴールの四重奏がエスコート",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ダンスを"
+                  },
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "めなきゃ　オルゴールの"
+                  },
+                  {
+                    "text": "四重奏",
+                    "reading": "カルテット"
+                  },
+                  {
+                    "text": "がエスコート"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "ガラス越しに見える　あなたの明日はまだ透明",
+            "zh-CN": "隔着玻璃看见的 你的明天还是透明的",
+            "segments": [
+              {
+                "text": "ガラス越しに見える　あなたの明日はまだ透明",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ガラス"
+                  },
+                  {
+                    "text": "越",
+                    "reading": "ご"
+                  },
+                  {
+                    "text": "しに"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "える　あなたの"
+                  },
+                  {
+                    "text": "明日",
+                    "reading": "あす"
+                  },
+                  {
+                    "text": "はまだ"
+                  },
+                  {
+                    "text": "透明",
+                    "reading": "とうめい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "曇りゆく空があるなら　足元に銀河を描いて",
+            "zh-CN": "要是天渐渐阴了 就在脚下画一条银河",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "曇りゆく空があるなら　足元に銀河を描いて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "曇",
+                    "reading": "くも"
+                  },
+                  {
+                    "text": "りゆく"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "があるなら　"
+                  },
+                  {
+                    "text": "足元",
+                    "reading": "あしもと"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "銀河",
+                    "reading": "ぎんが"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "流れる星は私で　いつだって願いを想えるタイミングがあるの",
+            "zh-CN": "划过的流星就是我 无论何时都有许愿的时机哦",
+            "segments": [
+              {
+                "text": "流れる星は私で　いつだって願いを想えるタイミングがあるの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "流",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "で　いつだって"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "いを"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "えるタイミングがあるの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "見つけてね　誰かが歩んだ　Fondant Step",
+            "zh-CN": "要找到哦 有人走过的融化舞步",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "見つけてね　誰かが歩んだ　Fondant Step",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "つけてね　"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かが"
+                  },
+                  {
+                    "text": "歩",
+                    "reading": "あゆ"
+                  },
+                  {
+                    "text": "んだ　Fondant Step"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "進む先が　私だったらいいな",
+            "zh-CN": "要是它通往的地方 有我就好了",
+            "segments": [
+              {
+                "text": "進む先が　私だったらいいな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "進",
+                    "reading": "すす"
+                  },
+                  {
+                    "text": "む"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": "が　"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "だったらいいな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "ホントはね　誰もが奏でているの",
+            "zh-CN": "其实呀 每个人都在奏响",
+            "segments": [
+              {
+                "text": "ホントはね　誰もが奏でているの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ホントはね　"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "もが"
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でているの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "楽しげな　銀の譜面を",
+            "zh-CN": "那份欢快的银色乐谱",
+            "segments": [
+              {
+                "text": "楽しげな　銀の譜面を",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しげな　"
+                  },
+                  {
+                    "text": "銀",
+                    "reading": "ぎん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "譜面",
+                    "reading": "ふめん"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "私が歩む軌跡があったら　誰か安心するかな",
+            "zh-CN": "要是有我走过的轨迹 会有人安心吗",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "私が歩む軌跡があったら　誰か安心するかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "歩",
+                    "reading": "あゆ"
+                  },
+                  {
+                    "text": "む"
+                  },
+                  {
+                    "text": "軌跡",
+                    "reading": "きせき"
+                  },
+                  {
+                    "text": "があったら　"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "か"
+                  },
+                  {
+                    "text": "安心",
+                    "reading": "あんしん"
+                  },
+                  {
+                    "text": "するかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "それなら歌って　踊って足跡をつけるの",
+            "zh-CN": "那我就唱着 跳着 留下脚印",
+            "segments": [
+              {
+                "text": "それなら歌って　踊って足跡をつけるの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それなら"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "って　"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "足跡",
+                    "reading": "あしあと"
+                  },
+                  {
+                    "text": "をつけるの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "踏み出して　銀色のステージ　Fondant Step",
+            "zh-CN": "迈出去吧 银色的舞台 融化舞步",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "踏み出して　銀色のステージ　Fondant Step",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "踏",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "して　"
+                  },
+                  {
+                    "text": "銀色",
+                    "reading": "ぎんいろ"
+                  },
+                  {
+                    "text": "のステージ　Fondant Step"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "頭の中　想像だっていいんだから",
+            "zh-CN": "在脑子里 想象也没关系的",
+            "segments": [
+              {
+                "text": "頭の中　想像だっていいんだから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "頭",
+                    "reading": "あたま"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "想像",
+                    "reading": "そうぞう"
+                  },
+                  {
+                    "text": "だっていいんだから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "不思議とね　軽やかに響くあなたの　Fondant Step",
+            "zh-CN": "不可思议呢 轻盈回响的 你的融化舞步",
+            "segments": [
+              {
+                "text": "不思議とね　軽やかに響くあなたの　Fondant Step",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "不思議",
+                    "reading": "ふしぎ"
+                  },
+                  {
+                    "text": "とね　"
+                  },
+                  {
+                    "text": "軽",
+                    "reading": "かろ"
+                  },
+                  {
+                    "text": "やかに"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "くあなたの　Fondant Step"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "それをまた　誰か奏でるの",
+            "zh-CN": "又会有谁把它奏响",
+            "segments": [
+              {
+                "text": "それをまた　誰か奏でるの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それをまた　"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "か"
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でるの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "夜が明ければ　新しい舞台でまた",
+            "zh-CN": "等天亮了 在新的舞台上",
+            "segments": [
+              {
+                "text": "夜が明ければ　新しい舞台でまた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "夜",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "明",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "ければ　"
+                  },
+                  {
+                    "text": "新",
+                    "reading": "あたら"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "舞台",
+                    "reading": "ぶたい"
+                  },
+                  {
+                    "text": "でまた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
             "japanese": "ワルツを踊りましょう　そしたら",
-            "zh-CN": "让我们一同再跳一曲华尔兹吧 如此一来",
+            "zh-CN": "跳一支华尔兹吧 这样",
             "segments": [
               {
                 "text": "ワルツを踊りましょう　そしたら",
@@ -527,10 +1149,554 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "心が溶けてゆくの",
+            "zh-CN": "心就会渐渐融化",
+            "segments": [
+              {
+                "text": "心が溶けてゆくの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "けてゆくの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "一歩を踏み出して　ちょっと悩んで少し泣いて",
+            "zh-CN": "迈出一步 有点烦恼 掉了几滴泪",
+            "segments": [
+              {
+                "text": "一歩を踏み出して　ちょっと悩んで少し泣いて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "一歩",
+                    "reading": "いっぽ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "踏",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "して　ちょっと"
+                  },
+                  {
+                    "text": "悩",
+                    "reading": "なや"
+                  },
+                  {
+                    "text": "んで"
+                  },
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "し"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "いて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "頭の中は自由だなんて　すっかり忘れたな",
+            "zh-CN": "脑子里想什么都是自由的 这件事我全忘了",
+            "segments": [
+              {
+                "text": "頭の中は自由だなんて　すっかり忘れたな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "頭",
+                    "reading": "あたま"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "自由",
+                    "reading": "じゆう"
+                  },
+                  {
+                    "text": "だなんて　すっかり"
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れたな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "なんだか静かだし　何やったって間違え探し",
+            "zh-CN": "四下静得有些发怵 做什么都像在挑错",
+            "segments": [
+              {
+                "text": "なんだか静かだし　何やったって間違え探し",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "なんだか"
+                  },
+                  {
+                    "text": "静",
+                    "reading": "しず"
+                  },
+                  {
+                    "text": "かだし　"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "やったって"
+                  },
+                  {
+                    "text": "間違",
+                    "reading": "まちが"
+                  },
+                  {
+                    "text": "え"
+                  },
+                  {
+                    "text": "探",
+                    "reading": "さが"
+                  },
+                  {
+                    "text": "し"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "楽しい気分なら　縛らなくていいのに",
+            "zh-CN": "心情愉快的话 明明不必捆住自己",
+            "segments": [
+              {
+                "text": "楽しい気分なら　縛らなくていいのに",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "気分",
+                    "reading": "きぶん"
+                  },
+                  {
+                    "text": "なら　"
+                  },
+                  {
+                    "text": "縛",
+                    "reading": "しば"
+                  },
+                  {
+                    "text": "らなくていいのに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "lalala　さいしょは　ハナウタでも",
+            "zh-CN": "lalala 一开始 哼哼歌也行",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "lalala　さいしょは　ハナウタでも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "lalala　さいしょは　ハナウタでも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "lalala　リズムきいて　歩いてみよう",
+            "zh-CN": "lalala 听着节奏 走走看吧",
+            "segments": [
+              {
+                "text": "lalala　リズムきいて　歩いてみよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "lalala　リズムきいて　"
+                  },
+                  {
+                    "text": "歩",
+                    "reading": "ある"
+                  },
+                  {
+                    "text": "いてみよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "慣れない気持ちがあったり　恥ずかしささえあるけど",
+            "zh-CN": "有些不习惯 甚至有些害羞",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "慣れない気持ちがあったり　恥ずかしささえあるけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "慣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "れない"
+                  },
+                  {
+                    "text": "気持",
+                    "reading": "きも"
+                  },
+                  {
+                    "text": "ちがあったり　"
+                  },
+                  {
+                    "text": "恥",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "ずかしささえあるけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "さり気なく歌って　踊って足跡をつけるの",
+            "zh-CN": "可我若无其事地唱着 跳着 留下脚印",
+            "segments": [
+              {
+                "text": "さり気なく歌って　踊って足跡をつけるの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さり"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "げ"
+                  },
+                  {
+                    "text": "なく"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "って　"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "って"
+                  },
+                  {
+                    "text": "足跡",
+                    "reading": "あしあと"
+                  },
+                  {
+                    "text": "をつけるの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "見つけてね　私が描いた　Fondant Step",
+            "zh-CN": "要找到哦 我画下的融化舞步",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "見つけてね　私が描いた　Fondant Step",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "つけてね　"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "描",
+                    "reading": "えが"
+                  },
+                  {
+                    "text": "いた　Fondant Step"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "はにかんじゃって　転んでしまいそうだけど",
+            "zh-CN": "腼腆得 好像就要摔倒了",
+            "segments": [
+              {
+                "text": "はにかんじゃって　転んでしまいそうだけど",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "はにかんじゃって　"
+                  },
+                  {
+                    "text": "転",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "んでしまいそうだけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "不思議とね　軽やかに響くあなたの　Fondant Step",
+            "zh-CN": "不可思议呢 轻盈回响的 你的融化舞步",
+            "segments": [
+              {
+                "text": "不思議とね　軽やかに響くあなたの　Fondant Step",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "不思議",
+                    "reading": "ふしぎ"
+                  },
+                  {
+                    "text": "とね　"
+                  },
+                  {
+                    "text": "軽",
+                    "reading": "かろ"
+                  },
+                  {
+                    "text": "やかに"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "くあなたの　Fondant Step"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "それをまた　誰か奏でるの",
+            "zh-CN": "又会有谁把它奏响",
+            "segments": [
+              {
+                "text": "それをまた　誰か奏でるの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "それをまた　"
+                  },
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "か"
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でるの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "夜が明ければ　新しい舞台でまた",
+            "zh-CN": "等天亮了 在新的舞台上",
+            "segments": [
+              {
+                "text": "夜が明ければ　新しい舞台でまた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "夜",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "明",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "ければ　"
+                  },
+                  {
+                    "text": "新",
+                    "reading": "あたら"
+                  },
+                  {
+                    "text": "しい"
+                  },
+                  {
+                    "text": "舞台",
+                    "reading": "ぶたい"
+                  },
+                  {
+                    "text": "でまた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "ワルツを踊りましょう　そしたら",
+            "zh-CN": "跳一支华尔兹吧 这样",
+            "segments": [
+              {
+                "text": "ワルツを踊りましょう　そしたら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ワルツを"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "りましょう　そしたら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
             "order": 14,
             "japanese": "心が溶けてゆくの",
-            "zh-CN": "心灵便会如糖霜般悄然融化消散",
+            "zh-CN": "心就会渐渐融化",
             "segments": [
               {
                 "text": "心が溶けてゆくの",
@@ -562,12 +1728,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Fondant Step",
+          "revisionId": 1483683,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Fondant_Step?oldid=1483683",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Fondant Step",
+          "revisionId": 1483683,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Fondant_Step?oldid=1483683",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Fondant Step",
           "revisionId": 279152,
@@ -576,7 +1760,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Fondant Step",
           "revisionId": 279152,
@@ -595,12 +1779,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Fondant Step",
-          "revisionId": 279152,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Fondant_Step?oldid=279152",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1483683,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Fondant_Step?oldid=1483683",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

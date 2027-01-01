@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 742,
-  "revision": 4,
-  "updatedAt": "2026-08-23T12:02:20Z",
+  "revision": 6,
+  "updatedAt": "2026-12-27T12:47:56Z",
   "state": "complete",
   "renditions": [
     {
@@ -69,7 +69,7 @@
                   },
                   {
                     "text": "憂鬱",
-                    "reading": "ゆうつ"
+                    "reading": "ゆううつ"
                   },
                   {
                     "text": "だった"
@@ -731,7 +731,7 @@
             "id": "full-000023",
             "order": 22,
             "japanese": "なあ",
-            "zh-CN": "呐",
+            "zh-CN": "喂",
             "segments": [
               {
                 "text": "なあ",
@@ -1462,7 +1462,7 @@
                 "ruby": [
                   {
                     "text": "僕",
-                    "reading": "ぼくわば"
+                    "reading": "ぼく"
                   },
                   {
                     "text": "はバイバイバイバイしたいのさ"
@@ -1682,7 +1682,7 @@
             "id": "full-000053",
             "order": 52,
             "japanese": "ねえ",
-            "zh-CN": "呐",
+            "zh-CN": "我说",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -2146,7 +2146,7 @@
                   },
                   {
                     "text": "憂鬱",
-                    "reading": "ゆうつ"
+                    "reading": "ゆううつ"
                   },
                   {
                     "text": "だった"
@@ -2802,7 +2802,7 @@
             "id": "game-000023",
             "order": 22,
             "japanese": "ねえ",
-            "zh-CN": "呐",
+            "zh-CN": "我说",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -3276,11 +3276,7 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
-        ],
-        [
-          "Game Version",
-          "SEKAI"
+          "SEKAI Version"
         ]
       ],
       "provenance": [
@@ -3304,33 +3300,6 @@
         },
         {
           "component": "renditions/sekai/full_ruby",
-          "provider": "sekaipedia",
-          "title": "Tabi ni Kaeru",
-          "revisionId": 335739,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Tabi_ni_Kaeru?oldid=335739",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_text",
-          "provider": "sekaipedia",
-          "title": "Tabi ni Kaeru",
-          "revisionId": 335739,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Tabi_ni_Kaeru?oldid=335739",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_performer_segmentation",
-          "provider": "sekaipedia",
-          "title": "Tabi ni Kaeru",
-          "revisionId": 335739,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Tabi_ni_Kaeru?oldid=335739",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_ruby",
           "provider": "sekaipedia",
           "title": "Tabi ni Kaeru",
           "revisionId": 335739,
@@ -3412,7 +3381,7 @@
                   },
                   {
                     "text": "憂鬱",
-                    "reading": "ゆうつ"
+                    "reading": "ゆううつ"
                   },
                   {
                     "text": "だった"
@@ -4065,7 +4034,7 @@
             "id": "game-000023",
             "order": 22,
             "japanese": "ねえ",
-            "zh-CN": "呐",
+            "zh-CN": "我说",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -4484,8 +4453,7 @@
       },
       "sourceTabPaths": [
         [
-          "Game Version",
-          "VIRTUAL SINGER"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [

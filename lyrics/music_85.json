@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 85,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:00:43Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:17:32Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -22,11 +23,11 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "君の声を聞かせて澱む心を祓って",
-            "zh-CN": "让我听听你的声音 驱散这淤滞的心灵",
+            "japanese": "君の声を聞かせて　澱む心を祓って",
+            "zh-CN": "让我听听你的声音 洗净这颗沉浊的心",
             "segments": [
               {
-                "text": "君の声を聞かせて澱む心を祓って",
+                "text": "君の声を聞かせて　澱む心を祓って",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -48,7 +49,7 @@
                     "reading": "き"
                   },
                   {
-                    "text": "かせて"
+                    "text": "かせて　"
                   },
                   {
                     "text": "澱",
@@ -80,7 +81,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "偽りのキャンバスを　塗りつぶしてくんだ",
-            "zh-CN": "将虚伪的画布 彻底涂抹掩盖",
+            "zh-CN": "将这幅虚伪的画布 一层层涂满",
             "segments": [
               {
                 "text": "偽りのキャンバスを　塗りつぶしてくんだ",
@@ -109,7 +110,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "今日も",
-            "zh-CN": "今天也是如此",
+            "zh-CN": "今天也依旧",
             "segments": [
               {
                 "text": "今日も",
@@ -131,7 +132,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "終末のない幻想に　触れた気がした",
-            "zh-CN": "仿佛触碰到了那场永无止境的幻想",
+            "zh-CN": "好像碰到了 没有终结的幻想",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -175,7 +176,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "「なんて呼べばいいんだろう」　変わらない温度",
-            "zh-CN": "“究竟该如何称呼才好呢” 恒久不变的温度",
+            "zh-CN": "「该怎么称呼才好呢」 温度始终没变",
             "segments": [
               {
                 "text": "「なんて呼べばいいんだろう」　変わらない温度",
@@ -211,7 +212,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "微笑が内臓を　食いつぶす前に",
-            "zh-CN": "在微笑将内脏彻底吞噬殆尽之前",
+            "zh-CN": "趁微笑还没把我的五脏六腑啃光",
             "segments": [
               {
                 "text": "微笑が内臓を　食いつぶす前に",
@@ -254,7 +255,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "今日を閉じ込めたよ　馳せる未来は灰色",
-            "zh-CN": "将今天封存了起来 驰骋而至的未来一片灰暗",
+            "zh-CN": "我把今天关了起来 心驰的未来一片灰",
             "segments": [
               {
                 "text": "今日を閉じ込めたよ　馳せる未来は灰色",
@@ -308,7 +309,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "望むなら空想　寂れた嘘",
-            "zh-CN": "若是祈求不过是空想 荒芜的谎言",
+            "zh-CN": "我想要的 只是空想 是荒凉的谎",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -349,7 +350,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "叶うならもっと　聞かせて",
-            "zh-CN": "若能实现 请再让我多听听吧",
+            "zh-CN": "若能如愿 请再多说给我听",
             "segments": [
               {
                 "text": "叶うならもっと　聞かせて",
@@ -377,8 +378,1097 @@
           {
             "id": "full-000010",
             "order": 9,
+            "japanese": "心から溢れてた　愛しさをちりばめて",
+            "zh-CN": "把从心底溢出的爱意 一点点撒上去",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "心から溢れてた　愛しさをちりばめて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "から"
+                  },
+                  {
+                    "text": "溢",
+                    "reading": "あふ"
+                  },
+                  {
+                    "text": "れてた　"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "いと"
+                  },
+                  {
+                    "text": "しさをちりばめて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "君の声に重ねた　恍惚は遥か",
+            "zh-CN": "与你的声音重叠 那份陶醉遥不可及",
+            "segments": [
+              {
+                "text": "君の声に重ねた　恍惚は遥か",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "重",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": "ねた　"
+                  },
+                  {
+                    "text": "恍惚",
+                    "reading": "こうこつ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "遥",
+                    "reading": "はる"
+                  },
+                  {
+                    "text": "か"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "形あるものならば　崩れゆくものならば",
+            "zh-CN": "倘若是有形之物 倘若是终将崩塌之物",
+            "segments": [
+              {
+                "text": "形あるものならば　崩れゆくものならば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "形",
+                    "reading": "かたち"
+                  },
+                  {
+                    "text": "あるものならば　"
+                  },
+                  {
+                    "text": "崩",
+                    "reading": "くず"
+                  },
+                  {
+                    "text": "れゆくものならば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "この両目は要らない　僕を包んで",
+            "zh-CN": "这双眼睛我不要了 请把我抱住",
+            "segments": [
+              {
+                "text": "この両目は要らない　僕を包んで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "この"
+                  },
+                  {
+                    "text": "両目",
+                    "reading": "りょうめ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "要",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "らない　"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "包",
+                    "reading": "つつ"
+                  },
+                  {
+                    "text": "んで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "Leia...",
+            "zh-CN": "Leia......",
+            "segments": [
+              {
+                "text": "Leia...",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Leia..."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "終末のない幻想は　悲しく笑った",
+            "zh-CN": "没有终结的幻想 悲伤地笑了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "終末のない幻想は　悲しく笑った",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "終末",
+                    "reading": "しゅうまつ"
+                  },
+                  {
+                    "text": "のない"
+                  },
+                  {
+                    "text": "幻想",
+                    "reading": "げんそう"
+                  },
+                  {
+                    "text": "は　"
+                  },
+                  {
+                    "text": "悲",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "しく"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "「なんて呼べばいいんだろう」　響く言葉は灰色",
+            "zh-CN": "「该怎么称呼才好呢」 回响的话语一片灰",
+            "segments": [
+              {
+                "text": "「なんて呼べばいいんだろう」　響く言葉は灰色",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「なんて"
+                  },
+                  {
+                    "text": "呼",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "べばいいんだろう」　"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "灰色",
+                    "reading": "はいいろ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "永遠はそっと　息をとめて",
+            "zh-CN": "永远悄悄地 停止了呼吸",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "永遠はそっと　息をとめて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "永遠",
+                    "reading": "えいえん"
+                  },
+                  {
+                    "text": "はそっと　"
+                  },
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "をとめて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "僕を置いてった　絶望へと",
+            "zh-CN": "将我抛下 留在绝望之中",
+            "segments": [
+              {
+                "text": "僕を置いてった　絶望へと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "置",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "いてった　"
+                  },
+                  {
+                    "text": "絶望",
+                    "reading": "ぜつぼう"
+                  },
+                  {
+                    "text": "へと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "針の音が止まれば　この世界は終わるよ",
+            "zh-CN": "等指针的声音停下 这世界就结束了",
+            "segments": [
+              {
+                "text": "針の音が止まれば　この世界は終わるよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "針",
+                    "reading": "はり"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "音",
+                    "reading": "おと"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "まれば　この"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わるよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "願うだけの言葉は　意味をもたなかった",
+            "zh-CN": "只会许愿的话 什么意义都没有",
+            "segments": [
+              {
+                "text": "願うだけの言葉は　意味をもたなかった",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "うだけの"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "は　"
+                  },
+                  {
+                    "text": "意味",
+                    "reading": "いみ"
+                  },
+                  {
+                    "text": "をもたなかった"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "もう少しだけ笑って　もう少しだけ祈って",
+            "zh-CN": "请再笑一会儿吧 请再祈祷一会儿吧",
+            "segments": [
+              {
+                "text": "もう少しだけ笑って　もう少しだけ祈って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "しだけ"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "って　もう"
+                  },
+                  {
+                    "text": "少",
+                    "reading": "すこ"
+                  },
+                  {
+                    "text": "しだけ"
+                  },
+                  {
+                    "text": "祈",
+                    "reading": "いの"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "聞こえないならもういっそ　僕を殺してよ",
+            "zh-CN": "你要是听不见了 那干脆杀了我吧",
+            "segments": [
+              {
+                "text": "聞こえないならもういっそ　僕を殺してよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "聞",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "こえないならもういっそ　"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "殺",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "してよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "君の声を聞かせて　澱む心を祓って",
+            "zh-CN": "让我听听你的声音 洗净这颗沉浊的心",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "君の声を聞かせて　澱む心を祓って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "聞",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "かせて　"
+                  },
+                  {
+                    "text": "澱",
+                    "reading": "よど"
+                  },
+                  {
+                    "text": "む"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "祓",
+                    "reading": "はら"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "偽りのキャンバスを　君と葬るんだ",
+            "zh-CN": "将这幅虚伪的画布 与你一同埋葬",
+            "segments": [
+              {
+                "text": "偽りのキャンバスを　君と葬るんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "偽",
+                    "reading": "いつわ"
+                  },
+                  {
+                    "text": "りのキャンバスを　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "葬",
+                    "reading": "ほうむ"
+                  },
+                  {
+                    "text": "るんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "君と僕の証を　残す術がないなら",
+            "zh-CN": "要是没有办法 留下你我的凭证",
+            "segments": [
+              {
+                "text": "君と僕の証を　残す術がないなら",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "証",
+                    "reading": "あかし"
+                  },
+                  {
+                    "text": "を　"
+                  },
+                  {
+                    "text": "残",
+                    "reading": "のこ"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "術",
+                    "reading": "すべ"
+                  },
+                  {
+                    "text": "がないなら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "温もりを焼きつけて　僕を殺して",
+            "zh-CN": "就把你的温暖烙在我身上 然后杀了我",
+            "segments": [
+              {
+                "text": "温もりを焼きつけて　僕を殺して",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "温",
+                    "reading": "ぬく"
+                  },
+                  {
+                    "text": "もりを"
+                  },
+                  {
+                    "text": "焼",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "きつけて　"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "殺",
+                    "reading": "ころ"
+                  },
+                  {
+                    "text": "して"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "Leia...",
+            "zh-CN": "Leia......",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Leia...",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Leia..."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "Leia...",
+            "zh-CN": "Leia......",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Leia...",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Leia..."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
             "japanese": "君の声を聞かせて澱む心を祓って",
-            "zh-CN": "让我听听你的声音 驱散这淤滞的心灵",
+            "zh-CN": "让我听听你的声音 洗净这颗沉浊的心",
+            "segments": [
+              {
+                "text": "君の声を聞かせて澱む心を祓って",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "聞",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "かせて"
+                  },
+                  {
+                    "text": "澱",
+                    "reading": "よど"
+                  },
+                  {
+                    "text": "む"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "祓",
+                    "reading": "はら"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "偽りのキャンバスを　塗りつぶしてくんだ",
+            "zh-CN": "将这幅虚伪的画布 一层层涂满",
+            "segments": [
+              {
+                "text": "偽りのキャンバスを　塗りつぶしてくんだ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "偽",
+                    "reading": "いつわ"
+                  },
+                  {
+                    "text": "りのキャンバスを　"
+                  },
+                  {
+                    "text": "塗",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "りつぶしてくんだ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "今日も",
+            "zh-CN": "今天也依旧",
+            "segments": [
+              {
+                "text": "今日も",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "も"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "終末のない幻想に　触れた気がした",
+            "zh-CN": "好像碰到了 没有终结的幻想",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "終末のない幻想に　触れた気がした",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "終末",
+                    "reading": "しゅうまつ"
+                  },
+                  {
+                    "text": "のない"
+                  },
+                  {
+                    "text": "幻想",
+                    "reading": "げんそう"
+                  },
+                  {
+                    "text": "に　"
+                  },
+                  {
+                    "text": "触",
+                    "reading": "さわ"
+                  },
+                  {
+                    "text": "れた"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "がした"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "「なんて呼べばいいんだろう」　変わらない温度",
+            "zh-CN": "「该怎么称呼才好呢」 温度始终没变",
+            "segments": [
+              {
+                "text": "「なんて呼べばいいんだろう」　変わらない温度",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「なんて"
+                  },
+                  {
+                    "text": "呼",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "べばいいんだろう」　"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わらない"
+                  },
+                  {
+                    "text": "温度",
+                    "reading": "おんど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "微笑が内臓を　食いつぶす前に",
+            "zh-CN": "趁微笑还没把我的五脏六腑啃光",
+            "segments": [
+              {
+                "text": "微笑が内臓を　食いつぶす前に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "微笑",
+                    "reading": "ほほえみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "内臓",
+                    "reading": "ないぞう"
+                  },
+                  {
+                    "text": "を　"
+                  },
+                  {
+                    "text": "食",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "いつぶす"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "今日を閉じ込めたよ　馳せる未来は灰色",
+            "zh-CN": "我把今天关了起来 心驰的未来一片灰",
+            "segments": [
+              {
+                "text": "今日を閉じ込めたよ　馳せる未来は灰色",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "閉",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "じ"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "めたよ　"
+                  },
+                  {
+                    "text": "馳",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "せる"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "灰色",
+                    "reading": "はいいろ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "望むなら空想　寂れた嘘",
+            "zh-CN": "我想要的 只是空想 是荒凉的谎",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "望むなら空想　寂れた嘘",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "望",
+                    "reading": "のぞ"
+                  },
+                  {
+                    "text": "むなら"
+                  },
+                  {
+                    "text": "空想",
+                    "reading": "くうそう"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "寂",
+                    "reading": "さび"
+                  },
+                  {
+                    "text": "れた"
+                  },
+                  {
+                    "text": "嘘",
+                    "reading": "うそ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "叶うならもっと　聞かせて",
+            "zh-CN": "若能如愿 请再多说给我听",
+            "segments": [
+              {
+                "text": "叶うならもっと　聞かせて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "叶",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "うならもっと　"
+                  },
+                  {
+                    "text": "聞",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "かせて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "君の声を聞かせて澱む心を祓って",
+            "zh-CN": "让我听听你的声音 洗净这颗沉浊的心",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -433,10 +1523,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
+            "id": "game-000011",
             "order": 10,
             "japanese": "偽りのキャンバスを　君と葬るんだ",
-            "zh-CN": "将虚伪的画布 与你一同埋葬",
+            "zh-CN": "将这幅虚伪的画布 与你一同埋葬",
             "segments": [
               {
                 "text": "偽りのキャンバスを　君と葬るんだ",
@@ -469,10 +1559,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
+            "id": "game-000012",
             "order": 11,
             "japanese": "君と僕の証を　残す術がないなら",
-            "zh-CN": "若是连证明你我存在的手段都不复存在",
+            "zh-CN": "要是没有办法 留下你我的凭证",
             "segments": [
               {
                 "text": "君と僕の証を　残す術がないなら",
@@ -519,10 +1609,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
+            "id": "game-000013",
             "order": 12,
             "japanese": "温もりを焼きつけて　僕を殺して",
-            "zh-CN": "便将这份温热深刻烙印 彻底将我杀死吧",
+            "zh-CN": "就把你的温暖烙在我身上 然后杀了我",
             "segments": [
               {
                 "text": "温もりを焼きつけて　僕を殺して",
@@ -562,10 +1652,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
+            "id": "game-000014",
             "order": 13,
             "japanese": "Leia...",
-            "zh-CN": "Leia...",
+            "zh-CN": "Leia......",
             "segments": [
               {
                 "text": "Leia...",
@@ -580,10 +1670,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
+            "id": "game-000015",
             "order": 14,
             "japanese": "Leia...",
-            "zh-CN": "Leia...",
+            "zh-CN": "Leia......",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -605,12 +1695,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Leia",
+          "revisionId": 1471669,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Leia?oldid=1471669",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Leia",
+          "revisionId": 1471669,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Leia?oldid=1471669",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Leia - Remind",
           "revisionId": 287552,
@@ -619,7 +1727,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Leia - Remind",
           "revisionId": 287552,
@@ -638,12 +1746,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Leia - Remind",
-          "revisionId": 287552,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Leia_-_Remind?oldid=287552",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "Leia",
+          "revisionId": 1471669,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Leia?oldid=1471669",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 338,
-  "revision": 4,
-  "updatedAt": "2026-10-14T16:16:08Z",
+  "revision": 7,
+  "updatedAt": "2026-12-30T13:45:38Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [
         {
@@ -31,8 +32,8 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "おはよう（おはよう）",
-            "zh-CN": "早安（早安）",
+            "japanese": "おはよう",
+            "zh-CN": "早上好",
             "segments": [
               {
                 "text": "おはよう",
@@ -44,17 +45,6 @@
                     "text": "おはよう"
                   }
                 ]
-              },
-              {
-                "text": "（おはよう）",
-                "performerIds": [
-                  "歌唱者-23"
-                ],
-                "ruby": [
-                  {
-                    "text": "（おはよう）"
-                  }
-                ]
               }
             ],
             "trailingPerformerIds": []
@@ -62,8 +52,28 @@
           {
             "id": "full-000002",
             "order": 1,
+            "japanese": "おはよう",
+            "zh-CN": "早上好",
+            "segments": [
+              {
+                "text": "おはよう",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "おはよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000003",
+            "order": 2,
             "japanese": "私もさっき着いたばかりなんだけど",
-            "zh-CN": "我其实也才刚到不久呢",
+            "zh-CN": "我也才刚到啦",
             "segments": [
               {
                 "text": "私もさっき着いたばかりなんだけど",
@@ -91,10 +101,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000003",
-            "order": 2,
+            "id": "full-000004",
+            "order": 3,
             "japanese": "Alright, 今日はどこで",
-            "zh-CN": "Alright, 今天要在哪里",
+            "zh-CN": "好啦 今天去哪儿",
             "segments": [
               {
                 "text": "Alright, 今日は",
@@ -129,10 +139,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000004",
-            "order": 3,
+            "id": "full-000005",
+            "order": 4,
             "japanese": "何するか決めよっか",
-            "zh-CN": "决定一下要做些什么吧",
+            "zh-CN": "做些什么 来定一下吧",
             "segments": [
               {
                 "text": "何",
@@ -158,7 +168,7 @@
                   },
                   {
                     "text": "決",
-                    "reading": "がき"
+                    "reading": "き"
                   },
                   {
                     "text": "めよっか"
@@ -169,10 +179,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000005",
-            "order": 4,
+            "id": "full-000006",
+            "order": 5,
             "japanese": "とりあえず僕もコーヒー",
-            "zh-CN": "总之我也来杯咖啡吧",
+            "zh-CN": "总之我也先来杯咖啡",
             "segments": [
               {
                 "text": "とりあえず僕もコーヒー",
@@ -196,10 +206,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "映画見てもいいね",
-            "zh-CN": "去看场电影也不错呢",
+            "zh-CN": "看场电影也不错",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -233,10 +243,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000008",
+            "order": 7,
             "japanese": "カラオケでもいいね",
-            "zh-CN": "去去K歌聚会也很棒呢",
+            "zh-CN": "唱卡拉OK也不错",
             "segments": [
               {
                 "text": "カラオケでも",
@@ -265,10 +275,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000009",
+            "order": 8,
             "japanese": "空いてるか見てみようか",
-            "zh-CN": "看看有没有空位吧",
+            "zh-CN": "查查还有没有空位吧",
             "segments": [
               {
                 "text": "空いてるか見てみようか",
@@ -296,10 +306,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000010",
+            "order": 9,
             "japanese": "あちゃちゃちゃ満席だって",
-            "zh-CN": "哎呀呀呀 说是已经客满了",
+            "zh-CN": "哎呀呀呀 说是满座了",
             "segments": [
               {
                 "text": "あちゃちゃちゃ満席",
@@ -332,10 +342,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000011",
+            "order": 10,
             "japanese": "それじゃ適当に買い物しよっか",
-            "zh-CN": "那就随便逛逛街买点东西吧",
+            "zh-CN": "那就随便逛逛 买买东西吧",
             "segments": [
               {
                 "text": "それじゃ適当に買い物しよっか",
@@ -373,10 +383,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000012",
+            "order": 11,
             "japanese": "なんだって楽しいよ",
-            "zh-CN": "无论做什么都会很开心哦",
+            "zh-CN": "干什么都开心啦",
             "segments": [
               {
                 "text": "なんだって楽しいよ",
@@ -401,10 +411,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000013",
+            "order": 12,
             "japanese": "Where shall we go?",
-            "zh-CN": "Where shall we go?",
+            "zh-CN": "我们去哪儿？",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -423,10 +433,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000014",
+            "order": 13,
             "japanese": "どこへ行こう？",
-            "zh-CN": "该去哪里呢？",
+            "zh-CN": "去哪儿好呢？",
             "segments": [
               {
                 "text": "どこへ行こう？",
@@ -451,10 +461,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
+            "id": "full-000015",
+            "order": 14,
             "japanese": "まだ今日は始まったばかりの大冒険だ",
-            "zh-CN": "今天不过是才刚刚开始的大冒险",
+            "zh-CN": "今天这场大冒险 才刚刚开始呢",
             "segments": [
               {
                 "text": "まだ今日は始まったばかりの大冒険だ",
@@ -493,10 +503,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "ほらこのコーヒーを飲み終えたら",
-            "zh-CN": "来吧 等喝完这杯咖啡",
+            "zh-CN": "来 等这杯咖啡喝完",
             "segments": [
               {
                 "text": "ほらこのコーヒーを飲み終えたら",
@@ -528,8 +538,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000017",
+            "order": 16,
             "japanese": "出発しよっか！",
             "zh-CN": "就出发吧！",
             "segments": [
@@ -553,10 +563,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000018",
+            "order": 17,
             "japanese": "パパダドゥッパダドゥッパダドゥドゥドゥ",
-            "zh-CN": "啪啪哒嘟啪哒嘟啪哒嘟嘟嘟",
+            "zh-CN": "啪啪哒嘟 啪哒嘟 啪哒嘟嘟嘟",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -575,10 +585,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000019",
+            "order": 18,
             "japanese": "パパダドゥッパダドゥドゥドゥ",
-            "zh-CN": "啪啪哒嘟啪哒嘟嘟嘟",
+            "zh-CN": "啪啪哒嘟 啪哒嘟嘟嘟",
             "segments": [
               {
                 "text": "パパダドゥッパダドゥドゥドゥ",
@@ -596,10 +606,434 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "不意の夕立ち どこか雨宿り",
+            "zh-CN": "突来的阵雨 找个地方躲躲雨",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "不意の夕立ち ",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "不意",
+                    "reading": "ふい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "夕立",
+                    "reading": "ゆうだ"
+                  },
+                  {
+                    "text": "ち "
+                  }
+                ]
+              },
+              {
+                "text": "どこか雨宿り",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "どこか"
+                  },
+                  {
+                    "text": "雨宿",
+                    "reading": "あまやど"
+                  },
+                  {
+                    "text": "り"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "雨粒のシャワー 耳をすませば",
+            "zh-CN": "雨点像花洒一样 侧耳一听",
+            "segments": [
+              {
+                "text": "雨粒のシャワー ",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "雨粒",
+                    "reading": "あまつぶ"
+                  },
+                  {
+                    "text": "のシャワー "
+                  }
+                ]
+              },
+              {
+                "text": "耳をすま",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "耳",
+                    "reading": "みみ"
+                  },
+                  {
+                    "text": "をすま"
+                  }
+                ]
+              },
+              {
+                "text": "せば",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "せば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "聞こえるよ ポタポタポタ",
+            "zh-CN": "就听得见 滴答滴答滴答",
+            "segments": [
+              {
+                "text": "聞こえるよ ポ",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "聞",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "こえるよ ポ"
+                  }
+                ]
+              },
+              {
+                "text": "タ",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "タ"
+                  }
+                ]
+              },
+              {
+                "text": "ポ",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "ポ"
+                  }
+                ]
+              },
+              {
+                "text": "タ",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "タ"
+                  }
+                ]
+              },
+              {
+                "text": "ポ",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "ポ"
+                  }
+                ]
+              },
+              {
+                "text": "タ",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "タ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "本当にすぐに",
+            "zh-CN": "真的一下子",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "本当にすぐに",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "本当",
+                    "reading": "ほんとう"
+                  },
+                  {
+                    "text": "にすぐに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "止んだみたいだね",
+            "zh-CN": "好像就停了呢",
+            "segments": [
+              {
+                "text": "止んだみたいだね",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "止",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "んだみたいだね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "続きを始めよっか",
+            "zh-CN": "那就接着刚才的吧",
+            "segments": [
+              {
+                "text": "続きを始めよっか",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "きを"
+                  },
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "めよっか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "Where shall we go?",
+            "zh-CN": "我们去哪儿？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Where shall we go?",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "Where shall we go?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "どこへ行こう？",
+            "zh-CN": "去哪儿好呢？",
+            "segments": [
+              {
+                "text": "どこへ行こう？",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "どこへ"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "こう？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "青空 服の趣味まるで違うけれど",
+            "zh-CN": "蓝天 虽然我们穿衣品味完全不一样",
+            "segments": [
+              {
+                "text": "青空 服の趣味まるで違うけれど",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "青空",
+                    "reading": "あおぞら"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "text": "服",
+                    "reading": "ふく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "趣味",
+                    "reading": "しゅみ"
+                  },
+                  {
+                    "text": "まるで"
+                  },
+                  {
+                    "text": "違",
+                    "reading": "ちが"
+                  },
+                  {
+                    "text": "うけれど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "ほら付き合うよ",
+            "zh-CN": "来 我陪你逛",
+            "segments": [
+              {
+                "text": "ほら付き合うよ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "ほら"
+                  },
+                  {
+                    "text": "付",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "うよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "似合わなかったらはっきり言うよ",
+            "zh-CN": "不合适的话 我会直说哦",
+            "segments": [
+              {
+                "text": "似合わなかったらはっきり言うよ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "似合",
+                    "reading": "にあ"
+                  },
+                  {
+                    "text": "わなかったらはっきり"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "うよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
             "japanese": "疲れたらまたカフェで休憩しよう",
-            "zh-CN": "累了的话就再去咖啡馆休息一下吧",
+            "zh-CN": "累了就再找家咖啡馆歇歇吧",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -628,10 +1062,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000032",
+            "order": 31,
             "japanese": "コーヒー 君はカフェラテ",
-            "zh-CN": "一杯咖啡 给你的是拿铁",
+            "zh-CN": "我要咖啡 你要拿铁",
             "segments": [
               {
                 "text": "コーヒー ",
@@ -676,10 +1110,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "full-000033",
+            "order": 32,
             "japanese": "たまにはこんな日もいいね",
-            "zh-CN": "偶尔有这样的一天也不错呢",
+            "zh-CN": "偶尔有这样的一天 也不错呢",
             "segments": [
               {
                 "text": "たまには",
@@ -715,10 +1149,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
-            "order": 21,
+            "id": "full-000034",
+            "order": 33,
             "japanese": "Where shall we go?",
-            "zh-CN": "Where shall we go?",
+            "zh-CN": "我们去哪儿？",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -737,10 +1171,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
-            "order": 22,
+            "id": "full-000035",
+            "order": 34,
             "japanese": "どこへ行こう",
-            "zh-CN": "该去哪里呢",
+            "zh-CN": "去哪儿好呢",
             "segments": [
               {
                 "text": "どこへ行こう",
@@ -765,10 +1199,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
-            "order": 23,
+            "id": "full-000036",
+            "order": 35,
             "japanese": "まだ今日は始まったばかりの大冒険だ",
-            "zh-CN": "今天不过是才刚刚开始的大冒险",
+            "zh-CN": "今天这场大冒险 才刚刚开始呢",
             "segments": [
               {
                 "text": "まだ今日は始まったばかりの大冒険だ",
@@ -807,10 +1241,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
+            "id": "full-000037",
+            "order": 36,
             "japanese": "ほらこのコーヒーを飲み終えたら",
-            "zh-CN": "来吧 等喝完这杯咖啡",
+            "zh-CN": "来 等这杯咖啡喝完",
             "segments": [
               {
                 "text": "ほらこのコーヒーを飲み終えたら",
@@ -842,10 +1276,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
-            "order": 25,
+            "id": "full-000038",
+            "order": 37,
             "japanese": "出発しよっか",
-            "zh-CN": "就出发吧",
+            "zh-CN": "出发吧",
             "segments": [
               {
                 "text": "出発しよっか",
@@ -867,10 +1301,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
-            "order": 26,
+            "id": "full-000039",
+            "order": 38,
             "japanese": "パパダドゥッパダドゥッパダドゥドゥドゥ",
-            "zh-CN": "啪啪哒嘟啪哒嘟啪哒嘟嘟嘟",
+            "zh-CN": "啪啪哒嘟 啪哒嘟 啪哒嘟嘟嘟",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -889,10 +1323,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
-            "order": 27,
+            "id": "full-000040",
+            "order": 39,
             "japanese": "パパダドゥッパダドゥドゥドゥ",
-            "zh-CN": "啪啪哒嘟啪哒嘟嘟嘟",
+            "zh-CN": "啪啪哒嘟 啪哒嘟嘟嘟",
             "segments": [
               {
                 "text": "パパダドゥッパダドゥドゥドゥ",
@@ -910,7 +1344,959 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "ラララララララ",
+            "zh-CN": "啦啦啦啦啦啦啦",
+            "segments": [
+              {
+                "text": "ラララララララ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "ラララララララ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "ドゥッパダドゥッパダドゥドゥドゥ",
+            "zh-CN": "嘟啪哒嘟 啪哒嘟 啪哒嘟嘟嘟",
+            "segments": [
+              {
+                "text": "ドゥッパダドゥッパダドゥドゥドゥ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "ドゥッパダドゥッパダドゥドゥドゥ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "パパダドゥッパダドゥドゥドゥ",
+            "zh-CN": "啪啪哒嘟 啪哒嘟嘟嘟",
+            "segments": [
+              {
+                "text": "パパダドゥッパダドゥドゥドゥ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "パパダドゥッパダドゥドゥドゥ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "おはよう（おはよう）",
+            "zh-CN": "早上好（早上好）",
+            "segments": [
+              {
+                "text": "おはよう",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "おはよう"
+                  }
+                ]
+              },
+              {
+                "text": "（おはよう）",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "（おはよう）"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "私もさっき着いたばかりなんだけど",
+            "zh-CN": "我也才刚到啦",
+            "segments": [
+              {
+                "text": "私もさっき着いたばかりなんだけど",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "もさっき"
+                  },
+                  {
+                    "text": "着",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "いたばかりなんだけど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "Alright, 今日はどこで",
+            "zh-CN": "好啦 今天去哪儿",
+            "segments": [
+              {
+                "text": "Alright, 今日は",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "Alright, "
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              },
+              {
+                "text": "どこで",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "どこで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "何するか決めよっか",
+            "zh-CN": "做些什么 来定一下吧",
+            "segments": [
+              {
+                "text": "何",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  }
+                ]
+              },
+              {
+                "text": "するか決めよっか",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "するか"
+                  },
+                  {
+                    "text": "決",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "めよっか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "とりあえず僕もコーヒー",
+            "zh-CN": "总之我也先来杯咖啡",
+            "segments": [
+              {
+                "text": "とりあえず僕もコーヒー",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "とりあえず"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "もコーヒー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "映画見てもいいね",
+            "zh-CN": "看场电影也不错",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "映画見ても",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "映画見",
+                    "reading": "えいがみ"
+                  },
+                  {
+                    "text": "ても"
+                  }
+                ]
+              },
+              {
+                "text": "いいね",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "いいね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "カラオケでもいいね",
+            "zh-CN": "唱卡拉OK也不错",
+            "segments": [
+              {
+                "text": "カラオケでも",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "カラオケでも"
+                  }
+                ]
+              },
+              {
+                "text": "いいね",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "いいね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "空いてるか見てみようか",
+            "zh-CN": "查查还有没有空位吧",
+            "segments": [
+              {
+                "text": "空いてるか見てみようか",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "空",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "いてるか"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "てみようか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "あちゃちゃちゃ満席だって",
+            "zh-CN": "哎呀呀呀 说是满座了",
+            "segments": [
+              {
+                "text": "あちゃちゃちゃ満席",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "あちゃちゃちゃ"
+                  },
+                  {
+                    "text": "満席",
+                    "reading": "まんせき"
+                  }
+                ]
+              },
+              {
+                "text": "だって",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "だって"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "それじゃ適当に買い物しよっか",
+            "zh-CN": "那就随便逛逛 买买东西吧",
+            "segments": [
+              {
+                "text": "それじゃ適当に買い物しよっか",
+                "performerIds": [
+                  "歌唱者-22"
+                ],
+                "ruby": [
+                  {
+                    "text": "それじゃ"
+                  },
+                  {
+                    "text": "適当",
+                    "reading": "てきとう"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "買",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "物",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "しよっか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "なんだって楽しいよ",
+            "zh-CN": "干什么都开心啦",
+            "segments": [
+              {
+                "text": "なんだって楽しいよ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "なんだって"
+                  },
+                  {
+                    "text": "楽",
+                    "reading": "たの"
+                  },
+                  {
+                    "text": "しいよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "Where shall we go?",
+            "zh-CN": "我们去哪儿？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Where shall we go?",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "Where shall we go?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "どこへ行こう？",
+            "zh-CN": "去哪儿好呢？",
+            "segments": [
+              {
+                "text": "どこへ行こう？",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "どこへ"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "こう？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "まだ今日は始まったばかりの大冒険だ",
+            "zh-CN": "今天这场大冒险 才刚刚开始呢",
+            "segments": [
+              {
+                "text": "まだ今日は始まったばかりの大冒険だ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "まだ"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "まったばかりの"
+                  },
+                  {
+                    "text": "大冒険",
+                    "reading": "だいぼうけん"
+                  },
+                  {
+                    "text": "だ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "ほらこのコーヒーを飲み終えたら",
+            "zh-CN": "来 等这杯咖啡喝完",
+            "segments": [
+              {
+                "text": "ほらこのコーヒーを飲み終えたら",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "ほらこのコーヒーを"
+                  },
+                  {
+                    "text": "飲",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "えたら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "出発しよっか！",
+            "zh-CN": "就出发吧！",
+            "segments": [
+              {
+                "text": "出発しよっか！",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "出発",
+                    "reading": "しゅっぱつ"
+                  },
+                  {
+                    "text": "しよっか！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "パパダドゥッパダドゥッパダドゥドゥドゥ",
+            "zh-CN": "啪啪哒嘟 啪哒嘟 啪哒嘟嘟嘟",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "パパダドゥッパダドゥッパダドゥドゥドゥ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "パパダドゥッパダドゥッパダドゥドゥドゥ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "パパダドゥッパダドゥドゥドゥ",
+            "zh-CN": "啪啪哒嘟 啪哒嘟嘟嘟",
+            "segments": [
+              {
+                "text": "パパダドゥッパダドゥドゥドゥ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "パパダドゥッパダドゥドゥドゥ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "疲れたらまたカフェで休憩しよう",
+            "zh-CN": "累了就再找家咖啡馆歇歇吧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "疲れたらまたカフェで休憩しよう",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "疲",
+                    "reading": "つか"
+                  },
+                  {
+                    "text": "れたらまたカフェで"
+                  },
+                  {
+                    "text": "休憩",
+                    "reading": "きゅうけい"
+                  },
+                  {
+                    "text": "しよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "コーヒー 君はカフェラテ",
+            "zh-CN": "我要咖啡 你要拿铁",
+            "segments": [
+              {
+                "text": "コーヒー ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "コーヒー "
+                  }
+                ]
+              },
+              {
+                "text": "君はカフェ",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "はカフェ"
+                  }
+                ]
+              },
+              {
+                "text": "ラテ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "ラテ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "たまにはこんな日もいいね",
+            "zh-CN": "偶尔有这样的一天 也不错呢",
+            "segments": [
+              {
+                "text": "たまには",
+                "performerIds": [
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "たまには"
+                  }
+                ]
+              },
+              {
+                "text": "こんな日もいいね",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "こんな"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "もいいね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "Where shall we go?",
+            "zh-CN": "我们去哪儿？",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Where shall we go?",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "Where shall we go?"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "どこへ行こう",
+            "zh-CN": "去哪儿好呢",
+            "segments": [
+              {
+                "text": "どこへ行こう",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "どこへ"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "ゆ"
+                  },
+                  {
+                    "text": "こう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "まだ今日は始まったばかりの大冒険だ",
+            "zh-CN": "今天这场大冒险 才刚刚开始呢",
+            "segments": [
+              {
+                "text": "まだ今日は始まったばかりの大冒険だ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "まだ"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "まったばかりの"
+                  },
+                  {
+                    "text": "大冒険",
+                    "reading": "だいぼうけん"
+                  },
+                  {
+                    "text": "だ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "ほらこのコーヒーを飲み終えたら",
+            "zh-CN": "来 等这杯咖啡喝完",
+            "segments": [
+              {
+                "text": "ほらこのコーヒーを飲み終えたら",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "ほらこのコーヒーを"
+                  },
+                  {
+                    "text": "飲",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "えたら"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "出発しよっか",
+            "zh-CN": "出发吧",
+            "segments": [
+              {
+                "text": "出発しよっか",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "出発",
+                    "reading": "しゅっぱつ"
+                  },
+                  {
+                    "text": "しよっか"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "パパダドゥッパダドゥッパダドゥドゥドゥ",
+            "zh-CN": "啪啪哒嘟 啪哒嘟 啪哒嘟嘟嘟",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "パパダドゥッパダドゥッパダドゥドゥドゥ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "パパダドゥッパダドゥッパダドゥドゥドゥ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
+            "order": 27,
+            "japanese": "パパダドゥッパダドゥドゥドゥ",
+            "zh-CN": "啪啪哒嘟 啪哒嘟嘟嘟",
+            "segments": [
+              {
+                "text": "パパダドゥッパダドゥドゥドゥ",
+                "performerIds": [
+                  "歌唱者-22",
+                  "歌唱者-23"
+                ],
+                "ruby": [
+                  {
+                    "text": "パパダドゥッパダドゥドゥドゥ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000029",
             "order": 28,
             "japanese": "ラララララララ",
             "zh-CN": "啦啦啦啦啦啦啦",
@@ -931,10 +2317,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
+            "id": "game-000030",
             "order": 29,
             "japanese": "ドゥッパダドゥッパダドゥドゥドゥ",
-            "zh-CN": "嘟啪哒嘟啪哒嘟嘟嘟",
+            "zh-CN": "嘟啪哒嘟 啪哒嘟 啪哒嘟嘟嘟",
             "segments": [
               {
                 "text": "ドゥッパダドゥッパダドゥドゥドゥ",
@@ -952,10 +2338,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000031",
+            "id": "game-000031",
             "order": 30,
             "japanese": "パパダドゥッパダドゥドゥドゥ",
-            "zh-CN": "啪啪哒嘟啪哒嘟嘟嘟",
+            "zh-CN": "啪啪哒嘟 啪哒嘟嘟嘟",
             "segments": [
               {
                 "text": "パパダドゥッパダドゥドゥドゥ",
@@ -985,15 +2371,33 @@
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Where shall we go?",
-          "revisionId": 326702,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Where_shall_we_go%3F?oldid=326702",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1494970,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Where_shall_we_go%3F?oldid=1494970",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         },
         {
           "component": "renditions/vocaloid/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "Where shall we go?",
+          "revisionId": 1494970,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Where_shall_we_go%3F?oldid=1494970",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "Where shall we go?",
+          "revisionId": 1494970,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Where_shall_we_go%3F?oldid=1494970",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Where shall we go?",
           "revisionId": 326702,
@@ -1002,7 +2406,16 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "Where shall we go?",
+          "revisionId": 326702,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Where_shall_we_go%3F?oldid=326702",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Where shall we go?",
           "revisionId": 326702,
@@ -1021,12 +2434,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Where shall we go?",
-          "revisionId": 326702,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Where_shall_we_go%3F?oldid=326702",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1494970,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Where_shall_we_go%3F?oldid=1494970",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

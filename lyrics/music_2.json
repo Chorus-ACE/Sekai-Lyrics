@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 2,
-  "revision": 5,
-  "updatedAt": "2026-10-15T12:18:13Z",
+  "revision": 7,
+  "updatedAt": "2026-12-30T13:14:01Z",
   "state": "complete",
   "renditions": [
     {
@@ -32,7 +32,7 @@
             "id": "game-000001",
             "order": 0,
             "japanese": "さあ 眠眠打破",
-            "zh-CN": "来吧 眠眠打破",
+            "zh-CN": "来吧 灌一瓶眠眠打破",
             "segments": [
               {
                 "text": "さあ 眠眠打破",
@@ -56,7 +56,7 @@
             "id": "game-000002",
             "order": 1,
             "japanese": "昼夜逆転",
-            "zh-CN": "昼夜颠倒",
+            "zh-CN": "白天黑夜早已颠倒",
             "segments": [
               {
                 "text": "昼夜逆転",
@@ -77,7 +77,7 @@
             "id": "game-000003",
             "order": 2,
             "japanese": "VOX AC30w",
-            "zh-CN": "VOX 30瓦音箱",
+            "zh-CN": "插上VOX AC30w音箱",
             "segments": [
               {
                 "text": "VOX AC30w",
@@ -98,7 +98,7 @@
             "id": "game-000004",
             "order": 3,
             "japanese": "テレキャスター背負ったサブカルボーイがバンド仲間にやっほー",
-            "zh-CN": "背着电吉他的亚文化男孩向乐队伙伴打着招呼",
+            "zh-CN": "背着Telecaster的文艺青年 见了乐队伙伴就喊「嗨」",
             "segments": [
               {
                 "text": "テレキャスター背負ったサブカルボーイがバンド仲間にやっほー",
@@ -132,7 +132,7 @@
             "id": "game-000005",
             "order": 4,
             "japanese": "アルバイトはネクラモード",
-            "zh-CN": "打工时切换成阴沉模式",
+            "zh-CN": "一去打工 就切换成阴沉模式",
             "segments": [
               {
                 "text": "アルバイトはネクラモード",
@@ -152,7 +152,7 @@
             "id": "game-000006",
             "order": 5,
             "japanese": "対バンにはATフィールド",
-            "zh-CN": "面对同台竞演张开绝对领域",
+            "zh-CN": "碰上同台的乐队 就张开AT力场",
             "segments": [
               {
                 "text": "対バンにはATフィールド",
@@ -175,16 +175,19 @@
           {
             "id": "game-000007",
             "order": 6,
-            "japanese": "人見知り”宣言で逃げる気か BOY",
-            "zh-CN": "打算用一句“怕生”宣言临阵脱逃吗 BOY",
+            "japanese": "“人見知り”宣言で逃げる気か BOY",
+            "zh-CN": "想拿一句“我怕生”当借口溜走吗 小子",
             "segments": [
               {
-                "text": "人見知り”宣言で逃げる気か BOY",
+                "text": "“人見知り”宣言で逃げる気か BOY",
                 "performerIds": [
                   "歌唱者-23",
                   "歌唱者-26"
                 ],
                 "ruby": [
+                  {
+                    "text": "“"
+                  },
                   {
                     "text": "人見知",
                     "reading": "ひとみし"
@@ -222,7 +225,7 @@
             "id": "game-000008",
             "order": 7,
             "japanese": "ゆーて お坊ちゃん お嬢ちゃん お金も才能も",
-            "zh-CN": "话虽如此 少爷 小姐 无论是金钱还是才华",
+            "zh-CN": "话说回来啊 少爷小姐们 钱和才华这东西",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -272,7 +275,7 @@
             "id": "game-000009",
             "order": 8,
             "japanese": "なまじっかあるだけ厄介でやんす",
-            "zh-CN": "半吊子有那么一点反倒更加麻烦",
+            "zh-CN": "只有那么一星半点 反倒最要命嘞",
             "segments": [
               {
                 "text": "なまじっかあるだけ厄介でやんす",
@@ -300,7 +303,7 @@
             "id": "game-000010",
             "order": 9,
             "japanese": "Boys be ambitious…",
-            "zh-CN": "少年当胸怀大志……",
+            "zh-CN": "少年啊 要胸怀大志......",
             "segments": [
               {
                 "text": "Boys be ambitious…",
@@ -320,7 +323,7 @@
             "id": "game-000011",
             "order": 10,
             "japanese": "(はい はい)",
-            "zh-CN": "(好啦 好啦)",
+            "zh-CN": "(行了 行了)",
             "segments": [
               {
                 "text": "(はい はい)",
@@ -340,7 +343,7 @@
             "id": "game-000012",
             "order": 11,
             "japanese": "like this old man",
-            "zh-CN": "就像那位老人所言一般",
+            "zh-CN": "就像老夫我一样",
             "segments": [
               {
                 "text": "like this old man",
@@ -360,7 +363,7 @@
             "id": "game-000013",
             "order": 12,
             "japanese": "長い前髪 君 誰の信者",
-            "zh-CN": "留着长刘海的你 究竟是谁的信徒",
+            "zh-CN": "留着长长的刘海的你啊 又是谁的信徒",
             "segments": [
               {
                 "text": "長い前髪 君 誰の信者",
@@ -439,7 +442,7 @@
             "id": "game-000015",
             "order": 14,
             "japanese": "勘違いすんな 教祖はオマエだ",
-            "zh-CN": "别搞错了 教祖正是你自己啊",
+            "zh-CN": "可别弄错了 教主就是你自己",
             "segments": [
               {
                 "text": "勘違いすんな ",
@@ -479,7 +482,7 @@
             "id": "game-000016",
             "order": 15,
             "japanese": "ロキロキのロックンロックンロール",
-            "zh-CN": "ROKI ROKI 的摇滚摇滚乐",
+            "zh-CN": "ROKI ROKI的 Rock'n Rock'n Roll",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -501,7 +504,7 @@
             "id": "game-000017",
             "order": 16,
             "japanese": "かき鳴らすエレクトリックギターは",
-            "zh-CN": "肆意拨响的电吉他",
+            "zh-CN": "把电吉他扫得震天响",
             "segments": [
               {
                 "text": "かき鳴らすエレクトリックギターは",
@@ -528,7 +531,7 @@
             "id": "game-000018",
             "order": 17,
             "japanese": "Don't Stop! Don't Stop!",
-            "zh-CN": "不要停下！ 不要停下！",
+            "zh-CN": "别停下！ 别停下！",
             "segments": [
               {
                 "text": "Don't Stop! Don't Stop!",
@@ -549,7 +552,7 @@
             "id": "game-000019",
             "order": 18,
             "japanese": "さあ君の全てを",
-            "zh-CN": "来吧 将你的一切",
+            "zh-CN": "来吧 别再藏着掖着",
             "segments": [
               {
                 "text": "さあ君の全てを",
@@ -583,7 +586,7 @@
             "id": "game-000020",
             "order": 19,
             "japanese": "曝け出してみせろよ",
-            "zh-CN": "全都袒露给我看啊",
+            "zh-CN": "把你的一切 都亮出来给我看",
             "segments": [
               {
                 "text": "曝け出してみせろよ",
@@ -614,7 +617,7 @@
             "id": "game-000021",
             "order": 20,
             "japanese": "ロキロキのロックンロックンロール",
-            "zh-CN": "ROKI ROKI 的摇滚摇滚乐",
+            "zh-CN": "ROKI ROKI的 Rock'n Rock'n Roll",
             "segments": [
               {
                 "text": "ロキロキのロックンロックンロール",
@@ -635,7 +638,7 @@
             "id": "game-000022",
             "order": 21,
             "japanese": "ロキロキの ロックンロックンロール",
-            "zh-CN": "ROKI ROKI 的 摇滚摇滚乐",
+            "zh-CN": "ROKI ROKI的 Rock'n Rock'n Roll",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -657,7 +660,7 @@
             "id": "game-000023",
             "order": 22,
             "japanese": "死ぬんじゃねぇぞ",
-            "zh-CN": "可别轻易死掉啊",
+            "zh-CN": "可别死了啊",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -682,7 +685,7 @@
             "id": "game-000024",
             "order": 23,
             "japanese": "（死ぬんじゃねぇぞ）",
-            "zh-CN": "（可别轻易死掉啊）",
+            "zh-CN": "（可别死了啊）",
             "segments": [
               {
                 "text": "（死ぬんじゃねぇぞ）",
@@ -709,7 +712,7 @@
             "id": "game-000025",
             "order": 24,
             "japanese": "死にたかねぇのは お互い様！",
-            "zh-CN": "不想死的心情 彼此彼此！",
+            "zh-CN": "谁都不想死 咱俩彼此彼此！",
             "segments": [
               {
                 "text": "死にたかねぇのは お互い様！",
@@ -833,7 +836,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "さあ 眠眠打破",
-            "zh-CN": "来吧 眠眠打破",
+            "zh-CN": "来吧 灌一瓶眠眠打破",
             "segments": [
               {
                 "text": "さあ 眠眠打破",
@@ -857,7 +860,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "昼夜逆転",
-            "zh-CN": "昼夜颠倒",
+            "zh-CN": "白天黑夜早已颠倒",
             "segments": [
               {
                 "text": "昼夜逆転",
@@ -878,7 +881,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "VOX AC30w",
-            "zh-CN": "VOX 30瓦音箱",
+            "zh-CN": "插上VOX AC30w音箱",
             "segments": [
               {
                 "text": "VOX AC30w",
@@ -899,7 +902,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "テレキャスター背負ったサブカルボーイがバンド仲間にやっほー",
-            "zh-CN": "背着电吉他的亚文化男孩向乐队伙伴打着招呼",
+            "zh-CN": "背着Telecaster的文艺青年 见了乐队伙伴就喊「嗨」",
             "segments": [
               {
                 "text": "テレキャスター背負ったサブカルボーイがバンド仲間にやっほー",
@@ -933,7 +936,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "アルバイトはネクラモード",
-            "zh-CN": "打工时切换成阴沉模式",
+            "zh-CN": "一去打工 就切换成阴沉模式",
             "segments": [
               {
                 "text": "アルバイトはネクラモード",
@@ -953,7 +956,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "対バンにはATフィールド",
-            "zh-CN": "面对同台竞演张开绝对领域",
+            "zh-CN": "碰上同台的乐队 就张开AT力场",
             "segments": [
               {
                 "text": "対バンにはATフィールド",
@@ -976,16 +979,19 @@
           {
             "id": "full-000007",
             "order": 6,
-            "japanese": "人見知り”宣言で逃げる気か BOY",
-            "zh-CN": "打算用一句“怕生”宣言临阵脱逃吗 BOY",
+            "japanese": "“人見知り”宣言で逃げる気か BOY",
+            "zh-CN": "想拿一句“我怕生”当借口溜走吗 小子",
             "segments": [
               {
-                "text": "人見知り”宣言で逃げる気か BOY",
+                "text": "“人見知り”宣言で逃げる気か BOY",
                 "performerIds": [
                   "歌唱者-01",
                   "歌唱者-21"
                 ],
                 "ruby": [
+                  {
+                    "text": "“"
+                  },
                   {
                     "text": "人見知",
                     "reading": "ひとみし"
@@ -1023,7 +1029,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "ゆーて お坊ちゃん お嬢ちゃん お金も才能も",
-            "zh-CN": "话虽如此 少爷 小姐 无论是金钱还是才华",
+            "zh-CN": "话说回来啊 少爷小姐们 钱和才华这东西",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1073,7 +1079,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "なまじっかあるだけ厄介でやんす",
-            "zh-CN": "半吊子有那么一点反倒更加麻烦",
+            "zh-CN": "只有那么一星半点 反倒最要命嘞",
             "segments": [
               {
                 "text": "なまじっかあるだけ厄介でやんす",
@@ -1101,7 +1107,7 @@
             "id": "full-000010",
             "order": 9,
             "japanese": "Boys be ambitious…",
-            "zh-CN": "少年当胸怀大志……",
+            "zh-CN": "少年啊 要胸怀大志......",
             "segments": [
               {
                 "text": "Boys be ambitious…",
@@ -1121,7 +1127,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "(はい はい)",
-            "zh-CN": "(好啦 好啦)",
+            "zh-CN": "(行了 行了)",
             "segments": [
               {
                 "text": "(はい はい)",
@@ -1141,7 +1147,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "like this old man",
-            "zh-CN": "就像那位老人所言一般",
+            "zh-CN": "就像老夫我一样",
             "segments": [
               {
                 "text": "like this old man",
@@ -1161,7 +1167,7 @@
             "id": "full-000013",
             "order": 12,
             "japanese": "長い前髪 君 誰の信者",
-            "zh-CN": "留着长刘海的你 究竟是谁的信徒",
+            "zh-CN": "留着长长的刘海的你啊 又是谁的信徒",
             "segments": [
               {
                 "text": "長い前髪 君 誰の信者",
@@ -1240,7 +1246,7 @@
             "id": "full-000015",
             "order": 14,
             "japanese": "勘違いすんな 教祖はオマエだ",
-            "zh-CN": "别搞错了 教祖正是你自己啊",
+            "zh-CN": "可别弄错了 教主就是你自己",
             "segments": [
               {
                 "text": "勘違いすんな ",
@@ -1280,7 +1286,7 @@
             "id": "full-000016",
             "order": 15,
             "japanese": "ロキロキのロックンロックンロール",
-            "zh-CN": "ROKI ROKI 的摇滚摇滚乐",
+            "zh-CN": "ROKI ROKI的 Rock'n Rock'n Roll",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1302,7 +1308,7 @@
             "id": "full-000017",
             "order": 16,
             "japanese": "かき鳴らすエレクトリックギターは",
-            "zh-CN": "肆意拨响的电吉他",
+            "zh-CN": "把电吉他扫得震天响",
             "segments": [
               {
                 "text": "かき鳴らすエレクトリックギターは",
@@ -1329,7 +1335,7 @@
             "id": "full-000018",
             "order": 17,
             "japanese": "Don't Stop! Don't Stop!",
-            "zh-CN": "不要停下！ 不要停下！",
+            "zh-CN": "别停下！ 别停下！",
             "segments": [
               {
                 "text": "Don't Stop! Don't Stop!",
@@ -1350,7 +1356,7 @@
             "id": "full-000019",
             "order": 18,
             "japanese": "さあ君の全てを",
-            "zh-CN": "来吧 将你的一切",
+            "zh-CN": "来吧 别再藏着掖着",
             "segments": [
               {
                 "text": "さあ君の全てを",
@@ -1384,7 +1390,7 @@
             "id": "full-000020",
             "order": 19,
             "japanese": "曝け出してみせろよ",
-            "zh-CN": "全都袒露给我看啊",
+            "zh-CN": "把你的一切 都亮出来给我看",
             "segments": [
               {
                 "text": "曝け出してみせろよ",
@@ -1415,7 +1421,7 @@
             "id": "full-000021",
             "order": 20,
             "japanese": "ロキロキのロックンロックンロール",
-            "zh-CN": "ROKI ROKI 的摇滚摇滚乐",
+            "zh-CN": "ROKI ROKI的 Rock'n Rock'n Roll",
             "segments": [
               {
                 "text": "ロキロキのロックンロックンロール",
@@ -1436,7 +1442,7 @@
             "id": "full-000022",
             "order": 21,
             "japanese": "さあ　日進月歩",
-            "zh-CN": "来吧 日新月异",
+            "zh-CN": "来吧 一天要比一天强",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1469,7 +1475,7 @@
             "id": "full-000023",
             "order": 22,
             "japanese": "いい曲書いてる？動員ふえてる？",
-            "zh-CN": "写出好歌了吗？到场观众变多了吗？",
+            "zh-CN": "写出好歌了吗？ 来看的人变多了吗？",
             "segments": [
               {
                 "text": "いい曲書いてる？",
@@ -1511,7 +1517,7 @@
             "id": "full-000024",
             "order": 23,
             "japanese": "「知名度あるけど人気はそんなにないから色々大変ですね。」",
-            "zh-CN": "「虽然有点知名度但人气其实也就那样 所以各种意义上挺不容易的呢」",
+            "zh-CN": "「名气是有了 可人气也就那样 所以日子不好过呢。」",
             "segments": [
               {
                 "text": "「知名度あるけど人気はそんなにないから色々大変ですね。」",
@@ -1553,7 +1559,7 @@
             "id": "full-000025",
             "order": 24,
             "japanese": "はっきり言うなよ　匿名アイコン",
-            "zh-CN": "别把话说得这么直白啊 匿名头像！",
+            "zh-CN": "别把大实话说出来啊 你这匿名头像",
             "segments": [
               {
                 "text": "はっきり言うなよ　匿名アイコン",
@@ -1587,7 +1593,7 @@
             "id": "full-000026",
             "order": 25,
             "japanese": "はっきり見せない　実写のアイコン",
-            "zh-CN": "遮遮掩掩不露全脸 真人照片的头像！",
+            "zh-CN": "换成真人头像 又不肯把脸露清楚",
             "segments": [
               {
                 "text": "はっきり見せない　実写のアイコン",
@@ -1621,7 +1627,7 @@
             "id": "full-000027",
             "order": 26,
             "japanese": "いい歳こいて自意識まだ BOY",
-            "zh-CN": "都老大不小了 自我意识却还是个 BOY",
+            "zh-CN": "一把年纪了 心里还当自己是毛头小子",
             "segments": [
               {
                 "text": "いい歳こいて自意識まだ BOY",
@@ -1656,7 +1662,7 @@
             "id": "full-000028",
             "order": 27,
             "japanese": "ぶっちゃけどんだけ賢くあざとくやったって",
-            "zh-CN": "说句大实话 不管耍了多少聪明和心机",
+            "zh-CN": "说句实话 任你再精明 再会装",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1685,7 +1691,7 @@
             "id": "full-000029",
             "order": 28,
             "japanese": "10年後にメイクは落ちてんだよ",
-            "zh-CN": "十年之后妆容迟早会掉光的啊",
+            "zh-CN": "十年之后 脸上的妆也早就掉光了",
             "segments": [
               {
                 "text": "10年後にメイクは落ちてんだよ",
@@ -1724,7 +1730,7 @@
             "id": "full-000030",
             "order": 29,
             "japanese": "Boys be ambitious…",
-            "zh-CN": "少年当胸怀大志……",
+            "zh-CN": "少年啊 要胸怀大志......",
             "segments": [
               {
                 "text": "Boys be ambitious…",
@@ -1744,7 +1750,7 @@
             "id": "full-000031",
             "order": 30,
             "japanese": "(はい はい)",
-            "zh-CN": "(好啦 好啦)",
+            "zh-CN": "(行了 行了)",
             "segments": [
               {
                 "text": "(はい はい)",
@@ -1764,7 +1770,7 @@
             "id": "full-000032",
             "order": 31,
             "japanese": "like this old man",
-            "zh-CN": "就像那位老人所言一般",
+            "zh-CN": "就像老夫我一样",
             "segments": [
               {
                 "text": "like this old man",
@@ -1784,7 +1790,7 @@
             "id": "full-000033",
             "order": 32,
             "japanese": "生き抜くためだ　キメろ Take a \"Selfy\"",
-            "zh-CN": "这都是为了活下去 摆好姿势 Take a \"Selfy\"",
+            "zh-CN": "为了活下去 摆好架势 来张“自拍”",
             "segments": [
               {
                 "text": "生き抜くためだ　キメろ Take a \"Selfy\"",
@@ -1815,7 +1821,7 @@
             "id": "full-000034",
             "order": 33,
             "japanese": "\"Selfy\"　\"Selfy\"",
-            "zh-CN": "\"Selfy\"　\"Selfy\"",
+            "zh-CN": "“自拍” “自拍”",
             "segments": [
               {
                 "text": "\"Selfy\"　\"Selfy\"",
@@ -1836,7 +1842,7 @@
             "id": "full-000035",
             "order": 34,
             "japanese": "死ぬんじゃねぇぞ お互いにな！",
-            "zh-CN": "可别轻易死掉啊 咱们彼此都是！",
+            "zh-CN": "可别死了啊 你我都一样！",
             "segments": [
               {
                 "text": "死ぬんじゃねぇぞ ",
@@ -1879,7 +1885,7 @@
             "id": "full-000036",
             "order": 35,
             "japanese": "ロキロキのロックンロックンロール",
-            "zh-CN": "ROKI ROKI 的摇滚摇滚乐",
+            "zh-CN": "ROKI ROKI的 Rock'n Rock'n Roll",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1901,7 +1907,7 @@
             "id": "full-000037",
             "order": 36,
             "japanese": "薄っぺらいラブソングでもいい",
-            "zh-CN": "哪怕是单薄的情歌也无所谓",
+            "zh-CN": "唱首肤浅的情歌也行",
             "segments": [
               {
                 "text": "薄っぺらいラブソングでもいい",
@@ -1925,7 +1931,7 @@
             "id": "full-000038",
             "order": 37,
             "japanese": "Don't Stop!　Don't Stop!",
-            "zh-CN": "不要停下！ 不要停下！",
+            "zh-CN": "别停下！ 别停下！",
             "segments": [
               {
                 "text": "Don't Stop!　Don't Stop!",
@@ -1945,7 +1951,7 @@
             "id": "full-000039",
             "order": 38,
             "japanese": "さあ目の前のあの子を",
-            "zh-CN": "来吧 将眼前的那个女孩",
+            "zh-CN": "来吧 瞄准眼前的那个人",
             "segments": [
               {
                 "text": "さあ目の前のあの子を",
@@ -1986,7 +1992,7 @@
             "id": "full-000040",
             "order": 39,
             "japanese": "撃ち抜いてみせろよ",
-            "zh-CN": "彻底俘获给我看啊",
+            "zh-CN": "一枪打穿那颗心给我看",
             "segments": [
               {
                 "text": "撃ち抜いてみせろよ",
@@ -2017,7 +2023,7 @@
             "id": "full-000041",
             "order": 40,
             "japanese": "ロキロキのロックンロックンロール",
-            "zh-CN": "ROKI ROKI 的摇滚摇滚乐",
+            "zh-CN": "ROKI ROKI的 Rock'n Rock'n Roll",
             "segments": [
               {
                 "text": "ロキロキのロックンロックンロール",
@@ -2038,7 +2044,7 @@
             "id": "full-000042",
             "order": 41,
             "japanese": "お茶を濁してちゃ満足できない",
-            "zh-CN": "敷衍了事可没办法感到满足",
+            "zh-CN": "光靠糊弄 谁也满足不了",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -2080,7 +2086,7 @@
             "id": "full-000043",
             "order": 42,
             "japanese": "スタジオに運ばれたスロートコートは",
-            "zh-CN": "被送进录音室的润喉茶",
+            "zh-CN": "送进录音室的那杯润喉茶",
             "segments": [
               {
                 "text": "スタジオに運ばれたスロートコートは",
@@ -2107,7 +2113,7 @@
             "id": "full-000044",
             "order": 43,
             "japanese": "安心　不安心　プレッシャーでいっぱい",
-            "zh-CN": "安心 不安 满心都是压力",
+            "zh-CN": "叫人安心 又叫人不安 心里全是压力",
             "segments": [
               {
                 "text": "安心　不安心　プレッシャーでいっぱい",
@@ -2139,7 +2145,7 @@
             "id": "full-000045",
             "order": 44,
             "japanese": "「実は昨日から風邪で声が出ません」",
-            "zh-CN": "「其实从昨天起感冒嗓子发不出声了」",
+            "zh-CN": "「其实我昨天就感冒了 现在发不出声音」",
             "segments": [
               {
                 "text": "「実は昨日から",
@@ -2224,7 +2230,7 @@
             "id": "full-000047",
             "order": 46,
             "japanese": "はぁ…",
-            "zh-CN": "哈啊……",
+            "zh-CN": "哈啊......",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -2245,7 +2251,7 @@
             "id": "full-000048",
             "order": 47,
             "japanese": "寝言は寝て言え",
-            "zh-CN": "梦话留到睡着了再说吧",
+            "zh-CN": "要说梦话 就等睡着了再说",
             "segments": [
               {
                 "text": "寝言は寝て言え",
@@ -2284,7 +2290,7 @@
             "id": "full-000049",
             "order": 48,
             "japanese": "ベイビー (ベイビー)",
-            "zh-CN": "Baby (Baby)",
+            "zh-CN": "宝贝 (宝贝)",
             "segments": [
               {
                 "text": "ベイビー ",
@@ -2315,7 +2321,7 @@
             "id": "full-000050",
             "order": 49,
             "japanese": "ベイビー (ベイビー)",
-            "zh-CN": "Baby (Baby)",
+            "zh-CN": "宝贝 (宝贝)",
             "segments": [
               {
                 "text": "ベイビー ",
@@ -2346,7 +2352,7 @@
             "id": "full-000051",
             "order": 50,
             "japanese": "ベイビー (ベイビー)",
-            "zh-CN": "Baby (Baby)",
+            "zh-CN": "宝贝 (宝贝)",
             "segments": [
               {
                 "text": "ベイビー ",
@@ -2377,7 +2383,7 @@
             "id": "full-000052",
             "order": 51,
             "japanese": "ベイビー (ベイビー)",
-            "zh-CN": "Baby (Baby)",
+            "zh-CN": "宝贝 (宝贝)",
             "segments": [
               {
                 "text": "ベイビー ",
@@ -2408,7 +2414,7 @@
             "id": "full-000053",
             "order": 52,
             "japanese": "(ベイビー  ベイビー  ベイビー  ベイビー )",
-            "zh-CN": "(Baby  Baby  Baby  Baby )",
+            "zh-CN": "(宝贝 宝贝 宝贝 宝贝)",
             "segments": [
               {
                 "text": "(ベイビー  ベイビー  ベイビー  ベイビー )",
@@ -2428,7 +2434,7 @@
             "id": "full-000054",
             "order": 53,
             "japanese": "死ぬんじゃねぇぞ　お互いにな！",
-            "zh-CN": "可别轻易死掉啊 咱们彼此都是！",
+            "zh-CN": "可别死了啊 你我都一样！",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -2460,7 +2466,7 @@
             "id": "full-000055",
             "order": 54,
             "japanese": "ロキロキのロックンロックンロール",
-            "zh-CN": "ROKI ROKI 的摇滚摇滚乐",
+            "zh-CN": "ROKI ROKI的 Rock'n Rock'n Roll",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -2482,7 +2488,7 @@
             "id": "full-000056",
             "order": 55,
             "japanese": "かき鳴らすエレクトリックギターは",
-            "zh-CN": "肆意拨响的电吉他",
+            "zh-CN": "把电吉他扫得震天响",
             "segments": [
               {
                 "text": "かき鳴らすエレクトリックギターは",
@@ -2509,7 +2515,7 @@
             "id": "full-000057",
             "order": 56,
             "japanese": "Don't Stop! Don't Stop!",
-            "zh-CN": "不要停下！ 不要停下！",
+            "zh-CN": "别停下！ 别停下！",
             "segments": [
               {
                 "text": "Don't Stop! Don't Stop!",
@@ -2530,7 +2536,7 @@
             "id": "full-000058",
             "order": 57,
             "japanese": "さあ君の全てを",
-            "zh-CN": "来吧 将你的一切",
+            "zh-CN": "来吧 别再藏着掖着",
             "segments": [
               {
                 "text": "さあ君の全てを",
@@ -2564,7 +2570,7 @@
             "id": "full-000059",
             "order": 58,
             "japanese": "曝け出してみせろよ",
-            "zh-CN": "全都袒露给我看啊",
+            "zh-CN": "把你的一切 都亮出来给我看",
             "segments": [
               {
                 "text": "曝け出してみせろよ",
@@ -2595,7 +2601,7 @@
             "id": "full-000060",
             "order": 59,
             "japanese": "ロキロキのロックンロックンロール",
-            "zh-CN": "ROKI ROKI 的摇滚摇滚乐",
+            "zh-CN": "ROKI ROKI的 Rock'n Rock'n Roll",
             "segments": [
               {
                 "text": "ロキロキのロックンロックンロール",
@@ -2616,7 +2622,7 @@
             "id": "full-000061",
             "order": 60,
             "japanese": "ロキロキの ロックンロックンロール",
-            "zh-CN": "ROKI ROKI 的 摇滚摇滚乐",
+            "zh-CN": "ROKI ROKI的 Rock'n Rock'n Roll",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -2638,7 +2644,7 @@
             "id": "full-000062",
             "order": 61,
             "japanese": "死ぬんじゃねぇぞ",
-            "zh-CN": "可别轻易死掉啊",
+            "zh-CN": "可别死了啊",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -2663,7 +2669,7 @@
             "id": "full-000063",
             "order": 62,
             "japanese": "（死ぬんじゃねぇぞ）",
-            "zh-CN": "（可别轻易死掉啊）",
+            "zh-CN": "（可别死了啊）",
             "segments": [
               {
                 "text": "（死ぬんじゃねぇぞ）",
@@ -2690,7 +2696,7 @@
             "id": "full-000064",
             "order": 63,
             "japanese": "死にたかねぇのは お互い様！",
-            "zh-CN": "不想死的心情 彼此彼此！",
+            "zh-CN": "谁都不想死 咱俩彼此彼此！",
             "segments": [
               {
                 "text": "死にたかねぇのは お互い様！",
@@ -2737,7 +2743,7 @@
             "id": "game-000001",
             "order": 0,
             "japanese": "さあ 眠眠打破",
-            "zh-CN": "来吧 眠眠打破",
+            "zh-CN": "来吧 灌一瓶眠眠打破",
             "segments": [
               {
                 "text": "さあ 眠眠打破",
@@ -2761,7 +2767,7 @@
             "id": "game-000002",
             "order": 1,
             "japanese": "昼夜逆転",
-            "zh-CN": "昼夜颠倒",
+            "zh-CN": "白天黑夜早已颠倒",
             "segments": [
               {
                 "text": "昼夜逆転",
@@ -2782,7 +2788,7 @@
             "id": "game-000003",
             "order": 2,
             "japanese": "VOX AC30w",
-            "zh-CN": "VOX 30瓦音箱",
+            "zh-CN": "插上VOX AC30w音箱",
             "segments": [
               {
                 "text": "VOX AC30w",
@@ -2803,7 +2809,7 @@
             "id": "game-000004",
             "order": 3,
             "japanese": "テレキャスター背負ったサブカルボーイがバンド仲間にやっほー",
-            "zh-CN": "背着电吉他的亚文化男孩向乐队伙伴打着招呼",
+            "zh-CN": "背着Telecaster的文艺青年 见了乐队伙伴就喊「嗨」",
             "segments": [
               {
                 "text": "テレキャスター背負ったサブカルボーイがバンド仲間にやっほー",
@@ -2837,7 +2843,7 @@
             "id": "game-000005",
             "order": 4,
             "japanese": "アルバイトはネクラモード",
-            "zh-CN": "打工时切换成阴沉模式",
+            "zh-CN": "一去打工 就切换成阴沉模式",
             "segments": [
               {
                 "text": "アルバイトはネクラモード",
@@ -2857,7 +2863,7 @@
             "id": "game-000006",
             "order": 5,
             "japanese": "対バンにはATフィールド",
-            "zh-CN": "面对同台竞演张开绝对领域",
+            "zh-CN": "碰上同台的乐队 就张开AT力场",
             "segments": [
               {
                 "text": "対バンにはATフィールド",
@@ -2880,16 +2886,19 @@
           {
             "id": "game-000007",
             "order": 6,
-            "japanese": "人見知り”宣言で逃げる気か BOY",
-            "zh-CN": "打算用一句“怕生”宣言临阵脱逃吗 BOY",
+            "japanese": "“人見知り”宣言で逃げる気か BOY",
+            "zh-CN": "想拿一句“我怕生”当借口溜走吗 小子",
             "segments": [
               {
-                "text": "人見知り”宣言で逃げる気か BOY",
+                "text": "“人見知り”宣言で逃げる気か BOY",
                 "performerIds": [
                   "歌唱者-01",
                   "歌唱者-21"
                 ],
                 "ruby": [
+                  {
+                    "text": "“"
+                  },
                   {
                     "text": "人見知",
                     "reading": "ひとみし"
@@ -2927,7 +2936,7 @@
             "id": "game-000008",
             "order": 7,
             "japanese": "ゆーて お坊ちゃん お嬢ちゃん お金も才能も",
-            "zh-CN": "话虽如此 少爷 小姐 无论是金钱还是才华",
+            "zh-CN": "话说回来啊 少爷小姐们 钱和才华这东西",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -2977,7 +2986,7 @@
             "id": "game-000009",
             "order": 8,
             "japanese": "なまじっかあるだけ厄介でやんす",
-            "zh-CN": "半吊子有那么一点反倒更加麻烦",
+            "zh-CN": "只有那么一星半点 反倒最要命嘞",
             "segments": [
               {
                 "text": "なまじっかあるだけ厄介でやんす",
@@ -3005,7 +3014,7 @@
             "id": "game-000010",
             "order": 9,
             "japanese": "Boys be ambitious…",
-            "zh-CN": "少年当胸怀大志……",
+            "zh-CN": "少年啊 要胸怀大志......",
             "segments": [
               {
                 "text": "Boys be ambitious…",
@@ -3025,7 +3034,7 @@
             "id": "game-000011",
             "order": 10,
             "japanese": "(はい はい)",
-            "zh-CN": "(好啦 好啦)",
+            "zh-CN": "(行了 行了)",
             "segments": [
               {
                 "text": "(はい はい)",
@@ -3045,7 +3054,7 @@
             "id": "game-000012",
             "order": 11,
             "japanese": "like this old man",
-            "zh-CN": "就像那位老人所言一般",
+            "zh-CN": "就像老夫我一样",
             "segments": [
               {
                 "text": "like this old man",
@@ -3065,7 +3074,7 @@
             "id": "game-000013",
             "order": 12,
             "japanese": "長い前髪 君 誰の信者",
-            "zh-CN": "留着长刘海的你 究竟是谁的信徒",
+            "zh-CN": "留着长长的刘海的你啊 又是谁的信徒",
             "segments": [
               {
                 "text": "長い前髪 君 誰の信者",
@@ -3144,7 +3153,7 @@
             "id": "game-000015",
             "order": 14,
             "japanese": "勘違いすんな 教祖はオマエだ",
-            "zh-CN": "别搞错了 教祖正是你自己啊",
+            "zh-CN": "可别弄错了 教主就是你自己",
             "segments": [
               {
                 "text": "勘違いすんな ",
@@ -3184,7 +3193,7 @@
             "id": "game-000016",
             "order": 15,
             "japanese": "ロキロキのロックンロックンロール",
-            "zh-CN": "ROKI ROKI 的摇滚摇滚乐",
+            "zh-CN": "ROKI ROKI的 Rock'n Rock'n Roll",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -3206,7 +3215,7 @@
             "id": "game-000017",
             "order": 16,
             "japanese": "かき鳴らすエレクトリックギターは",
-            "zh-CN": "肆意拨响的电吉他",
+            "zh-CN": "把电吉他扫得震天响",
             "segments": [
               {
                 "text": "かき鳴らすエレクトリックギターは",
@@ -3233,7 +3242,7 @@
             "id": "game-000018",
             "order": 17,
             "japanese": "Don't Stop! Don't Stop!",
-            "zh-CN": "不要停下！ 不要停下！",
+            "zh-CN": "别停下！ 别停下！",
             "segments": [
               {
                 "text": "Don't Stop! Don't Stop!",
@@ -3254,7 +3263,7 @@
             "id": "game-000019",
             "order": 18,
             "japanese": "さあ君の全てを",
-            "zh-CN": "来吧 将你的一切",
+            "zh-CN": "来吧 别再藏着掖着",
             "segments": [
               {
                 "text": "さあ君の全てを",
@@ -3288,7 +3297,7 @@
             "id": "game-000020",
             "order": 19,
             "japanese": "曝け出してみせろよ",
-            "zh-CN": "全都袒露给我看啊",
+            "zh-CN": "把你的一切 都亮出来给我看",
             "segments": [
               {
                 "text": "曝け出してみせろよ",
@@ -3319,7 +3328,7 @@
             "id": "game-000021",
             "order": 20,
             "japanese": "ロキロキのロックンロックンロール",
-            "zh-CN": "ROKI ROKI 的摇滚摇滚乐",
+            "zh-CN": "ROKI ROKI的 Rock'n Rock'n Roll",
             "segments": [
               {
                 "text": "ロキロキのロックンロックンロール",
@@ -3340,7 +3349,7 @@
             "id": "game-000022",
             "order": 21,
             "japanese": "ロキロキの ロックンロックンロール",
-            "zh-CN": "ROKI ROKI 的 摇滚摇滚乐",
+            "zh-CN": "ROKI ROKI的 Rock'n Rock'n Roll",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -3362,7 +3371,7 @@
             "id": "game-000023",
             "order": 22,
             "japanese": "死ぬんじゃねぇぞ",
-            "zh-CN": "可别轻易死掉啊",
+            "zh-CN": "可别死了啊",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -3387,7 +3396,7 @@
             "id": "game-000024",
             "order": 23,
             "japanese": "（死ぬんじゃねぇぞ）",
-            "zh-CN": "（可别轻易死掉啊）",
+            "zh-CN": "（可别死了啊）",
             "segments": [
               {
                 "text": "（死ぬんじゃねぇぞ）",
@@ -3414,7 +3423,7 @@
             "id": "game-000025",
             "order": 24,
             "japanese": "死にたかねぇのは お互い様！",
-            "zh-CN": "不想死的心情 彼此彼此！",
+            "zh-CN": "谁都不想死 咱俩彼此彼此！",
             "segments": [
               {
                 "text": "死にたかねぇのは お互い様！",

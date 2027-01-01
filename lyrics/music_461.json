@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 461,
-  "revision": 5,
-  "updatedAt": "2026-10-15T13:48:48Z",
+  "revision": 8,
+  "updatedAt": "2026-12-30T14:01:21Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [
         {
@@ -38,11 +39,11 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "町を　よるが包むとき",
-            "zh-CN": "当黑夜笼罩小镇时",
+            "japanese": "町を　よるが包むとき　出店並ぶこの道で",
+            "zh-CN": "夜色包住小镇时 在这条摊位林立的路上",
             "segments": [
               {
-                "text": "町を　よるが包むとき",
+                "text": "町を　よるが包むとき　出店並ぶこの道で",
                 "performerIds": [
                   "外部歌唱者-11",
                   "外部歌唱者-18",
@@ -61,27 +62,8 @@
                     "reading": "つつ"
                   },
                   {
-                    "text": "むとき"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000002",
-            "order": 1,
-            "japanese": "出店並ぶこの道で",
-            "zh-CN": "在摊位林立的这条街道上",
-            "segments": [
-              {
-                "text": "出店並ぶこの道で",
-                "performerIds": [
-                  "外部歌唱者-11",
-                  "外部歌唱者-18",
-                  "外部歌唱者-19"
-                ],
-                "ruby": [
+                    "text": "むとき　"
+                  },
                   {
                     "text": "出店並",
                     "reading": "でみせなら"
@@ -102,13 +84,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000003",
-            "order": 2,
-            "japanese": "夜空の住み人たちの",
-            "zh-CN": "夜空的居民们",
+            "id": "full-000002",
+            "order": 1,
+            "japanese": "夜空の住み人たちの　宴が始まる",
+            "zh-CN": "夜空居民们的宴会开始了",
             "segments": [
               {
-                "text": "夜空の住み人たちの",
+                "text": "夜空の住み人たちの　宴が始まる",
                 "performerIds": [
                   "外部歌唱者-11",
                   "外部歌唱者-18",
@@ -134,27 +116,8 @@
                     "reading": "ひと"
                   },
                   {
-                    "text": "たちの"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000004",
-            "order": 3,
-            "japanese": "宴が始まる",
-            "zh-CN": "盛宴就此拉开序幕",
-            "segments": [
-              {
-                "text": "宴が始まる",
-                "performerIds": [
-                  "外部歌唱者-11",
-                  "外部歌唱者-18",
-                  "外部歌唱者-19"
-                ],
-                "ruby": [
+                    "text": "たちの　"
+                  },
                   {
                     "text": "宴",
                     "reading": "うたげ"
@@ -175,14 +138,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000005",
-            "order": 4,
-            "japanese": "光の三原色の",
-            "zh-CN": "光之三原色的",
-            "stanzaBreakBefore": true,
+            "id": "full-000003",
+            "order": 2,
+            "japanese": "光の三原色の　ネオンが眩しくて",
+            "zh-CN": "光之三原色的霓虹 晃得刺眼",
             "segments": [
               {
-                "text": "光の三原色の",
+                "text": "光の三原色の　ネオンが眩しくて",
                 "performerIds": [
                   "外部歌唱者-11",
                   "外部歌唱者-18",
@@ -201,29 +163,7 @@
                     "reading": "さんげんしょく"
                   },
                   {
-                    "text": "の"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000006",
-            "order": 5,
-            "japanese": "ネオンが眩しくて",
-            "zh-CN": "霓虹灯分外耀眼",
-            "segments": [
-              {
-                "text": "ネオンが眩しくて",
-                "performerIds": [
-                  "外部歌唱者-11",
-                  "外部歌唱者-18",
-                  "外部歌唱者-19"
-                ],
-                "ruby": [
-                  {
-                    "text": "ネオンが"
+                    "text": "の　ネオンが"
                   },
                   {
                     "text": "眩",
@@ -238,13 +178,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
-            "japanese": "星のあかりより強く",
-            "zh-CN": "比繁星的光芒更加强烈",
+            "id": "full-000004",
+            "order": 3,
+            "japanese": "星のあかりより強く　グルーヴを響かせて",
+            "zh-CN": "比星光更强 让律动响起来",
             "segments": [
               {
-                "text": "星のあかりより強く",
+                "text": "星のあかりより強く　グルーヴを響かせて",
                 "performerIds": [
                   "外部歌唱者-11",
                   "外部歌唱者-18",
@@ -263,29 +203,7 @@
                     "reading": "つよ"
                   },
                   {
-                    "text": "く"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000008",
-            "order": 7,
-            "japanese": "グルーヴを響かせて",
-            "zh-CN": "奏响回荡着动感律动",
-            "segments": [
-              {
-                "text": "グルーヴを響かせて",
-                "performerIds": [
-                  "外部歌唱者-11",
-                  "外部歌唱者-18",
-                  "外部歌唱者-19"
-                ],
-                "ruby": [
-                  {
-                    "text": "グルーヴを"
+                    "text": "く　グルーヴを"
                   },
                   {
                     "text": "響",
@@ -300,14 +218,14 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
-            "japanese": "おどロボたちの夏祭り",
-            "zh-CN": "跳舞机器人们的夏日祭典",
+            "id": "full-000005",
+            "order": 4,
+            "japanese": "おどロボたちの夏祭り　今宵の供物を捧げて",
+            "zh-CN": "舞蹈机器人的夏日祭 献上今夜的供品",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "おどロボたちの夏祭り",
+                "text": "おどロボたちの夏祭り　今宵の供物を捧げて",
                 "performerIds": [
                   "外部歌唱者-11",
                   "外部歌唱者-18",
@@ -322,27 +240,8 @@
                     "reading": "なつまつ"
                   },
                   {
-                    "text": "り"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000010",
-            "order": 9,
-            "japanese": "今宵の供物を捧げて",
-            "zh-CN": "奉上今夜的供品",
-            "segments": [
-              {
-                "text": "今宵の供物を捧げて",
-                "performerIds": [
-                  "外部歌唱者-11",
-                  "外部歌唱者-18",
-                  "外部歌唱者-19"
-                ],
-                "ruby": [
+                    "text": "り　"
+                  },
                   {
                     "text": "今宵",
                     "reading": "こよい"
@@ -370,13 +269,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
-            "japanese": "フレデリックの歌詞みたいに",
-            "zh-CN": "宛如 frederic 的歌词一般",
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "フレデリックの歌詞みたいに　踊れ夜が明けるまで",
+            "zh-CN": "就像Frederic的歌词那样 跳到天亮吧",
             "segments": [
               {
-                "text": "フレデリックの歌詞みたいに",
+                "text": "フレデリックの歌詞みたいに　踊れ夜が明けるまで",
                 "performerIds": [
                   "外部歌唱者-11",
                   "外部歌唱者-18",
@@ -391,27 +290,8 @@
                     "reading": "かし"
                   },
                   {
-                    "text": "みたいに"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000012",
-            "order": 11,
-            "japanese": "踊れ夜が明けるまで",
-            "zh-CN": "起舞吧 直至东方破晓",
-            "segments": [
-              {
-                "text": "踊れ夜が明けるまで",
-                "performerIds": [
-                  "外部歌唱者-11",
-                  "外部歌唱者-18",
-                  "外部歌唱者-19"
-                ],
-                "ruby": [
+                    "text": "みたいに　"
+                  },
                   {
                     "text": "踊",
                     "reading": "おど"
@@ -439,14 +319,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
-            "japanese": "おどロボたちの夏祭り",
-            "zh-CN": "跳舞机器人们的夏日祭典",
-            "stanzaBreakBefore": true,
+            "id": "full-000007",
+            "order": 6,
+            "japanese": "おどロボたちの夏祭り　23時を彩る",
+            "zh-CN": "舞蹈机器人的夏日祭 装点23点",
             "segments": [
               {
-                "text": "おどロボたちの夏祭り",
+                "text": "おどロボたちの夏祭り　23時を彩る",
                 "performerIds": [
                   "外部歌唱者-11",
                   "外部歌唱者-18",
@@ -461,29 +340,7 @@
                     "reading": "なつまつ"
                   },
                   {
-                    "text": "り"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000014",
-            "order": 13,
-            "japanese": "23時を彩る",
-            "zh-CN": "点缀着晚上23点的夜色",
-            "segments": [
-              {
-                "text": "23時を彩る",
-                "performerIds": [
-                  "外部歌唱者-11",
-                  "外部歌唱者-18",
-                  "外部歌唱者-19"
-                ],
-                "ruby": [
-                  {
-                    "text": "23"
+                    "text": "り　23"
                   },
                   {
                     "text": "時",
@@ -505,13 +362,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
-            "japanese": "ラムネ瓶に ずんだ　かき氷",
-            "zh-CN": "弹珠汽水瓶 毛豆刨冰",
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "ラムネ瓶に ずんだ　かき氷　このよるは終わらない",
+            "zh-CN": "弹珠汽水 毛豆泥 刨冰 今夜不会结束",
             "segments": [
               {
-                "text": "ラムネ瓶に ずんだ　かき氷",
+                "text": "ラムネ瓶に ずんだ　かき氷　このよるは終わらない",
                 "performerIds": [
                   "外部歌唱者-11",
                   "外部歌唱者-18",
@@ -531,6 +388,381 @@
                   {
                     "text": "氷",
                     "reading": "ごおり"
+                  },
+                  {
+                    "text": "　このよるは"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わらない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "ダンスフロアから見下ろした　今宵の町は祭舞台",
+            "zh-CN": "从舞池俯瞰的 今夜的小镇是祭典舞台",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ダンスフロアから見下ろした　今宵の町は祭舞台",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "ダンスフロアから"
+                  },
+                  {
+                    "text": "見下",
+                    "reading": "みお"
+                  },
+                  {
+                    "text": "ろした　"
+                  },
+                  {
+                    "text": "今宵",
+                    "reading": "こよい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "町",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "祭",
+                    "reading": "まつり"
+                  },
+                  {
+                    "text": "舞台",
+                    "reading": "ぶたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "電池式の神様も　今日は無礼講",
+            "zh-CN": "电池驱动的神明 今天也不讲尊卑",
+            "segments": [
+              {
+                "text": "電池式の神様も　今日は無礼講",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "電池",
+                    "reading": "でんち"
+                  },
+                  {
+                    "text": "式",
+                    "reading": "しき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "神様",
+                    "reading": "かみさま"
+                  },
+                  {
+                    "text": "も　"
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "無礼講",
+                    "reading": "ぶれいこう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "四つ打ちのビート刻む　提灯のゆらめきに",
+            "zh-CN": "打着四四拍的节拍 随着灯笼的摇曳",
+            "segments": [
+              {
+                "text": "四つ打ちのビート刻む　提灯のゆらめきに",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "四",
+                    "reading": "よっ"
+                  },
+                  {
+                    "text": "つ"
+                  },
+                  {
+                    "text": "打",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "ちのビート"
+                  },
+                  {
+                    "text": "刻",
+                    "reading": "きざ"
+                  },
+                  {
+                    "text": "む　"
+                  },
+                  {
+                    "text": "提灯",
+                    "reading": "ちょうちん"
+                  },
+                  {
+                    "text": "のゆらめきに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "愉快な言葉をつむぎ　歯車をうならせろ",
+            "zh-CN": "编出快活的话语 让齿轮轰鸣吧",
+            "segments": [
+              {
+                "text": "愉快な言葉をつむぎ　歯車をうならせろ",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "愉快",
+                    "reading": "ゆかい"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "をつむぎ　"
+                  },
+                  {
+                    "text": "歯車",
+                    "reading": "はぐるま"
+                  },
+                  {
+                    "text": "をうならせろ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "おどロボたちの夏祭り　サイリウムの波に乗って",
+            "zh-CN": "舞蹈机器人的夏日祭 乘上荧光棒的浪潮",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "おどロボたちの夏祭り　サイリウムの波に乗って",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "おどロボたちの"
+                  },
+                  {
+                    "text": "夏",
+                    "reading": "なつ"
+                  },
+                  {
+                    "text": "祭",
+                    "reading": "まつ"
+                  },
+                  {
+                    "text": "り　サイリウムの"
+                  },
+                  {
+                    "text": "波",
+                    "reading": "なみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "って"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "歌声吃っても　笑顔で　踊れ 余/夜は舞/待っている",
+            "zh-CN": "歌声卡顿也要笑着 跳吧 朕/夜正起舞/等待",
+            "segments": [
+              {
+                "text": "歌声吃っても　笑顔で　踊れ 余/夜は舞/待っている",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  },
+                  {
+                    "text": "吃",
+                    "reading": "ども"
+                  },
+                  {
+                    "text": "っても　"
+                  },
+                  {
+                    "text": "笑顔",
+                    "reading": "えがお"
+                  },
+                  {
+                    "text": "で　"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "れ "
+                  },
+                  {
+                    "text": "余",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "/"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "舞",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "/"
+                  },
+                  {
+                    "text": "待",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っている"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "おどロボたちの夏祭り　午前３時半を過ぎて",
+            "zh-CN": "舞蹈机器人的夏日祭 过了凌晨三点半",
+            "segments": [
+              {
+                "text": "おどロボたちの夏祭り　午前３時半を過ぎて",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "おどロボたちの"
+                  },
+                  {
+                    "text": "夏",
+                    "reading": "なつ"
+                  },
+                  {
+                    "text": "祭",
+                    "reading": "まつ"
+                  },
+                  {
+                    "text": "り　"
+                  },
+                  {
+                    "text": "午前",
+                    "reading": "ごぜん"
+                  },
+                  {
+                    "text": "３"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "じ"
+                  },
+                  {
+                    "text": "半",
+                    "reading": "はん"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "過",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "ぎて"
                   }
                 ]
               }
@@ -540,11 +772,11 @@
           {
             "id": "full-000016",
             "order": 15,
-            "japanese": "このよるは終わらない",
-            "zh-CN": "这个夜晚永不落幕",
+            "japanese": "眠りの来ない僕たちの　このよるは終わらない",
+            "zh-CN": "不会犯困的我们 今夜不会结束",
             "segments": [
               {
-                "text": "このよるは終わらない",
+                "text": "眠りの来ない僕たちの　このよるは終わらない",
                 "performerIds": [
                   "外部歌唱者-11",
                   "外部歌唱者-18",
@@ -552,7 +784,25 @@
                 ],
                 "ruby": [
                   {
-                    "text": "このよるは"
+                    "text": "眠",
+                    "reading": "ねむ"
+                  },
+                  {
+                    "text": "りの"
+                  },
+                  {
+                    "text": "来",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "ない"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "たちの　このよるは"
                   },
                   {
                     "text": "終",
@@ -570,7 +820,7 @@
             "id": "full-000017",
             "order": 16,
             "japanese": "アマテラスは閉じ込めて",
-            "zh-CN": "将天照大神关起来",
+            "zh-CN": "把天照关起来",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -607,7 +857,7 @@
             "id": "full-000018",
             "order": 17,
             "japanese": "天岩戸にステイ",
-            "zh-CN": "闭门留在天岩户里 别出来",
+            "zh-CN": "在天岩户里待好",
             "segments": [
               {
                 "text": "天岩戸にステイ",
@@ -633,7 +883,7 @@
             "id": "full-000019",
             "order": 18,
             "japanese": "ホームステイしテイてね",
-            "zh-CN": "好好在里面待着 别出来呢",
+            "zh-CN": "就请在那里寄宿吧",
             "segments": [
               {
                 "text": "ホームステイしテイてね",
@@ -655,8 +905,7 @@
             "id": "full-000020",
             "order": 19,
             "japanese": "バッテリーの切れる日まで",
-            "zh-CN": "直到电池耗尽的那一天",
-            "stanzaBreakBefore": true,
+            "zh-CN": "直到电池耗尽的那天",
             "segments": [
               {
                 "text": "バッテリーの切れる日まで",
@@ -692,7 +941,7 @@
             "id": "full-000021",
             "order": 20,
             "japanese": "自動人形のようにダンス",
-            "zh-CN": "宛如自动人偶般跳起舞蹈",
+            "zh-CN": "像自动人偶一样跳舞",
             "segments": [
               {
                 "text": "自動人形のようにダンス",
@@ -704,7 +953,7 @@
                 "ruby": [
                   {
                     "text": "自動人形",
-                    "reading": "おおとまた"
+                    "reading": "オートマタ"
                   },
                   {
                     "text": "のようにダンス"
@@ -718,7 +967,7 @@
             "id": "full-000022",
             "order": 21,
             "japanese": "ロボットダンス踊り明かせ！",
-            "zh-CN": "通宵达旦跳起机械舞！",
+            "zh-CN": "跳着机械舞 跳到天明！",
             "segments": [
               {
                 "text": "ロボットダンス踊り明かせ！",
@@ -754,7 +1003,7 @@
             "id": "full-000023",
             "order": 22,
             "japanese": "おどロボたちの夏祭り",
-            "zh-CN": "跳舞机器人们的夏日祭典",
+            "zh-CN": "舞蹈机器人的夏日祭",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -784,7 +1033,7 @@
             "id": "full-000024",
             "order": 23,
             "japanese": "おどロボたちの夏祭り",
-            "zh-CN": "跳舞机器人们的夏日祭典",
+            "zh-CN": "舞蹈机器人的夏日祭",
             "segments": [
               {
                 "text": "おどロボたちの夏祭り",
@@ -813,7 +1062,7 @@
             "id": "full-000025",
             "order": 24,
             "japanese": "おどロボたちの夏祭り",
-            "zh-CN": "跳舞机器人们的夏日祭典",
+            "zh-CN": "舞蹈机器人的夏日祭",
             "segments": [
               {
                 "text": "おどロボたちの夏祭り",
@@ -842,7 +1091,7 @@
             "id": "full-000026",
             "order": 25,
             "japanese": "「そろそろ飽きてきた」だって？",
-            "zh-CN": "“差不多已经腻了”是吗？",
+            "zh-CN": "你说「差不多腻了」？",
             "segments": [
               {
                 "text": "「そろそろ飽きてきた」だって？",
@@ -871,7 +1120,7 @@
             "id": "full-000027",
             "order": 26,
             "japanese": "言葉をつつしめよ！",
-            "zh-CN": "说话给我放尊重检点点！",
+            "zh-CN": "说话给我放尊重点！",
             "segments": [
               {
                 "text": "言葉をつつしめよ！",
@@ -896,8 +1145,507 @@
           {
             "id": "full-000028",
             "order": 27,
+            "japanese": "おどロボたちの夏祭り　今宵の供物はおあずけ",
+            "zh-CN": "舞蹈机器人的夏日祭 今夜的供品先扣下",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "おどロボたちの夏祭り　今宵の供物はおあずけ",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "おどロボたちの"
+                  },
+                  {
+                    "text": "夏祭",
+                    "reading": "なつまつ"
+                  },
+                  {
+                    "text": "り　"
+                  },
+                  {
+                    "text": "今宵",
+                    "reading": "こよい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "供物",
+                    "reading": "くもつ"
+                  },
+                  {
+                    "text": "はおあずけ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "フレデリックの歌詞みたいに　踊ろう　夜は明けねども",
+            "zh-CN": "就像Frederic的歌词那样 跳吧 纵然天不亮",
+            "segments": [
+              {
+                "text": "フレデリックの歌詞みたいに　踊ろう　夜は明けねども",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "フレデリックの"
+                  },
+                  {
+                    "text": "歌詞",
+                    "reading": "かし"
+                  },
+                  {
+                    "text": "みたいに　"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "ろう　"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "明",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "けねども"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "おどロボたちの夏祭り　午前６時も鮮やかに",
+            "zh-CN": "舞蹈机器人的夏日祭 早上六点也依旧鲜艳",
+            "segments": [
+              {
+                "text": "おどロボたちの夏祭り　午前６時も鮮やかに",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "おどロボたちの"
+                  },
+                  {
+                    "text": "夏祭",
+                    "reading": "なつまつ"
+                  },
+                  {
+                    "text": "り　"
+                  },
+                  {
+                    "text": "午前",
+                    "reading": "ごぜん"
+                  },
+                  {
+                    "text": "６"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "じ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "鮮",
+                    "reading": "あざ"
+                  },
+                  {
+                    "text": "やかに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "ラムネ瓶に ずんだ　かき氷　このよるはまだ続く",
+            "zh-CN": "弹珠汽水 毛豆泥 刨冰 今夜还在继续",
+            "segments": [
+              {
+                "text": "ラムネ瓶に ずんだ　かき氷　このよるはまだ続く",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "ラムネ"
+                  },
+                  {
+                    "text": "瓶",
+                    "reading": "びん"
+                  },
+                  {
+                    "text": "に ずんだ　かき"
+                  },
+                  {
+                    "text": "氷",
+                    "reading": "ごおり"
+                  },
+                  {
+                    "text": "　このよるはまだ"
+                  },
+                  {
+                    "text": "続",
+                    "reading": "つづ"
+                  },
+                  {
+                    "text": "く"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "月は満ちも欠けもせず",
+            "zh-CN": "月亮不盈也不亏",
+            "segments": [
+              {
+                "text": "月は満ちも欠けもせず",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "月",
+                    "reading": "つき"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "満",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "ちも"
+                  },
+                  {
+                    "text": "欠",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "けもせず"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "町を　よるが包むとき",
+            "zh-CN": "夜色包住小镇时",
+            "segments": [
+              {
+                "text": "町を　よるが包むとき",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "町",
+                    "reading": "まち"
+                  },
+                  {
+                    "text": "を　よるが"
+                  },
+                  {
+                    "text": "包",
+                    "reading": "つつ"
+                  },
+                  {
+                    "text": "むとき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "出店並ぶこの道で",
+            "zh-CN": "在这条摊位林立的路上",
+            "segments": [
+              {
+                "text": "出店並ぶこの道で",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "出店並",
+                    "reading": "でみせなら"
+                  },
+                  {
+                    "text": "ぶこの"
+                  },
+                  {
+                    "text": "道",
+                    "reading": "みち"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "夜空の住み人たちの",
+            "zh-CN": "夜空居民们的",
+            "segments": [
+              {
+                "text": "夜空の住み人たちの",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "夜空",
+                    "reading": "よぞら"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "住",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "人",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "たちの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "宴が始まる",
+            "zh-CN": "宴会开始了",
+            "segments": [
+              {
+                "text": "宴が始まる",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "宴",
+                    "reading": "うたげ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "まる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "光の三原色の",
+            "zh-CN": "光之三原色的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "光の三原色の",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "光",
+                    "reading": "ひかり"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "三原色",
+                    "reading": "さんげんしょく"
+                  },
+                  {
+                    "text": "の"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "ネオンが眩しくて",
+            "zh-CN": "霓虹晃得刺眼",
+            "segments": [
+              {
+                "text": "ネオンが眩しくて",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "ネオンが"
+                  },
+                  {
+                    "text": "眩",
+                    "reading": "まぶ"
+                  },
+                  {
+                    "text": "しくて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "星のあかりより強く",
+            "zh-CN": "比星光更强",
+            "segments": [
+              {
+                "text": "星のあかりより強く",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "のあかりより"
+                  },
+                  {
+                    "text": "強",
+                    "reading": "つよ"
+                  },
+                  {
+                    "text": "く"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "グルーヴを響かせて",
+            "zh-CN": "让律动响起来",
+            "segments": [
+              {
+                "text": "グルーヴを響かせて",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "グルーヴを"
+                  },
+                  {
+                    "text": "響",
+                    "reading": "ひび"
+                  },
+                  {
+                    "text": "かせて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
             "japanese": "おどロボたちの夏祭り",
-            "zh-CN": "跳舞机器人们的夏日祭典",
+            "zh-CN": "舞蹈机器人的夏日祭",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -924,10 +1672,604 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "今宵の供物を捧げて",
+            "zh-CN": "献上今夜的供品",
+            "segments": [
+              {
+                "text": "今宵の供物を捧げて",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "今宵",
+                    "reading": "こよい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "供物",
+                    "reading": "くもつ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "捧",
+                    "reading": "ささ"
+                  },
+                  {
+                    "text": "げて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "フレデリックの歌詞みたいに",
+            "zh-CN": "就像Frederic的歌词那样",
+            "segments": [
+              {
+                "text": "フレデリックの歌詞みたいに",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "フレデリックの"
+                  },
+                  {
+                    "text": "歌詞",
+                    "reading": "かし"
+                  },
+                  {
+                    "text": "みたいに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "踊れ夜が明けるまで",
+            "zh-CN": "跳到天亮吧",
+            "segments": [
+              {
+                "text": "踊れ夜が明けるまで",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "夜",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "明",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "けるまで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "おどロボたちの夏祭り",
+            "zh-CN": "舞蹈机器人的夏日祭",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "おどロボたちの夏祭り",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "おどロボたちの"
+                  },
+                  {
+                    "text": "夏祭",
+                    "reading": "なつまつ"
+                  },
+                  {
+                    "text": "り"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "23時を彩る",
+            "zh-CN": "装点23点",
+            "segments": [
+              {
+                "text": "23時を彩る",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "23"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "じ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "彩",
+                    "reading": "いろど"
+                  },
+                  {
+                    "text": "る"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "ラムネ瓶に ずんだ　かき氷",
+            "zh-CN": "弹珠汽水 毛豆泥 刨冰",
+            "segments": [
+              {
+                "text": "ラムネ瓶に ずんだ　かき氷",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "ラムネ"
+                  },
+                  {
+                    "text": "瓶",
+                    "reading": "びん"
+                  },
+                  {
+                    "text": "に ずんだ　かき"
+                  },
+                  {
+                    "text": "氷",
+                    "reading": "ごおり"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "このよるは終わらない",
+            "zh-CN": "今夜不会结束",
+            "segments": [
+              {
+                "text": "このよるは終わらない",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "このよるは"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わらない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "アマテラスは閉じ込めて",
+            "zh-CN": "把天照关起来",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "アマテラスは閉じ込めて",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "アマテラスは"
+                  },
+                  {
+                    "text": "閉",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "じ"
+                  },
+                  {
+                    "text": "込",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "めて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "天岩戸にステイ",
+            "zh-CN": "在天岩户里待好",
+            "segments": [
+              {
+                "text": "天岩戸にステイ",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "天岩戸",
+                    "reading": "あまのいわと"
+                  },
+                  {
+                    "text": "にステイ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "ホームステイしテイてね",
+            "zh-CN": "就请在那里寄宿吧",
+            "segments": [
+              {
+                "text": "ホームステイしテイてね",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "ホームステイしテイてね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "バッテリーの切れる日まで",
+            "zh-CN": "直到电池耗尽的那天",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "バッテリーの切れる日まで",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "バッテリーの"
+                  },
+                  {
+                    "text": "切",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "まで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "自動人形のようにダンス",
+            "zh-CN": "像自动人偶一样跳舞",
+            "segments": [
+              {
+                "text": "自動人形のようにダンス",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "自動人形",
+                    "reading": "オートマタ"
+                  },
+                  {
+                    "text": "のようにダンス"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "ロボットダンス踊り明かせ！",
+            "zh-CN": "跳着机械舞 跳到天明！",
+            "segments": [
+              {
+                "text": "ロボットダンス踊り明かせ！",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "ロボットダンス"
+                  },
+                  {
+                    "text": "踊",
+                    "reading": "おど"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "明",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "かせ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "おどロボたちの夏祭り",
+            "zh-CN": "舞蹈机器人的夏日祭",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "おどロボたちの夏祭り",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "おどロボたちの"
+                  },
+                  {
+                    "text": "夏祭",
+                    "reading": "なつまつ"
+                  },
+                  {
+                    "text": "り"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "おどロボたちの夏祭り",
+            "zh-CN": "舞蹈机器人的夏日祭",
+            "segments": [
+              {
+                "text": "おどロボたちの夏祭り",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "おどロボたちの"
+                  },
+                  {
+                    "text": "夏祭",
+                    "reading": "なつまつ"
+                  },
+                  {
+                    "text": "り"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "おどロボたちの夏祭り",
+            "zh-CN": "舞蹈机器人的夏日祭",
+            "segments": [
+              {
+                "text": "おどロボたちの夏祭り",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "おどロボたちの"
+                  },
+                  {
+                    "text": "夏祭",
+                    "reading": "なつまつ"
+                  },
+                  {
+                    "text": "り"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "「そろそろ飽きてきた」だって？",
+            "zh-CN": "你说「差不多腻了」？",
+            "segments": [
+              {
+                "text": "「そろそろ飽きてきた」だって？",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "「そろそろ"
+                  },
+                  {
+                    "text": "飽",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "きてきた」だって？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "言葉をつつしめよ！",
+            "zh-CN": "说话给我放尊重点！",
+            "segments": [
+              {
+                "text": "言葉をつつしめよ！",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "をつつしめよ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
+            "order": 27,
+            "japanese": "おどロボたちの夏祭り",
+            "zh-CN": "舞蹈机器人的夏日祭",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "おどロボたちの夏祭り",
+                "performerIds": [
+                  "外部歌唱者-11",
+                  "外部歌唱者-18",
+                  "外部歌唱者-19"
+                ],
+                "ruby": [
+                  {
+                    "text": "おどロボたちの"
+                  },
+                  {
+                    "text": "夏祭",
+                    "reading": "なつまつ"
+                  },
+                  {
+                    "text": "り"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000029",
             "order": 28,
             "japanese": "今宵の供物はおあずけ",
-            "zh-CN": "今夜的供品暂且扣留",
+            "zh-CN": "今夜的供品先扣下",
             "segments": [
               {
                 "text": "今宵の供物はおあずけ",
@@ -957,10 +2299,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
+            "id": "game-000030",
             "order": 29,
             "japanese": "フレデリックの歌詞みたいに",
-            "zh-CN": "宛如 frederic 的歌词一般",
+            "zh-CN": "就像Frederic的歌词那样",
             "segments": [
               {
                 "text": "フレデリックの歌詞みたいに",
@@ -986,10 +2328,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000031",
+            "id": "game-000031",
             "order": 30,
             "japanese": "踊ろう　夜は明けねども",
-            "zh-CN": "起舞吧 纵使黑夜不会破晓",
+            "zh-CN": "跳吧 纵然天不亮",
             "segments": [
               {
                 "text": "踊ろう　夜は明けねども",
@@ -1026,10 +2368,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000032",
+            "id": "game-000032",
             "order": 31,
             "japanese": "おどロボたちの夏祭り",
-            "zh-CN": "跳舞机器人们的夏日祭典",
+            "zh-CN": "舞蹈机器人的夏日祭",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1056,10 +2398,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000033",
+            "id": "game-000033",
             "order": 32,
             "japanese": "午前６時も鮮やかに",
-            "zh-CN": "清晨六点也依旧鲜艳明亮",
+            "zh-CN": "早上六点也依旧鲜艳",
             "segments": [
               {
                 "text": "午前６時も鮮やかに",
@@ -1096,10 +2438,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000034",
+            "id": "game-000034",
             "order": 33,
             "japanese": "ラムネ瓶に ずんだ　かき氷",
-            "zh-CN": "弹珠汽水瓶 毛豆刨冰",
+            "zh-CN": "弹珠汽水 毛豆泥 刨冰",
             "segments": [
               {
                 "text": "ラムネ瓶に ずんだ　かき氷",
@@ -1129,10 +2471,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000035",
+            "id": "game-000035",
             "order": 34,
             "japanese": "このよるはまだ続く",
-            "zh-CN": "这个夜晚仍在延续",
+            "zh-CN": "今夜还在继续",
             "segments": [
               {
                 "text": "このよるはまだ続く",
@@ -1158,7 +2500,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000036",
+            "id": "game-000036",
             "order": 35,
             "japanese": "月は満ちも欠けもせず",
             "zh-CN": "月亮不盈也不亏",
@@ -1210,15 +2552,33 @@
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
-          "provider": "sekaipedia",
-          "title": "Odorobo",
-          "revisionId": 326704,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Odorobo?oldid=326704",
+          "provider": "vocaloid_fandom",
+          "title": "おどロボ (Odorobo)",
+          "revisionId": 1948020,
+          "revisionUrl": "https://vocaloidlyrics.miraheze.org/wiki/%E3%81%8A%E3%81%A9%E3%83%AD%E3%83%9C_%28Odorobo%29?oldid=1948020",
           "licenseName": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
           "component": "renditions/vocaloid/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "おどロボ (Odorobo)",
+          "revisionId": 1948020,
+          "revisionUrl": "https://vocaloidlyrics.miraheze.org/wiki/%E3%81%8A%E3%81%A9%E3%83%AD%E3%83%9C_%28Odorobo%29?oldid=1948020",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "おどロボ (Odorobo)",
+          "revisionId": 1948020,
+          "revisionUrl": "https://vocaloidlyrics.miraheze.org/wiki/%E3%81%8A%E3%81%A9%E3%83%AD%E3%83%9C_%28Odorobo%29?oldid=1948020",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Odorobo",
           "revisionId": 326704,
@@ -1227,7 +2587,16 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "Odorobo",
+          "revisionId": 326704,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Odorobo?oldid=326704",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Odorobo",
           "revisionId": 326704,
@@ -1246,10 +2615,10 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Odorobo",
-          "revisionId": 326704,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Odorobo?oldid=326704",
+          "provider": "vocaloid_fandom",
+          "title": "おどロボ (Odorobo)",
+          "revisionId": 1948020,
+          "revisionUrl": "https://vocaloidlyrics.miraheze.org/wiki/%E3%81%8A%E3%81%A9%E3%83%AD%E3%83%9C_%28Odorobo%29?oldid=1948020",
           "licenseName": "CC BY-SA 4.0",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         }

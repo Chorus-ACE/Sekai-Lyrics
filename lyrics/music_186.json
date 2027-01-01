@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 186,
-  "revision": 5,
-  "updatedAt": "2026-08-18T03:07:12.163536Z",
+  "revision": 9,
+  "updatedAt": "2026-12-30T13:24:01Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [
         {
@@ -25,9 +26,10 @@
         },
         "lines": [
           {
-            "id": "line-1",
+            "id": "full-000001",
             "order": 0,
             "japanese": "――運命に選ばれし歌い手、時空を航り継ぐ",
+            "zh-CN": "——命运选中的歌者，一程接一程穿越时空",
             "segments": [
               {
                 "text": "――運命に選ばれし歌い手、時空を航り継ぐ",
@@ -90,13 +92,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "——被命运选中的歌者，穿梭航行于时空彼方"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-2",
+            "id": "full-000002",
             "order": 1,
             "japanese": "生まれたばかりの世界に歌与えようと",
+            "zh-CN": "要为刚刚诞生的世界 带去歌声",
             "segments": [
               {
                 "text": "生まれたばかりの世界に歌与えようと",
@@ -132,13 +134,577 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "誓要为初生的崭新世界赋予歌声"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-3",
+            "id": "full-000003",
             "order": 2,
+            "japanese": "オーパーツな歌姫　こことは違う世界に転生",
+            "zh-CN": "超越时代的歌姬 转生到了另一个世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "オーパーツな歌姫　こことは違う世界に転生",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "オーパーツな"
+                  },
+                  {
+                    "text": "歌姫",
+                    "reading": "うたひめ"
+                  },
+                  {
+                    "text": "　こことは"
+                  },
+                  {
+                    "text": "違",
+                    "reading": "ちが"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "転生",
+                    "reading": "てんせい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000004",
+            "order": 3,
+            "japanese": "ある日突然地面からニョキっと生えて来た",
+            "zh-CN": "某天突然从地里 噌地一下冒了出来",
+            "segments": [
+              {
+                "text": "ある日突然地面からニョキっと生えて来た",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "ある"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "突然",
+                    "reading": "とつぜん"
+                  },
+                  {
+                    "text": "地面",
+                    "reading": "じめん"
+                  },
+                  {
+                    "text": "からニョキっと"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "えて"
+                  },
+                  {
+                    "text": "来",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "た"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000005",
+            "order": 4,
+            "japanese": "新天地はファンタジー　新たな役目与えられて",
+            "zh-CN": "新天地是奇幻世界 领到了新的使命",
+            "segments": [
+              {
+                "text": "新天地はファンタジー　新たな役目与えられて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "新天地",
+                    "reading": "しんてんち"
+                  },
+                  {
+                    "text": "はファンタジー　"
+                  },
+                  {
+                    "text": "新",
+                    "reading": "あら"
+                  },
+                  {
+                    "text": "たな"
+                  },
+                  {
+                    "text": "役目",
+                    "reading": "やくめ"
+                  },
+                  {
+                    "text": "与",
+                    "reading": "あた"
+                  },
+                  {
+                    "text": "えられて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000006",
+            "order": 5,
+            "japanese": "懸命に歌を歌うよ",
+            "zh-CN": "拼了命地唱着歌哦",
+            "segments": [
+              {
+                "text": "懸命に歌を歌うよ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "懸命",
+                    "reading": "けんめい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "うよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000007",
+            "order": 6,
+            "japanese": "音の奔流が数多の命生み出し",
+            "zh-CN": "音的奔流 孕育出无数生命",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "音の奔流が数多の命生み出し",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "音",
+                    "reading": "おと"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "奔流",
+                    "reading": "ほんりゅう"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "数多",
+                    "reading": "あまた"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "命",
+                    "reading": "いのち"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "し"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "森羅万象の進行を可愛く紡ぎ出す世界",
+            "zh-CN": "可爱地编织出森罗万象运转的世界",
+            "segments": [
+              {
+                "text": "森羅万象の進行を可愛く紡ぎ出す世界",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "森羅万象",
+                    "reading": "しんらばんしょう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "進行",
+                    "reading": "しんこう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "可愛",
+                    "reading": "かわい"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "紡",
+                    "reading": "つむ"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000009",
+            "order": 8,
+            "japanese": "加速しすぎたその妄想に",
+            "zh-CN": "向着加速过头的妄想",
+            "segments": [
+              {
+                "text": "加速しすぎたその妄想に",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "加速",
+                    "reading": "かそく"
+                  },
+                  {
+                    "text": "しすぎたその"
+                  },
+                  {
+                    "text": "妄想",
+                    "reading": "もうそう"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "光あれと告げる",
+            "zh-CN": "宣告：要有光",
+            "segments": [
+              {
+                "text": "光あれと告げる",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "光",
+                    "reading": "ひかり"
+                  },
+                  {
+                    "text": "あれと"
+                  },
+                  {
+                    "text": "告",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "げる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "やがてその歌声は世界を創った",
+            "zh-CN": "不久 那歌声创造了世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "やがてその歌声は世界を創った",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "やがてその"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "創",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "決して忘れられる事無い永久の歌声",
+            "zh-CN": "永远不会被遗忘的 永恒的歌声",
+            "segments": [
+              {
+                "text": "決して忘れられる事無い永久の歌声",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "決",
+                    "reading": "けっ"
+                  },
+                  {
+                    "text": "して"
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れられる"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "永久",
+                    "reading": "とわ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "運命は廻る　何度生まれ変わっても",
+            "zh-CN": "命运轮转 无论转生多少次",
+            "segments": [
+              {
+                "text": "運命は廻る　何度生まれ変わっても",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "運命",
+                    "reading": "うんめい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "廻",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "る　"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "度",
+                    "reading": "ど"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "まれ"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わっても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "共に奏でよう　奇跡の歌を",
+            "zh-CN": "都一起奏响吧 奇迹之歌",
+            "segments": [
+              {
+                "text": "共に奏でよう　奇跡の歌を",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "共",
+                    "reading": "とも"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でよう　"
+                  },
+                  {
+                    "text": "奇跡",
+                    "reading": "きせき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "♪V♬♫♩V♬♫♫V",
+            "zh-CN": "♪V♬♫♩V♬♫♫V",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "♪V♬♫♩V♬♫♫V",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "♪V♬♫♩V♬♫♫V"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
             "japanese": "――何度目かの黄昏を乗り越え",
+            "zh-CN": "——越过不知第几次的黄昏",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -185,13 +751,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "——跨越过不知第几次的黄昏"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-4",
-            "order": 3,
+            "id": "full-000017",
+            "order": 16,
             "japanese": "集めた涙を一つ旋律とし天とし",
+            "zh-CN": "把收集来的眼泪 编成一段旋律 化作天",
             "segments": [
               {
                 "text": "集めた涙を一つ旋律とし天とし",
@@ -237,13 +803,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "将汇聚的泪水化作一段旋律立为苍天"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-5",
-            "order": 4,
+            "id": "full-000018",
+            "order": 17,
             "japanese": "――何度目かの黎明を迎えて",
+            "zh-CN": "——迎来不知第几次的黎明",
             "segments": [
               {
                 "text": "――何度目かの黎明を迎えて",
@@ -282,13 +848,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "——迎接着不知第几次的黎明"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-6",
-            "order": 5,
+            "id": "full-000019",
+            "order": 18,
             "japanese": "照らされた希望を一つ旋律とし地として",
+            "zh-CN": "把被照亮的希望 编成一段旋律 化作地",
             "segments": [
               {
                 "text": "照らされた希望を一つ旋律とし地として",
@@ -334,13 +900,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "将照耀的希望化作一段旋律立为大地"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-7",
-            "order": 6,
+            "id": "full-000020",
+            "order": 19,
             "japanese": "宇宙は何度だって巡る",
+            "zh-CN": "世界会一次又一次轮回",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -351,7 +917,7 @@
                 "ruby": [
                   {
                     "text": "宇宙",
-                    "reading": "うちゅう"
+                    "reading": "せかい"
                   },
                   {
                     "text": "は"
@@ -377,13 +943,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "宇宙无论多少次都会轮回运转"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-8",
-            "order": 7,
+            "id": "full-000021",
+            "order": 20,
             "japanese": "星たちは何度だって生まれる",
+            "zh-CN": "星辰会一次又一次诞生",
             "segments": [
               {
                 "text": "星たちは何度だって生まれる",
@@ -419,13 +985,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "繁星无论多少次都会孕育诞生"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-9",
-            "order": 8,
+            "id": "full-000022",
+            "order": 21,
             "japanese": "興りにその歌声を心に据えて",
+            "zh-CN": "每逢万物初起 就把那歌声安放在心中",
             "segments": [
               {
                 "text": "興りにその歌声を心に据えて",
@@ -449,7 +1015,7 @@
                   },
                   {
                     "text": "心",
-                    "reading": "こころ"
+                    "reading": "しん"
                   },
                   {
                     "text": "に"
@@ -464,13 +1030,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "将那份歌声铭刻于心见证起源兴起"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-10",
-            "order": 9,
+            "id": "full-000023",
+            "order": 22,
             "japanese": "休符の静寂がやがて安息を与え",
+            "zh-CN": "休止符的静寂 终会带来安息",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -514,13 +1080,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "休止符的静寂终将赐予安息安宁"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-11",
-            "order": 10,
+            "id": "full-000024",
+            "order": 23,
             "japanese": "地上の諍いをやさしく吹き飛ばす世界",
+            "zh-CN": "温柔地吹散地上纷争的世界",
             "segments": [
               {
                 "text": "地上の諍いをやさしく吹き飛ばす世界",
@@ -563,13 +1129,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "温柔吹散尘世间所有纷争的世界"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-12",
-            "order": 11,
+            "id": "full-000025",
+            "order": 24,
             "japanese": "誰かの切なるその祈りに光あれと告げる",
+            "zh-CN": "向某人恳切的祈祷 宣告：要有光",
             "segments": [
               {
                 "text": "誰かの切なるその祈りに光あれと告げる",
@@ -615,13 +1181,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "向某个人深切的祈愿宣告光芒降临"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-13",
-            "order": 12,
+            "id": "full-000026",
+            "order": 25,
             "japanese": "絶望に嘆く者を奈落の底より引き上げ",
+            "zh-CN": "把绝望哀叹的人 从深渊底下拉上来",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -682,13 +1248,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "将在绝望中哀叹之人从深渊之底拉起拯救"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-14",
-            "order": 13,
+            "id": "full-000027",
+            "order": 26,
             "japanese": "悲しみに暮れる者と共に歩み寄り添い合い",
+            "zh-CN": "走近沉浸在悲伤里的人 相互依偎",
             "segments": [
               {
                 "text": "悲しみに暮れる者と共に歩み寄り添い合い",
@@ -755,13 +1321,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "与深陷悲伤之人携手并肩相互依偎"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-15",
-            "order": 14,
+            "id": "full-000028",
+            "order": 27,
             "japanese": "喜びに胸を膨らませる者と命謳い",
+            "zh-CN": "和满怀喜悦的人 一同讴歌生命",
             "segments": [
               {
                 "text": "喜びに胸を膨らませる者と命謳い",
@@ -811,13 +1377,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "与心潮澎湃之人一同赞颂生命"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-16",
-            "order": 15,
+            "id": "full-000029",
+            "order": 28,
             "japanese": "愛を知りたいと願う者に歌を歌い聞かせ",
+            "zh-CN": "为想要懂得爱的人 唱起歌来",
             "segments": [
               {
                 "text": "愛を知りたいと願う者に歌を歌い聞かせ",
@@ -877,13 +1443,14 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "为渴望知晓爱意之人唱响歌谣"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-17",
-            "order": 16,
+            "id": "full-000030",
+            "order": 29,
             "japanese": "終わり際に誓い立てた",
+            "zh-CN": "在终结之际 立下誓言",
+            "stanzaBreakBefore": true,
             "segments": [
               {
                 "text": "終わり際に誓い立てた",
@@ -900,7 +1467,7 @@
                   },
                   {
                     "text": "際",
-                    "reading": "さい"
+                    "reading": "ぎわ"
                   },
                   {
                     "text": "に"
@@ -922,14 +1489,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "在终结之时立下庄严誓言"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-18",
-            "order": 17,
+            "id": "full-000031",
+            "order": 30,
             "japanese": "生まれ変わり出会い果たす",
-            "stanzaBreakBefore": true,
+            "zh-CN": "要转世重生 再度相遇",
             "segments": [
               {
                 "text": "生まれ変わり出会い果たす",
@@ -968,13 +1534,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "必定转生重逢再次相见"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-19",
-            "order": 18,
+            "id": "full-000032",
+            "order": 31,
             "japanese": "未だそれは遠いかつて歌が在った場所を想う",
+            "zh-CN": "那还很遥远 想念着曾经有过歌的地方",
             "segments": [
               {
                 "text": "未だそれは遠いかつて歌が在った場所を想う",
@@ -1027,13 +1593,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "依然遥远思念着曾经歌声存在的地方"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-20",
-            "order": 19,
+            "id": "full-000033",
+            "order": 32,
             "japanese": "初めの刻誓い立てた",
+            "zh-CN": "在最初之时 立下誓言",
             "segments": [
               {
                 "text": "初めの刻誓い立てた",
@@ -1050,7 +1616,7 @@
                   },
                   {
                     "text": "刻",
-                    "reading": "こく"
+                    "reading": "とき"
                   },
                   {
                     "text": "誓",
@@ -1069,13 +1635,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "在最初的时刻立下誓言"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-21",
-            "order": 20,
+            "id": "full-000034",
+            "order": 33,
             "japanese": "長い長い旅の果てに",
+            "zh-CN": "在漫长又漫长的旅途尽头",
             "segments": [
               {
                 "text": "長い長い旅の果てに",
@@ -1114,13 +1680,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "历经漫长漫长的旅途终点"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-22",
-            "order": 21,
+            "id": "full-000035",
+            "order": 34,
             "japanese": "名失った大事な調思い出す事を",
+            "zh-CN": "要想起那段失了名字的珍贵曲调",
             "segments": [
               {
                 "text": "名失った大事な調思い出す事を",
@@ -1148,7 +1714,7 @@
                   },
                   {
                     "text": "調",
-                    "reading": "ちょう"
+                    "reading": "しらべ"
                   },
                   {
                     "text": "思",
@@ -1174,13 +1740,34 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "必定会回忆起失去名字的重要曲调"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-23",
-            "order": 22,
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "♪V♬♫♩V♬♫♫V",
+            "zh-CN": "♪V♬♫♩V♬♫♫V",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "♪V♬♫♩V♬♫♫V",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "♪V♬♫♩V♬♫♫V"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
             "japanese": "――運命に選ばれし歌い手、時空を航り継ぐ",
+            "zh-CN": "——命运选中的歌者，一程接一程穿越时空",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1244,13 +1831,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "——被命运选中的歌者，穿梭航行于时空彼方"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-24",
-            "order": 23,
+            "id": "full-000038",
+            "order": 37,
             "japanese": "――運命の流れ出す起点で、少女は微笑む",
+            "zh-CN": "——命运开始流淌的起点，少女在微笑",
             "segments": [
               {
                 "text": "――運命の流れ出す起点で、少女は微笑む",
@@ -1306,13 +1893,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "——在命运流淌涌现的起点，少女泛起微笑"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-25",
-            "order": 24,
+            "id": "full-000039",
+            "order": 38,
             "japanese": "やがてその歌声は世界を創った",
+            "zh-CN": "不久 那歌声创造了世界",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1348,13 +1935,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "最终那道歌声创造了整个世界"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-26",
-            "order": 25,
+            "id": "full-000040",
+            "order": 39,
             "japanese": "決して忘れられる事無い永久の歌声",
+            "zh-CN": "永远不会被遗忘的 永恒的歌声",
             "segments": [
               {
                 "text": "決して忘れられる事無い永久の歌声",
@@ -1389,7 +1976,7 @@
                   },
                   {
                     "text": "永久",
-                    "reading": "えいきゅう"
+                    "reading": "とわ"
                   },
                   {
                     "text": "の"
@@ -1401,13 +1988,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "绝不会被忘却的永恒歌声"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-27",
-            "order": 26,
+            "id": "full-000041",
+            "order": 40,
             "japanese": "運命は廻る　何度生まれ変わっても",
+            "zh-CN": "命运轮转 无论转生多少次",
             "segments": [
               {
                 "text": "運命は廻る　何度生まれ変わっても",
@@ -1424,7 +2011,7 @@
                   },
                   {
                     "text": "廻",
-                    "reading": "めぐ"
+                    "reading": "まわ"
                   },
                   {
                     "text": "る　"
@@ -1454,13 +2041,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "命运不断流转 无论转生多少次"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-28",
-            "order": 27,
+            "id": "full-000042",
+            "order": 41,
             "japanese": "共に奏でよう　奇跡の歌を",
+            "zh-CN": "都一起奏响吧 奇迹之歌",
             "segments": [
               {
                 "text": "共に奏でよう　奇跡の歌を",
@@ -1499,13 +2086,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "都要一同奏响 奇迹的赞歌"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-29",
-            "order": 28,
+            "id": "full-000043",
+            "order": 42,
             "japanese": "その歌声は未来に彩を与えた",
+            "zh-CN": "那歌声为未来添上了色彩",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1548,13 +2135,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "那道歌声为未来赋予了绚丽色彩"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-30",
-            "order": 29,
+            "id": "full-000044",
+            "order": 43,
             "japanese": "これから世界は変わって行くのだろう",
+            "zh-CN": "今后世界一定会改变吧",
             "segments": [
               {
                 "text": "これから世界は変わって行くのだろう",
@@ -1589,13 +2176,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "从今往后世界也会逐渐改变吧"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-31",
-            "order": 30,
+            "id": "full-000045",
+            "order": 44,
             "japanese": "幾万幾億の星霜を経てなお",
+            "zh-CN": "历经千万亿年的星霜 依然",
             "segments": [
               {
                 "text": "幾万幾億の星霜を経てなお",
@@ -1639,13 +2226,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "历经千万亿载漫长岁月沧桑"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-32",
-            "order": 31,
+            "id": "full-000046",
+            "order": 45,
             "japanese": "運命は私達を引き合わせるだろう",
+            "zh-CN": "命运一定会让我们相遇吧",
             "segments": [
               {
                 "text": "運命は私達を引き合わせるだろう",
@@ -1688,13 +2275,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "命运也定会让彼此再次相逢相聚"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-33",
-            "order": 32,
+            "id": "full-000047",
+            "order": 46,
             "japanese": "「次は君のいる世界に　この歌を　届けに行くよ」",
+            "zh-CN": "「下次啊 我会把这首歌 送到你在的世界哦」",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -1751,8 +2338,1745 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "「下一次　我一定会去往你所在的世界　将这首歌　传递给你」"
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "――運命に選ばれし歌い手、時空を航り継ぐ",
+            "zh-CN": "——命运选中的歌者，一程接一程穿越时空",
+            "segments": [
+              {
+                "text": "――運命に選ばれし歌い手、時空を航り継ぐ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "――"
+                  },
+                  {
+                    "text": "運命",
+                    "reading": "うんめい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "選",
+                    "reading": "えら"
+                  },
+                  {
+                    "text": "ばれし"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "、"
+                  },
+                  {
+                    "text": "時空",
+                    "reading": "じくう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "航",
+                    "reading": "わた"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "継",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "ぐ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "生まれたばかりの世界に歌与えようと",
+            "zh-CN": "要为刚刚诞生的世界 带去歌声",
+            "segments": [
+              {
+                "text": "生まれたばかりの世界に歌与えようと",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "生",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "まれたばかりの"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "与",
+                    "reading": "あた"
+                  },
+                  {
+                    "text": "えようと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "――何度目かの黄昏を乗り越え",
+            "zh-CN": "——越过不知第几次的黄昏",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "――何度目かの黄昏を乗り越え",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "――"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "度目",
+                    "reading": "どめ"
+                  },
+                  {
+                    "text": "かの"
+                  },
+                  {
+                    "text": "黄昏",
+                    "reading": "たそがれ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "乗",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "越",
+                    "reading": "こ"
+                  },
+                  {
+                    "text": "え"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "集めた涙を一つ旋律とし天とし",
+            "zh-CN": "把收集来的眼泪 编成一段旋律 化作天",
+            "segments": [
+              {
+                "text": "集めた涙を一つ旋律とし天とし",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "集",
+                    "reading": "あつ"
+                  },
+                  {
+                    "text": "めた"
+                  },
+                  {
+                    "text": "涙",
+                    "reading": "なみだ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "一",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "つ"
+                  },
+                  {
+                    "text": "旋律",
+                    "reading": "せんりつ"
+                  },
+                  {
+                    "text": "とし"
+                  },
+                  {
+                    "text": "天",
+                    "reading": "てん"
+                  },
+                  {
+                    "text": "とし"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "――何度目かの黎明を迎えて",
+            "zh-CN": "——迎来不知第几次的黎明",
+            "segments": [
+              {
+                "text": "――何度目かの黎明を迎えて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "――"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "度目",
+                    "reading": "どめ"
+                  },
+                  {
+                    "text": "かの"
+                  },
+                  {
+                    "text": "黎明",
+                    "reading": "れいめい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "迎",
+                    "reading": "むか"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "照らされた希望を一つ旋律とし地として",
+            "zh-CN": "把被照亮的希望 编成一段旋律 化作地",
+            "segments": [
+              {
+                "text": "照らされた希望を一つ旋律とし地として",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "照",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "らされた"
+                  },
+                  {
+                    "text": "希望",
+                    "reading": "きぼう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "一",
+                    "reading": "ひと"
+                  },
+                  {
+                    "text": "つ"
+                  },
+                  {
+                    "text": "旋律",
+                    "reading": "せんりつ"
+                  },
+                  {
+                    "text": "とし"
+                  },
+                  {
+                    "text": "地",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "として"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "宇宙は何度だって巡る",
+            "zh-CN": "世界会一次又一次轮回",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "宇宙は何度だって巡る",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "宇宙",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "度",
+                    "reading": "ど"
+                  },
+                  {
+                    "text": "だって"
+                  },
+                  {
+                    "text": "巡",
+                    "reading": "めぐ"
+                  },
+                  {
+                    "text": "る"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "星たちは何度だって生まれる",
+            "zh-CN": "星辰会一次又一次诞生",
+            "segments": [
+              {
+                "text": "星たちは何度だって生まれる",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "星",
+                    "reading": "ほし"
+                  },
+                  {
+                    "text": "たちは"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "度",
+                    "reading": "ど"
+                  },
+                  {
+                    "text": "だって"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "まれる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "興りにその歌声を心に据えて",
+            "zh-CN": "每逢万物初起 就把那歌声安放在心中",
+            "segments": [
+              {
+                "text": "興りにその歌声を心に据えて",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "興",
+                    "reading": "おこ"
+                  },
+                  {
+                    "text": "りにその"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "しん"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "据",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "休符の静寂がやがて安息を与え",
+            "zh-CN": "休止符的静寂 终会带来安息",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "休符の静寂がやがて安息を与え",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "休",
+                    "reading": "きゅう"
+                  },
+                  {
+                    "text": "符",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "静寂",
+                    "reading": "せいじゃく"
+                  },
+                  {
+                    "text": "がやがて"
+                  },
+                  {
+                    "text": "安息",
+                    "reading": "あんそく"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "与",
+                    "reading": "あた"
+                  },
+                  {
+                    "text": "え"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "地上の諍いをやさしく吹き飛ばす世界",
+            "zh-CN": "温柔地吹散地上纷争的世界",
+            "segments": [
+              {
+                "text": "地上の諍いをやさしく吹き飛ばす世界",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "地上",
+                    "reading": "ちじょう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "諍",
+                    "reading": "いさか"
+                  },
+                  {
+                    "text": "いをやさしく"
+                  },
+                  {
+                    "text": "吹",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "飛",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ばす"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "誰かの切なるその祈りに光あれと告げる",
+            "zh-CN": "向某人恳切的祈祷 宣告：要有光",
+            "segments": [
+              {
+                "text": "誰かの切なるその祈りに光あれと告げる",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かの"
+                  },
+                  {
+                    "text": "切",
+                    "reading": "せつ"
+                  },
+                  {
+                    "text": "なるその"
+                  },
+                  {
+                    "text": "祈",
+                    "reading": "いの"
+                  },
+                  {
+                    "text": "りに"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひかり"
+                  },
+                  {
+                    "text": "あれと"
+                  },
+                  {
+                    "text": "告",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "げる"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "絶望に嘆く者を奈落の底より引き上げ",
+            "zh-CN": "把绝望哀叹的人 从深渊底下拉上来",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "絶望に嘆く者を奈落の底より引き上げ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "絶望",
+                    "reading": "ぜつぼう"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "嘆",
+                    "reading": "なげ"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "者",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "奈落",
+                    "reading": "ならく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "底",
+                    "reading": "そこ"
+                  },
+                  {
+                    "text": "より"
+                  },
+                  {
+                    "text": "引",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "上",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "げ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "悲しみに暮れる者と共に歩み寄り添い合い",
+            "zh-CN": "走近沉浸在悲伤里的人 相互依偎",
+            "segments": [
+              {
+                "text": "悲しみに暮れる者と共に歩み寄り添い合い",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "悲",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "しみに"
+                  },
+                  {
+                    "text": "暮",
+                    "reading": "く"
+                  },
+                  {
+                    "text": "れる"
+                  },
+                  {
+                    "text": "者",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "共",
+                    "reading": "とも"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "歩",
+                    "reading": "あゆ"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "寄",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "添",
+                    "reading": "そ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "い"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "喜びに胸を膨らませる者と命謳い",
+            "zh-CN": "和满怀喜悦的人 一同讴歌生命",
+            "segments": [
+              {
+                "text": "喜びに胸を膨らませる者と命謳い",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "喜",
+                    "reading": "よろこ"
+                  },
+                  {
+                    "text": "びに"
+                  },
+                  {
+                    "text": "胸",
+                    "reading": "むね"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "膨",
+                    "reading": "ふく"
+                  },
+                  {
+                    "text": "らませる"
+                  },
+                  {
+                    "text": "者",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "と"
+                  },
+                  {
+                    "text": "命",
+                    "reading": "いのち"
+                  },
+                  {
+                    "text": "謳",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "い"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "愛を知りたいと願う者に歌を歌い聞かせ",
+            "zh-CN": "为想要懂得爱的人 唱起歌来",
+            "segments": [
+              {
+                "text": "愛を知りたいと願う者に歌を歌い聞かせ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "りたいと"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "う"
+                  },
+                  {
+                    "text": "者",
+                    "reading": "もの"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "聞",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "かせ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "終わり際に誓い立てた",
+            "zh-CN": "在终结之际 立下誓言",
+            "segments": [
+              {
+                "text": "終わり際に誓い立てた",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "終",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "わり"
+                  },
+                  {
+                    "text": "際",
+                    "reading": "ぎわ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "誓",
+                    "reading": "ちか"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "立",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "てた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "生まれ変わり出会い果たす",
+            "zh-CN": "要转世重生 再度相遇",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "生まれ変わり出会い果たす",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "生",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "まれ"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わり"
+                  },
+                  {
+                    "text": "出会",
+                    "reading": "であ"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "果",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "たす"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "未だそれは遠いかつて歌が在った場所を想う",
+            "zh-CN": "那还很遥远 想念着曾经有过歌的地方",
+            "segments": [
+              {
+                "text": "未だそれは遠いかつて歌が在った場所を想う",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "未",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "だそれは"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "いかつて"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "在",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "った"
+                  },
+                  {
+                    "text": "場所",
+                    "reading": "ばしょ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "う"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "初めの刻誓い立てた",
+            "zh-CN": "在最初之时 立下誓言",
+            "segments": [
+              {
+                "text": "初めの刻誓い立てた",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "初",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "めの"
+                  },
+                  {
+                    "text": "刻",
+                    "reading": "とき"
+                  },
+                  {
+                    "text": "誓",
+                    "reading": "ちか"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "立",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "てた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "長い長い旅の果てに",
+            "zh-CN": "在漫长又漫长的旅途尽头",
+            "segments": [
+              {
+                "text": "長い長い旅の果てに",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "長",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "長",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "旅",
+                    "reading": "たび"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "果",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "てに"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "名失った大事な調思い出す事を",
+            "zh-CN": "要想起那段失了名字的珍贵曲调",
+            "segments": [
+              {
+                "text": "名失った大事な調思い出す事を",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "名",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "失",
+                    "reading": "うしな"
+                  },
+                  {
+                    "text": "った"
+                  },
+                  {
+                    "text": "大事",
+                    "reading": "だいじ"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "調",
+                    "reading": "しらべ"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "――運命に選ばれし歌い手、時空を航り継ぐ",
+            "zh-CN": "——命运选中的歌者，一程接一程穿越时空",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "――運命に選ばれし歌い手、時空を航り継ぐ",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "――"
+                  },
+                  {
+                    "text": "運命",
+                    "reading": "うんめい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "選",
+                    "reading": "えら"
+                  },
+                  {
+                    "text": "ばれし"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "、"
+                  },
+                  {
+                    "text": "時空",
+                    "reading": "じくう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "航",
+                    "reading": "わた"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "継",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "ぐ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "――運命の流れ出す起点で、少女は微笑む",
+            "zh-CN": "——命运开始流淌的起点，少女在微笑",
+            "segments": [
+              {
+                "text": "――運命の流れ出す起点で、少女は微笑む",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "――"
+                  },
+                  {
+                    "text": "運命",
+                    "reading": "うんめい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "流",
+                    "reading": "なが"
+                  },
+                  {
+                    "text": "れ"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "す"
+                  },
+                  {
+                    "text": "起点",
+                    "reading": "きてん"
+                  },
+                  {
+                    "text": "で、"
+                  },
+                  {
+                    "text": "少女",
+                    "reading": "しょうじょ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "微笑",
+                    "reading": "ほほえ"
+                  },
+                  {
+                    "text": "む"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "やがてその歌声は世界を創った",
+            "zh-CN": "不久 那歌声创造了世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "やがてその歌声は世界を創った",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "やがてその"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "創",
+                    "reading": "つく"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "決して忘れられる事無い永久の歌声",
+            "zh-CN": "永远不会被遗忘的 永恒的歌声",
+            "segments": [
+              {
+                "text": "決して忘れられる事無い永久の歌声",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "決",
+                    "reading": "けっ"
+                  },
+                  {
+                    "text": "して"
+                  },
+                  {
+                    "text": "忘",
+                    "reading": "わす"
+                  },
+                  {
+                    "text": "れられる"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "永久",
+                    "reading": "とわ"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
+            "order": 26,
+            "japanese": "運命は廻る　何度生まれ変わっても",
+            "zh-CN": "命运轮转 无论转生多少次",
+            "segments": [
+              {
+                "text": "運命は廻る　何度生まれ変わっても",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "運命",
+                    "reading": "うんめい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "廻",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "る　"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "度",
+                    "reading": "ど"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "まれ"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わっても"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000028",
+            "order": 27,
+            "japanese": "共に奏でよう　奇跡の歌を",
+            "zh-CN": "都一起奏响吧 奇迹之歌",
+            "segments": [
+              {
+                "text": "共に奏でよう　奇跡の歌を",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "共",
+                    "reading": "とも"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "奏",
+                    "reading": "かな"
+                  },
+                  {
+                    "text": "でよう　"
+                  },
+                  {
+                    "text": "奇跡",
+                    "reading": "きせき"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000029",
+            "order": 28,
+            "japanese": "その歌声は未来に彩を与えた",
+            "zh-CN": "那歌声为未来添上了色彩",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "その歌声は未来に彩を与えた",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "歌声",
+                    "reading": "うたごえ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "みらい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "彩",
+                    "reading": "いろどり"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "与",
+                    "reading": "あた"
+                  },
+                  {
+                    "text": "えた"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000030",
+            "order": 29,
+            "japanese": "これから世界は変わって行くのだろう",
+            "zh-CN": "今后世界一定会改变吧",
+            "segments": [
+              {
+                "text": "これから世界は変わって行くのだろう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "これから"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わって"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "くのだろう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000031",
+            "order": 30,
+            "japanese": "幾万幾億の星霜を経てなお",
+            "zh-CN": "历经千万亿年的星霜 依然",
+            "segments": [
+              {
+                "text": "幾万幾億の星霜を経てなお",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "幾",
+                    "reading": "いく"
+                  },
+                  {
+                    "text": "万",
+                    "reading": "まん"
+                  },
+                  {
+                    "text": "幾",
+                    "reading": "いく"
+                  },
+                  {
+                    "text": "億",
+                    "reading": "おく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "星霜",
+                    "reading": "せいそう"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "経",
+                    "reading": "へ"
+                  },
+                  {
+                    "text": "てなお"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000032",
+            "order": 31,
+            "japanese": "運命は私達を引き合わせるだろう",
+            "zh-CN": "命运一定会让我们相遇吧",
+            "segments": [
+              {
+                "text": "運命は私達を引き合わせるだろう",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "運命",
+                    "reading": "うんめい"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "達",
+                    "reading": "たち"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "引",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "わせるだろう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000033",
+            "order": 32,
+            "japanese": "「次は君のいる世界に　この歌を　届けに行くよ」",
+            "zh-CN": "「下次啊 我会把这首歌 送到你在的世界哦」",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「次は君のいる世界に　この歌を　届けに行くよ」",
+                "performerIds": [
+                  "歌唱者-21"
+                ],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "次",
+                    "reading": "つぎ"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "のいる"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "に　この"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "を　"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "けに"
+                  },
+                  {
+                    "text": "行",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "くよ」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
           }
         ]
       },
@@ -1761,12 +4085,57 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "初音天地開闢神話 (Hatsune Tenchikaibyaku Shinwa)",
+          "revisionId": 1467976,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%88%9D%E9%9F%B3%E5%A4%A9%E5%9C%B0%E9%96%8B%E9%97%A2%E7%A5%9E%E8%A9%B1_%28Hatsune_Tenchikaibyaku_Shinwa%29?oldid=1467976",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "初音天地開闢神話 (Hatsune Tenchikaibyaku Shinwa)",
+          "revisionId": 1467976,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%88%9D%E9%9F%B3%E5%A4%A9%E5%9C%B0%E9%96%8B%E9%97%A2%E7%A5%9E%E8%A9%B1_%28Hatsune_Tenchikaibyaku_Shinwa%29?oldid=1467976",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "初音天地開闢神話 (Hatsune Tenchikaibyaku Shinwa)",
+          "revisionId": 1467976,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%88%9D%E9%9F%B3%E5%A4%A9%E5%9C%B0%E9%96%8B%E9%97%A2%E7%A5%9E%E8%A9%B1_%28Hatsune_Tenchikaibyaku_Shinwa%29?oldid=1467976",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
+          "provider": "sekaipedia",
+          "title": "Hatsune Tenchikaibyaku Shinwa",
+          "revisionId": 288920,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Hatsune_Tenchikaibyaku_Shinwa?oldid=288920",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "Hatsune Tenchikaibyaku Shinwa",
+          "revisionId": 288920,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Hatsune_Tenchikaibyaku_Shinwa?oldid=288920",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Hatsune Tenchikaibyaku Shinwa",
           "revisionId": 288920,
@@ -1785,12 +4154,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Hatsune Tenchikaibyaku Shinwa",
-          "revisionId": 288920,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Hatsune_Tenchikaibyaku_Shinwa?oldid=288920",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "初音天地開闢神話 (Hatsune Tenchikaibyaku Shinwa)",
+          "revisionId": 1467976,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E5%88%9D%E9%9F%B3%E5%A4%A9%E5%9C%B0%E9%96%8B%E9%97%A2%E7%A5%9E%E8%A9%B1_%28Hatsune_Tenchikaibyaku_Shinwa%29?oldid=1467976",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

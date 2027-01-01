@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 463,
-  "revision": 4,
-  "updatedAt": "2026-10-15T13:49:16Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T14:01:39Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "今日のランチは 何にしようかな",
-            "zh-CN": "今天的午餐 要吃些什么好呢",
+            "zh-CN": "今天午饭 吃什么好呢",
             "segments": [
               {
                 "text": "今日のランチは 何にしようかな",
@@ -52,7 +53,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "やけに お腹が ぐぅ…",
-            "zh-CN": "肚子格外咕咕叫个不停…",
+            "zh-CN": "肚子饿得 咕......",
             "segments": [
               {
                 "text": "やけに お腹が ぐぅ…",
@@ -77,7 +78,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "そうだ 今日は何でも食べていい日にしよう",
-            "zh-CN": "没错 今天就定为想吃什么都能大吃特吃的放纵日吧",
+            "zh-CN": "对了 今天就定为什么都能吃的日子",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -124,7 +125,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "お腹の調子は グー!",
-            "zh-CN": "肚子状态大好 完美！",
+            "zh-CN": "肚子状态 好!",
             "segments": [
               {
                 "text": "お腹の調子は グー!",
@@ -182,7 +183,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "ザンギ とんかつ しゃぶしゃぶ 生姜焼き",
-            "zh-CN": "日式炸鸡 炸猪排 涮涮锅 生姜烧",
+            "zh-CN": "北海道炸鸡 炸猪排 涮涮锅 姜汁烧肉",
             "segments": [
               {
                 "text": "ザンギ とんかつ しゃぶしゃぶ 生姜焼き",
@@ -207,7 +208,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "豚丼 カニ鍋 エビフライ ジンギスカン",
-            "zh-CN": "猪肉盖饭 螃蟹锅 炸虾 烤羊肉",
+            "zh-CN": "猪肉盖饭 螃蟹锅 炸虾 成吉思汗烤肉",
             "segments": [
               {
                 "text": "豚丼 カニ鍋 エビフライ ジンギスカン",
@@ -236,7 +237,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "今日のディナーは 何にしようかな",
-            "zh-CN": "今天的晚餐 要吃些什么好呢",
+            "zh-CN": "今天晚饭 吃什么好呢",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -266,7 +267,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "ますます お腹が ぐぅ…",
-            "zh-CN": "肚子越来越咕咕叫个不停…",
+            "zh-CN": "肚子越来越 咕......",
             "segments": [
               {
                 "text": "ますます お腹が ぐぅ…",
@@ -317,7 +318,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "カルビ じゃがバター ビーフストロガノフ",
-            "zh-CN": "牛小排 黄油土豆 俄式酸奶牛肉",
+            "zh-CN": "牛五花 黄油土豆 俄式酸奶油炖牛肉",
             "segments": [
               {
                 "text": "カルビ じゃがバター ビーフストロガノフ",
@@ -335,7 +336,435 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "すき焼き シメパフェ 炭火焼きハンバーグ",
-            "zh-CN": "寿喜烧 终极芭菲 炭火烤汉堡肉饼",
+            "zh-CN": "寿喜烧 收尾芭菲 炭烤汉堡肉",
+            "segments": [
+              {
+                "text": "すき焼き シメパフェ 炭火焼きハンバーグ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "すき"
+                  },
+                  {
+                    "text": "焼",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "き シメパフェ "
+                  },
+                  {
+                    "text": "炭火焼",
+                    "reading": "すみびや"
+                  },
+                  {
+                    "text": "きハンバーグ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "今日は何でも食べていい日だから",
+            "zh-CN": "因为今天什么都能吃",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今日は何でも食べていい日だから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "でも"
+                  },
+                  {
+                    "text": "食",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "べていい"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "だから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "お腹の調子は グー!",
+            "zh-CN": "肚子状态 好!",
+            "segments": [
+              {
+                "text": "お腹の調子は グー!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "腹",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "調子",
+                    "reading": "ちょうし"
+                  },
+                  {
+                    "text": "は グー!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "今日のランチは 何にしようかな",
+            "zh-CN": "今天午饭 吃什么好呢",
+            "segments": [
+              {
+                "text": "今日のランチは 何にしようかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "のランチは "
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "にしようかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "やけに お腹が ぐぅ…",
+            "zh-CN": "肚子饿得 咕......",
+            "segments": [
+              {
+                "text": "やけに お腹が ぐぅ…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "やけに お"
+                  },
+                  {
+                    "text": "腹",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "が ぐぅ…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "そうだ 今日は何でも食べていい日にしよう",
+            "zh-CN": "对了 今天就定为什么都能吃的日子",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そうだ 今日は何でも食べていい日にしよう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そうだ "
+                  },
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なん"
+                  },
+                  {
+                    "text": "でも"
+                  },
+                  {
+                    "text": "食",
+                    "reading": "た"
+                  },
+                  {
+                    "text": "べていい"
+                  },
+                  {
+                    "text": "日",
+                    "reading": "ひ"
+                  },
+                  {
+                    "text": "にしよう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "お腹の調子は グー!",
+            "zh-CN": "肚子状态 好!",
+            "segments": [
+              {
+                "text": "お腹の調子は グー!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "腹",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "調子",
+                    "reading": "ちょうし"
+                  },
+                  {
+                    "text": "は グー!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "スープカレー お寿司 ラーメン",
+            "zh-CN": "汤咖喱 寿司 拉面",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "スープカレー お寿司 ラーメン",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "スープカレー お"
+                  },
+                  {
+                    "text": "寿司",
+                    "reading": "すし"
+                  },
+                  {
+                    "text": " ラーメン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "ザンギ とんかつ しゃぶしゃぶ 生姜焼き",
+            "zh-CN": "北海道炸鸡 炸猪排 涮涮锅 姜汁烧肉",
+            "segments": [
+              {
+                "text": "ザンギ とんかつ しゃぶしゃぶ 生姜焼き",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ザンギ とんかつ しゃぶしゃぶ "
+                  },
+                  {
+                    "text": "生姜焼",
+                    "reading": "しょうがや"
+                  },
+                  {
+                    "text": "き"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "豚丼 カニ鍋 エビフライ ジンギスカン",
+            "zh-CN": "猪肉盖饭 螃蟹锅 炸虾 成吉思汗烤肉",
+            "segments": [
+              {
+                "text": "豚丼 カニ鍋 エビフライ ジンギスカン",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "豚丼",
+                    "reading": "ぶたどん"
+                  },
+                  {
+                    "text": " カニ"
+                  },
+                  {
+                    "text": "鍋",
+                    "reading": "なべ"
+                  },
+                  {
+                    "text": " エビフライ ジンギスカン"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "今日のディナーは 何にしようかな",
+            "zh-CN": "今天晚饭 吃什么好呢",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今日のディナーは 何にしようかな",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "のディナーは "
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "にしようかな"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "ますます お腹が ぐぅ…",
+            "zh-CN": "肚子越来越 咕......",
+            "segments": [
+              {
+                "text": "ますます お腹が ぐぅ…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ますます お"
+                  },
+                  {
+                    "text": "腹",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "が ぐぅ…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "ビーフステーキ 天ぷら うなぎ",
+            "zh-CN": "牛排 天妇罗 鳗鱼",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ビーフステーキ 天ぷら うなぎ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ビーフステーキ "
+                  },
+                  {
+                    "text": "天",
+                    "reading": "てん"
+                  },
+                  {
+                    "text": "ぷら うなぎ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "カルビ じゃがバター ビーフストロガノフ",
+            "zh-CN": "牛五花 黄油土豆 俄式酸奶油炖牛肉",
+            "segments": [
+              {
+                "text": "カルビ じゃがバター ビーフストロガノフ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "カルビ じゃがバター ビーフストロガノフ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "すき焼き シメパフェ 炭火焼きハンバーグ",
+            "zh-CN": "寿喜烧 收尾芭菲 炭烤汉堡肉",
             "segments": [
               {
                 "text": "すき焼き シメパフェ 炭火焼きハンバーグ",
@@ -366,7 +795,22 @@
         ]
       },
       "relation": {
-        "kind": "none"
+        "kind": "exact_projection",
+        "fullRenditionKey": "vocaloid",
+        "lineIds": [
+          "full-000001",
+          "full-000002",
+          "full-000003",
+          "full-000004",
+          "full-000005",
+          "full-000006",
+          "full-000007",
+          "full-000008",
+          "full-000009",
+          "full-000010",
+          "full-000011",
+          "full-000012"
+        ]
       },
       "sourceTabPaths": [
         [

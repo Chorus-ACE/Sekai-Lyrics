@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 305,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:21Z",
+  "revision": 7,
+  "updatedAt": "2026-12-30T13:41:00Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "「まだ気づかないのかな？",
-            "zh-CN": "「还没有察觉到吗？",
+            "zh-CN": "「你还没发现吗？",
             "segments": [
               {
                 "text": "「まだ気づかないのかな？",
@@ -47,11 +48,11 @@
           {
             "id": "full-000002",
             "order": 1,
-            "japanese": "僕は僕らしく",
-            "zh-CN": "我正以我的姿态",
+            "japanese": "僕は僕らしく歩き出しているのさ。ほら、また。」",
+            "zh-CN": "我已经照着自己的样子 走起来了啊。你看，又来了。」",
             "segments": [
               {
-                "text": "僕は僕らしく",
+                "text": "僕は僕らしく歩き出しているのさ。ほら、また。」",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -67,22 +68,7 @@
                   },
                   {
                     "text": "らしく"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000003",
-            "order": 2,
-            "japanese": "歩き出しているのさ。",
-            "zh-CN": "迈步向前走去哦。",
-            "segments": [
-              {
-                "text": "歩き出しているのさ。",
-                "performerIds": [],
-                "ruby": [
+                  },
                   {
                     "text": "歩",
                     "reading": "ある"
@@ -95,7 +81,7 @@
                     "reading": "だ"
                   },
                   {
-                    "text": "しているのさ。"
+                    "text": "しているのさ。ほら、また。」"
                   }
                 ]
               }
@@ -103,26 +89,8 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000004",
-            "order": 3,
-            "japanese": "ほら、また。」",
-            "zh-CN": "看吧，又来了。」",
-            "segments": [
-              {
-                "text": "ほら、また。」",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "ほら、また。」"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000005",
-            "order": 4,
+            "id": "full-000003",
+            "order": 2,
             "japanese": "そうだ。",
             "zh-CN": "是啊。",
             "stanzaBreakBefore": true,
@@ -140,10 +108,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000004",
+            "order": 3,
             "japanese": "分かっていたのさ。",
-            "zh-CN": "我早就心知肚明了。",
+            "zh-CN": "我早就知道了。",
             "segments": [
               {
                 "text": "分かっていたのさ。",
@@ -162,10 +130,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000005",
+            "order": 4,
             "japanese": "僕はこのままさ。",
-            "zh-CN": "我还是老样子啊。",
+            "zh-CN": "我还是老样子。",
             "segments": [
               {
                 "text": "僕はこのままさ。",
@@ -184,10 +152,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000006",
+            "order": 5,
             "japanese": "歩き出してみようかな？",
-            "zh-CN": "要不要试着迈步前行呢？",
+            "zh-CN": "要不 试着走走看吧？",
             "segments": [
               {
                 "text": "歩き出してみようかな？",
@@ -213,10 +181,775 @@
             "trailingPerformerIds": []
           },
           {
+            "id": "full-000007",
+            "order": 6,
+            "japanese": "遠いあのとき。",
+            "zh-CN": "遥远的那时。",
+            "segments": [
+              {
+                "text": "遠いあのとき。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "いあのとき。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "ほら、君が触れたのは",
+            "zh-CN": "你看，你碰到的",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ほら、君が触れたのは",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ほら、"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "触",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "れたのは"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
             "id": "full-000009",
             "order": 8,
+            "japanese": "痛みに歪んだ君自身の心さ。ほら、また。",
+            "zh-CN": "是你自己那颗被痛扭曲了的心啊。你看，又来了。",
+            "segments": [
+              {
+                "text": "痛みに歪んだ君自身の心さ。ほら、また。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "痛",
+                    "reading": "いた"
+                  },
+                  {
+                    "text": "みに"
+                  },
+                  {
+                    "text": "歪",
+                    "reading": "ゆが"
+                  },
+                  {
+                    "text": "んだ"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "自身",
+                    "reading": "じしん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "心",
+                    "reading": "こころ"
+                  },
+                  {
+                    "text": "さ。ほら、また。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "今、笑っていたのさ。",
+            "zh-CN": "刚才，我还笑着呢。",
+            "segments": [
+              {
+                "text": "今、笑っていたのさ。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "、"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "っていたのさ。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "汚れたこころとぼくは息をしていた。",
+            "zh-CN": "我曾和这颗弄脏了的心 一起呼吸着。",
+            "segments": [
+              {
+                "text": "汚れたこころとぼくは息をしていた。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "汚",
+                    "reading": "よご"
+                  },
+                  {
+                    "text": "れたこころとぼくは"
+                  },
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "をしていた。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "ただそれだけ。",
+            "zh-CN": "仅此而已。",
+            "segments": [
+              {
+                "text": "ただそれだけ。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ただそれだけ。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "誰かが生きてく一秒ずつ",
+            "zh-CN": "若能把某个人活着的每一秒",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "誰かが生きてく一秒ずつ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かが"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きてく"
+                  },
+                  {
+                    "text": "一秒",
+                    "reading": "いちびょう"
+                  },
+                  {
+                    "text": "ずつ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "言葉に出来たならば",
+            "zh-CN": "都写成话语",
+            "segments": [
+              {
+                "text": "言葉に出来たならば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "出来",
+                    "reading": "でき"
+                  },
+                  {
+                    "text": "たならば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "僕は生きてく気がするのさ。",
+            "zh-CN": "我就觉得自己能活下去。",
+            "segments": [
+              {
+                "text": "僕は生きてく気がするのさ。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きてく"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "がするのさ。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "言葉をばらまくように",
+            "zh-CN": "像把话语撒向四方那样",
+            "segments": [
+              {
+                "text": "言葉をばらまくように",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "をばらまくように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "誰かが生きてく一秒ずつ",
+            "zh-CN": "若能把某个人活着的每一秒",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "誰かが生きてく一秒ずつ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "誰",
+                    "reading": "だれ"
+                  },
+                  {
+                    "text": "かが"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きてく"
+                  },
+                  {
+                    "text": "一秒",
+                    "reading": "いちびょう"
+                  },
+                  {
+                    "text": "ずつ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "言葉に出来たならば",
+            "zh-CN": "都写成话语",
+            "segments": [
+              {
+                "text": "言葉に出来たならば",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "出来",
+                    "reading": "でき"
+                  },
+                  {
+                    "text": "たならば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "僕は生きてく気がするのさ。",
+            "zh-CN": "我就觉得自己能活下去。",
+            "segments": [
+              {
+                "text": "僕は生きてく気がするのさ。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "生",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "きてく"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "がするのさ。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "言葉をばらまくように",
+            "zh-CN": "像把话语撒向四方那样",
+            "segments": [
+              {
+                "text": "言葉をばらまくように",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "をばらまくように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "僕が旅立ち、居なくなる時",
+            "zh-CN": "当我启程远去、不在了的时候",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "僕が旅立ち、居なくなる時",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "旅立",
+                    "reading": "たびだ"
+                  },
+                  {
+                    "text": "ち、"
+                  },
+                  {
+                    "text": "居",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "なくなる"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "とき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "言葉に出来なくとも",
+            "zh-CN": "就算已经说不出话",
+            "segments": [
+              {
+                "text": "言葉に出来なくとも",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "出来",
+                    "reading": "でき"
+                  },
+                  {
+                    "text": "なくとも"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "あなたが笑顔で居られるように",
+            "zh-CN": "为了让你能一直笑着",
+            "segments": [
+              {
+                "text": "あなたが笑顔で居られるように",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "あなたが"
+                  },
+                  {
+                    "text": "笑顔",
+                    "reading": "えがお"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "居",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "られるように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "僕らのこの歌（答え）がある",
+            "zh-CN": "还有我们的这首歌（答案）",
+            "segments": [
+              {
+                "text": "僕らのこの歌（答え）がある",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らのこの"
+                  },
+                  {
+                    "text": "歌",
+                    "reading": "うた"
+                  },
+                  {
+                    "text": "（"
+                  },
+                  {
+                    "text": "答",
+                    "reading": "こた"
+                  },
+                  {
+                    "text": "え）がある"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "「まだ気づかないのかな？",
+            "zh-CN": "「你还没发现吗？",
+            "segments": [
+              {
+                "text": "「まだ気づかないのかな？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「まだ"
+                  },
+                  {
+                    "text": "気",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "づかないのかな？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "僕は僕らしく",
+            "zh-CN": "我已经照着自己的样子",
+            "segments": [
+              {
+                "text": "僕は僕らしく",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "らしく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "歩き出しているのさ。",
+            "zh-CN": "走起来了啊。",
+            "segments": [
+              {
+                "text": "歩き出しているのさ。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "歩",
+                    "reading": "ある"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "しているのさ。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "ほら、また。」",
+            "zh-CN": "你看，又来了。」",
+            "segments": [
+              {
+                "text": "ほら、また。」",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ほら、また。」"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "そうだ。",
+            "zh-CN": "是啊。",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そうだ。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "そうだ。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "分かっていたのさ。",
+            "zh-CN": "我早就知道了。",
+            "segments": [
+              {
+                "text": "分かっていたのさ。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "分",
+                    "reading": "わ"
+                  },
+                  {
+                    "text": "かっていたのさ。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "僕はこのままさ。",
+            "zh-CN": "我还是老样子。",
+            "segments": [
+              {
+                "text": "僕はこのままさ。",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "僕",
+                    "reading": "ぼく"
+                  },
+                  {
+                    "text": "はこのままさ。"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "歩き出してみようかな？",
+            "zh-CN": "要不 试着走走看吧？",
+            "segments": [
+              {
+                "text": "歩き出してみようかな？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "歩",
+                    "reading": "ある"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "してみようかな？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
             "japanese": "遠い　あのとき",
-            "zh-CN": "遥远的 那一刻",
+            "zh-CN": "遥远的那时",
             "segments": [
               {
                 "text": "遠い　あのとき",
@@ -235,10 +968,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
+            "id": "game-000010",
             "order": 9,
             "japanese": "誰かが生きてく一秒ずつ",
-            "zh-CN": "若能将某人活着的每一秒",
+            "zh-CN": "若能把某个人活着的每一秒",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -272,10 +1005,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
+            "id": "game-000011",
             "order": 10,
             "japanese": "言葉にできたならば",
-            "zh-CN": "尽数化为言语",
+            "zh-CN": "都写成话语",
             "segments": [
               {
                 "text": "言葉にできたならば",
@@ -294,10 +1027,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
+            "id": "game-000012",
             "order": 11,
             "japanese": "僕は生きてく気がするのさ。",
-            "zh-CN": "我便能感受到活着的意义。",
+            "zh-CN": "我就觉得自己能活下去。",
             "segments": [
               {
                 "text": "僕は生きてく気がするのさ。",
@@ -305,7 +1038,7 @@
                 "ruby": [
                   {
                     "text": "僕",
-                    "reading": "ぼくら"
+                    "reading": "ぼく"
                   },
                   {
                     "text": "は"
@@ -330,10 +1063,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
+            "id": "game-000013",
             "order": 12,
             "japanese": "言葉をばらまくように",
-            "zh-CN": "仿佛四处散播言语一般",
+            "zh-CN": "像把话语撒向四方那样",
             "segments": [
               {
                 "text": "言葉をばらまくように",
@@ -352,10 +1085,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
+            "id": "game-000014",
             "order": 13,
             "japanese": "誰かが生きてく一秒ずつ",
-            "zh-CN": "若能将某人活着的每一秒",
+            "zh-CN": "若能把某个人活着的每一秒",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -389,10 +1122,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
+            "id": "game-000015",
             "order": 14,
             "japanese": "言葉にできたならば",
-            "zh-CN": "尽数化为言语",
+            "zh-CN": "都写成话语",
             "segments": [
               {
                 "text": "言葉にできたならば",
@@ -411,10 +1144,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
+            "id": "game-000016",
             "order": 15,
             "japanese": "僕は生きてく気がするのさ。",
-            "zh-CN": "我便能感受到活着的意义。",
+            "zh-CN": "我就觉得自己能活下去。",
             "segments": [
               {
                 "text": "僕は生きてく気がするのさ。",
@@ -422,7 +1155,7 @@
                 "ruby": [
                   {
                     "text": "僕",
-                    "reading": "ぼくら"
+                    "reading": "ぼく"
                   },
                   {
                     "text": "は"
@@ -447,10 +1180,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
+            "id": "game-000017",
             "order": 16,
             "japanese": "言葉をばらまくように",
-            "zh-CN": "仿佛四处散播言语一般",
+            "zh-CN": "像把话语撒向四方那样",
             "segments": [
               {
                 "text": "言葉をばらまくように",
@@ -469,10 +1202,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
+            "id": "game-000018",
             "order": 17,
             "japanese": "僕が旅立ち、居なくなるとき",
-            "zh-CN": "当我启程远行、不复存在之时",
+            "zh-CN": "当我启程远去、不在了的时候",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -495,7 +1228,7 @@
                   },
                   {
                     "text": "居",
-                    "reading": "とどか"
+                    "reading": "い"
                   },
                   {
                     "text": "なくなるとき"
@@ -506,10 +1239,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
+            "id": "game-000019",
             "order": 18,
             "japanese": "言葉にできなくとも",
-            "zh-CN": "纵然无法诉诸言语",
+            "zh-CN": "就算已经说不出话",
             "segments": [
               {
                 "text": "言葉にできなくとも",
@@ -528,24 +1261,31 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
+            "id": "game-000020",
             "order": 19,
-            "japanese": "あなたが笑っていられるように",
-            "zh-CN": "为了能让你始终绽放笑容",
+            "japanese": "あなたが笑顔で居られるように",
+            "zh-CN": "为了让你能一直笑着",
             "segments": [
               {
-                "text": "あなたが笑っていられるように",
+                "text": "あなたが笑顔で居られるように",
                 "performerIds": [],
                 "ruby": [
                   {
                     "text": "あなたが"
                   },
                   {
-                    "text": "笑",
-                    "reading": "えが"
+                    "text": "笑顔",
+                    "reading": "えがお"
                   },
                   {
-                    "text": "っていられるように"
+                    "text": "で"
+                  },
+                  {
+                    "text": "居",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "られるように"
                   }
                 ]
               }
@@ -553,13 +1293,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
+            "id": "game-000021",
             "order": 20,
-            "japanese": "僕らのこの歌がある",
-            "zh-CN": "存在着属于我们的这首歌",
+            "japanese": "僕らのこの歌（答え）がある",
+            "zh-CN": "还有我们的这首歌（答案）",
             "segments": [
               {
-                "text": "僕らのこの歌がある",
+                "text": "僕らのこの歌（答え）がある",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -571,10 +1311,17 @@
                   },
                   {
                     "text": "歌",
-                    "reading": "たえ"
+                    "reading": "うた"
                   },
                   {
-                    "text": "がある"
+                    "text": "（"
+                  },
+                  {
+                    "text": "答",
+                    "reading": "こた"
+                  },
+                  {
+                    "text": "え）がある"
                   }
                 ]
               }
@@ -588,12 +1335,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "ストロボラスト (Strobe Last)",
+          "revisionId": 1460011,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B9%E3%83%88%E3%83%AD%E3%83%9C%E3%83%A9%E3%82%B9%E3%83%88_%28Strobe_Last%29?oldid=1460011",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "ストロボラスト (Strobe Last)",
+          "revisionId": 1460011,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B9%E3%83%88%E3%83%AD%E3%83%9C%E3%83%A9%E3%82%B9%E3%83%88_%28Strobe_Last%29?oldid=1460011",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Strobe Last",
           "revisionId": 324530,
@@ -602,7 +1367,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Strobe Last",
           "revisionId": 324530,
@@ -621,12 +1386,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Strobe Last",
-          "revisionId": 324530,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Strobe_Last?oldid=324530",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "ストロボラスト (Strobe Last)",
+          "revisionId": 1460011,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%B9%E3%83%88%E3%83%AD%E3%83%9C%E3%83%A9%E3%82%B9%E3%83%88_%28Strobe_Last%29?oldid=1460011",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

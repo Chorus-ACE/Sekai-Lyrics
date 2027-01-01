@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 263,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:14Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:35:24Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "Turn it up to the top",
-            "zh-CN": "将音量彻底调到最大",
+            "zh-CN": "把音量推向最高点",
             "segments": [
               {
                 "text": "Turn it up to the top",
@@ -40,15 +41,15 @@
           {
             "id": "full-000002",
             "order": 1,
-            "japanese": "Let’s get it started, go non-stop",
-            "zh-CN": "让我们立刻开始 永不停歇",
+            "japanese": "Let's get it started, go non-stop",
+            "zh-CN": "就此开场 永不停歇",
             "segments": [
               {
-                "text": "Let’s get it started, go non-stop",
+                "text": "Let's get it started, go non-stop",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Let’s get it started, go non-stop"
+                    "text": "Let's get it started, go non-stop"
                   }
                 ]
               }
@@ -58,15 +59,15 @@
           {
             "id": "full-000003",
             "order": 2,
-            "japanese": "Bust through the door, we don’t knock",
-            "zh-CN": "直接破门而入 我们从不敲门",
+            "japanese": "Bust through the door, we don't knock",
+            "zh-CN": "破门而入 从不敲门",
             "segments": [
               {
-                "text": "Bust through the door, we don’t knock",
+                "text": "Bust through the door, we don't knock",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Bust through the door, we don’t knock"
+                    "text": "Bust through the door, we don't knock"
                   }
                 ]
               }
@@ -77,7 +78,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "(Just have a good time)",
-            "zh-CN": "（尽情享受美好时光）",
+            "zh-CN": "（尽情享受就好）",
             "segments": [
               {
                 "text": "(Just have a good time)",
@@ -95,7 +96,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "Like we never cared about what they say",
-            "zh-CN": "仿佛我们从未在意过流言蜚语",
+            "zh-CN": "旁人的话 从未放在心上",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -113,15 +114,15 @@
           {
             "id": "full-000006",
             "order": 5,
-            "japanese": "Tear up the place like it’s our own",
-            "zh-CN": "像在自家地盘一样肆意狂欢",
+            "japanese": "Tear up the place like it's our own",
+            "zh-CN": "闹他个天翻地覆 就当在自家地盘",
             "segments": [
               {
-                "text": "Tear up the place like it’s our own",
+                "text": "Tear up the place like it's our own",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Tear up the place like it’s our own"
+                    "text": "Tear up the place like it's our own"
                   }
                 ]
               }
@@ -132,7 +133,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "Get wilder than a cyclone",
-            "zh-CN": "比狂暴的风暴还要疯狂",
+            "zh-CN": "比旋风还要疯狂",
             "segments": [
               {
                 "text": "Get wilder than a cyclone",
@@ -150,7 +151,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "And leave it on a high note",
-            "zh-CN": "在最激昂的高潮中昂首离去",
+            "zh-CN": "在最高音处收场",
             "segments": [
               {
                 "text": "And leave it on a high note",
@@ -167,16 +168,16 @@
           {
             "id": "full-000009",
             "order": 8,
-            "japanese": "And it’s just like magic lighting up the sky",
-            "zh-CN": "宛如点亮整片天际的奇妙魔法",
+            "japanese": "And it's just like magic lighting up the sky",
+            "zh-CN": "就像一道魔法 点亮整片夜空",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "And it’s just like magic lighting up the sky",
+                "text": "And it's just like magic lighting up the sky",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "And it’s just like magic lighting up the sky"
+                    "text": "And it's just like magic lighting up the sky"
                   }
                 ]
               }
@@ -186,15 +187,15 @@
           {
             "id": "full-000010",
             "order": 9,
-            "japanese": "Yeah, when we’re together we don’t have to try",
-            "zh-CN": "没错 只要我们聚在一起 便能毫不费力",
+            "japanese": "Yeah when we're together we don't have to try",
+            "zh-CN": "只要相聚在一起 一切浑然天成",
             "segments": [
               {
-                "text": "Yeah, when we’re together we don’t have to try",
+                "text": "Yeah when we're together we don't have to try",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Yeah, when we’re together we don’t have to try"
+                    "text": "Yeah when we're together we don't have to try"
                   }
                 ]
               }
@@ -205,7 +206,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "If you wanna join then this is your invite",
-            "zh-CN": "若你也想加入 这便是属于你的邀请函",
+            "zh-CN": "若你也想加入 这便是邀请函",
             "segments": [
               {
                 "text": "If you wanna join then this is your invite",
@@ -222,8 +223,1595 @@
           {
             "id": "full-000012",
             "order": 11,
+            "japanese": "Show 'em what you got, come on",
+            "zh-CN": "亮出你的本事 来吧",
+            "segments": [
+              {
+                "text": "Show 'em what you got, come on",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Show 'em what you got, come on"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "Don't be shy!",
+            "zh-CN": "别再害羞！",
+            "segments": [
+              {
+                "text": "Don't be shy!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Don't be shy!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "We",
+            "zh-CN": "我们",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "We",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "We are breaking through borders",
+            "zh-CN": "我们冲破重重界限",
+            "segments": [
+              {
+                "text": "We are breaking through borders",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We are breaking through borders"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "Free",
+            "zh-CN": "自由自在",
+            "segments": [
+              {
+                "text": "Free",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Free"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "Like the clouds are beneath us, oh",
+            "zh-CN": "仿佛云朵都在脚下 oh",
+            "segments": [
+              {
+                "text": "Like the clouds are beneath us, oh",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Like the clouds are beneath us, oh"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "We",
+            "zh-CN": "我们",
+            "segments": [
+              {
+                "text": "We",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "We're like diamonds in starlight",
+            "zh-CN": "如同星光下的钻石",
+            "segments": [
+              {
+                "text": "We're like diamonds in starlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We're like diamonds in starlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "We shine in the dark night",
+            "zh-CN": "闪耀在漆黑的夜里",
+            "segments": [
+              {
+                "text": "We shine in the dark night",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We shine in the dark night"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "'Cause we are the highlight",
+            "zh-CN": "因为我们就是焦点",
+            "segments": [
+              {
+                "text": "'Cause we are the highlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "'Cause we are the highlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "We (We are)",
+            "zh-CN": "我们 （就是我们）",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "We (We are)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We (We are)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "We're just living this moment",
+            "zh-CN": "只为这一刻而活着",
+            "segments": [
+              {
+                "text": "We're just living this moment",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We're just living this moment"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "Free (Free, yeah)",
+            "zh-CN": "自由自在 （自由自在 yeah）",
+            "segments": [
+              {
+                "text": "Free (Free, yeah)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Free (Free, yeah)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
+            "japanese": "On this path that we've chosen, oh",
+            "zh-CN": "踏上自己选择的路 oh",
+            "segments": [
+              {
+                "text": "On this path that we've chosen, oh",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "On this path that we've chosen, oh"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "We (We are)",
+            "zh-CN": "我们 （就是我们）",
+            "segments": [
+              {
+                "text": "We (We are)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We (We are)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000027",
+            "order": 26,
+            "japanese": "We're like diamonds in starlight",
+            "zh-CN": "如同星光下的钻石",
+            "segments": [
+              {
+                "text": "We're like diamonds in starlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We're like diamonds in starlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000028",
+            "order": 27,
+            "japanese": "We shine in the dark night",
+            "zh-CN": "闪耀在漆黑的夜里",
+            "segments": [
+              {
+                "text": "We shine in the dark night",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We shine in the dark night"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "'Cause we are the highlight",
+            "zh-CN": "因为我们就是焦点",
+            "segments": [
+              {
+                "text": "'Cause we are the highlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "'Cause we are the highlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "Caught inside a bubble full of doubts",
+            "zh-CN": "被困在满是疑虑的泡泡里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Caught inside a bubble full of doubts",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Caught inside a bubble full of doubts"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "It's time to make it pop!",
+            "zh-CN": "是时候把它戳破了！",
+            "segments": [
+              {
+                "text": "It's time to make it pop!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "It's time to make it pop!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "Baby, just believe it, feel it",
+            "zh-CN": "宝贝 只管相信 只管感受",
+            "segments": [
+              {
+                "text": "Baby, just believe it, feel it",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Baby, just believe it, feel it"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "Lose control, it's in your blood",
+            "zh-CN": "放纵自己吧 这份热血与生俱来",
+            "segments": [
+              {
+                "text": "Lose control, it's in your blood",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Lose control, it's in your blood"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "You know there ain't nobo-bo-body getting down like we do",
+            "zh-CN": "你知道的 没没没有人 能像我们这么尽兴",
+            "segments": [
+              {
+                "text": "You know there ain't nobo-bo-body getting down like we do",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "You know there ain't nobo-bo-body getting down like we do"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "There ain't no pa-pa-party like a party with Miku!!!",
+            "zh-CN": "也没有派派派对 比得上有Miku的派对!!!",
+            "segments": [
+              {
+                "text": "There ain't no pa-pa-party like a party with Miku!!!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "There ain't no pa-pa-party like a party with Miku!!!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "And it's just like magic lighting up the sky",
+            "zh-CN": "就像一道魔法 点亮整片夜空",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "And it's just like magic lighting up the sky",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "And it's just like magic lighting up the sky"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "Yeah when we're together we don't have to try",
+            "zh-CN": "只要相聚在一起 一切浑然天成",
+            "segments": [
+              {
+                "text": "Yeah when we're together we don't have to try",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Yeah when we're together we don't have to try"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "If you wanna join then this is your invite",
+            "zh-CN": "若你也想加入 这便是邀请函",
+            "segments": [
+              {
+                "text": "If you wanna join then this is your invite",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "If you wanna join then this is your invite"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "Show 'em what you got, come on",
+            "zh-CN": "亮出你的本事 来吧",
+            "segments": [
+              {
+                "text": "Show 'em what you got, come on",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Show 'em what you got, come on"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "Don't be shy!",
+            "zh-CN": "别再害羞！",
+            "segments": [
+              {
+                "text": "Don't be shy!",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Don't be shy!"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "We",
+            "zh-CN": "我们",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "We",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "We are breaking through borders",
+            "zh-CN": "我们冲破重重界限",
+            "segments": [
+              {
+                "text": "We are breaking through borders",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We are breaking through borders"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "Free",
+            "zh-CN": "自由自在",
+            "segments": [
+              {
+                "text": "Free",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Free"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "Like the clouds are beneath us, oh",
+            "zh-CN": "仿佛云朵都在脚下 oh",
+            "segments": [
+              {
+                "text": "Like the clouds are beneath us, oh",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Like the clouds are beneath us, oh"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "We (We are)",
+            "zh-CN": "我们 （就是我们）",
+            "segments": [
+              {
+                "text": "We (We are)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We (We are)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000046",
+            "order": 45,
+            "japanese": "We're like diamonds in starlight",
+            "zh-CN": "如同星光下的钻石",
+            "segments": [
+              {
+                "text": "We're like diamonds in starlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We're like diamonds in starlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000047",
+            "order": 46,
+            "japanese": "We shine in the dark night",
+            "zh-CN": "闪耀在漆黑的夜里",
+            "segments": [
+              {
+                "text": "We shine in the dark night",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We shine in the dark night"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
+            "japanese": "'Cause we are the highlight",
+            "zh-CN": "因为我们就是焦点",
+            "segments": [
+              {
+                "text": "'Cause we are the highlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "'Cause we are the highlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000049",
+            "order": 48,
+            "japanese": "We (We are)",
+            "zh-CN": "我们 （就是我们）",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "We (We are)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We (We are)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000050",
+            "order": 49,
+            "japanese": "We're just living this moment",
+            "zh-CN": "只为这一刻而活着",
+            "segments": [
+              {
+                "text": "We're just living this moment",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We're just living this moment"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000051",
+            "order": 50,
+            "japanese": "Free (Free, yeah)",
+            "zh-CN": "自由自在 （自由自在 yeah）",
+            "segments": [
+              {
+                "text": "Free (Free, yeah)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Free (Free, yeah)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000052",
+            "order": 51,
+            "japanese": "On this path that we've chosen, oh",
+            "zh-CN": "踏上自己选择的路 oh",
+            "segments": [
+              {
+                "text": "On this path that we've chosen, oh",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "On this path that we've chosen, oh"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000053",
+            "order": 52,
+            "japanese": "We (We are)",
+            "zh-CN": "我们 （就是我们）",
+            "segments": [
+              {
+                "text": "We (We are)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We (We are)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000054",
+            "order": 53,
+            "japanese": "We're like diamonds in starlight",
+            "zh-CN": "如同星光下的钻石",
+            "segments": [
+              {
+                "text": "We're like diamonds in starlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We're like diamonds in starlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000055",
+            "order": 54,
+            "japanese": "We shine in the dark night",
+            "zh-CN": "闪耀在漆黑的夜里",
+            "segments": [
+              {
+                "text": "We shine in the dark night",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We shine in the dark night"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000056",
+            "order": 55,
+            "japanese": "'Cause we are the highlight",
+            "zh-CN": "因为我们就是焦点",
+            "segments": [
+              {
+                "text": "'Cause we are the highlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "'Cause we are the highlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000057",
+            "order": 56,
+            "japanese": "Ah yeah",
+            "zh-CN": "Ah yeah",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Ah yeah",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Ah yeah"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000058",
+            "order": 57,
+            "japanese": "Don't lose your dream",
+            "zh-CN": "别弄丢你的梦想",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Don't lose your dream",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Don't lose your dream"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000059",
+            "order": 58,
+            "japanese": "Make it reality, baby",
+            "zh-CN": "让它成为现实 宝贝",
+            "segments": [
+              {
+                "text": "Make it reality, baby",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Make it reality, baby"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000060",
+            "order": 59,
+            "japanese": "Don't lose your dream",
+            "zh-CN": "别弄丢你的梦想",
+            "segments": [
+              {
+                "text": "Don't lose your dream",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Don't lose your dream"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000061",
+            "order": 60,
+            "japanese": "Make it",
+            "zh-CN": "去实现吧",
+            "segments": [
+              {
+                "text": "Make it",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Make it"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000062",
+            "order": 61,
+            "japanese": "Now everybody let me hear you say..",
+            "zh-CN": "现在所有人 让我听见你们高喊......",
+            "segments": [
+              {
+                "text": "Now everybody let me hear you say..",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Now everybody let me hear you say.."
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000063",
+            "order": 62,
+            "japanese": "(Oh yeah!!) Don't lose your dream",
+            "zh-CN": "（Oh yeah!!） 别弄丢你的梦想",
+            "segments": [
+              {
+                "text": "(Oh yeah!!) Don't lose your dream",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Oh yeah!!) Don't lose your dream"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000064",
+            "order": 63,
+            "japanese": "Go and make history, baby",
+            "zh-CN": "去创造历史吧 宝贝",
+            "segments": [
+              {
+                "text": "Go and make history, baby",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Go and make history, baby"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000065",
+            "order": 64,
+            "japanese": "Don't lose your dream",
+            "zh-CN": "别弄丢你的梦想",
+            "segments": [
+              {
+                "text": "Don't lose your dream",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Don't lose your dream"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000066",
+            "order": 65,
+            "japanese": "We",
+            "zh-CN": "我们",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "We",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000067",
+            "order": 66,
+            "japanese": "We are breaking through borders",
+            "zh-CN": "我们冲破重重界限",
+            "segments": [
+              {
+                "text": "We are breaking through borders",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We are breaking through borders"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000068",
+            "order": 67,
+            "japanese": "Free",
+            "zh-CN": "自由自在",
+            "segments": [
+              {
+                "text": "Free",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Free"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000069",
+            "order": 68,
+            "japanese": "Like nobody can stop us, oh",
+            "zh-CN": "仿佛谁也无法阻挡 oh",
+            "segments": [
+              {
+                "text": "Like nobody can stop us, oh",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Like nobody can stop us, oh"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000070",
+            "order": 69,
+            "japanese": "We are diamonds in starlight",
+            "zh-CN": "我们是星光下的钻石",
+            "segments": [
+              {
+                "text": "We are diamonds in starlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We are diamonds in starlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000071",
+            "order": 70,
+            "japanese": "('Cause you know that we are)",
+            "zh-CN": "（你也知道 我们本来就是）",
+            "segments": [
+              {
+                "text": "('Cause you know that we are)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "('Cause you know that we are)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000072",
+            "order": 71,
+            "japanese": "We (We are)",
+            "zh-CN": "我们 （就是我们）",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "We (We are)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We (We are)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000073",
+            "order": 72,
+            "japanese": "We are breaking through borders",
+            "zh-CN": "我们冲破重重界限",
+            "segments": [
+              {
+                "text": "We are breaking through borders",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We are breaking through borders"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000074",
+            "order": 73,
+            "japanese": "Free (Free, yeah)",
+            "zh-CN": "自由自在 （自由自在 yeah）",
+            "segments": [
+              {
+                "text": "Free (Free, yeah)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Free (Free, yeah)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000075",
+            "order": 74,
+            "japanese": "Like the clouds are beneath us, oh",
+            "zh-CN": "仿佛云朵都在脚下 oh",
+            "segments": [
+              {
+                "text": "Like the clouds are beneath us, oh",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Like the clouds are beneath us, oh"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000076",
+            "order": 75,
+            "japanese": "We (We are)",
+            "zh-CN": "我们 （就是我们）",
+            "segments": [
+              {
+                "text": "We (We are)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We (We are)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000077",
+            "order": 76,
+            "japanese": "We're like diamonds in starlight",
+            "zh-CN": "如同星光下的钻石",
+            "segments": [
+              {
+                "text": "We're like diamonds in starlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We're like diamonds in starlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000078",
+            "order": 77,
+            "japanese": "We shine in the dark night",
+            "zh-CN": "闪耀在漆黑的夜里",
+            "segments": [
+              {
+                "text": "We shine in the dark night",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We shine in the dark night"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000079",
+            "order": 78,
+            "japanese": "'Cause we are the highlight",
+            "zh-CN": "因为我们就是焦点",
+            "segments": [
+              {
+                "text": "'Cause we are the highlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "'Cause we are the highlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000080",
+            "order": 79,
+            "japanese": "We (We are)",
+            "zh-CN": "我们 （就是我们）",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "We (We are)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We (We are)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000081",
+            "order": 80,
+            "japanese": "We're just living this moment",
+            "zh-CN": "只为这一刻而活着",
+            "segments": [
+              {
+                "text": "We're just living this moment",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We're just living this moment"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000082",
+            "order": 81,
+            "japanese": "Free (Free, yeah)",
+            "zh-CN": "自由自在 （自由自在 yeah）",
+            "segments": [
+              {
+                "text": "Free (Free, yeah)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Free (Free, yeah)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000083",
+            "order": 82,
+            "japanese": "On this path that we've chosen, oh",
+            "zh-CN": "踏上自己选择的路 oh",
+            "segments": [
+              {
+                "text": "On this path that we've chosen, oh",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "On this path that we've chosen, oh"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000084",
+            "order": 83,
+            "japanese": "We (We are)",
+            "zh-CN": "我们 （就是我们）",
+            "segments": [
+              {
+                "text": "We (We are)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We (We are)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000085",
+            "order": 84,
+            "japanese": "We're like diamonds in starlight",
+            "zh-CN": "如同星光下的钻石",
+            "segments": [
+              {
+                "text": "We're like diamonds in starlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We're like diamonds in starlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000086",
+            "order": 85,
+            "japanese": "We shine in the dark night",
+            "zh-CN": "闪耀在漆黑的夜里",
+            "segments": [
+              {
+                "text": "We shine in the dark night",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "We shine in the dark night"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000087",
+            "order": 86,
+            "japanese": "'Cause we are the highlight",
+            "zh-CN": "因为我们就是焦点",
+            "segments": [
+              {
+                "text": "'Cause we are the highlight",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "'Cause we are the highlight"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "Turn it up to the top",
+            "zh-CN": "把音量推向最高点",
+            "segments": [
+              {
+                "text": "Turn it up to the top",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Turn it up to the top"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "Let’s get it started, go non-stop",
+            "zh-CN": "就此开场 永不停歇",
+            "segments": [
+              {
+                "text": "Let’s get it started, go non-stop",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Let’s get it started, go non-stop"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "Bust through the door, we don’t knock",
+            "zh-CN": "破门而入 从不敲门",
+            "segments": [
+              {
+                "text": "Bust through the door, we don’t knock",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Bust through the door, we don’t knock"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "(Just have a good time)",
+            "zh-CN": "（尽情享受就好）",
+            "segments": [
+              {
+                "text": "(Just have a good time)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(Just have a good time)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "Like we never cared about what they say",
+            "zh-CN": "旁人的话 从未放在心上",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Like we never cared about what they say",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Like we never cared about what they say"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "Tear up the place like it’s our own",
+            "zh-CN": "闹他个天翻地覆 就当在自家地盘",
+            "segments": [
+              {
+                "text": "Tear up the place like it’s our own",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Tear up the place like it’s our own"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "Get wilder than a cyclone",
+            "zh-CN": "比旋风还要疯狂",
+            "segments": [
+              {
+                "text": "Get wilder than a cyclone",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Get wilder than a cyclone"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "And leave it on a high note",
+            "zh-CN": "在最高音处收场",
+            "segments": [
+              {
+                "text": "And leave it on a high note",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "And leave it on a high note"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "And it’s just like magic lighting up the sky",
+            "zh-CN": "就像一道魔法 点亮整片夜空",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "And it’s just like magic lighting up the sky",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "And it’s just like magic lighting up the sky"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "Yeah, when we’re together we don’t have to try",
+            "zh-CN": "只要相聚在一起 一切浑然天成",
+            "segments": [
+              {
+                "text": "Yeah, when we’re together we don’t have to try",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Yeah, when we’re together we don’t have to try"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "If you wanna join then this is your invite",
+            "zh-CN": "若你也想加入 这便是邀请函",
+            "segments": [
+              {
+                "text": "If you wanna join then this is your invite",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "If you wanna join then this is your invite"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
             "japanese": "Show ’em what you got, come on Don’t be shy!",
-            "zh-CN": "展现出你的本领吧 快来 别害羞！",
+            "zh-CN": "亮出你的本事 来吧 别再害羞！",
             "segments": [
               {
                 "text": "Show ’em what you got, come on Don’t be shy!",
@@ -238,7 +1826,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
+            "id": "game-000013",
             "order": 12,
             "japanese": "We",
             "zh-CN": "我们",
@@ -257,10 +1845,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
+            "id": "game-000014",
             "order": 13,
             "japanese": "We are breaking through borders",
-            "zh-CN": "我们正冲破重重边界",
+            "zh-CN": "我们冲破重重界限",
             "segments": [
               {
                 "text": "We are breaking through borders",
@@ -275,7 +1863,7 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
+            "id": "game-000015",
             "order": 14,
             "japanese": "Free",
             "zh-CN": "自由自在",
@@ -293,10 +1881,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
+            "id": "game-000016",
             "order": 15,
             "japanese": "Like nobody can stop us, oh",
-            "zh-CN": "仿佛无人能够阻挡我们的步伐",
+            "zh-CN": "仿佛谁也无法阻挡 oh",
             "segments": [
               {
                 "text": "Like nobody can stop us, oh",
@@ -311,10 +1899,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
+            "id": "game-000017",
             "order": 16,
             "japanese": "We are diamonds in starlight",
-            "zh-CN": "我们是星光下璀璨的钻石",
+            "zh-CN": "我们是星光下的钻石",
             "segments": [
               {
                 "text": "We are diamonds in starlight",
@@ -329,10 +1917,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
+            "id": "game-000018",
             "order": 17,
             "japanese": "We (We are)",
-            "zh-CN": "我们（我们是）",
+            "zh-CN": "我们 （就是我们）",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -348,10 +1936,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
+            "id": "game-000019",
             "order": 18,
             "japanese": "We are breaking through borders",
-            "zh-CN": "我们正冲破重重边界",
+            "zh-CN": "我们冲破重重界限",
             "segments": [
               {
                 "text": "We are breaking through borders",
@@ -366,10 +1954,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
+            "id": "game-000020",
             "order": 19,
             "japanese": "Free (Free, yeah)",
-            "zh-CN": "自由（自由 耶）",
+            "zh-CN": "自由自在 （自由自在 yeah）",
             "segments": [
               {
                 "text": "Free (Free, yeah)",
@@ -384,10 +1972,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
+            "id": "game-000021",
             "order": 20,
             "japanese": "Like the clouds are beneath us, oh",
-            "zh-CN": "仿佛整片云海都在我们的脚下",
+            "zh-CN": "仿佛云朵都在脚下 oh",
             "segments": [
               {
                 "text": "Like the clouds are beneath us, oh",
@@ -402,10 +1990,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
+            "id": "game-000022",
             "order": 21,
             "japanese": "We (We are)",
-            "zh-CN": "我们（我们是）",
+            "zh-CN": "我们 （就是我们）",
             "segments": [
               {
                 "text": "We (We are)",
@@ -420,10 +2008,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
+            "id": "game-000023",
             "order": 22,
             "japanese": "We’re like diamonds in starlight",
-            "zh-CN": "我们宛如星光下璀璨的钻石",
+            "zh-CN": "如同星光下的钻石",
             "segments": [
               {
                 "text": "We’re like diamonds in starlight",
@@ -438,10 +2026,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
+            "id": "game-000024",
             "order": 23,
             "japanese": "We shine in the dark night",
-            "zh-CN": "在漆黑的夜空中闪耀光芒",
+            "zh-CN": "闪耀在漆黑的夜里",
             "segments": [
               {
                 "text": "We shine in the dark night",
@@ -456,10 +2044,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
+            "id": "game-000025",
             "order": 24,
             "japanese": "‘Cause we are the highlight",
-            "zh-CN": "因为我们正是最耀眼的主角",
+            "zh-CN": "因为我们就是焦点",
             "segments": [
               {
                 "text": "‘Cause we are the highlight",
@@ -474,10 +2062,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
+            "id": "game-000026",
             "order": 25,
             "japanese": "We (We are)",
-            "zh-CN": "我们（我们是）",
+            "zh-CN": "我们 （就是我们）",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -493,10 +2081,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
+            "id": "game-000027",
             "order": 26,
             "japanese": "We’re just living this moment",
-            "zh-CN": "我们正全身心活在这一瞬间",
+            "zh-CN": "只为这一刻而活着",
             "segments": [
               {
                 "text": "We’re just living this moment",
@@ -511,10 +2099,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
+            "id": "game-000028",
             "order": 27,
             "japanese": "Free (Free, yeah)",
-            "zh-CN": "自由（自由 耶）",
+            "zh-CN": "自由自在 （自由自在 yeah）",
             "segments": [
               {
                 "text": "Free (Free, yeah)",
@@ -529,10 +2117,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
+            "id": "game-000029",
             "order": 28,
             "japanese": "On this path that we’ve chosen, oh",
-            "zh-CN": "昂首奔跑在我们所抉择的道路上",
+            "zh-CN": "踏上自己选择的路 oh",
             "segments": [
               {
                 "text": "On this path that we’ve chosen, oh",
@@ -547,10 +2135,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
+            "id": "game-000030",
             "order": 29,
             "japanese": "We (We are)",
-            "zh-CN": "我们（我们是）",
+            "zh-CN": "我们 （就是我们）",
             "segments": [
               {
                 "text": "We (We are)",
@@ -565,10 +2153,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000031",
+            "id": "game-000031",
             "order": 30,
             "japanese": "We’re like diamonds in starlight",
-            "zh-CN": "我们宛如星光下璀璨的钻石",
+            "zh-CN": "如同星光下的钻石",
             "segments": [
               {
                 "text": "We’re like diamonds in starlight",
@@ -583,10 +2171,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000032",
+            "id": "game-000032",
             "order": 31,
             "japanese": "We shine in the dark night",
-            "zh-CN": "在漆黑的夜空中闪耀光芒",
+            "zh-CN": "闪耀在漆黑的夜里",
             "segments": [
               {
                 "text": "We shine in the dark night",
@@ -601,10 +2189,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000033",
+            "id": "game-000033",
             "order": 32,
             "japanese": "‘Cause we are the highlight",
-            "zh-CN": "因为我们正是最耀眼的主角",
+            "zh-CN": "因为我们就是焦点",
             "segments": [
               {
                 "text": "‘Cause we are the highlight",
@@ -625,12 +2213,21 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Highlight",
+          "revisionId": 1498349,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Highlight?oldid=1498349",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Highlight",
           "revisionId": 335778,
@@ -649,12 +2246,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
+          "provider": "vocaloid_fandom",
           "title": "Highlight",
-          "revisionId": 335778,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Highlight?oldid=335778",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "revisionId": 1498349,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Highlight?oldid=1498349",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

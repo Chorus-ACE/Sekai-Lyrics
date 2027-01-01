@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 112,
-  "revision": 3,
-  "updatedAt": "2026-08-23T11:21:14Z",
+  "revision": 5,
+  "updatedAt": "2026-12-22T22:35:02Z",
   "state": "complete",
   "renditions": [
     {
@@ -483,14 +483,14 @@
                 "ruby": [
                   {
                     "text": "今炎",
-                    "reading": "いまほの"
+                    "reading": "いまほのお"
                   },
                   {
                     "text": "を"
                   },
                   {
                     "text": "纏",
-                    "reading": "おまと"
+                    "reading": "まと"
                   },
                   {
                     "text": "って"
@@ -1148,33 +1148,37 @@
           {
             "id": "full-000034",
             "order": 33,
-            "japanese": "皆で集めた全力届け",
-            "zh-CN": "将大家凝聚的全力传递出去",
+            "japanese": "混じりっ気のない全力届け",
+            "zh-CN": "将毫无杂质的全力传递出去",
             "segments": [
               {
-                "text": "皆で集めた全力届け",
+                "text": "混じりっ気のない全力届け",
                 "performerIds": [
                   "歌唱者-05",
                   "歌唱者-22"
                 ],
                 "ruby": [
                   {
-                    "text": "皆",
-                    "reading": "みな"
+                    "text": "混",
+                    "reading": "ま"
                   },
                   {
-                    "text": "で"
+                    "text": "じりっ"
                   },
                   {
-                    "text": "集",
-                    "reading": "あつ"
+                    "text": "気",
+                    "reading": "け"
                   },
                   {
-                    "text": "めた"
+                    "text": "のない"
                   },
                   {
-                    "text": "全力届",
-                    "reading": "ぜんりょくとど"
+                    "text": "全力",
+                    "reading": "ぜんりょく"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
                   },
                   {
                     "text": "け"
@@ -1448,14 +1452,14 @@
                 "ruby": [
                   {
                     "text": "今炎",
-                    "reading": "いまほの"
+                    "reading": "いまほのお"
                   },
                   {
                     "text": "を"
                   },
                   {
                     "text": "纏",
-                    "reading": "おまと"
+                    "reading": "まと"
                   },
                   {
                     "text": "って"
@@ -2255,14 +2259,14 @@
                 "ruby": [
                   {
                     "text": "今炎",
-                    "reading": "いまほの"
+                    "reading": "いまほのお"
                   },
                   {
                     "text": "を"
                   },
                   {
                     "text": "纏",
-                    "reading": "おまと"
+                    "reading": "まと"
                   },
                   {
                     "text": "って"
@@ -2632,22 +2636,19 @@
           "full-000012",
           "full-000013",
           "full-000014",
-          "full-000032",
-          "full-000033",
-          "full-000034",
-          "full-000035",
-          "full-000036",
-          "full-000037",
+          "full-000044",
+          "full-000045",
+          "full-000046",
+          "full-000047",
+          "full-000048",
+          "full-000049",
           "full-000050",
           "full-000051"
         ]
       },
       "sourceTabPaths": [
         [
-          "Full Version"
-        ],
-        [
-          "Game Version"
+          "SEKAI Version"
         ]
       ],
       "provenance": [
@@ -2671,33 +2672,6 @@
         },
         {
           "component": "renditions/sekai/full_ruby",
-          "provider": "sekaipedia",
-          "title": "Tenshi no Clover",
-          "revisionId": 337174,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Tenshi_no_Clover?oldid=337174",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_text",
-          "provider": "sekaipedia",
-          "title": "Tenshi no Clover",
-          "revisionId": 337174,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Tenshi_no_Clover?oldid=337174",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_performer_segmentation",
-          "provider": "sekaipedia",
-          "title": "Tenshi no Clover",
-          "revisionId": 337174,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Tenshi_no_Clover?oldid=337174",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-        },
-        {
-          "component": "renditions/sekai/game_ruby",
           "provider": "sekaipedia",
           "title": "Tenshi no Clover",
           "revisionId": 337174,

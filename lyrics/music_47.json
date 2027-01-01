@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 47,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:00:37Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:15:20Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -22,27 +23,8 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "(la la la...)",
-            "zh-CN": "(la la la...)",
-            "segments": [
-              {
-                "text": "(la la la...)",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "(la la la...)"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000002",
-            "order": 1,
             "japanese": "朝　目が覚めて",
-            "zh-CN": "清晨 睁开双眼",
-            "stanzaBreakBefore": true,
+            "zh-CN": "早上一睁开眼",
             "segments": [
               {
                 "text": "朝　目が覚めて",
@@ -75,10 +57,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000003",
-            "order": 2,
+            "id": "full-000002",
+            "order": 1,
             "japanese": "真っ先に思い浮かぶ　君のこと",
-            "zh-CN": "最先浮现在脑海之中的 便是关于你的一切",
+            "zh-CN": "最先想到的就是你",
             "segments": [
               {
                 "text": "真っ先に思い浮かぶ　君のこと",
@@ -125,10 +107,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000004",
-            "order": 3,
+            "id": "full-000003",
+            "order": 2,
             "japanese": "思い切って　前髪を切った",
-            "zh-CN": "下定决心 剪短了刘海",
+            "zh-CN": "鼓起勇气 剪短了刘海",
             "segments": [
               {
                 "text": "思い切って　前髪を切った",
@@ -168,10 +150,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000005",
-            "order": 4,
+            "id": "full-000004",
+            "order": 3,
             "japanese": "「どうしたの？」って　聞かれたくて",
-            "zh-CN": "只是想听你问一句“怎么啦？”",
+            "zh-CN": "就想听你问一句「怎么了？」",
             "segments": [
               {
                 "text": "「どうしたの？」って　聞かれたくて",
@@ -193,10 +175,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000006",
-            "order": 5,
+            "id": "full-000005",
+            "order": 4,
             "japanese": "ピンクのスカート　お花の髪飾り",
-            "zh-CN": "粉红色的短裙 花朵的发饰",
+            "zh-CN": "粉红的裙子 再别上花发饰",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -226,10 +208,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
+            "id": "full-000006",
+            "order": 5,
             "japanese": "さして　出かけるの",
-            "zh-CN": "别好之后 便出门去啦",
+            "zh-CN": "就这样出门啦",
             "segments": [
               {
                 "text": "さして　出かけるの",
@@ -251,10 +233,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000008",
-            "order": 7,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "今日の私は かわいいのよ！",
-            "zh-CN": "今天的我 可是非常可爱哦！",
+            "zh-CN": "今天的我 可是很可爱的！",
             "segments": [
               {
                 "text": "今日の私は かわいいのよ！",
@@ -280,10 +262,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
+            "id": "full-000008",
+            "order": 7,
             "japanese": "メルト　溶けてしまいそう",
-            "zh-CN": "快要融化了 感觉整个人快要融化了",
+            "zh-CN": "Melt 仿佛就要融化",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -306,10 +288,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000009",
+            "order": 8,
             "japanese": "好きだなんて　絶対にいえない…",
-            "zh-CN": "喜欢你什么的 绝对说不出口……",
+            "zh-CN": "喜欢你这种话 绝对说不出口......",
             "segments": [
               {
                 "text": "好きだなんて　絶対にいえない…",
@@ -335,10 +317,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000010",
+            "order": 9,
             "japanese": "だけど　メルト　目も合わせられない",
-            "zh-CN": "可是 融化了 甚至连眼神都无法对视",
+            "zh-CN": "可是 Melt 连对视都不敢",
             "segments": [
               {
                 "text": "だけど　メルト　目も合わせられない",
@@ -367,10 +349,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
+            "id": "full-000011",
+            "order": 10,
             "japanese": "恋に恋なんてしないわ　わたし",
-            "zh-CN": "我可不是沉溺于恋爱本身哦",
+            "zh-CN": "才不是爱上恋爱呢 我啊",
             "segments": [
               {
                 "text": "恋に恋なんてしないわ　わたし",
@@ -396,14 +378,14 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
-            "japanese": "だって　君のことが (…好きなの)",
-            "zh-CN": "因为我真正喜欢的是你（……喜欢你）",
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "だって　君のことが　…好きなの",
+            "zh-CN": "因为我喜欢的 ......就是你",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "だって　君のことが (…好きなの)",
+                "text": "だって　君のことが　…好きなの",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -414,14 +396,41 @@
                     "reading": "きみ"
                   },
                   {
-                    "text": "のことが (…"
+                    "text": "のことが　…"
                   },
                   {
                     "text": "好",
                     "reading": "す"
                   },
                   {
-                    "text": "きなの)"
+                    "text": "きなの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "天気予報が　ウソをついた",
+            "zh-CN": "天气预报说了谎",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "天気予報が　ウソをついた",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "天気",
+                    "reading": "てんき"
+                  },
+                  {
+                    "text": "予報",
+                    "reading": "よほう"
+                  },
+                  {
+                    "text": "が　ウソをついた"
                   }
                 ]
               }
@@ -431,8 +440,367 @@
           {
             "id": "full-000014",
             "order": 13,
+            "japanese": "土砂降りの雨が降る",
+            "zh-CN": "下起了倾盆大雨",
+            "segments": [
+              {
+                "text": "土砂降りの雨が降る",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "土砂降",
+                    "reading": "どしゃぶ"
+                  },
+                  {
+                    "text": "りの"
+                  },
+                  {
+                    "text": "雨",
+                    "reading": "あめ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "降",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "る"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
+            "japanese": "カバンに入れたままの　オリタタミ傘　うれしくない",
+            "zh-CN": "一直塞在包里的折叠伞 也让人高兴不起来",
+            "segments": [
+              {
+                "text": "カバンに入れたままの　オリタタミ傘　うれしくない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "カバンに"
+                  },
+                  {
+                    "text": "入",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "れたままの　オリタタミ"
+                  },
+                  {
+                    "text": "傘",
+                    "reading": "がさ"
+                  },
+                  {
+                    "text": "　うれしくない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "ためいきを　ついた　そんなとき",
+            "zh-CN": "叹了口气 就在那时",
+            "segments": [
+              {
+                "text": "ためいきを　ついた　そんなとき",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ためいきを　ついた　そんなとき"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "「しょうがないから入ってやる」なんて",
+            "zh-CN": "「真没办法 就陪你撑吧」",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "「しょうがないから入ってやる」なんて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「しょうがないから"
+                  },
+                  {
+                    "text": "入",
+                    "reading": "はい"
+                  },
+                  {
+                    "text": "ってやる」なんて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "隣にいる　きみが笑う",
+            "zh-CN": "身旁的你说着笑了",
+            "segments": [
+              {
+                "text": "隣にいる　きみが笑う",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "隣",
+                    "reading": "となり"
+                  },
+                  {
+                    "text": "にいる　きみが"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "う"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "恋に落ちる音がした",
+            "zh-CN": "听见了坠入爱河的声音",
+            "segments": [
+              {
+                "text": "恋に落ちる音がした",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "恋",
+                    "reading": "こい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "落",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "ちる"
+                  },
+                  {
+                    "text": "音",
+                    "reading": "おと"
+                  },
+                  {
+                    "text": "がした"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "メルト　息がつまりそう",
+            "zh-CN": "Melt 快要无法呼吸",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "メルト　息がつまりそう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "メルト　"
+                  },
+                  {
+                    "text": "息",
+                    "reading": "いき"
+                  },
+                  {
+                    "text": "がつまりそう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "君に触れてる右手が　震える",
+            "zh-CN": "触碰到你的右手 颤抖着",
+            "segments": [
+              {
+                "text": "君に触れてる右手が　震える",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "触",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "れてる"
+                  },
+                  {
+                    "text": "右手",
+                    "reading": "みぎて"
+                  },
+                  {
+                    "text": "が　"
+                  },
+                  {
+                    "text": "震",
+                    "reading": "ふる"
+                  },
+                  {
+                    "text": "える"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "高鳴る胸　はんぶんこの傘",
+            "zh-CN": "心跳渐响 一人一半的伞",
+            "segments": [
+              {
+                "text": "高鳴る胸　はんぶんこの傘",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "高鳴",
+                    "reading": "たかな"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "胸",
+                    "reading": "むね"
+                  },
+                  {
+                    "text": "　はんぶんこの"
+                  },
+                  {
+                    "text": "傘",
+                    "reading": "かさ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "手を伸ばせば届く距離　どうしよう…！",
+            "zh-CN": "伸手就能触及的距离 怎么办......！",
+            "segments": [
+              {
+                "text": "手を伸ばせば届く距離　どうしよう…！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "伸",
+                    "reading": "の"
+                  },
+                  {
+                    "text": "ばせば"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "距離",
+                    "reading": "きょり"
+                  },
+                  {
+                    "text": "　どうしよう…！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "想いよ届け　君に",
+            "zh-CN": "心意啊 快传达给你",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "想いよ届け　君に",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "いよ"
+                  },
+                  {
+                    "text": "届",
+                    "reading": "とど"
+                  },
+                  {
+                    "text": "け　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
             "japanese": "お願い　時間をとめて　泣きそうなの",
-            "zh-CN": "求求你 让时间停下吧 我快要哭出来了",
+            "zh-CN": "求求你 让时间停下 我快要哭了",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -469,10 +837,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000026",
+            "order": 25,
             "japanese": "でも嬉しくて　死んでしまうわ！",
-            "zh-CN": "但同时又开心得快要死掉啦！",
+            "zh-CN": "却又高兴得 快要死掉了！",
             "segments": [
               {
                 "text": "でも嬉しくて　死んでしまうわ！",
@@ -501,29 +869,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
-            "japanese": "(la la la...)",
-            "zh-CN": "(la la la...)",
-            "stanzaBreakBefore": true,
-            "segments": [
-              {
-                "text": "(la la la...)",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "(la la la...)"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000027",
+            "order": 26,
             "japanese": "メルト　駅に着いてしまう…",
-            "zh-CN": "融化了 马上就要到达车站了……",
+            "zh-CN": "Melt 车站就要到了......",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -553,10 +902,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000028",
+            "order": 27,
             "japanese": "もう会えない　近くて　遠いよ　だから",
-            "zh-CN": "就要分开了 明明近在咫尺 却又如此遥远 所以",
+            "zh-CN": "要见不到了 那么近 又那么远 所以",
             "segments": [
               {
                 "text": "もう会えない　近くて　遠いよ　だから",
@@ -592,10 +941,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
-            "order": 18,
+            "id": "full-000029",
+            "order": 28,
             "japanese": "メルト　手をつないで　歩きたい！",
-            "zh-CN": "融化了 好想牵着你的手 一起漫步！",
+            "zh-CN": "Melt 想牵着你的手 一起走！",
             "segments": [
               {
                 "text": "メルト　手をつないで　歩きたい！",
@@ -624,10 +973,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000020",
-            "order": 19,
+            "id": "full-000030",
+            "order": 29,
             "japanese": "もうバイバイしなくちゃいけないの？",
-            "zh-CN": "难道已经不得不说拜拜了吗？",
+            "zh-CN": "已经非说拜拜不可了吗？",
             "segments": [
               {
                 "text": "もうバイバイしなくちゃいけないの？",
@@ -642,10 +991,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000021",
-            "order": 20,
+            "id": "full-000031",
+            "order": 30,
             "japanese": "今すぐ　わたしを　抱きしめて！",
-            "zh-CN": "现在立刻 紧紧拥抱我吧！",
+            "zh-CN": "现在就将我 紧紧抱住！",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -672,10 +1021,688 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000022",
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "…なんてね",
+            "zh-CN": "......开玩笑的",
+            "segments": [
+              {
+                "text": "…なんてね",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "…なんてね"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "(la la la...)",
+            "zh-CN": "(la la la......)",
+            "segments": [
+              {
+                "text": "(la la la...)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(la la la...)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "朝　目が覚めて",
+            "zh-CN": "早上一睁开眼",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "朝　目が覚めて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "朝",
+                    "reading": "あさ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "覚",
+                    "reading": "さ"
+                  },
+                  {
+                    "text": "めて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "真っ先に思い浮かぶ　君のこと",
+            "zh-CN": "最先想到的就是你",
+            "segments": [
+              {
+                "text": "真っ先に思い浮かぶ　君のこと",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "真",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っ"
+                  },
+                  {
+                    "text": "先",
+                    "reading": "さき"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "浮",
+                    "reading": "う"
+                  },
+                  {
+                    "text": "かぶ　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "のこと"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "思い切って　前髪を切った",
+            "zh-CN": "鼓起勇气 剪短了刘海",
+            "segments": [
+              {
+                "text": "思い切って　前髪を切った",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "思",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "切",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "って　"
+                  },
+                  {
+                    "text": "前髪",
+                    "reading": "まえがみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "切",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "った"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "「どうしたの？」って　聞かれたくて",
+            "zh-CN": "就想听你问一句「怎么了？」",
+            "segments": [
+              {
+                "text": "「どうしたの？」って　聞かれたくて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「どうしたの？」って　"
+                  },
+                  {
+                    "text": "聞",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "かれたくて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "ピンクのスカート　お花の髪飾り",
+            "zh-CN": "粉红的裙子 再别上花发饰",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ピンクのスカート　お花の髪飾り",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ピンクのスカート　お"
+                  },
+                  {
+                    "text": "花",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "髪飾",
+                    "reading": "かみかざ"
+                  },
+                  {
+                    "text": "り"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "さして　出かけるの",
+            "zh-CN": "就这样出门啦",
+            "segments": [
+              {
+                "text": "さして　出かけるの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "さして　"
+                  },
+                  {
+                    "text": "出",
+                    "reading": "で"
+                  },
+                  {
+                    "text": "かけるの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "今日の私は かわいいのよ！",
+            "zh-CN": "今天的我 可是很可爱的！",
+            "segments": [
+              {
+                "text": "今日の私は かわいいのよ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今日",
+                    "reading": "きょう"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "は かわいいのよ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "メルト　溶けてしまいそう",
+            "zh-CN": "Melt 仿佛就要融化",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "メルト　溶けてしまいそう",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "メルト　"
+                  },
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "けてしまいそう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "好きだなんて　絶対にいえない…",
+            "zh-CN": "喜欢你这种话 绝对说不出口......",
+            "segments": [
+              {
+                "text": "好きだなんて　絶対にいえない…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きだなんて　"
+                  },
+                  {
+                    "text": "絶対",
+                    "reading": "ぜったい"
+                  },
+                  {
+                    "text": "にいえない…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "だけど　メルト　目も合わせられない",
+            "zh-CN": "可是 Melt 连对视都不敢",
+            "segments": [
+              {
+                "text": "だけど　メルト　目も合わせられない",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だけど　メルト　"
+                  },
+                  {
+                    "text": "目",
+                    "reading": "め"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "わせられない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "恋に恋なんてしないわ　わたし",
+            "zh-CN": "才不是爱上恋爱呢 我啊",
+            "segments": [
+              {
+                "text": "恋に恋なんてしないわ　わたし",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "恋",
+                    "reading": "こい"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "恋",
+                    "reading": "こい"
+                  },
+                  {
+                    "text": "なんてしないわ　わたし"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "だって　君のことが (…好きなの)",
+            "zh-CN": "因为我喜欢的 （......就是你）",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "だって　君のことが (…好きなの)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "だって　"
+                  },
+                  {
+                    "text": "君",
+                    "reading": "きみ"
+                  },
+                  {
+                    "text": "のことが (…"
+                  },
+                  {
+                    "text": "好",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "きなの)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "お願い　時間をとめて　泣きそうなの",
+            "zh-CN": "求求你 让时间停下 我快要哭了",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "お願い　時間をとめて　泣きそうなの",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "お"
+                  },
+                  {
+                    "text": "願",
+                    "reading": "ねが"
+                  },
+                  {
+                    "text": "い　"
+                  },
+                  {
+                    "text": "時間",
+                    "reading": "じかん"
+                  },
+                  {
+                    "text": "をとめて　"
+                  },
+                  {
+                    "text": "泣",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "きそうなの"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "でも嬉しくて　死んでしまうわ！",
+            "zh-CN": "却又高兴得 快要死掉了！",
+            "segments": [
+              {
+                "text": "でも嬉しくて　死んでしまうわ！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "でも"
+                  },
+                  {
+                    "text": "嬉",
+                    "reading": "うれ"
+                  },
+                  {
+                    "text": "しくて　"
+                  },
+                  {
+                    "text": "死",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "んでしまうわ！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "(la la la...)",
+            "zh-CN": "(la la la......)",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "(la la la...)",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "(la la la...)"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "メルト　駅に着いてしまう…",
+            "zh-CN": "Melt 车站就要到了......",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "メルト　駅に着いてしまう…",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "メルト　"
+                  },
+                  {
+                    "text": "駅",
+                    "reading": "えき"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "着",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "いてしまう…"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "もう会えない　近くて　遠いよ　だから",
+            "zh-CN": "要见不到了 那么近 又那么远 所以",
+            "segments": [
+              {
+                "text": "もう会えない　近くて　遠いよ　だから",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もう"
+                  },
+                  {
+                    "text": "会",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "えない　"
+                  },
+                  {
+                    "text": "近",
+                    "reading": "ちか"
+                  },
+                  {
+                    "text": "くて　"
+                  },
+                  {
+                    "text": "遠",
+                    "reading": "とお"
+                  },
+                  {
+                    "text": "いよ　だから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "メルト　手をつないで　歩きたい！",
+            "zh-CN": "Melt 想牵着你的手 一起走！",
+            "segments": [
+              {
+                "text": "メルト　手をつないで　歩きたい！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "メルト　"
+                  },
+                  {
+                    "text": "手",
+                    "reading": "て"
+                  },
+                  {
+                    "text": "をつないで　"
+                  },
+                  {
+                    "text": "歩",
+                    "reading": "ある"
+                  },
+                  {
+                    "text": "きたい！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "もうバイバイしなくちゃいけないの？",
+            "zh-CN": "已经非说拜拜不可了吗？",
+            "segments": [
+              {
+                "text": "もうバイバイしなくちゃいけないの？",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "もうバイバイしなくちゃいけないの？"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "今すぐ　わたしを　抱きしめて！",
+            "zh-CN": "现在就将我 紧紧抱住！",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "今すぐ　わたしを　抱きしめて！",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "すぐ　わたしを　"
+                  },
+                  {
+                    "text": "抱",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "きしめて！"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
             "order": 21,
             "japanese": "…なんてね",
-            "zh-CN": "……开玩笑的啦",
+            "zh-CN": "......开玩笑的",
             "segments": [
               {
                 "text": "…なんてね",
@@ -690,10 +1717,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000023",
+            "id": "game-000023",
             "order": 22,
             "japanese": "(la la la...)",
-            "zh-CN": "(la la la...)",
+            "zh-CN": "(la la la......)",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -715,12 +1742,30 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "メルト (Melt)",
+          "revisionId": 1498720,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%A1%E3%83%AB%E3%83%88_%28Melt%29?oldid=1498720",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "メルト (Melt)",
+          "revisionId": 1498720,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%A1%E3%83%AB%E3%83%88_%28Melt%29?oldid=1498720",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Melt",
           "revisionId": 287538,
@@ -729,7 +1774,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Melt",
           "revisionId": 287538,
@@ -748,12 +1793,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Melt",
-          "revisionId": 287538,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Melt?oldid=287538",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "メルト (Melt)",
+          "revisionId": 1498720,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%A1%E3%83%AB%E3%83%88_%28Melt%29?oldid=1498720",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

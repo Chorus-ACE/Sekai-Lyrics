@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 726,
-  "revision": 4,
-  "updatedAt": "2026-10-14T16:50:41Z",
+  "revision": 6,
+  "updatedAt": "2026-12-30T14:33:27Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -22,31 +23,16 @@
           {
             "id": "full-000001",
             "order": 0,
-            "japanese": "ココロ　ぽつり",
-            "zh-CN": "心灵 滴落孤寂",
+            "japanese": "ココロぽつり　張り詰め　プツリ",
+            "zh-CN": "心儿滴答一声 绷紧的弦 啪地断了",
             "segments": [
               {
-                "text": "ココロ　ぽつり",
+                "text": "ココロぽつり　張り詰め　プツリ",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "ココロ　ぽつり"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000002",
-            "order": 1,
-            "japanese": "張り詰め　プツリ",
-            "zh-CN": "紧绷 啪地断裂",
-            "segments": [
-              {
-                "text": "張り詰め　プツリ",
-                "performerIds": [],
-                "ruby": [
+                    "text": "ココロぽつり　"
+                  },
                   {
                     "text": "張",
                     "reading": "は"
@@ -67,13 +53,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000003",
-            "order": 2,
-            "japanese": "四六時　背伸び",
-            "zh-CN": "一天到晚 逞强硬撑",
+            "id": "full-000002",
+            "order": 1,
+            "japanese": "四六時　背伸び　徒に病み",
+            "zh-CN": "一天到晚踮脚逞强 白白病倒",
             "segments": [
               {
-                "text": "四六時　背伸び",
+                "text": "四六時　背伸び　徒に病み",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -88,25 +74,14 @@
                     "reading": "せの"
                   },
                   {
-                    "text": "び"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000004",
-            "order": 3,
-            "japanese": "いたずらに　病み",
-            "zh-CN": "徒劳地 陷入病态",
-            "segments": [
-              {
-                "text": "いたずらに　病み",
-                "performerIds": [],
-                "ruby": [
+                    "text": "び　"
+                  },
                   {
-                    "text": "いたずらに　"
+                    "text": "徒",
+                    "reading": "いたずら"
+                  },
+                  {
+                    "text": "に"
                   },
                   {
                     "text": "病",
@@ -121,38 +96,25 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000005",
-            "order": 4,
-            "japanese": "ココロ　肯定",
-            "zh-CN": "心灵 无法",
-            "stanzaBreakBefore": true,
+            "id": "full-000003",
+            "order": 2,
+            "japanese": "ココロ肯定　出来ず　擦りキズ",
+            "zh-CN": "没法肯定自己的心 满是擦伤",
             "segments": [
               {
-                "text": "ココロ　肯定",
+                "text": "ココロ肯定　出来ず　擦りキズ",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "ココロ　"
+                    "text": "ココロ"
                   },
                   {
                     "text": "肯定",
                     "reading": "こうてい"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000006",
-            "order": 5,
-            "japanese": "出来ず　擦りキズ",
-            "zh-CN": "肯定 擦碰伤痕",
-            "segments": [
-              {
-                "text": "出来ず　擦りキズ",
-                "performerIds": [],
-                "ruby": [
+                  },
+                  {
+                    "text": "　"
+                  },
                   {
                     "text": "出来",
                     "reading": "でき"
@@ -173,43 +135,31 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000007",
-            "order": 6,
-            "japanese": "しのぐ　コノ毒",
-            "zh-CN": "挨过 这般剧毒",
+            "id": "full-000004",
+            "order": 3,
+            "japanese": "しのぐコノ毒　至らず孤独",
+            "zh-CN": "硬撑着这份毒 不够好 只剩孤独",
             "segments": [
               {
-                "text": "しのぐ　コノ毒",
+                "text": "しのぐコノ毒　至らず孤独",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "しのぐ　コノ"
+                    "text": "しのぐコノ"
                   },
                   {
                     "text": "毒",
                     "reading": "どく"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000008",
-            "order": 7,
-            "japanese": "至らず　孤独",
-            "zh-CN": "难以为继 孤独至极",
-            "segments": [
-              {
-                "text": "至らず　孤独",
-                "performerIds": [],
-                "ruby": [
+                  },
+                  {
+                    "text": "　"
+                  },
                   {
                     "text": "至",
                     "reading": "いた"
                   },
                   {
-                    "text": "らず　"
+                    "text": "らず"
                   },
                   {
                     "text": "孤独",
@@ -221,14 +171,14 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000009",
-            "order": 8,
-            "japanese": "彩って　精一杯　頑張ったって　真っ赤っ赤",
-            "zh-CN": "用尽全力盛装打扮 拼命努力也是一片猩红",
+            "id": "full-000005",
+            "order": 4,
+            "japanese": "彩って　精一杯　頑張ったって　マッカッカ",
+            "zh-CN": "给自己上色 就算拼尽全力 也只是满脸通红",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "彩って　精一杯　頑張ったって　真っ赤っ赤",
+                "text": "彩って　精一杯　頑張ったって　マッカッカ",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -250,25 +200,7 @@
                     "reading": "がんば"
                   },
                   {
-                    "text": "ったって　"
-                  },
-                  {
-                    "text": "真",
-                    "reading": "ま"
-                  },
-                  {
-                    "text": "っ"
-                  },
-                  {
-                    "text": "赤",
-                    "reading": "か"
-                  },
-                  {
-                    "text": "っ"
-                  },
-                  {
-                    "text": "赤",
-                    "reading": "か"
+                    "text": "ったって　マッカッカ"
                   }
                 ]
               }
@@ -276,10 +208,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000010",
-            "order": 9,
+            "id": "full-000006",
+            "order": 5,
             "japanese": "無個性　劣等生　聞きたくないよ",
-            "zh-CN": "毫无个性 劣等生 我才不想听",
+            "zh-CN": "没个性 劣等生 不想听啊",
             "segments": [
               {
                 "text": "無個性　劣等生　聞きたくないよ",
@@ -312,10 +244,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000011",
-            "order": 10,
+            "id": "full-000007",
+            "order": 6,
             "japanese": "ルルカリリカルラ　リラルララ　嫌いにならないで",
-            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 请不要讨厌我",
+            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 别讨厌我",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -338,13 +270,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000012",
-            "order": 11,
-            "japanese": "ドロリ泥マミレ　存在の　意義を知りたくて",
-            "zh-CN": "浑身沾满泥泞 想要探寻 存在的意义",
+            "id": "full-000008",
+            "order": 7,
+            "japanese": "ドロリ泥マミレ　存在の意義を知りたくて",
+            "zh-CN": "浑身黏糊糊的泥 想知道存在的意义",
             "segments": [
               {
-                "text": "ドロリ泥マミレ　存在の　意義を知りたくて",
+                "text": "ドロリ泥マミレ　存在の意義を知りたくて",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -362,7 +294,7 @@
                     "reading": "そんざい"
                   },
                   {
-                    "text": "の　"
+                    "text": "の"
                   },
                   {
                     "text": "意義",
@@ -384,10 +316,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000013",
-            "order": 12,
+            "id": "full-000009",
+            "order": 8,
             "japanese": "ルルカリリカルラ　リラルララ　置いていかないで",
-            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 请不要抛下我",
+            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 别丢下我",
             "segments": [
               {
                 "text": "ルルカリリカルラ　リラルララ　置いていかないで",
@@ -409,13 +341,13 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000014",
-            "order": 13,
-            "japanese": "クラリ暗がりの中　故に　前も見えなくて",
-            "zh-CN": "头晕目眩陷入黑暗 因而 看不清前方",
+            "id": "full-000010",
+            "order": 9,
+            "japanese": "クラリ暗がりの中　故に前も見えなくて",
+            "zh-CN": "眼前一晃 一片昏暗 所以看不见前方",
             "segments": [
               {
-                "text": "クラリ暗がりの中　故に　前も見えなくて",
+                "text": "クラリ暗がりの中　故に前も見えなくて",
                 "performerIds": [],
                 "ruby": [
                   {
@@ -440,7 +372,7 @@
                     "reading": "ゆえ"
                   },
                   {
-                    "text": "に　"
+                    "text": "に"
                   },
                   {
                     "text": "前",
@@ -462,10 +394,335 @@
             "trailingPerformerIds": []
           },
           {
+            "id": "full-000011",
+            "order": 10,
+            "japanese": "ココロの歪　匿い微熱",
+            "zh-CN": "藏起心的扭曲 发着低烧",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ココロの歪　匿い微熱",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ココロの"
+                  },
+                  {
+                    "text": "歪",
+                    "reading": "いびつ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "匿",
+                    "reading": "かくま"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "微熱",
+                    "reading": "びねつ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000012",
+            "order": 11,
+            "japanese": "忍ぶコノ毒　終いに孤独",
+            "zh-CN": "忍着这份毒 到头来还是孤独",
+            "segments": [
+              {
+                "text": "忍ぶコノ毒　終いに孤独",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "忍",
+                    "reading": "しの"
+                  },
+                  {
+                    "text": "ぶコノ"
+                  },
+                  {
+                    "text": "毒",
+                    "reading": "どく"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "終",
+                    "reading": "しま"
+                  },
+                  {
+                    "text": "いに"
+                  },
+                  {
+                    "text": "孤独",
+                    "reading": "こどく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000013",
+            "order": 12,
+            "japanese": "繕って　愛いっぱい　振る舞ったって　メマイ　マイ　マイ",
+            "zh-CN": "粉饰自己 就算满怀爱意地装样子 也只剩晕眩 晕眩 晕眩",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "繕って　愛いっぱい　振る舞ったって　メマイ　マイ　マイ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "繕",
+                    "reading": "つくろ"
+                  },
+                  {
+                    "text": "って　"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "いっぱい　"
+                  },
+                  {
+                    "text": "振",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "舞",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "ったって　メマイ　マイ　マイ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000014",
+            "order": 13,
+            "japanese": "「頑張って」「笑って」　聞きたくないよ",
+            "zh-CN": "「加油」「笑一笑」 不想听啊",
+            "segments": [
+              {
+                "text": "「頑張って」「笑って」　聞きたくないよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "「"
+                  },
+                  {
+                    "text": "頑張",
+                    "reading": "がんば"
+                  },
+                  {
+                    "text": "って」「"
+                  },
+                  {
+                    "text": "笑",
+                    "reading": "わら"
+                  },
+                  {
+                    "text": "って」　"
+                  },
+                  {
+                    "text": "聞",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "きたくないよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
             "id": "full-000015",
             "order": 14,
+            "japanese": "ルルカリリカルラ　リラルララ　離れてかないで",
+            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 别离开我",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ルルカリリカルラ　リラルララ　離れてかないで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ルルカリリカルラ　リラルララ　"
+                  },
+                  {
+                    "text": "離",
+                    "reading": "はな"
+                  },
+                  {
+                    "text": "れてかないで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "閉ざし閉ざされ　この世界に　異議とか唱えて",
+            "zh-CN": "关起来也被关在外 对这个世界 提什么异议",
+            "segments": [
+              {
+                "text": "閉ざし閉ざされ　この世界に　異議とか唱えて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "閉",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ざし"
+                  },
+                  {
+                    "text": "閉",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "ざされ　この"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "に　"
+                  },
+                  {
+                    "text": "異議",
+                    "reading": "いぎ"
+                  },
+                  {
+                    "text": "とか"
+                  },
+                  {
+                    "text": "唱",
+                    "reading": "とな"
+                  },
+                  {
+                    "text": "えて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "ルルカリリカルラ　リラルララ　見捨てないでいて",
+            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 别抛弃我",
+            "segments": [
+              {
+                "text": "ルルカリリカルラ　リラルララ　見捨てないでいて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ルルカリリカルラ　リラルララ　"
+                  },
+                  {
+                    "text": "見捨",
+                    "reading": "みす"
+                  },
+                  {
+                    "text": "てないでいて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "澄み渡る空の【青】色が　今も眩しくて",
+            "zh-CN": "清澈天空的【青】色 至今仍刺眼",
+            "segments": [
+              {
+                "text": "澄み渡る空の【青】色が　今も眩しくて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "澄",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "渡",
+                    "reading": "わた"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "空",
+                    "reading": "そら"
+                  },
+                  {
+                    "text": "の【"
+                  },
+                  {
+                    "text": "青",
+                    "reading": "あお"
+                  },
+                  {
+                    "text": "】"
+                  },
+                  {
+                    "text": "色",
+                    "reading": "いろ"
+                  },
+                  {
+                    "text": "が　"
+                  },
+                  {
+                    "text": "今",
+                    "reading": "いま"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "眩",
+                    "reading": "まぶ"
+                  },
+                  {
+                    "text": "しくて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
             "japanese": "ルルカリリカルラ　リラルララ　何も変われなくて",
-            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 什么都无法改变",
+            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 什么都没能改变",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -495,10 +752,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000020",
+            "order": 19,
             "japanese": "踏まれ踏み外した未来でも　ゴール駆け抜けて",
-            "zh-CN": "哪怕是遭人践踏失足的未来 也要冲过终点",
+            "zh-CN": "哪怕是被踩、又踩空的未来 也要冲过终点",
             "segments": [
               {
                 "text": "踏まれ踏み外した未来でも　ゴール駆け抜けて",
@@ -552,10 +809,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
+            "id": "full-000021",
+            "order": 20,
             "japanese": "ルルカリリカルラ　リラルララ　変わりゆく世界は",
-            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 沧海桑田的世界",
+            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 变化着的世界",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -585,10 +842,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000018",
-            "order": 17,
+            "id": "full-000022",
+            "order": 21,
             "japanese": "キラリ【嫌】いだらけ　だけれど　ぬくもりも感じて",
-            "zh-CN": "闪烁着 虽尽是【厌恶】 却也感受到了温暖",
+            "zh-CN": "闪闪发亮 满是【讨厌】 可也感到了温暖",
             "segments": [
               {
                 "text": "キラリ【嫌】いだらけ　だけれど　ぬくもりも感じて",
@@ -617,10 +874,641 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000019",
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "ありのままの自分で",
+            "zh-CN": "以本来的自己",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ありのままの自分で",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ありのままの"
+                  },
+                  {
+                    "text": "自分",
+                    "reading": "じぶん"
+                  },
+                  {
+                    "text": "で"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "ココロ　ぽつり",
+            "zh-CN": "心儿 滴答一声",
+            "segments": [
+              {
+                "text": "ココロ　ぽつり",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ココロ　ぽつり"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "張り詰め　プツリ",
+            "zh-CN": "绷紧的弦 啪地断了",
+            "segments": [
+              {
+                "text": "張り詰め　プツリ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "張",
+                    "reading": "は"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "詰",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "め　プツリ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "四六時　背伸び",
+            "zh-CN": "一天到晚 踮脚逞强",
+            "segments": [
+              {
+                "text": "四六時　背伸び",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "四六時",
+                    "reading": "しろくじ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "背伸",
+                    "reading": "せの"
+                  },
+                  {
+                    "text": "び"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "いたずらに　病み",
+            "zh-CN": "白白 病倒",
+            "segments": [
+              {
+                "text": "いたずらに　病み",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "いたずらに　"
+                  },
+                  {
+                    "text": "病",
+                    "reading": "や"
+                  },
+                  {
+                    "text": "み"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "ココロ　肯定",
+            "zh-CN": "没法肯定自己的心",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ココロ　肯定",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ココロ　"
+                  },
+                  {
+                    "text": "肯定",
+                    "reading": "こうてい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "出来ず　擦りキズ",
+            "zh-CN": "满是擦伤",
+            "segments": [
+              {
+                "text": "出来ず　擦りキズ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "出来",
+                    "reading": "でき"
+                  },
+                  {
+                    "text": "ず　"
+                  },
+                  {
+                    "text": "擦",
+                    "reading": "す"
+                  },
+                  {
+                    "text": "りキズ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "しのぐ　コノ毒",
+            "zh-CN": "硬撑着 这份毒",
+            "segments": [
+              {
+                "text": "しのぐ　コノ毒",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "しのぐ　コノ"
+                  },
+                  {
+                    "text": "毒",
+                    "reading": "どく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "至らず　孤独",
+            "zh-CN": "不够好 只剩孤独",
+            "segments": [
+              {
+                "text": "至らず　孤独",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "至",
+                    "reading": "いた"
+                  },
+                  {
+                    "text": "らず　"
+                  },
+                  {
+                    "text": "孤独",
+                    "reading": "こどく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "彩って　精一杯　頑張ったって　真っ赤っ赤",
+            "zh-CN": "给自己上色 就算拼尽全力 也只是 满脸通红",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "彩って　精一杯　頑張ったって　真っ赤っ赤",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "彩",
+                    "reading": "いろど"
+                  },
+                  {
+                    "text": "って　"
+                  },
+                  {
+                    "text": "精一杯",
+                    "reading": "せいいっぱい"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "頑張",
+                    "reading": "がんば"
+                  },
+                  {
+                    "text": "ったって　"
+                  },
+                  {
+                    "text": "真",
+                    "reading": "ま"
+                  },
+                  {
+                    "text": "っ"
+                  },
+                  {
+                    "text": "赤",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "っ"
+                  },
+                  {
+                    "text": "赤",
+                    "reading": "か"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "無個性　劣等生　聞きたくないよ",
+            "zh-CN": "没个性 劣等生 不想听啊",
+            "segments": [
+              {
+                "text": "無個性　劣等生　聞きたくないよ",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "無個性",
+                    "reading": "むこせい"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "劣等生",
+                    "reading": "れっとうせい"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "聞",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "きたくないよ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "ルルカリリカルラ　リラルララ　嫌いにならないで",
+            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 别讨厌我",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ルルカリリカルラ　リラルララ　嫌いにならないで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ルルカリリカルラ　リラルララ　"
+                  },
+                  {
+                    "text": "嫌",
+                    "reading": "きら"
+                  },
+                  {
+                    "text": "いにならないで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "ドロリ泥マミレ　存在の　意義を知りたくて",
+            "zh-CN": "浑身黏糊糊的泥 想知道存在的意义",
+            "segments": [
+              {
+                "text": "ドロリ泥マミレ　存在の　意義を知りたくて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ドロリ"
+                  },
+                  {
+                    "text": "泥",
+                    "reading": "どろ"
+                  },
+                  {
+                    "text": "マミレ　"
+                  },
+                  {
+                    "text": "存在",
+                    "reading": "そんざい"
+                  },
+                  {
+                    "text": "の　"
+                  },
+                  {
+                    "text": "意義",
+                    "reading": "いぎ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "知",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "りたくて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "ルルカリリカルラ　リラルララ　置いていかないで",
+            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 别丢下我",
+            "segments": [
+              {
+                "text": "ルルカリリカルラ　リラルララ　置いていかないで",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ルルカリリカルラ　リラルララ　"
+                  },
+                  {
+                    "text": "置",
+                    "reading": "お"
+                  },
+                  {
+                    "text": "いていかないで"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "クラリ暗がりの中　故に　前も見えなくて",
+            "zh-CN": "眼前一晃 一片昏暗 所以看不见前方",
+            "segments": [
+              {
+                "text": "クラリ暗がりの中　故に　前も見えなくて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "クラリ"
+                  },
+                  {
+                    "text": "暗",
+                    "reading": "くら"
+                  },
+                  {
+                    "text": "がりの"
+                  },
+                  {
+                    "text": "中",
+                    "reading": "なか"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "故",
+                    "reading": "ゆえ"
+                  },
+                  {
+                    "text": "に　"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "見",
+                    "reading": "み"
+                  },
+                  {
+                    "text": "えなくて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "ルルカリリカルラ　リラルララ　何も変われなくて",
+            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 什么都没能改变",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ルルカリリカルラ　リラルララ　何も変われなくて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ルルカリリカルラ　リラルララ　"
+                  },
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "われなくて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "踏まれ踏み外した未来でも　ゴール駆け抜けて",
+            "zh-CN": "哪怕是被踩、又踩空的未来 也要冲过终点",
+            "segments": [
+              {
+                "text": "踏まれ踏み外した未来でも　ゴール駆け抜けて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "踏",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "まれ"
+                  },
+                  {
+                    "text": "踏",
+                    "reading": "ふ"
+                  },
+                  {
+                    "text": "み"
+                  },
+                  {
+                    "text": "外",
+                    "reading": "はず"
+                  },
+                  {
+                    "text": "した"
+                  },
+                  {
+                    "text": "未来",
+                    "reading": "あす"
+                  },
+                  {
+                    "text": "でも　ゴール"
+                  },
+                  {
+                    "text": "駆",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "抜",
+                    "reading": "ぬ"
+                  },
+                  {
+                    "text": "けて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "ルルカリリカルラ　リラルララ　変わりゆく世界は",
+            "zh-CN": "噜噜咔哩哩咔噜啦 哩啦噜啦啦 变化着的世界",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ルルカリリカルラ　リラルララ　変わりゆく世界は",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "ルルカリリカルラ　リラルララ　"
+                  },
+                  {
+                    "text": "変",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "わりゆく"
+                  },
+                  {
+                    "text": "世界",
+                    "reading": "せかい"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "キラリ【嫌】いだらけ　だけれど　ぬくもりも感じて",
+            "zh-CN": "闪闪发亮 满是【讨厌】 可也感到了温暖",
+            "segments": [
+              {
+                "text": "キラリ【嫌】いだらけ　だけれど　ぬくもりも感じて",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "キラリ【"
+                  },
+                  {
+                    "text": "嫌",
+                    "reading": "きら"
+                  },
+                  {
+                    "text": "】いだらけ　だけれど　ぬくもりも"
+                  },
+                  {
+                    "text": "感",
+                    "reading": "かん"
+                  },
+                  {
+                    "text": "じて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
             "order": 18,
             "japanese": "ありのままの自分で",
-            "zh-CN": "做真实的自己",
+            "zh-CN": "以本来的自己",
             "segments": [
               {
                 "text": "ありのままの自分で",
@@ -654,6 +1542,24 @@
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "アルカリレットウセイ (Alkali Rettousei)",
+          "revisionId": 1498178,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%AA%E3%83%AC%E3%83%83%E3%83%88%E3%82%A6%E3%82%BB%E3%82%A4_%28Alkali_Rettousei%29?oldid=1498178",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "アルカリレットウセイ (Alkali Rettousei)",
+          "revisionId": 1498178,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%AA%E3%83%AC%E3%83%83%E3%83%88%E3%82%A6%E3%82%BB%E3%82%A4_%28Alkali_Rettousei%29?oldid=1498178",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Alkali Rettousei",
           "revisionId": 288491,
@@ -662,7 +1568,7 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
         },
         {
-          "component": "renditions/vocaloid/full_ruby",
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Alkali Rettousei",
           "revisionId": 288491,
@@ -681,12 +1587,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Alkali Rettousei",
-          "revisionId": 288491,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Alkali_Rettousei?oldid=288491",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "アルカリレットウセイ (Alkali Rettousei)",
+          "revisionId": 1498178,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%AA%E3%83%AC%E3%83%83%E3%83%88%E3%82%A6%E3%82%BB%E3%82%A4_%28Alkali_Rettousei%29?oldid=1498178",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

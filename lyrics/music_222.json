@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 222,
-  "revision": 5,
-  "updatedAt": "2026-08-18T03:07:12.163536Z",
+  "revision": 9,
+  "updatedAt": "2026-12-30T13:26:28Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [
         {
@@ -25,9 +26,10 @@
         },
         "lines": [
           {
-            "id": "line-1",
+            "id": "full-000001",
             "order": 0,
             "japanese": "ありふれた私という協奏曲を",
+            "zh-CN": "名为「我」的 平平无奇的协奏曲",
             "segments": [
               {
                 "text": "ありふれた私という協奏曲を",
@@ -47,7 +49,7 @@
                   },
                   {
                     "text": "協奏曲",
-                    "reading": "きょうそうきょく"
+                    "reading": "コンチェルト"
                   },
                   {
                     "text": "を"
@@ -55,13 +57,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "将司空见惯名为我的协奏曲"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-2",
+            "id": "full-000002",
             "order": 1,
             "japanese": "なぞらえる日々",
+            "zh-CN": "我日复一日 照着弹下去",
             "segments": [
               {
                 "text": "なぞらえる日々",
@@ -79,13 +81,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "细细描摹的每一个日常"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-3",
+            "id": "full-000003",
             "order": 2,
             "japanese": "それとなく指揮棒に合わせれば",
+            "zh-CN": "只要不动声色地跟着指挥棒",
             "segments": [
               {
                 "text": "それとなく指揮棒に合わせれば",
@@ -98,7 +100,7 @@
                   },
                   {
                     "text": "指揮棒",
-                    "reading": "しきぼう"
+                    "reading": "タクト"
                   },
                   {
                     "text": "に"
@@ -113,22 +115,22 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "只要漫不经心地配合着指挥棒"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-4",
+            "id": "full-000004",
             "order": 3,
-            "japanese": "保障される調和",
+            "japanese": "保証される調和",
+            "zh-CN": "就能换来稳妥的和谐",
             "segments": [
               {
-                "text": "保障される調和",
+                "text": "保証される調和",
                 "performerIds": [
                   "歌唱者-25"
                 ],
                 "ruby": [
                   {
-                    "text": "保障",
+                    "text": "保証",
                     "reading": "ほしょう"
                   },
                   {
@@ -136,18 +138,18 @@
                   },
                   {
                     "text": "調和",
-                    "reading": "ちょうわ"
+                    "reading": "ハーモニー"
                   }
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "便能得到保证的和谐旋律"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-5",
+            "id": "full-000005",
             "order": 4,
             "japanese": "ダウンビート",
+            "zh-CN": "强拍上",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -162,13 +164,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "强劲节拍"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-6",
+            "id": "full-000006",
             "order": 5,
             "japanese": "割とストイックで古典的な優等生",
+            "zh-CN": "是个还算克己 又古典的优等生",
             "segments": [
               {
                 "text": "割とストイックで古典的な優等生",
@@ -184,12 +186,8 @@
                     "text": "とストイックで"
                   },
                   {
-                    "text": "古典",
-                    "reading": "こてん"
-                  },
-                  {
-                    "text": "的",
-                    "reading": "てき"
+                    "text": "古典的",
+                    "reading": "クラシカル"
                   },
                   {
                     "text": "な"
@@ -201,13 +199,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "相当克己严谨古典派的优等生"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-7",
+            "id": "full-000007",
             "order": 6,
             "japanese": "でもアップビートはアドリブでいかなきゃ退屈でしょう",
+            "zh-CN": "可弱拍不即兴一下 岂不太无聊了",
             "segments": [
               {
                 "text": "でもアップビートはアドリブでいかなきゃ退屈でしょう",
@@ -228,13 +226,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "可弱拍若不用即兴发挥去演奏未免太无趣了吧"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-8",
+            "id": "full-000008",
             "order": 7,
             "japanese": "楽譜通りの日常に",
+            "zh-CN": "若在照谱演奏的日常里",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -245,7 +243,7 @@
                 "ruby": [
                   {
                     "text": "楽譜",
-                    "reading": "がくふ"
+                    "reading": "スコア"
                   },
                   {
                     "text": "通",
@@ -264,13 +262,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "若按照乐谱循规蹈矩的日常里"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-9",
+            "id": "full-000009",
             "order": 8,
             "japanese": "枯れゆくこの命ならば",
+            "zh-CN": "这条命注定渐渐枯萎",
             "segments": [
               {
                 "text": "枯れゆくこの命ならば",
@@ -295,13 +293,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "只能换来这道逐渐枯萎的生命"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-10",
+            "id": "full-000010",
             "order": 9,
             "japanese": "いっそ背徳の渦に溺れてしまいたい",
+            "zh-CN": "倒不如索性 沉溺在背德的漩涡里",
             "segments": [
               {
                 "text": "いっそ背徳の渦に溺れてしまいたい",
@@ -336,13 +334,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "倒不如索性沉溺在背德的漩涡之中"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-11",
+            "id": "full-000011",
             "order": 10,
             "japanese": "その指に光る愛の証さえ",
+            "zh-CN": "连你指间闪耀的爱之证明",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -385,13 +383,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "甚至连那手指上闪烁的爱之誓约"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-12",
+            "id": "full-000012",
             "order": 11,
             "japanese": "消え入りそうな程優しく",
+            "zh-CN": "都温柔得仿佛快要消失",
             "segments": [
               {
                 "text": "消え入りそうな程優しく",
@@ -427,13 +425,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "都温柔轻缓得仿佛快要消散"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-13",
+            "id": "full-000013",
             "order": 12,
             "japanese": "囁いた言葉は",
+            "zh-CN": "你在我耳边低语的话",
             "segments": [
               {
                 "text": "囁いた言葉は",
@@ -458,13 +456,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "耳畔低声呢喃的细语"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-14",
+            "id": "full-000014",
             "order": 13,
             "japanese": "禁断の小夜曲",
+            "zh-CN": "是一曲禁断的小夜曲",
             "segments": [
               {
                 "text": "禁断の小夜曲",
@@ -481,18 +479,410 @@
                   },
                   {
                     "text": "小夜曲",
-                    "reading": "さよきょく"
+                    "reading": "セレナーデ"
                   }
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "正是禁忌的禁断小夜曲"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-15",
+            "id": "full-000015",
             "order": 14,
+            "japanese": "27時　瞳を閉じれば",
+            "zh-CN": "凌晨三点 若是闭上双眼",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "27時　瞳を閉じれば",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "27"
+                  },
+                  {
+                    "text": "時",
+                    "reading": "じ"
+                  },
+                  {
+                    "text": "　"
+                  },
+                  {
+                    "text": "瞳",
+                    "reading": "ひとみ"
+                  },
+                  {
+                    "text": "を"
+                  },
+                  {
+                    "text": "閉",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "じれば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000016",
+            "order": 15,
+            "japanese": "想うのはあなたの事ばかり",
+            "zh-CN": "满心想的全是你",
+            "segments": [
+              {
+                "text": "想うのはあなたの事ばかり",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "想",
+                    "reading": "おも"
+                  },
+                  {
+                    "text": "うのはあなたの"
+                  },
+                  {
+                    "text": "事",
+                    "reading": "こと"
+                  },
+                  {
+                    "text": "ばかり"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000017",
+            "order": 16,
+            "japanese": "そんなの良くないよだなんて",
+            "zh-CN": "这样子可不好哦",
+            "segments": [
+              {
+                "text": "そんなの良くないよだなんて",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "そんなの"
+                  },
+                  {
+                    "text": "良",
+                    "reading": "よ"
+                  },
+                  {
+                    "text": "くないよだなんて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "友達は言うけれど",
+            "zh-CN": "朋友虽然这么说",
+            "segments": [
+              {
+                "text": "友達は言うけれど",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "友達",
+                    "reading": "ともだち"
+                  },
+                  {
+                    "text": "は"
+                  },
+                  {
+                    "text": "言",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "うけれど"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000019",
+            "order": 18,
+            "japanese": "そんな言葉じゃ私の渇きが潤うことなどはない",
+            "zh-CN": "可那种话 解不了我的渴",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "そんな言葉じゃ私の渇きが潤うことなどはない",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "そんな"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "じゃ"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "渇",
+                    "reading": "かわ"
+                  },
+                  {
+                    "text": "きが"
+                  },
+                  {
+                    "text": "潤",
+                    "reading": "うるお"
+                  },
+                  {
+                    "text": "うことなどはない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000020",
+            "order": 19,
+            "japanese": "可愛げ無い台詞で演奏が乱れだす",
+            "zh-CN": "一句不讨喜的台词 让演奏乱了起来",
+            "segments": [
+              {
+                "text": "可愛げ無い台詞で演奏が乱れだす",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "可愛",
+                    "reading": "かわい"
+                  },
+                  {
+                    "text": "げ"
+                  },
+                  {
+                    "text": "無",
+                    "reading": "な"
+                  },
+                  {
+                    "text": "い"
+                  },
+                  {
+                    "text": "台詞",
+                    "reading": "せりふ"
+                  },
+                  {
+                    "text": "で"
+                  },
+                  {
+                    "text": "演奏",
+                    "reading": "プレイ"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "乱",
+                    "reading": "みだ"
+                  },
+                  {
+                    "text": "れだす"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000021",
+            "order": 20,
+            "japanese": "散らばった秩序の上",
+            "zh-CN": "在散落一地的乐谱上",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "散らばった秩序の上",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "散",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "らばった"
+                  },
+                  {
+                    "text": "秩序",
+                    "reading": "スコア"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "上",
+                    "reading": "うえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000022",
+            "order": 21,
+            "japanese": "ひび割れた愛が砕け散るその前に",
+            "zh-CN": "趁着布满裂痕的爱 还没碎成一地",
+            "segments": [
+              {
+                "text": "ひび割れた愛が砕け散るその前に",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ひび"
+                  },
+                  {
+                    "text": "割",
+                    "reading": "わ"
+                  },
+                  {
+                    "text": "れた"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "が"
+                  },
+                  {
+                    "text": "砕",
+                    "reading": "くだ"
+                  },
+                  {
+                    "text": "け"
+                  },
+                  {
+                    "text": "散",
+                    "reading": "ち"
+                  },
+                  {
+                    "text": "るその"
+                  },
+                  {
+                    "text": "前",
+                    "reading": "まえ"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000023",
+            "order": 22,
+            "japanese": "キスで繋ぎ止めて",
+            "zh-CN": "用一个吻把它系住",
+            "segments": [
+              {
+                "text": "キスで繋ぎ止めて",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "キスで"
+                  },
+                  {
+                    "text": "繋",
+                    "reading": "つな"
+                  },
+                  {
+                    "text": "ぎ"
+                  },
+                  {
+                    "text": "止",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "めて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "回り始めた狂詩曲",
+            "zh-CN": "旋转起来的狂诗曲",
+            "segments": [
+              {
+                "text": "回り始めた狂詩曲",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "回",
+                    "reading": "まわ"
+                  },
+                  {
+                    "text": "り"
+                  },
+                  {
+                    "text": "始",
+                    "reading": "はじ"
+                  },
+                  {
+                    "text": "めた"
+                  },
+                  {
+                    "text": "狂詩曲",
+                    "reading": "ラプソディ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
             "japanese": "加速する愛のリズム　突き詰めて",
+            "zh-CN": "把加速的爱的节奏 推到极致",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -532,13 +922,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "加速狂飙的爱之节拍 探寻至深"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-16",
-            "order": 15,
+            "id": "full-000026",
+            "order": 25,
             "japanese": "確かめ合うように",
+            "zh-CN": "像在彼此确认",
             "segments": [
               {
                 "text": "確かめ合うように",
@@ -563,13 +953,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "宛如互相确认证明彼此一般"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-17",
-            "order": 16,
+            "id": "full-000027",
+            "order": 26,
             "japanese": "今夜はフォルテシモでもいい",
+            "zh-CN": "今夜就算是最强音也无妨",
             "segments": [
               {
                 "text": "今夜はフォルテシモでもいい",
@@ -587,13 +977,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "今夜哪怕是最强音 也无妨"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-18",
-            "order": 17,
+            "id": "full-000028",
+            "order": 27,
             "japanese": "強く強く抱き締めて",
+            "zh-CN": "紧紧地 紧紧地抱住我",
             "segments": [
               {
                 "text": "強く強く抱き締めて",
@@ -632,13 +1022,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "紧紧地紧紧地将我拥入怀中吧"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-19",
-            "order": 18,
+            "id": "full-000029",
+            "order": 28,
             "japanese": "重なり合うこの声は",
+            "zh-CN": "我们交叠的声音",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -671,13 +1061,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "彼此紧密交叠的这道声音"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-20",
-            "order": 19,
+            "id": "full-000030",
+            "order": 29,
             "japanese": "闇に溶けて消えていくから",
+            "zh-CN": "会融进黑暗里消失",
             "segments": [
               {
                 "text": "闇に溶けて消えていくから",
@@ -709,13 +1099,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "终将消融在黑暗中渐渐隐去"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-21",
-            "order": 20,
+            "id": "full-000031",
+            "order": 30,
             "japanese": "きっと大丈夫よ",
+            "zh-CN": "所以一定没事的",
             "segments": [
               {
                 "text": "きっと大丈夫よ",
@@ -736,13 +1126,13 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "一定没问题的哦"
+            "trailingPerformerIds": []
           },
           {
-            "id": "line-22",
-            "order": 21,
+            "id": "full-000032",
+            "order": 31,
             "japanese": "何も悪いことじゃない",
+            "zh-CN": "这不是什么坏事",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -768,8 +1158,758 @@
                 ]
               }
             ],
-            "trailingPerformerIds": [],
-            "zh-CN": "根本算不上什么坏事"
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "ありふれた私という協奏曲を",
+            "zh-CN": "名为「我」的 平平无奇的协奏曲",
+            "segments": [
+              {
+                "text": "ありふれた私という協奏曲を",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ありふれた"
+                  },
+                  {
+                    "text": "私",
+                    "reading": "わたし"
+                  },
+                  {
+                    "text": "という"
+                  },
+                  {
+                    "text": "協奏曲",
+                    "reading": "コンチェルト"
+                  },
+                  {
+                    "text": "を"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "なぞらえる日々",
+            "zh-CN": "我日复一日 照着弹下去",
+            "segments": [
+              {
+                "text": "なぞらえる日々",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "なぞらえる"
+                  },
+                  {
+                    "text": "日々",
+                    "reading": "ひび"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "それとなく指揮棒に合わせれば",
+            "zh-CN": "只要不动声色地跟着指挥棒",
+            "segments": [
+              {
+                "text": "それとなく指揮棒に合わせれば",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "それとなく"
+                  },
+                  {
+                    "text": "指揮棒",
+                    "reading": "タクト"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "わせれば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "保障される調和",
+            "zh-CN": "就能换来稳妥的和谐",
+            "segments": [
+              {
+                "text": "保障される調和",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "保障",
+                    "reading": "ほしょう"
+                  },
+                  {
+                    "text": "される"
+                  },
+                  {
+                    "text": "調和",
+                    "reading": "ハーモニー"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "ダウンビート",
+            "zh-CN": "强拍上",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "ダウンビート",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "ダウンビート"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "割とストイックで古典的な優等生",
+            "zh-CN": "是个还算克己 又古典的优等生",
+            "segments": [
+              {
+                "text": "割とストイックで古典的な優等生",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "割",
+                    "reading": "わり"
+                  },
+                  {
+                    "text": "とストイックで"
+                  },
+                  {
+                    "text": "古典的",
+                    "reading": "クラシカル"
+                  },
+                  {
+                    "text": "な"
+                  },
+                  {
+                    "text": "優等生",
+                    "reading": "ゆうとうせい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "でもアップビートはアドリブでいかなきゃ退屈でしょう",
+            "zh-CN": "可弱拍不即兴一下 岂不太无聊了",
+            "segments": [
+              {
+                "text": "でもアップビートはアドリブでいかなきゃ退屈でしょう",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "でもアップビートはアドリブでいかなきゃ"
+                  },
+                  {
+                    "text": "退屈",
+                    "reading": "たいくつ"
+                  },
+                  {
+                    "text": "でしょう"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "楽譜通りの日常に",
+            "zh-CN": "若在照谱演奏的日常里",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "楽譜通りの日常に",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "楽譜",
+                    "reading": "スコア"
+                  },
+                  {
+                    "text": "通",
+                    "reading": "どお"
+                  },
+                  {
+                    "text": "りの"
+                  },
+                  {
+                    "text": "日常",
+                    "reading": "にちじょう"
+                  },
+                  {
+                    "text": "に"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "枯れゆくこの命ならば",
+            "zh-CN": "这条命注定渐渐枯萎",
+            "segments": [
+              {
+                "text": "枯れゆくこの命ならば",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "枯",
+                    "reading": "か"
+                  },
+                  {
+                    "text": "れゆくこの"
+                  },
+                  {
+                    "text": "命",
+                    "reading": "いのち"
+                  },
+                  {
+                    "text": "ならば"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "いっそ背徳の渦に溺れてしまいたい",
+            "zh-CN": "倒不如索性 沉溺在背德的漩涡里",
+            "segments": [
+              {
+                "text": "いっそ背徳の渦に溺れてしまいたい",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "いっそ"
+                  },
+                  {
+                    "text": "背徳",
+                    "reading": "はいとく"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "渦",
+                    "reading": "うず"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "溺",
+                    "reading": "おぼ"
+                  },
+                  {
+                    "text": "れてしまいたい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "その指に光る愛の証さえ",
+            "zh-CN": "连你指间闪耀的爱之证明",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "その指に光る愛の証さえ",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "その"
+                  },
+                  {
+                    "text": "指",
+                    "reading": "ゆび"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "光",
+                    "reading": "ひか"
+                  },
+                  {
+                    "text": "る"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "証",
+                    "reading": "あかし"
+                  },
+                  {
+                    "text": "さえ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "消え入りそうな程優しく",
+            "zh-CN": "都温柔得仿佛快要消失",
+            "segments": [
+              {
+                "text": "消え入りそうな程優しく",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "え"
+                  },
+                  {
+                    "text": "入",
+                    "reading": "い"
+                  },
+                  {
+                    "text": "りそうな"
+                  },
+                  {
+                    "text": "程",
+                    "reading": "ほど"
+                  },
+                  {
+                    "text": "優",
+                    "reading": "やさ"
+                  },
+                  {
+                    "text": "しく"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "囁いた言葉は",
+            "zh-CN": "你在我耳边低语的话",
+            "segments": [
+              {
+                "text": "囁いた言葉は",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "囁",
+                    "reading": "ささや"
+                  },
+                  {
+                    "text": "いた"
+                  },
+                  {
+                    "text": "言葉",
+                    "reading": "ことば"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "禁断の小夜曲",
+            "zh-CN": "是一曲禁断的小夜曲",
+            "segments": [
+              {
+                "text": "禁断の小夜曲",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "禁断",
+                    "reading": "きんだん"
+                  },
+                  {
+                    "text": "の"
+                  },
+                  {
+                    "text": "小夜曲",
+                    "reading": "セレナーデ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "加速する愛のリズム　突き詰めて",
+            "zh-CN": "把加速的爱的节奏 推到极致",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "加速する愛のリズム　突き詰めて",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "加速",
+                    "reading": "かそく"
+                  },
+                  {
+                    "text": "する"
+                  },
+                  {
+                    "text": "愛",
+                    "reading": "あい"
+                  },
+                  {
+                    "text": "のリズム　"
+                  },
+                  {
+                    "text": "突",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "詰",
+                    "reading": "つ"
+                  },
+                  {
+                    "text": "めて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "確かめ合うように",
+            "zh-CN": "像在彼此确认",
+            "segments": [
+              {
+                "text": "確かめ合うように",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "確",
+                    "reading": "たし"
+                  },
+                  {
+                    "text": "かめ"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "うように"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "今夜はフォルテシモでもいい",
+            "zh-CN": "今夜就算是最强音也无妨",
+            "segments": [
+              {
+                "text": "今夜はフォルテシモでもいい",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "今夜",
+                    "reading": "こんや"
+                  },
+                  {
+                    "text": "はフォルテシモでもいい"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "強く強く抱き締めて",
+            "zh-CN": "紧紧地 紧紧地抱住我",
+            "segments": [
+              {
+                "text": "強く強く抱き締めて",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "強",
+                    "reading": "つよ"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "強",
+                    "reading": "つよ"
+                  },
+                  {
+                    "text": "く"
+                  },
+                  {
+                    "text": "抱",
+                    "reading": "だ"
+                  },
+                  {
+                    "text": "き"
+                  },
+                  {
+                    "text": "締",
+                    "reading": "し"
+                  },
+                  {
+                    "text": "めて"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "重なり合うこの声は",
+            "zh-CN": "我们交叠的声音",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "重なり合うこの声は",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "重",
+                    "reading": "かさ"
+                  },
+                  {
+                    "text": "なり"
+                  },
+                  {
+                    "text": "合",
+                    "reading": "あ"
+                  },
+                  {
+                    "text": "うこの"
+                  },
+                  {
+                    "text": "声",
+                    "reading": "こえ"
+                  },
+                  {
+                    "text": "は"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "闇に溶けて消えていくから",
+            "zh-CN": "会融进黑暗里消失",
+            "segments": [
+              {
+                "text": "闇に溶けて消えていくから",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "闇",
+                    "reading": "やみ"
+                  },
+                  {
+                    "text": "に"
+                  },
+                  {
+                    "text": "溶",
+                    "reading": "と"
+                  },
+                  {
+                    "text": "けて"
+                  },
+                  {
+                    "text": "消",
+                    "reading": "き"
+                  },
+                  {
+                    "text": "えていくから"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "きっと大丈夫よ",
+            "zh-CN": "所以一定没事的",
+            "segments": [
+              {
+                "text": "きっと大丈夫よ",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "きっと"
+                  },
+                  {
+                    "text": "大丈夫",
+                    "reading": "だいじょうぶ"
+                  },
+                  {
+                    "text": "よ"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "何も悪いことじゃない",
+            "zh-CN": "这不是什么坏事",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "何も悪いことじゃない",
+                "performerIds": [
+                  "歌唱者-25"
+                ],
+                "ruby": [
+                  {
+                    "text": "何",
+                    "reading": "なに"
+                  },
+                  {
+                    "text": "も"
+                  },
+                  {
+                    "text": "悪",
+                    "reading": "わる"
+                  },
+                  {
+                    "text": "いことじゃない"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
           }
         ]
       },
@@ -778,12 +1918,57 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "ピアノ×フォルテ×スキャンダル (Piano × Forte × Scandal)",
+          "revisionId": 1495442,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%94%E3%82%A2%E3%83%8E%C3%97%E3%83%95%E3%82%A9%E3%83%AB%E3%83%86%C3%97%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%80%E3%83%AB_%28Piano_%C3%97_Forte_%C3%97_Scandal%29?oldid=1495442",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_performer_segmentation",
+          "provider": "vocaloid_fandom",
+          "title": "ピアノ×フォルテ×スキャンダル (Piano × Forte × Scandal)",
+          "revisionId": 1495442,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%94%E3%82%A2%E3%83%8E%C3%97%E3%83%95%E3%82%A9%E3%83%AB%E3%83%86%C3%97%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%80%E3%83%AB_%28Piano_%C3%97_Forte_%C3%97_Scandal%29?oldid=1495442",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/full_ruby",
+          "provider": "vocaloid_fandom",
+          "title": "ピアノ×フォルテ×スキャンダル (Piano × Forte × Scandal)",
+          "revisionId": 1495442,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%94%E3%82%A2%E3%83%8E%C3%97%E3%83%95%E3%82%A9%E3%83%AB%E3%83%86%C3%97%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%80%E3%83%AB_%28Piano_%C3%97_Forte_%C3%97_Scandal%29?oldid=1495442",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
+          "provider": "sekaipedia",
+          "title": "Piano×Forte×Scandal",
+          "revisionId": 291973,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Piano%C3%97Forte%C3%97Scandal?oldid=291973",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_performer_segmentation",
+          "provider": "sekaipedia",
+          "title": "Piano×Forte×Scandal",
+          "revisionId": 291973,
+          "revisionUrl": "https://www.sekaipedia.org/wiki/Piano%C3%97Forte%C3%97Scandal?oldid=291973",
+          "licenseName": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_ruby",
           "provider": "sekaipedia",
           "title": "Piano×Forte×Scandal",
           "revisionId": 291973,
@@ -802,12 +1987,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Piano×Forte×Scandal",
-          "revisionId": 291973,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Piano%C3%97Forte%C3%97Scandal?oldid=291973",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "ピアノ×フォルテ×スキャンダル (Piano × Forte × Scandal)",
+          "revisionId": 1495442,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/%E3%83%94%E3%82%A2%E3%83%8E%C3%97%E3%83%95%E3%82%A9%E3%83%AB%E3%83%86%C3%97%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%80%E3%83%AB_%28Piano_%C3%97_Forte_%C3%97_Scandal%29?oldid=1495442",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {

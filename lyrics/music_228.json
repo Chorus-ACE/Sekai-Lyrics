@@ -1,8 +1,8 @@
 {
   "version": 3,
   "musicId": 228,
-  "revision": 3,
-  "updatedAt": "2026-08-23T12:01:09Z",
+  "revision": 5,
+  "updatedAt": "2026-12-30T13:26:54Z",
   "state": "complete",
   "renditions": [
     {
@@ -10,7 +10,8 @@
       "kind": "vocaloid",
       "label": "VIRTUAL SINGER Version",
       "availableVersions": [
-        "full"
+        "full",
+        "game"
       ],
       "performers": [],
       "full": {
@@ -23,7 +24,7 @@
             "id": "full-000001",
             "order": 0,
             "japanese": "When I was little",
-            "zh-CN": "当我还年幼之时",
+            "zh-CN": "在我还小的时候",
             "segments": [
               {
                 "text": "When I was little",
@@ -41,7 +42,7 @@
             "id": "full-000002",
             "order": 1,
             "japanese": "I was taught that the world wasn't my story",
-            "zh-CN": "我曾被告诫 这个世界绝不是属于我的物语",
+            "zh-CN": "有人教过我 世界不是我的故事",
             "segments": [
               {
                 "text": "I was taught that the world wasn't my story",
@@ -59,7 +60,7 @@
             "id": "full-000003",
             "order": 2,
             "japanese": "All the tears I will cry",
-            "zh-CN": "我所流下的所有泪水",
+            "zh-CN": "我这辈子流的所有眼泪",
             "segments": [
               {
                 "text": "All the tears I will cry",
@@ -77,7 +78,7 @@
             "id": "full-000004",
             "order": 3,
             "japanese": "Wouldn't even make up a sea",
-            "zh-CN": "甚至汇聚不起一片海洋",
+            "zh-CN": "加起来也凑不成一片海",
             "segments": [
               {
                 "text": "Wouldn't even make up a sea",
@@ -95,7 +96,7 @@
             "id": "full-000005",
             "order": 4,
             "japanese": "Tell me how I'll be found",
-            "zh-CN": "告诉我 我要怎样才能被他人寻得",
+            "zh-CN": "告诉我 我会怎样被人发现",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -114,7 +115,7 @@
             "id": "full-000006",
             "order": 5,
             "japanese": "Let it be known",
-            "zh-CN": "昭告天下吧",
+            "zh-CN": "让所有人都知道吧",
             "segments": [
               {
                 "text": "Let it be known",
@@ -132,7 +133,7 @@
             "id": "full-000007",
             "order": 6,
             "japanese": "Tell me who will become still",
-            "zh-CN": "告诉我 究竟有谁会为之驻足静默",
+            "zh-CN": "告诉我 谁会因此静默",
             "segments": [
               {
                 "text": "Tell me who will become still",
@@ -150,7 +151,7 @@
             "id": "full-000008",
             "order": 7,
             "japanese": "When I am shown",
-            "zh-CN": "当我展现于世人眼前之时",
+            "zh-CN": "当我被摆在众人眼前",
             "segments": [
               {
                 "text": "When I am shown",
@@ -168,7 +169,7 @@
             "id": "full-000009",
             "order": 8,
             "japanese": "And I'll be forgotten in time",
-            "zh-CN": "我终将在漫漫岁月中被世人遗忘",
+            "zh-CN": "随着时间 我终会被遗忘",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -186,15 +187,15 @@
           {
             "id": "full-000010",
             "order": 9,
-            "japanese": "No matter how hard I try",
-            "zh-CN": "无论我怎样拼尽全力去挣扎",
+            "japanese": "no matter how hard I try",
+            "zh-CN": "无论我怎样努力",
             "segments": [
               {
-                "text": "No matter how hard I try",
+                "text": "no matter how hard I try",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "No matter how hard I try"
+                    "text": "no matter how hard I try"
                   }
                 ]
               }
@@ -205,7 +206,7 @@
             "id": "full-000011",
             "order": 10,
             "japanese": "I'll be a wasted life",
-            "zh-CN": "我都不过是一场虚度的人生",
+            "zh-CN": "这一生都会是白活",
             "segments": [
               {
                 "text": "I'll be a wasted life",
@@ -223,7 +224,7 @@
             "id": "full-000012",
             "order": 11,
             "japanese": "So this is my goodbye",
-            "zh-CN": "所以 这便是我最后的道别",
+            "zh-CN": "所以 这就是我的告别",
             "segments": [
               {
                 "text": "So this is my goodbye",
@@ -240,16 +241,15 @@
           {
             "id": "full-000013",
             "order": 12,
-            "japanese": "Wake me when I have the courage to die",
-            "zh-CN": "等我拥有死去的勇气时 再将我唤醒吧",
-            "stanzaBreakBefore": true,
+            "japanese": "Wake me when I",
+            "zh-CN": "等我有了",
             "segments": [
               {
-                "text": "Wake me when I have the courage to die",
+                "text": "Wake me when I",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Wake me when I have the courage to die"
+                    "text": "Wake me when I"
                   }
                 ]
               }
@@ -259,8 +259,26 @@
           {
             "id": "full-000014",
             "order": 13,
+            "japanese": "have the courage to die",
+            "zh-CN": "死去的勇气 再叫醒我",
+            "segments": [
+              {
+                "text": "have the courage to die",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "have the courage to die"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000015",
+            "order": 14,
             "japanese": "Cause I'm too scared to try",
-            "zh-CN": "因为此刻的我 太过怯懦不敢尝试",
+            "zh-CN": "因为我怕得连试都不敢试",
             "segments": [
               {
                 "text": "Cause I'm too scared to try",
@@ -275,10 +293,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000015",
-            "order": 14,
+            "id": "full-000016",
+            "order": 15,
             "japanese": "I am a wasted life",
-            "zh-CN": "我不过是一场虚度的人生",
+            "zh-CN": "这一生已是白活",
             "segments": [
               {
                 "text": "I am a wasted life",
@@ -293,10 +311,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000016",
-            "order": 15,
+            "id": "full-000017",
+            "order": 16,
             "japanese": "So this is my goodbye",
-            "zh-CN": "所以 这便是我最后的道别",
+            "zh-CN": "所以 这就是我的告别",
             "segments": [
               {
                 "text": "So this is my goodbye",
@@ -311,36 +329,18 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000017",
-            "order": 16,
-            "japanese": "I'll stop hoping stop wishing",
-            "zh-CN": "我将停止希望 停止祈愿",
+            "id": "full-000018",
+            "order": 17,
+            "japanese": "I never wanted fame",
+            "zh-CN": "我从来不想出名",
             "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "I'll stop hoping stop wishing",
+                "text": "I never wanted fame",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "I'll stop hoping stop wishing"
-                  }
-                ]
-              }
-            ],
-            "trailingPerformerIds": []
-          },
-          {
-            "id": "full-000018",
-            "order": 17,
-            "japanese": "Stop singing stop living",
-            "zh-CN": "停止歌唱 停止苟活",
-            "segments": [
-              {
-                "text": "Stop singing stop living",
-                "performerIds": [],
-                "ruby": [
-                  {
-                    "text": "Stop singing stop living"
+                    "text": "I never wanted fame"
                   }
                 ]
               }
@@ -350,15 +350,15 @@
           {
             "id": "full-000019",
             "order": 18,
-            "japanese": "Stop, I'll stop",
-            "zh-CN": "停下吧 我会彻底停下",
+            "japanese": "Cause when we are dead it's all the same",
+            "zh-CN": "因为人死了 一切都一样",
             "segments": [
               {
-                "text": "Stop, I'll stop",
+                "text": "Cause when we are dead it's all the same",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Stop, I'll stop"
+                    "text": "Cause when we are dead it's all the same"
                   }
                 ]
               }
@@ -368,15 +368,15 @@
           {
             "id": "full-000020",
             "order": 19,
-            "japanese": "I'll stop moving stop breathing",
-            "zh-CN": "我将停止动作 停止呼吸",
+            "japanese": "Human mortality is a test on our memory",
+            "zh-CN": "人终有一死 这考验着我们的记忆",
             "segments": [
               {
-                "text": "I'll stop moving stop breathing",
+                "text": "Human mortality is a test on our memory",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "I'll stop moving stop breathing"
+                    "text": "Human mortality is a test on our memory"
                   }
                 ]
               }
@@ -386,15 +386,16 @@
           {
             "id": "full-000021",
             "order": 20,
-            "japanese": "Stop thinking stop living",
-            "zh-CN": "停止思考 停止苟活",
+            "japanese": "Let me know when I'll go",
+            "zh-CN": "我什么时候会走 告诉我吧",
+            "stanzaBreakBefore": true,
             "segments": [
               {
-                "text": "Stop thinking stop living",
+                "text": "Let me know when I'll go",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Stop thinking stop living"
+                    "text": "Let me know when I'll go"
                   }
                 ]
               }
@@ -404,15 +405,15 @@
           {
             "id": "full-000022",
             "order": 21,
-            "japanese": "Stop, Just stop",
-            "zh-CN": "停下吧 彻底停下来吧",
+            "japanese": "Will I be loved",
+            "zh-CN": "会有人爱我吗",
             "segments": [
               {
-                "text": "Stop, Just stop",
+                "text": "Will I be loved",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "Stop, Just stop"
+                    "text": "Will I be loved"
                   }
                 ]
               }
@@ -422,8 +423,44 @@
           {
             "id": "full-000023",
             "order": 22,
+            "japanese": "Will someone care I'm not there",
+            "zh-CN": "我不在了 会有人在意吗",
+            "segments": [
+              {
+                "text": "Will someone care I'm not there",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Will someone care I'm not there"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000024",
+            "order": 23,
+            "japanese": "Am I enough",
+            "zh-CN": "我够好吗",
+            "segments": [
+              {
+                "text": "Am I enough",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Am I enough"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000025",
+            "order": 24,
             "japanese": "And I'll be forgotten in time",
-            "zh-CN": "我终将在漫漫岁月中被世人遗忘",
+            "zh-CN": "随着时间 我终会被遗忘",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -439,17 +476,17 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000024",
-            "order": 23,
-            "japanese": "No matter how hard I try",
-            "zh-CN": "无论我怎样拼尽全力去挣扎",
+            "id": "full-000026",
+            "order": 25,
+            "japanese": "no matter how hard I try",
+            "zh-CN": "无论我怎样努力",
             "segments": [
               {
-                "text": "No matter how hard I try",
+                "text": "no matter how hard I try",
                 "performerIds": [],
                 "ruby": [
                   {
-                    "text": "No matter how hard I try"
+                    "text": "no matter how hard I try"
                   }
                 ]
               }
@@ -457,10 +494,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000025",
-            "order": 24,
+            "id": "full-000027",
+            "order": 26,
             "japanese": "I'll be a wasted life",
-            "zh-CN": "我都不过是一场虚度的人生",
+            "zh-CN": "这一生都会是白活",
             "segments": [
               {
                 "text": "I'll be a wasted life",
@@ -475,10 +512,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000026",
-            "order": 25,
+            "id": "full-000028",
+            "order": 27,
             "japanese": "So this is my goodbye",
-            "zh-CN": "所以 这便是我最后的道别",
+            "zh-CN": "所以 这就是我的告别",
             "segments": [
               {
                 "text": "So this is my goodbye",
@@ -493,10 +530,873 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000027",
+            "id": "full-000029",
+            "order": 28,
+            "japanese": "Wake me when I",
+            "zh-CN": "等我有了",
+            "segments": [
+              {
+                "text": "Wake me when I",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Wake me when I"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000030",
+            "order": 29,
+            "japanese": "have the courage to die",
+            "zh-CN": "死去的勇气 再叫醒我",
+            "segments": [
+              {
+                "text": "have the courage to die",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "have the courage to die"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000031",
+            "order": 30,
+            "japanese": "Cause I'm too scared to try",
+            "zh-CN": "因为我怕得连试都不敢试",
+            "segments": [
+              {
+                "text": "Cause I'm too scared to try",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Cause I'm too scared to try"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000032",
+            "order": 31,
+            "japanese": "I am a wasted life",
+            "zh-CN": "这一生已是白活",
+            "segments": [
+              {
+                "text": "I am a wasted life",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I am a wasted life"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000033",
+            "order": 32,
+            "japanese": "So this is my goodbye",
+            "zh-CN": "所以 这就是我的告别",
+            "segments": [
+              {
+                "text": "So this is my goodbye",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "So this is my goodbye"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000034",
+            "order": 33,
+            "japanese": "So this is my goodbye",
+            "zh-CN": "所以 这就是我的告别",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "So this is my goodbye",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "So this is my goodbye"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000035",
+            "order": 34,
+            "japanese": "I'll stop hoping stop wishing",
+            "zh-CN": "我会不再期盼 不再许愿",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "I'll stop hoping stop wishing",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'll stop hoping stop wishing"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000036",
+            "order": 35,
+            "japanese": "stop singing stop living",
+            "zh-CN": "不再歌唱 不再活着",
+            "segments": [
+              {
+                "text": "stop singing stop living",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "stop singing stop living"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000037",
+            "order": 36,
+            "japanese": "Stop, I'll stop",
+            "zh-CN": "停下 我会停下",
+            "segments": [
+              {
+                "text": "Stop, I'll stop",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Stop, I'll stop"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000038",
+            "order": 37,
+            "japanese": "I'll stop moving stop breathing",
+            "zh-CN": "我会不再动 不再呼吸",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "I'll stop moving stop breathing",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'll stop moving stop breathing"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000039",
+            "order": 38,
+            "japanese": "Stop thinking stop living",
+            "zh-CN": "不再思考 不再活着",
+            "segments": [
+              {
+                "text": "Stop thinking stop living",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Stop thinking stop living"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000040",
+            "order": 39,
+            "japanese": "Stop, Just stop",
+            "zh-CN": "停下 就停下吧",
+            "segments": [
+              {
+                "text": "Stop, Just stop",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Stop, Just stop"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000041",
+            "order": 40,
+            "japanese": "And I'll be forgotten in time",
+            "zh-CN": "随着时间 我终会被遗忘",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "And I'll be forgotten in time",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "And I'll be forgotten in time"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000042",
+            "order": 41,
+            "japanese": "no matter how hard I try",
+            "zh-CN": "无论我怎样努力",
+            "segments": [
+              {
+                "text": "no matter how hard I try",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "no matter how hard I try"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000043",
+            "order": 42,
+            "japanese": "I'll be a wasted life",
+            "zh-CN": "这一生都会是白活",
+            "segments": [
+              {
+                "text": "I'll be a wasted life",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'll be a wasted life"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000044",
+            "order": 43,
+            "japanese": "So this is my goodbye",
+            "zh-CN": "所以 这就是我的告别",
+            "segments": [
+              {
+                "text": "So this is my goodbye",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "So this is my goodbye"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000045",
+            "order": 44,
+            "japanese": "Wake me when I",
+            "zh-CN": "等我有了",
+            "segments": [
+              {
+                "text": "Wake me when I",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Wake me when I"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000046",
+            "order": 45,
+            "japanese": "have the courage to die",
+            "zh-CN": "死去的勇气 再叫醒我",
+            "segments": [
+              {
+                "text": "have the courage to die",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "have the courage to die"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000047",
+            "order": 46,
+            "japanese": "Cause I'm too scared to try",
+            "zh-CN": "因为我怕得连试都不敢试",
+            "segments": [
+              {
+                "text": "Cause I'm too scared to try",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Cause I'm too scared to try"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000048",
+            "order": 47,
+            "japanese": "I am a wasted life",
+            "zh-CN": "这一生已是白活",
+            "segments": [
+              {
+                "text": "I am a wasted life",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I am a wasted life"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "full-000049",
+            "order": 48,
+            "japanese": "So this is my goodbye",
+            "zh-CN": "所以 这就是我的告别",
+            "segments": [
+              {
+                "text": "So this is my goodbye",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "So this is my goodbye"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          }
+        ]
+      },
+      "game": {
+        "version": {
+          "kind": "vocaloid",
+          "label": "VIRTUAL SINGER Version"
+        },
+        "lines": [
+          {
+            "id": "game-000001",
+            "order": 0,
+            "japanese": "When I was little",
+            "zh-CN": "在我还小的时候",
+            "segments": [
+              {
+                "text": "When I was little",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "When I was little"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000002",
+            "order": 1,
+            "japanese": "I was taught that the world wasn't my story",
+            "zh-CN": "有人教过我 世界不是我的故事",
+            "segments": [
+              {
+                "text": "I was taught that the world wasn't my story",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I was taught that the world wasn't my story"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000003",
+            "order": 2,
+            "japanese": "All the tears I will cry",
+            "zh-CN": "我这辈子流的所有眼泪",
+            "segments": [
+              {
+                "text": "All the tears I will cry",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "All the tears I will cry"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000004",
+            "order": 3,
+            "japanese": "Wouldn't even make up a sea",
+            "zh-CN": "加起来也凑不成一片海",
+            "segments": [
+              {
+                "text": "Wouldn't even make up a sea",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Wouldn't even make up a sea"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000005",
+            "order": 4,
+            "japanese": "Tell me how I'll be found",
+            "zh-CN": "告诉我 我会怎样被人发现",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Tell me how I'll be found",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Tell me how I'll be found"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000006",
+            "order": 5,
+            "japanese": "Let it be known",
+            "zh-CN": "让所有人都知道吧",
+            "segments": [
+              {
+                "text": "Let it be known",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Let it be known"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000007",
+            "order": 6,
+            "japanese": "Tell me who will become still",
+            "zh-CN": "告诉我 谁会因此静默",
+            "segments": [
+              {
+                "text": "Tell me who will become still",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Tell me who will become still"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000008",
+            "order": 7,
+            "japanese": "When I am shown",
+            "zh-CN": "当我被摆在众人眼前",
+            "segments": [
+              {
+                "text": "When I am shown",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "When I am shown"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000009",
+            "order": 8,
+            "japanese": "And I'll be forgotten in time",
+            "zh-CN": "随着时间 我终会被遗忘",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "And I'll be forgotten in time",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "And I'll be forgotten in time"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000010",
+            "order": 9,
+            "japanese": "No matter how hard I try",
+            "zh-CN": "无论我怎样努力",
+            "segments": [
+              {
+                "text": "No matter how hard I try",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "No matter how hard I try"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000011",
+            "order": 10,
+            "japanese": "I'll be a wasted life",
+            "zh-CN": "这一生都会是白活",
+            "segments": [
+              {
+                "text": "I'll be a wasted life",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'll be a wasted life"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000012",
+            "order": 11,
+            "japanese": "So this is my goodbye",
+            "zh-CN": "所以 这就是我的告别",
+            "segments": [
+              {
+                "text": "So this is my goodbye",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "So this is my goodbye"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000013",
+            "order": 12,
+            "japanese": "Wake me when I have the courage to die",
+            "zh-CN": "等我有了死去的勇气 再叫醒我",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "Wake me when I have the courage to die",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Wake me when I have the courage to die"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000014",
+            "order": 13,
+            "japanese": "Cause I'm too scared to try",
+            "zh-CN": "因为我怕得连试都不敢试",
+            "segments": [
+              {
+                "text": "Cause I'm too scared to try",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Cause I'm too scared to try"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000015",
+            "order": 14,
+            "japanese": "I am a wasted life",
+            "zh-CN": "这一生已是白活",
+            "segments": [
+              {
+                "text": "I am a wasted life",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I am a wasted life"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000016",
+            "order": 15,
+            "japanese": "So this is my goodbye",
+            "zh-CN": "所以 这就是我的告别",
+            "segments": [
+              {
+                "text": "So this is my goodbye",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "So this is my goodbye"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000017",
+            "order": 16,
+            "japanese": "I'll stop hoping stop wishing",
+            "zh-CN": "我会不再期盼 不再许愿",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "I'll stop hoping stop wishing",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'll stop hoping stop wishing"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000018",
+            "order": 17,
+            "japanese": "Stop singing stop living",
+            "zh-CN": "不再歌唱 不再活着",
+            "segments": [
+              {
+                "text": "Stop singing stop living",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Stop singing stop living"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000019",
+            "order": 18,
+            "japanese": "Stop, I'll stop",
+            "zh-CN": "停下 我会停下",
+            "segments": [
+              {
+                "text": "Stop, I'll stop",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Stop, I'll stop"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000020",
+            "order": 19,
+            "japanese": "I'll stop moving stop breathing",
+            "zh-CN": "我会不再动 不再呼吸",
+            "segments": [
+              {
+                "text": "I'll stop moving stop breathing",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'll stop moving stop breathing"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000021",
+            "order": 20,
+            "japanese": "Stop thinking stop living",
+            "zh-CN": "不再思考 不再活着",
+            "segments": [
+              {
+                "text": "Stop thinking stop living",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Stop thinking stop living"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000022",
+            "order": 21,
+            "japanese": "Stop, Just stop",
+            "zh-CN": "停下 就停下吧",
+            "segments": [
+              {
+                "text": "Stop, Just stop",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "Stop, Just stop"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000023",
+            "order": 22,
+            "japanese": "And I'll be forgotten in time",
+            "zh-CN": "随着时间 我终会被遗忘",
+            "stanzaBreakBefore": true,
+            "segments": [
+              {
+                "text": "And I'll be forgotten in time",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "And I'll be forgotten in time"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000024",
+            "order": 23,
+            "japanese": "No matter how hard I try",
+            "zh-CN": "无论我怎样努力",
+            "segments": [
+              {
+                "text": "No matter how hard I try",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "No matter how hard I try"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000025",
+            "order": 24,
+            "japanese": "I'll be a wasted life",
+            "zh-CN": "这一生都会是白活",
+            "segments": [
+              {
+                "text": "I'll be a wasted life",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "I'll be a wasted life"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000026",
+            "order": 25,
+            "japanese": "So this is my goodbye",
+            "zh-CN": "所以 这就是我的告别",
+            "segments": [
+              {
+                "text": "So this is my goodbye",
+                "performerIds": [],
+                "ruby": [
+                  {
+                    "text": "So this is my goodbye"
+                  }
+                ]
+              }
+            ],
+            "trailingPerformerIds": []
+          },
+          {
+            "id": "game-000027",
             "order": 26,
             "japanese": "Wake me when I have the courage to try",
-            "zh-CN": "等我拥有尝试的勇气时 再将我唤醒吧",
+            "zh-CN": "等我有了尝试的勇气 再叫醒我",
             "stanzaBreakBefore": true,
             "segments": [
               {
@@ -512,10 +1412,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000028",
+            "id": "game-000028",
             "order": 27,
             "japanese": "Cause I'm too scared to try",
-            "zh-CN": "因为此刻的我 太过怯懦不敢尝试",
+            "zh-CN": "因为我怕得连试都不敢试",
             "segments": [
               {
                 "text": "Cause I'm too scared to try",
@@ -530,10 +1430,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000029",
+            "id": "game-000029",
             "order": 28,
             "japanese": "I am a wasted life",
-            "zh-CN": "我不过是一场虚度的人生",
+            "zh-CN": "这一生已是白活",
             "segments": [
               {
                 "text": "I am a wasted life",
@@ -548,10 +1448,10 @@
             "trailingPerformerIds": []
           },
           {
-            "id": "full-000030",
+            "id": "game-000030",
             "order": 29,
             "japanese": "So this is my goodbye",
-            "zh-CN": "所以 这便是我最后的道别",
+            "zh-CN": "所以 这就是我的告别",
             "segments": [
               {
                 "text": "So this is my goodbye",
@@ -572,12 +1472,21 @@
       },
       "sourceTabPaths": [
         [
-          "Full Version"
+          "VIRTUAL SINGER Version"
         ]
       ],
       "provenance": [
         {
           "component": "renditions/vocaloid/full_text",
+          "provider": "vocaloid_fandom",
+          "title": "Goodbye/CircusP",
+          "revisionId": 1440103,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Goodbye/CircusP?oldid=1440103",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        {
+          "component": "renditions/vocaloid/game_text",
           "provider": "sekaipedia",
           "title": "Goodbye",
           "revisionId": 335772,
@@ -596,12 +1505,12 @@
         },
         {
           "component": "renditions/vocaloid/version",
-          "provider": "sekaipedia",
-          "title": "Goodbye",
-          "revisionId": 335772,
-          "revisionUrl": "https://www.sekaipedia.org/wiki/Goodbye?oldid=335772",
-          "licenseName": "CC BY-SA 4.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+          "provider": "vocaloid_fandom",
+          "title": "Goodbye/CircusP",
+          "revisionId": 1440103,
+          "revisionUrl": "https://vocaloid.fandom.com/wiki/Goodbye/CircusP?oldid=1440103",
+          "licenseName": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
         }
       ],
       "translationCredits": {
