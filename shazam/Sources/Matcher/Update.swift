@@ -43,19 +43,19 @@ struct Index: Codable, Equatable {
         guard version == 1 else { throw MatchError.invalidIndex }
         var results = [Key: Recording]()
         var misses = [Key: Unmatched]()
-        for row in matches {
+        for row in matches where row.source == "recognition" {
             guard results.updateValue(row, forKey: row.key) == nil else { throw MatchError.duplicate(row.key) }
         }
         for row in unmatched ?? [] {
             guard misses.updateValue(row, forKey: row.key) == nil else { throw MatchError.duplicate(row.key) }
         }
-        let processed = results.filter { $0.value.source == "recognition" }.mapValues(\.assetBundleName).merging(misses.mapValues(\.assetBundleName)) { _, last in last }
+        let processed = results.mapValues(\.assetBundleName).merging(misses.mapValues(\.assetBundleName)) { _, last in last }
         let jobs = try Job.plan(local: inputs, tables: tables, previous: processed, refresh: refresh)
         var attempts = 0
         var recognized = 0
         var failures = 0
         var completed = 0
-        var changed = false
+        var changed = results.count != matches.count
         for job in jobs {
             try Task.checkCancellation()
             let asset = job.asset
@@ -116,7 +116,7 @@ struct Index: Codable, Equatable {
     }
 
     mutating func replace(_ region: SekaiLocale, with part: Index) {
-        let merged = matches.filter { $0.region != region } + part.matches
+        let merged = (matches.filter { $0.region != region } + part.matches).filter { $0.source == "recognition" }
         let misses = (unmatched ?? []).filter { $0.region != region } + (part.unmatched ?? [])
         self = Index(version: version, matches: merged.sorted { $0.key < $1.key },
                      unmatched: misses.isEmpty ? nil : misses.sorted { $0.key < $1.key })
@@ -149,10 +149,6 @@ struct Matcher {
 
     static func run() async throws {
         let args = Array(CommandLine.arguments.dropFirst())
-        if args.count == 3, args[0] == "--catalog" {
-            try await Catalog.run(releases: URL(filePath: args[1]), indexURL: URL(filePath: args[2]))
-            return
-        }
         if args == ["--check-service"] {
             guard try await Track.identify(.noise()) == nil else { throw MatchError.invalidResponse }
             print("Shazam accepted the synthetic fingerprint and returned no match.")
@@ -163,7 +159,7 @@ struct Matcher {
             return
         }
         guard args.count == 2 || (args.count == 3 && args.last == "--refresh") else {
-            throw MatchError.invalidInput("Usage: Matcher LIBRARY INDEX [--refresh] | --catalog RELEASES INDEX | --export LIBRARY OUTPUT | --check-service")
+            throw MatchError.invalidInput("Usage: Matcher LIBRARY INDEX [--refresh] | --export LIBRARY OUTPUT | --check-service")
         }
         let directory = URL(filePath: args[0], directoryHint: .isDirectory)
         let indexURL = URL(filePath: args[1])
@@ -272,9 +268,9 @@ actor ProgressStore {
 
     func save(_ part: Index) throws {
         let region = SekaiLocale.jp
-        guard index.regional(region) != part else { return }
         var next = index
         next.replace(region, with: part)
+        guard next != index else { return }
         try next.save(to: url)
         try publisher?.publish()
         index = next

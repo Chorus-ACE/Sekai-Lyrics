@@ -29,6 +29,11 @@ jobs:
         with:
           ref: main
           persist-credentials: false
+      - name: Require fingerprint inputs
+        if: vars.SHAZAM_LIBRARY == ''
+        run: |
+          echo "::error::Configure SHAZAM_LIBRARY and SHAZAM_LIBRARY_TOKEN for authorized recordings or signatures."
+          exit 1
       - name: Restore last successful Japanese vocal inventory
         uses: actions/cache@v5
         with:
@@ -44,19 +49,9 @@ jobs:
           fi
       - name: Build Swift matcher
         run: swift build --package-path shazam -c release
-      - name: Verify releases against Shazam and publish catalog matches
-        env:
-          SHAZAM_PUBLISH: "true"
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          gh auth setup-git
-          shazam/.build/release/Matcher --catalog shazam/reviewed-releases.json shazam/matches.json
       - name: Verify Shazam recognition with synthetic noise
         run: shazam/.build/release/Matcher --check-service
       - name: Read private recordings or signatures
-        if: vars.SHAZAM_LIBRARY != ''
         uses: actions/checkout@v6
         with:
           repository: ${{ vars.SHAZAM_LIBRARY }}
@@ -68,7 +63,6 @@ jobs:
           persist-credentials: false
           show-progress: false
       - name: Prepare decoder only for audio inputs
-        if: vars.SHAZAM_LIBRARY != ''
         timeout-minutes: 8
         run: |
           if ! find private-input -type f \( -iname '*.mp3' -o -iname '*.ogg' -o -iname '*.flac' -o -iname '*.wav' -o -iname '*.m4a' \) -print -quit | grep -q .; then
@@ -88,10 +82,13 @@ jobs:
         timeout-minutes: 310
         env:
           REFRESH: ${{ inputs.refresh }}
-          SHAZAM_REQUIRE_INPUTS: ${{ vars.SHAZAM_LIBRARY != '' }}
+          SHAZAM_REQUIRE_INPUTS: "true"
           SHAZAM_PUBLISH: "true"
           GH_TOKEN: ${{ github.token }}
         run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh auth setup-git
           args=(private-input shazam/matches.json)
           if [[ "$REFRESH" == true ]]; then args+=(--refresh); fi
           shazam/.build/release/Matcher "${args[@]}"
@@ -105,7 +102,7 @@ jobs:
           import collections, json
           with open("shazam/matches.json") as f:
               rows = json.load(f)["matches"]
-          assert rows and all(r["shazamID"] > 0 for r in rows)
+          assert all(r["source"] == "recognition" and r["shazamID"] > 0 for r in rows)
           assert len(set((r["region"],r["songID"],r["vocalID"]) for r in rows)) == len(rows)
           print("Verified remote matches by source:", dict(collections.Counter(r["source"] for r in rows)))
           PYTHON

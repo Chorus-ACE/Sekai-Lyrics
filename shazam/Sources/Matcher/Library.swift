@@ -21,9 +21,11 @@ struct Vocal: Codable, Hashable {
     let assetbundleName: String
 
     static func load(_ region: SekaiLocale) async throws -> [Vocal] {
-        let suffix = region == .jp ? "" : "-" + region.assetCode
-        let url = URL(string: "https://raw.githubusercontent.com/Sekai-World/sekai-master-db\(suffix)-diff/main/musicVocals.json")!
-        let rows = try await Catalog.request([Vocal].self, url)
+        guard region == .jp else { throw MatchError.invalidInput(region.rawValue) }
+        let url = URL(string: "https://raw.githubusercontent.com/Sekai-World/sekai-master-db-diff/main/musicVocals.json")!
+        let (data, response) = try await URLSession.shared.data(from: url)
+        guard (response as? HTTPURLResponse)?.statusCode == 200 else { throw MatchError.invalidResponse }
+        let rows = try JSONDecoder().decode([Vocal].self, from: data)
         guard !rows.isEmpty else { throw MatchError.invalidResponse }
         return rows
     }
